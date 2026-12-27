@@ -1,0 +1,569 @@
+# Extra teaching for each lesson, keyed by lesson id. It is merged into the lesson when the site loads.
+#   example: a worked example, placed after the step named in `after`
+#   terms:   plain definitions, always available from the lesson
+#   plain:   the lesson in a few simple sentences, shown at the end
+m1-baseline:
+  example:
+    after: first-answer
+    title: "Worked example: a weak answer and a strong one"
+    body: |
+      Here is a different object, so your own answer stays yours. **How does a key open a lock?**
+
+      **A weak answer.** “The key has a unique shape that matches the lock, so when you turn it, the mechanism releases and the door opens.”
+
+      It sounds fine. But look at what it says. “Matches”, “mechanism” and “releases” are all names for the thing we wanted explained. If you asked “what would happen if I filed the key down a little?”, this answer couldn't help you.
+
+      **A strong answer.** “Inside the lock is a cylinder that wants to turn. Small metal pins, pushed down by springs, stick across the edge of the cylinder and stop it. Each pin is cut into two pieces, at a different height. The key's bumps lift each pin by a different amount. With the right key, every cut lines up exactly with the edge of the cylinder, so nothing crosses the edge and the cylinder can turn.”
+
+      Now you can predict. File one bump down, and one pin sits too low. It still crosses the edge, so the lock stays shut. You can even see how lock-picking might work: lift the pins one at a time without a key.
+
+      **What made the difference?**
+
+      1. It says what **stops** the thing from happening, and what removes the stop.
+      2. Each sentence leads to the next. You could draw it.
+      3. It answers a question nobody asked yet.
+
+      Look back at what you wrote. Which of your sentences are doing the work, and which are only naming?
+  terms:
+    - { term: Mechanism, meaning: "The parts of something and how each one acts on the next to produce a result." }
+    - { term: Prediction, meaning: "A clear statement of what will happen, made before you know. It has to be possible for it to turn out wrong." }
+    - { term: Confidence, meaning: "How likely you think it is that you're right, from 0 (surely wrong) to 100 (surely right)." }
+  plain:
+    - "Using a thing every day does not mean you can explain it."
+    - "A good explanation says what causes what, and lets you predict something new."
+    - "You've now saved an honest starting point. Don't look the answer up yet. The gap is useful."
+m1-familiar-word:
+  example:
+    after: rebuild
+    title: "Worked example: putting “inflation” away"
+    body: |
+      Let's do the same exercise on another word. Someone says, “Bread costs more because of inflation.”
+
+      **Step 1. Put the word away.** Without “inflation”, the sentence becomes “Bread costs more because prices are going up.” That is a circle. Bread costing more *is* a price going up. The word was hiding an empty space.
+
+      **Step 2. Say what produces the effect.** “The baker buys flour made from imported wheat, and pays for it in dollars. If a dollar now costs more naira, the same bag costs the baker more naira. Diesel for the oven has gone up too. The baker raises the price to cover both.”
+
+      **Step 3. Predict.** “If that's the cause, foods made with local ingredients and little fuel should rise more slowly than bread.” Now there's something you can go to the market and check.
+
+      **Step 4. Find where it misleads.** “Local garri has gone up too, though it needs no imported wheat. So my story is incomplete. Perhaps transport matters, or people who gave up bread are now buying garri.”
+
+      Notice that step 4 didn't destroy the explanation. It told us what to look at next. A word can't do that for you.
+  terms:
+    - { term: Jargon, meaning: "Special words used inside a field. Useful between people who already understand the idea, and a hiding place for people who don't." }
+    - { term: Illusion of explanatory depth, meaning: "The feeling that you understand how something works in more detail than you really do. It usually fades when you try to explain it." }
+    - { term: Exposure, meaning: "In photography, the light collected to make one picture, and the time during which it is collected." }
+  plain:
+    - "A technical word can feel like an explanation when it is only a label."
+    - "To test yourself, remove the word, say what causes what, predict something, then look for a case that doesn't fit."
+    - "In a real experiment, people became less sure they understood ordinary objects once they had to explain them."
+m1-counterexample:
+  example:
+    after: lesson-in-shape
+    title: "Worked example: repairing “the customer is always right”"
+    body: |
+      **The rule.** “The customer is always right.”
+
+      **The case that breaks it.** A client asks a designer to put eleven colours and four typefaces on one flyer. The designer obeys. The flyer goes out and nobody can find the phone number. The client is unhappy with the result they asked for.
+
+      Now try each response.
+
+      **Drop it.** “Customers are often wrong. Ignore them.” That goes too far. The client knew many things the designer didn't, such as who would read the flyer.
+
+      **Protect it.** “That was just a bad client.” Perhaps. But if every failure is called a bad client, no failure can ever teach us anything.
+
+      **Narrow it.** “The customer is right about ordinary requests.” True, and not very helpful. What makes a request ordinary?
+
+      **Deepen it.** “The customer is the authority on *what they need*. The designer is the authority on *how to get it*.” This explains when to listen and when to push back. It covers the old cases and the new one.
+
+      How do you find the deeper version? Ask: **what is different about the case that broke the rule?** Here the client gave a method and called it a goal. That difference is where the better rule was hiding.
+  terms:
+    - { term: Counterexample, meaning: "One real case that a rule says should not happen." }
+    - { term: Relative motion, meaning: "Movement compared with something else. A passenger is still relative to the bus and moving relative to the road." }
+    - { term: Ad hoc, meaning: "Made up on the spot to save an idea from one awkward fact, with no other support." }
+  plain:
+    - "Look for the case that breaks your rule. It teaches more than ten cases that fit."
+    - "When you find one, try to improve the rule before you blame the case."
+    - "Showing that something could have happened is not showing that it did."
+m1-transfer:
+  example:
+    after: shops
+    title: "Worked example: the business that grew itself poorer"
+    body: |
+      Let's slow the shop problem down and use smaller numbers.
+
+      Mama Nkechi, who is fictional, sells jollof at ₦2,000 a plate. The ingredients for each plate cost ₦1,200. Her stall costs ₦40,000 a day whether she sells anything or not.
+
+      **At 60 plates**
+
+      - Money in: 60 × ₦2,000 = ₦120,000
+      - Ingredients: 60 × ₦1,200 = ₦72,000
+      - Stall: ₦40,000
+      - Left over: 120,000 − 72,000 − 40,000 = **₦8,000**
+
+      **She cuts the price to ₦1,500 and sells 100 plates.** The queue is longer and everyone congratulates her.
+
+      - Money in: 100 × ₦1,500 = ₦150,000
+      - Ingredients: 100 × ₦1,200 = ₦120,000
+      - Stall: ₦40,000
+      - Left over: 150,000 − 120,000 − 40,000 = **−₦10,000**
+
+      She sells more food, takes in more money, works harder and loses ₦10,000 a day.
+
+      **Where is the cause?** Look at one plate. Before, each plate left ₦800 towards the stall. Now each leaves ₦300. To cover ₦40,000 at ₦300 a plate, she'd need about 134 plates. The long queue is real. It just answers a different question from “is this working?”
+
+      The method is the same as with the camera. Find the relationship under the word. Here, “busy” was hiding *what each plate leaves behind*.
+  terms:
+    - { term: Sales (revenue), meaning: "All the money customers agree to pay you, before any costs." }
+    - { term: Profit, meaning: "What is left after all the costs of making those sales." }
+    - { term: Cash flow, meaning: "Money actually arriving and leaving, and when. You can have profit on paper and no cash in the bank." }
+    - { term: Fixed and variable costs, meaning: "Fixed costs, such as rent, stay the same however much you sell. Variable costs, such as ingredients, rise with each sale." }
+  plain:
+    - "Sales tell you how big a business is. Profit tells you what it keeps. Cash tells you whether it survives until Friday."
+    - "You understand an idea when you can use it on a new subject."
+    - "When a word like “growth” sounds good, ask what relationship is underneath it."
+m1-debate:
+  example:
+    after: debate
+    title: "Worked example: how to narrow a claim"
+    body: |
+      Big claims are easy to attack. The skill is to shrink one until it is true, without shrinking it until it says nothing. Take this one: **“Travel makes you wiser.”**
+
+      **Attack it.** Some people travel for years, stay in identical hotels and return with every opinion they left with. So travel alone doesn't do it.
+
+      **First try.** “Travel sometimes makes some people wiser.” True, and useless. It would be true of almost anything. If your new version can't be wrong, you've gone too far.
+
+      **Ask what was doing the work.** When travel did change someone, what happened? Usually they had to depend on people who did things differently.
+
+      **Second try.** “Living among people who do ordinary things differently, and needing their help, shows you which of your habits were choices.” This says *what* works, *how*, and *what changes*. It can also be wrong, so it's worth arguing about.
+
+      **Test it.** Does it cover something new? Yes: moving in with your in-laws should work too, with no aeroplane. A good narrowing often reaches cases the first claim never mentioned.
+  terms:
+    - { term: Claim, meaning: "A statement you are putting forward as true and are ready to defend." }
+    - { term: Steelman, meaning: "The strongest honest version of a view you disagree with. The opposite of a straw man, which is a weak version made to be knocked down." }
+    - { term: Tacit knowledge, meaning: "Knowledge you can use but can't easily put into words, such as how to balance on a bicycle." }
+  plain:
+    - "Explaining simply is a good test of understanding, but it is not a perfect one."
+    - "Some people can do and can't explain. Others can explain beautifully and be wrong."
+    - "The fairest test of both is a situation they haven't met before."
+m1-field:
+  example:
+    after: predict
+    title: "Worked example: a prediction that can lose"
+    body: |
+      Compare three predictions about photographing a passing okada.
+
+      1. “The picture will look interesting.” Nothing could prove this wrong.
+      2. “The okada will be blurred.” Better. But how blurred, and what about everything else?
+      3. “At 1/15 of a second with the camera still, the okada will be a streak wider than its own length, the rider's face will be unreadable, and the parked car behind will be sharp.” Three separate parts, and each could fail.
+
+      Say the picture comes back and the rider's face is readable. **Now you've learned something.** Maybe the okada was slower than you assumed. Maybe it was coming towards you, so it hardly crossed the frame at all.
+
+      The third prediction taught you about *direction*, which you hadn't thought of. The first could never have taught you anything.
+
+      **And the field note** for that picture might read:
+
+      - *Observation:* the wheels are streaked, the face is clear, and the bike is at an angle to the road.
+      - *Interpretation:* it was turning towards me.
+      - *Alternative:* it was braking for the junction.
+      - *Next question:* would two pictures one second apart tell turning from braking?
+  terms:
+    - { term: Observation, meaning: "What anyone standing there could confirm." }
+    - { term: Interpretation, meaning: "The meaning you add to what you observed." }
+    - { term: Variable, meaning: "Something that can change. Change only one at a time, or you won't know which one made the difference." }
+  plain:
+    - "Write the prediction before you look, or your memory will quietly improve it."
+    - "A detailed prediction is more likely to be wrong, and that is why it teaches more."
+    - "Keep what you saw separate from what you think it means."
+m1-defence:
+  example:
+    after: side-by-side
+    title: "Worked example: accounting for a difference"
+    body: |
+      Here is an invented student comparing two answers about why ice floats.
+
+      **A weak reflection.** “My second answer is much better. It's clearer and more detailed. I've learned a lot this week.”
+
+      We have no idea what changed. It could have been written without reading either answer.
+
+      **A strong reflection.** “On day 1 I wrote, ‘ice floats because it is lighter than water.’ On day 7 I wrote, ‘a piece of ice weighs less than the same volume of water.’ The words ‘same volume’ matter. My first version would mean that a small stone floats, because a small stone is lighter than a lake.
+
+      “I still don't know *why* water spreads out when it freezes, when most things shrink. I wrote ‘because of its molecules’, which is only a name.
+
+      “My first answer was already right about one thing: I said a bottle might crack in the freezer. I'd worked out a real consequence without noticing.”
+
+      **What makes it strong?** It quotes. It shows how the old version fails. It admits a place where a word is covering a hole. It gives the first answer credit where credit is due.
+  terms:
+    - { term: Revision, meaning: "Changing your view or your words for a reason you can state." }
+    - { term: Hindsight bias, meaning: "The feeling, once you know the answer, that you knew it all along. Your saved first answer protects you from it." }
+  plain:
+    - "Your later answer isn't better just because it's later. Look for the exact words that improved."
+    - "Naming what you still don't know is a result, not a failure."
+    - "An unchanged view is fine if you can defend it."
+m2-calibration:
+  example:
+    after: read-yourself
+    title: "Worked example: reading a calibration result"
+    body: |
+      Here is a made-up result, so you can see how to read yours.
+
+      Sade answered 20 questions. Ten times she said “90% sure”, and she was right on six of those. Ten times she said “60% sure”, and she was right on six of those too.
+
+      **Overall.** Her average confidence was (90 + 60) ÷ 2 = 75%. She got 12 of 20, which is 60%. Her gap is 15 points: she is **overconfident**.
+
+      **Look closer.** At “60% sure” she was right 60% of the time, which is perfect. All of the trouble is in the 90s. When she says 90, it's really 60.
+
+      **What it means in life.** Suppose Sade books photo shoots. When she says “I'm 90% sure it won't rain,” she should pack the cover anyway.
+
+      **What should she do?** Lowering every answer would be a mistake, because her 60s are fine. She should ask one extra question before saying 90: *do I remember this, or does it only sound right?*
+
+      **And the caution.** Six out of ten could easily have been eight out of ten with a little luck. She needs more than one test before calling it a habit.
+  terms:
+    - { term: Calibration, meaning: "How well your confidence matches your results. If you're right about 7 times in 10 when you say 70%, you are well calibrated." }
+    - { term: Overconfidence, meaning: "Being more sure than your results justify." }
+    - { term: Sample, meaning: "The cases you actually looked at. Small samples swing a lot by luck." }
+  plain:
+    - "Confidence is a measurement you make of yourself, and it can be checked."
+    - "The aim is not to be less confident. It is for “90%” to really mean nine times out of ten."
+    - "One test of twenty questions is a hint. Several tests begin to show a pattern."
+m2-rereading:
+  example:
+    after: account
+    title: "Worked example: turning a page into questions"
+    body: |
+      Suppose your book has this paragraph.
+
+      *“When a river is dammed, the silt it carries settles behind the wall. Farms downstream, which used to be renewed by floods, slowly lose their soil. The dam gives power at once and takes fertility over decades.”*
+
+      **The comfortable way.** Underline “takes fertility over decades”. Feel pleased. Next week, remember that there was something about a dam.
+
+      **The better way.** Close the book and ask yourself:
+
+      1. *Why would a dam hurt a farm that's far away from it?* This makes you rebuild the chain: silt, wall, no flood, poorer soil.
+      2. *Who gains, who loses, and when?* This gets at the author's real point, which is about timing.
+      3. *What else gives now and takes later?* This connects it to something you already know, such as a loan, or skipping sleep.
+
+      Answer out loud, then open the book and check. If you missed the silt, that's the part to look at again. **You've just learned which 10% to reread, and didn't waste time on the other 90%.**
+
+      It'll feel slower and more annoying. According to the day 2 experiment, that annoyance is not a reason to stop.
+  terms:
+    - { term: Retrieval practice, meaning: "Bringing something back from memory without looking. Also called self-testing or active recall." }
+    - { term: Spaced practice, meaning: "Spreading study over several days, with gaps in between." }
+    - { term: Fluency, meaning: "How smoothly something goes through your mind. It is easily mistaken for knowing it." }
+  plain:
+    - "Rereading feels good because the page becomes familiar. Familiar isn't the same as remembered."
+    - "Closing the book and trying to recall it works better over a week, though it feels worse."
+    - "Short sessions spread over days beat one long session."
+m2-imo:
+  example:
+    after: relabel
+    title: "Worked example: following one belief to its source"
+    body: |
+      Take a belief many people share: **“Eating late at night makes you gain weight.”**
+
+      **Did I see it?** I've gained weight, and I've eaten late. But I didn't see one *cause* the other. I saw two things in the same year. What I have first-hand is smaller than I thought.
+
+      **Who told me?** An aunt, a gym trainer and several videos. That feels like many witnesses. But where did *they* get it? If they all heard the same claim from the same place, that is **one witness, repeated**.
+
+      **What is the source's record?** The aunt has been right about many things in the kitchen, and I've been able to check. The videos also told me that lemon water burns fat. That lowers my trust in the videos and leaves the aunt where she was.
+
+      **Can it be tested?** I could keep my food the same and change only the hour for a month. It would be hard to do fairly, but not impossible.
+
+      **So what do I say now?** Not “I know”. Instead: “I've accepted this from people I partly trust. I haven't tested it. I'd act on it if it costs me little.”
+
+      That last sentence is longer than “I know”, and much more useful.
+  terms:
+    - { term: Epistemology, meaning: "The part of philosophy that asks what knowledge is and how we can have it." }
+    - { term: Testimony, meaning: "What you know because someone told you, in speech, a book, a class or the news." }
+    - { term: Onísègùn, meaning: "A Yoruba master of medicine and healing." }
+    - { term: Òótọ́, meaning: "Truth or certainty, in Yoruba. On Hallen's account, it goes with what was experienced directly." }
+  plain:
+    - "Hallen says Yoruba separates what you saw yourself (ìmọ̀) from what you accepted from others (ìgbàgbọ́)."
+    - "Most of what we call knowledge is the second kind. That's normal, as long as you remember whose word it rests on."
+    - "Some scholars disagree with Hallen, and seeing for yourself can also mislead you."
+m2-trial:
+  example:
+    after: simulate
+    title: "Worked example: the same trick with exam scores"
+    body: |
+      This idea is called **regression to the mean**, and it fools people everywhere. Here it is with nothing but exam marks.
+
+      A teacher gives a test. She praises the five best students and shouts at the five worst. On the next test, the five best do a little worse and the five worst do a little better. She concludes: *praise makes them lazy, and shouting works.*
+
+      But think about how someone gets to the very top on one day. Partly skill, and partly a good day: the right questions came up, they slept well. Next time the skill is still there, but the luck probably isn't. So they slip a little. The bottom five had skill *and* a bad day. Next time their luck is more ordinary, so they rise.
+
+      **It would have happened with no praise and no shouting.**
+
+      You can see it with dice. Roll ten dice and take the three highest. Roll those three again. They'll almost certainly come out lower, and you didn't say a word to them.
+
+      **The lesson for the famous graph.** Pick a group *because* it is at the very bottom, and then measure it any second way, and the second measure will sit closer to the middle. Self-estimates are a second measure. So the lowest group's estimate had to land above its score, at least partly, whatever was in those people's minds.
+  terms:
+    - { term: Regression to the mean, meaning: "Extreme results tend to be followed by more ordinary ones, because luck helped make them extreme." }
+    - { term: Quartile, meaning: "One of four equal groups, made by putting everyone in order and cutting the line into quarters." }
+    - { term: Statistical artifact, meaning: "A pattern created by the way something was measured or sorted, and not by the thing being studied." }
+    - { term: Replicate, meaning: "To run a study again and see whether the same result appears." }
+  plain:
+    - "The famous graph can be made with random numbers, so the graph alone proves little."
+    - "That doesn't prove the idea is false. It means we need a better test."
+    - "Be extra careful with findings that let you feel superior to someone."
+m2-debate:
+  example:
+    after: debate
+    title: "Worked example: how strongly should I say it?"
+    body: |
+      You don't have to choose between “I'm certain” and “who knows?”. Here is one topic said at five strengths. Imagine you run a small online shop.
+
+      1. **I saw it.** “Eleven people clicked the red button yesterday.” You counted.
+      2. **I'd bet a lot.** “Most of our visitors are on phones.” Six months of records say so.
+      3. **I lean this way.** “The shorter page probably sells better.” One test, small numbers.
+      4. **I'm guessing.** “People may be leaving because of delivery fees.” Two customers said it.
+      5. **I don't know.** “No idea whether this works in Ghana.”
+
+      The mistake isn't having guesses. It's saying number 4 in the voice of number 1.
+
+      **Try the money test.** Would you bet a day's income on it? A week's? If the answer drops quickly, your voice should too.
+
+      Notice also that each line says *why* it sits where it does. “Two customers said it” is worth more to your listener than “I strongly believe”.
+  terms:
+    - { term: Burden of proof, meaning: "The duty to give reasons. It usually falls on the person making the claim." }
+    - { term: Hedge, meaning: "A word that lowers the strength of a claim, such as “probably”. Useful when it is honest, irritating when it is everywhere." }
+  plain:
+    - "You can't see everything yourself, so you must sometimes trust others. Choose whom carefully."
+    - "Match how strongly you speak to how good your evidence is."
+    - "Say what your confidence rests on. It helps more than sounding sure."
+m2-field:
+  example:
+    after: before
+    title: "Worked example: questions that make experts talk"
+    body: |
+      Experts often can't say what they know, because it has become automatic. “How do you do it?” usually gets “you just do it”. These work better, shown here with an invented barber.
+
+      **Ask about a mistake.** “What do new barbers always get wrong?” *“They watch the clipper. You should watch the head. People's heads aren't round.”*
+
+      **Ask about a difference.** “Is this head harder than the last one?” *“Yes. The hair grows in two directions at the back. If I go straight up, it'll look patchy tomorrow.”*
+
+      **Ask when they would stop.** “What would make you change your plan?” *“If he keeps moving, I leave the line for last.”*
+
+      **Ask them to correct you.** “So you go against the way it grows?” *“No, no. Only on the sides.”* People who can't explain can often correct.
+
+      In four questions we found a skill (watch the head), a hidden problem (two directions) and a rule for changing the plan. None of it would have come from “how do you do it?”
+
+      Write their words exactly. “People's heads aren't round” is worth more than “he emphasised the importance of head shape”.
+  terms:
+    - { term: Expertise, meaning: "Skill that holds up across many different cases, built by practice with results you can see." }
+    - { term: Curse of knowledge, meaning: "Once you know something well, it is hard to remember what it was like not to know it." }
+  plain:
+    - "Work looks simple when you can't see what the worker is noticing."
+    - "Ask experts about mistakes, differences and changes of plan."
+    - "Your surprise is the evidence that you understood less than you thought."
+m2-second-reading:
+  example:
+    after: second-set
+    title: "Worked example: did anything really change?"
+    body: |
+      An invented student had a gap of 18 points on day 1 and 9 points on day 7. Three stories could explain it.
+
+      **Story 1: better self-knowledge.** If so, the *high* confidence answers should be right more often than the low ones, and by more than before. They now say 90 only when they really remember.
+
+      **Story 2: they just lowered everything.** Average confidence fell from 80 to 65, but the 90s are no more accurate than the 60s. The gap shrank, and they still can't tell their good answers from their bad ones.
+
+      **Story 3: luck.** With 20 questions, two lucky guesses move accuracy by 10 points. That alone could cover the whole improvement.
+
+      **How to tell.** Look first at whether accuracy *climbs* as confidence climbs. That separates story 1 from story 2. Nothing in a single pair of tests can rule out story 3. Only more tests can.
+
+      The honest conclusion is often: “It looks better, I can't be sure yet, and here is when I'll test again.”
+  terms:
+    - { term: Brier score, meaning: "One number for how good your confidences were. 0 is perfect. Saying 50% to everything gives 0.25. Lower is better." }
+    - { term: Noise, meaning: "Ups and downs that come from chance and carry no lesson." }
+  plain:
+    - "A smaller gap is good news, but check that you can tell your strong answers from your weak ones."
+    - "Two small tests can't rule out luck."
+    - "Keep making predictions with numbers. That's how calibration improves."
+m3-belief:
+  example:
+    after: belief
+    title: "Worked example: from slogan to belief"
+    body: |
+      Most beliefs arrive as slogans. Here is one being turned into something the world could answer.
+
+      **Slogan:** “Quality always wins.”
+
+      **Ask: wins what, against whom, by when?** It might mean better products earn more, or last longer, or make you proud. Those are three different beliefs.
+
+      **Choose one:** “Better-made products earn more.” Better made by whose judgment? If you decide after seeing the earnings, it will always look true.
+
+      **Fix how you'll judge first:** “If I spend two extra weeks improving this product before launch, it will earn more in three months than my last one did.”
+
+      **Now it can lose.** It has an action, a comparison and a date.
+
+      **Then ask what would move you.** “If it earns the same or less, I'd drop from 75% to about 50%. Not to zero, because the season might be different.”
+
+      Notice that being testable made the belief smaller. That's not a loss. The slogan was large because it was empty.
+  terms:
+    - { term: Falsifiable, meaning: "Able to be shown wrong by something that could really happen." }
+    - { term: Slogan, meaning: "A phrase that feels true and is too vague to check." }
+  plain:
+    - "Choose a belief you actually act on."
+    - "Say it in a way that could turn out false, with something to compare and a date."
+    - "Decide now what would change your mind, before the evidence arrives."
+m3-socrates:
+  example:
+    after: against
+    title: "Worked example: a case against yourself"
+    body: |
+      Here is an invented founder, Dayo, leaning over backwards about the belief **“My app failed because we had no money for marketing.”**
+
+      > “We did have money once. In March we spent ₦400,000 on adverts. 900 people signed up and 11 were still using it a month later. I usually leave that out when I tell the story.
+      >
+      > “Two friends told me the first screen was confusing. I said they weren't the target audience.
+      >
+      > “A competitor started with less money than we did and is still running.
+      >
+      > “When I imagine having ten times the budget, I imagine ten times as many people leaving.”
+
+      Read it again and find the most valuable sentence. It's *“I usually leave that out when I tell the story.”*
+
+      **That is the place to look in your own case.** Think of the fact you leave out, or the friend whose comment you explained away. You already know it. Nobody else can supply it.
+
+      Notice that Dayo doesn't answer the points. The moment you begin to answer, you stop looking.
+  terms:
+    - { term: Oracle, meaning: "In ancient Greece, a priestess or shrine believed to speak for a god." }
+    - { term: Scientific integrity, meaning: "Reporting everything that bears on a result, including what weakens it." }
+    - { term: Cross-examine, meaning: "To question someone closely in order to test whether what they say holds together." }
+  plain:
+    - "Socrates went looking for someone to prove him wrong."
+    - "Feynman asked people to report what counts against their own result."
+    - "The most useful evidence is often the fact you usually leave out of the story."
+m3-opposite:
+  example:
+    after: flip
+    title: "Worked example: flipping the evidence"
+    body: |
+      Ify, who is invented, believes that **posting every day grows her audience**. Her best evidence: she posted daily in May and gained 2,000 followers.
+
+      **Flip it.** Imagine she posted daily in May and *lost* 200 followers. What would she have said? “May was a strange month. The platform changed something. One post annoyed people. You can't judge from one month.”
+
+      Those are good points! **And every one of them applies to the 2,000 as well.** Perhaps May was strange in her favour. Perhaps one post did all the work.
+
+      So she checks. One video brought in 1,700 of the 2,000. The other thirty posts together brought 300.
+
+      **Has she been proved wrong?** No. Perhaps posting daily is what gave her thirty chances at a hit. But her evidence is now for a different belief: “more attempts give more chances of one big success”. That suggests a different plan from “never miss a day”.
+
+      **The pattern to copy**
+
+      1. State your best evidence.
+      2. Reverse the result.
+      3. Write the excuses you'd make.
+      4. Ask which of them also apply to the real result.
+  terms:
+    - { term: Confirmation bias, meaning: "Looking for, noticing and trusting evidence that agrees with what you already think." }
+    - { term: Control group, meaning: "People who don't get the thing being tested, so there is something to compare with." }
+    - { term: Survivorship bias, meaning: "Drawing lessons only from those who made it, because those who didn't are out of sight." }
+    - { term: Random assignment, meaning: "Letting chance decide who is in which group, so the groups are alike before you begin." }
+  plain:
+    - "We examine evidence we dislike much harder than evidence we like."
+    - "Ask: if this had come out the other way, would I have accepted it?"
+    - "The excuses you'd have made often apply to the result you were happy with."
+m3-decisions:
+  example:
+    after: break-even
+    title: "Worked example: a page from a decision journal"
+    body: |
+      Here is a complete entry from an invented photographer. Notice how short it is.
+
+      > **Decision:** Buy the used lens for ₦450,000, or rent one for ₦25,000 each time?
+      >
+      > **I predict:** I'll use it for at least 18 paid jobs in the next 12 months. Confidence: 60%.
+      >
+      > **Working:** 450,000 ÷ 25,000 = 18. Fewer than 18 jobs and renting is cheaper, if I ignore what I could sell the lens for later.
+      >
+      > **Base rate:** Last year I had 14 jobs that would have needed it.
+      >
+      > **What I'm afraid of:** That I just want it.
+      >
+      > **I was wrong if:** by the end of June I've used it fewer than 8 times.
+      >
+      > **How I feel today:** Excited. Slept badly.
+
+      **Look at the base rate line.** Last year's figure was 14, and the prediction is 18 with 60% confidence. Is there a reason to expect more this year? The journal hasn't given one. Written down, the hole is easy to see. In the head, it would have been covered by excitement.
+
+      That is the use of the journal. It doesn't make the decision for you. It makes the weak spot visible while you can still do something about it.
+  terms:
+    - { term: Expected value, meaning: "What a choice would pay on average if you could repeat it many times. Multiply each outcome by its chance and add them up." }
+    - { term: Resulting, meaning: "A poker players' word for judging a decision only by how it turned out." }
+    - { term: Base rate, meaning: "How often something happens in general, before you look at the details of this case." }
+    - { term: Pre-mortem, meaning: "Imagining that a plan has already failed, and writing the story of why, before you start." }
+  plain:
+    - "Good decisions sometimes end badly, and bad ones sometimes pay."
+    - "Judge a decision by what was known, or could have been known, at the time."
+    - "Averages only help if you can survive the bad outcomes."
+    - "Write the prediction down first. Memory will edit it if you don't."
+m3-three-listeners:
+  example:
+    after: child
+    title: "Worked example: one idea, three listeners"
+    body: |
+      The idea here is **compounding**: growth that adds to itself.
+
+      **To a child.** “You plant one mango. It becomes a tree and gives you ten mangoes. If you eat them all, next year you get ten again. If you plant them all, one day you have eleven trees. Soon there are more mangoes than you can count, and you only bought one.”
+
+      **To a founder.** “If each customer brings half of another customer, 100 become 150, then 175, and it stops near 200. If each brings slightly more than one, it doesn't stop until you run out of people. So the first thing to find out is which side of one you're on.”
+
+      **To a sceptical economist.** “Compounding needs a return that can be put back in at the same rate. In practice, rates fall as the best uses run out, and growth stops. So I'd treat a steady 10% a year for fifty years as an assumption that needs defending.”
+
+      **What is in all three?** *The result goes back in and produces more.* That is the idea.
+
+      **What did the child lose?** Trees take years, and land runs out. The story is simplified. Is it false? Not if the child later learns that the garden has a fence. Simplifying leaves things out. Distorting puts in something untrue. Aim for the first.
+  terms:
+    - { term: Audience, meaning: "The people you're speaking to, with what they already know and what they'll doubt." }
+    - { term: Analogy, meaning: "Explaining one thing by its likeness to another. Always ask where the likeness stops." }
+  plain:
+    - "If you can say it to three different people, you probably have the idea and not just the words."
+    - "Leaving things out is fine. Saying something untrue to be simple is not."
+    - "What stays the same in every version is the idea itself."
+m3-field:
+  example:
+    after: plan
+    title: "Worked example: choosing a test that can hurt"
+    body: |
+      **The belief:** “My clients choose me because of the quality of my work.” (Invented, but common.)
+
+      **Test A.** Ask three happy clients, “Do you like the quality of my work?” They'll say yes. They like you, and you're standing there. The test can't lose, so it can't teach.
+
+      **Test B.** Ask, “When you were choosing, who else did you consider, and what made you decide?” Better. The answer might be “you replied first”.
+
+      **Test C.** Look at the last ten people who asked for a price and *didn't* hire you. What did they have in common? These people had no reason to flatter you, and you've probably never looked.
+
+      **An honest report of test C:** “Six of the ten stopped replying after I took more than two days to answer. Only one mentioned the work. This could mislead me: ten is a small number, and people who go silent don't say why. I wish I'd recorded how long I took with the clients who *did* hire me, because without that I can't compare.”
+
+      That last sentence is the most scientific one there. It names the missing comparison.
+  terms:
+    - { term: Leading question, meaning: "A question that pushes the person towards the answer you want." }
+    - { term: Comparison, meaning: "What you set a result against. Without one, a number means very little." }
+  plain:
+    - "A test you can't fail isn't a test."
+    - "Look at the cases you normally ignore, such as the clients who said no."
+    - "Report what might make your own result misleading."
+m3-final:
+  example:
+    before: defence
+    title: "How to build a five-minute talk"
+    body: |
+      This is help with the *shape*. What goes in it is up to you.
+
+      1. **Open with a moment, not a definition (30 seconds).** “Three weeks ago I tried to explain my fridge, and stopped after one sentence.”
+      2. **Give your answer early (30 seconds).** One sentence. Your listener should be able to repeat it.
+      3. **Two or three supports (2½ minutes).** For each one: what happened, what it shows, and how sure we should be. An experiment, an idea and an experience make a good mix, because they fail in different ways.
+      4. **The best objection (1 minute).** Say it as strongly as its owner would. Then answer it, or admit that you can't.
+      5. **What you still don't know (30 seconds).** End on the open question. Don't end by repeating the opening.
+
+      **Make notes of no more than twelve words.** With a full script, you'll read. With twelve words, you'll think.
+
+      **If you lose your place, stop.** Two seconds of silence feels long to you and thoughtful to everyone else.
+  terms:
+    - { term: Defence, meaning: "Presenting your view and answering serious questions about it." }
+    - { term: Objection, meaning: "A reason to think that a claim, or the argument for it, is wrong." }
+  plain:
+    - "You understand something when you can explain it, predict with it, use it somewhere new and say where it fails."
+    - "Your feeling of being sure is worth checking, because it often rests on ease and not on truth."
+    - "Know which of your beliefs you saw for yourself and which you accepted from others."
+    - "Decide what would change your mind before you go and look."

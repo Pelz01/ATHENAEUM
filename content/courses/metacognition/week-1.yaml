@@ -1,0 +1,354 @@
+week: 1
+question: How do I know when I understand something?
+faculty: Philosophy
+connects: photography, physics and business
+lessons:
+  - id: m1-baseline
+    week: 1
+    day: 1
+    title: The baseline
+    question: Can I explain something I use every day?
+    why: "This answer is saved exactly as you leave it. On day 7 you will answer again without seeing it, then read the two side by side."
+    steps:
+      - id: first-answer
+        type: attempt
+        title: Explain it from memory
+        prompt: "Choose one prompt. Look nothing up. Explain it to a friend who has never thought about it, in about 120 words or 90 seconds of speech. Pick something you can't already explain well; an easy win here teaches you nothing on day 7."
+        minWords: 60
+        seconds: 90
+        confidence: How sure are you that this explanation is right?
+        options:
+          - id: fridge
+            label: The fridge
+            prompt: "Why is the back of a fridge warm? Then predict: if you ran the fridge with its door open in a sealed room, would the room get cooler, warmer or stay the same?"
+            model: |
+              A fridge does not make cold. It moves heat. A fluid inside the pipes evaporates in the cold part, which takes in heat from the food. A compressor squeezes the fluid, which makes it hot, and it gives up that heat through the coils outside. That is why the back is warm.
+
+              With the door open in a sealed room, the fridge takes heat from the air in front and returns it to the same room at the back. Those two cancel. But the motor also uses electricity, and that energy ends up as heat too. So **the room gets warmer**. An explanation that says “fridges produce cold” predicts the wrong result.
+          - id: zip
+            label: The zip
+            prompt: "How does a zip hold two pieces of cloth together, and why does pulling sideways not open it? Then predict: what happens if one tooth in the middle is missing?"
+            model: |
+              Each tooth has a bump on one face and a hollow on the other. The slider brings the two rows together at an angle, so each bump drops into the hollow of the tooth opposite. Once the rows are straight, a sideways pull presses the teeth against each other, and none has room to tilt out.
+
+              With one tooth missing, its neighbours are no longer held firmly at that point. The zip may still close, but it is weak there, and a hard sideways pull can start it opening from the gap. The hold depends on **every tooth being trapped by its neighbours**, not on any single tooth being strong.
+          - id: camera
+            label: Moving water
+            prompt: "How can a camera make moving water look smooth? Then predict: what happens to a person walking across the same frame?"
+            model: |
+              Each point in the image collects light over a span of time. While it does, different patches of water pass and add their light to the same part of the picture, so the detail averages out. A rock that stays still keeps adding light in the same place, so it stays sharp.
+
+              A person walking across the frame smears in the same way. If the exposure lasts long enough and they keep moving, they may contribute so little light to any one point that **they almost vanish**.
+          - id: shops
+            label: Two shops
+            prompt: "Why can two shops have identical sales and different profits? Then predict: could the shop that sells more end up earning less?"
+            model: |
+              Profit is what remains after costs. Two shops can sell ₦100,000 each and keep different amounts, because rent, stock, wages and waste differ.
+
+              And yes, a shop can sell more and earn less, if each extra sale brings in less than it costs to make. Sales describe **size**. Profit describes the **gap** between two quantities, and that gap can shrink while both grow.
+        checks: ["I gave a cause, and not only a name for the effect", "I made a clear prediction", "I marked the point where I started guessing"]
+      - id: weakest-point
+        type: attempt
+        title: Find the soft spot
+        depth: 30
+        prompt: "Copy the one sentence in your answer that you would least like to be questioned about. What would someone ask? Do not look up the answer yet."
+        minWords: 25
+        voice: false
+      - id: map-of-certainty
+        type: attempt
+        title: A map of what you think you know
+        depth: 60
+        prompt: "List five things from your own work that you would call yourself good at explaining. Rate each from 1 to 7. Then choose the highest one and write the explanation a curious twelve-year-old would need. Rate it again."
+        minWords: 120
+        hints: ["If you wrote a technical word, explain it without using another technical word."]
+    recall:
+      - { prompt: "Without looking, what did you say on day one about how your chosen object works? State only the mechanism.", answer: "Compare it with your saved first answer in your portfolio. The aim is to notice which part came back easily and which part you had to invent." }
+
+  - id: m1-familiar-word
+    week: 1
+    day: 2
+    title: The comfort of a familiar word
+    question: What is left when I put the technical term away?
+    why: "Knowing the name of something feels very much like understanding it. This lesson separates the two."
+    steps:
+      - id: reading
+        type: reading
+        title: The comfort of a familiar word
+        body: |
+          A photographer tells a friend that the water looks smooth because of a long exposure. The friend nods. Both recognize the phrase. But the friend still cannot predict what will happen to a moving bicycle in the same photograph.
+
+          Imagine that each point in the image collects light over a span of time. The river moves during that span. Different patches of water contribute light to the same part of the picture. A stationary rock stays in roughly the same place if the camera is steady. The difference between the rock and the water gives us a way to test the explanation.
+
+          Now change the situation. Follow a moving bicycle with the camera. The bicycle may stay relatively sharp while the background streaks. An explanation that said “moving objects blur” needs another detail. Which movement matters, and relative to what?
+
+          A technical term can be a useful handle for an idea. To find out whether you can use the idea, put the term away for a moment. Explain what produces the effect, predict what will change and describe a case where your first rule would mislead someone.
+      - id: rebuild
+        type: attempt
+        title: Rebuild it without the words
+        prompt: "Close the reading. Reconstruct the explanation in three sentences without using “long exposure” or “motion blur”. Then name one condition the explanation depends on."
+        minWords: 35
+        confidence: How sure are you that a stranger could make a correct prediction from your three sentences?
+        hints: ["Start with what a single point in the picture is doing.", "What must be true of the camera for the rock to stay sharp?"]
+        model: |
+          One possible answer: *Each point in the picture adds up all the light that reaches it while the picture is being taken. If something moves during that time, its light is shared across many points and its detail is lost. If something keeps its place in the frame, its light keeps landing on the same points and it stays clear.*
+
+          One condition: the camera must hold still relative to whatever you want to be sharp.
+        checks: ["I used neither phrase", "My version says what adds up, and where", "The condition I named would change the result if it were false"]
+      - id: evidence
+        type: reading
+        title: What happened when people tried to explain a zip
+        depth: 30
+        sources: [rozenblit-keil-2002]
+        body: |
+          In 2002 the psychologists Leonid Rozenblit and Frank Keil gave people a list of ordinary things, among them a zip, a flush toilet, a cylinder lock and a helicopter. First, people rated how well they understood each one, from 1 to 7. Then they had to write a detailed, step-by-step explanation of how it worked, and rate themselves again.
+
+          Their ratings fell. Nobody had told them they were wrong. Trying to produce the explanation was enough. The researchers called this the **illusion of explanatory depth**.
+
+          The illusion was not the same for every kind of knowledge. People were far better at judging how well they knew facts, stories or procedures. The trouble was sharpest with things that have working parts, where you can see the outside, name the pieces and watch it operate. Seeing that it works feels like seeing how it works.
+
+          **What this does not show.** The first group was only 16 graduate students, though later studies repeated the result with others. And it does not show that people are fools, or that shallow knowledge is useless. You can use a toilet all your life without knowing how it refills. The finding is narrower: *your feeling of understanding is a poor instrument, and trying to explain is a better one.*
+      - id: own-illusion
+        type: attempt
+        title: One of yours
+        depth: 30
+        prompt: "Name something in software, crypto or photography that you mention often and have never explained step by step. Write the first four steps now. Stop at the step where you can't continue, and mark it."
+        minWords: 50
+      - id: go-to-paper
+        type: attempt
+        title: Read the experiment itself
+        depth: 60
+        prompt: "Open the paper and read section 2, the first study. How many people took part, and who were they? Does that make you trust the result less, more or the same? Say why."
+        minWords: 60
+        voice: false
+        hints: ["Look for the word “participants”.", "Then look at what Study 2 changed, and why the authors bothered."]
+        model: |
+          Study 1 used 16 graduate students at Yale. That is a narrow slice of humanity, so on its own it is weak evidence about people in general. The authors saw this. Study 2 repeated the work with 33 Yale undergraduates and found the same pattern, and Study 3 went to a less selective university. That helps, though everyone was still a student in the United States.
+
+          A strong answer separates two questions: *is the effect real in these people?* and *how far does it travel?*
+    recall:
+      - { prompt: "What did people do in Rozenblit and Keil's study, and what happened to their ratings?", answer: "They rated how well they understood everyday devices, wrote step-by-step explanations, then rated themselves again. Ratings fell after they tried to explain, though nobody had corrected them." }
+      - { prompt: "Give a test that separates knowing a term from understanding an idea.", answer: "Put the term away. Say what produces the effect, predict what changes when a condition changes, and give a case where the simple rule misleads." }
+
+  - id: m1-counterexample
+    week: 1
+    day: 3
+    title: The counterexample
+    question: What would break my explanation?
+    why: "An explanation that fits everything predicts nothing. Today you look for the case that yours can't handle."
+    steps:
+      - id: runner
+        type: attempt
+        title: The sharp runner
+        prompt: "A runner is sharp and the spectators behind her are streaked. A friend says the photograph must have been edited. Offer another explanation and describe a simple test that could tell the two apart."
+        minWords: 50
+        confidence: How sure are you that this photograph was not edited?
+        hints: ["What if the camera was moving too?", "Think about following the runner with the camera. What would then be still, relative to the frame?"]
+        model: |
+          The photographer may have turned the camera to follow the runner. During the exposure she kept roughly the same place in the frame, so she stayed sharp. The spectators were still in the street but moving *relative to the frame*, so they streaked.
+
+          **A test:** photograph a passing runner twice at the same shutter speed, once with the camera still and once following her. The still camera should give a blurred runner and sharp spectators; the following camera should give the reverse. You could also check that the streaks all run in the direction she was moving.
+
+          None of this proves that *this* photograph is unedited. It shows that editing is not the only explanation. If your confidence was near 100, ask what you were sure of: that it could be done in the camera, or that it was.
+        checks: ["My explanation depends on relative movement", "My test could come out against me", "I separated “could be” from “was”"]
+      - id: lesson-in-shape
+        type: reading
+        title: How a counterexample does its work
+        body: |
+          “Moving things blur” is a good rule. It is right most of the time, which is exactly what makes it dangerous. A rule that usually works stops being questioned.
+
+          The sharp runner breaks it. There are three honest ways to respond, and one dishonest one.
+
+          1. **Drop the rule.** Sometimes it was simply wrong.
+          2. **Narrow it.** “Moving things blur when the camera is still.” The rule now covers less and says it more truthfully.
+          3. **Deepen it.** “Things blur when they move relative to the frame.” One idea now explains both the runner and the crowd. This is the best result, and it is rare.
+          4. **Protect it.** “That photo must be edited.” Every rule can be saved this way, by blaming the evidence. Sometimes the evidence really is bad, but you have to show that separately.
+
+          When you meet a case that doesn't fit, notice which of the four you reach for first.
+      - id: hunt
+        type: attempt
+        title: Break one of your own rules
+        depth: 30
+        prompt: "Write down a rule you rely on in your work, such as “good products sell themselves” or “post every day to grow”. Find a real case it cannot explain. Then narrow it or deepen it."
+        minWords: 60
+        hints: ["Look for a success that ignored the rule, or a failure that followed it."]
+        checks: ["The case is real and specific", "My new rule says something the old one didn't", "I didn't just blame the case"]
+      - id: proverb
+        type: attempt
+        title: Two proverbs that disagree
+        depth: 60
+        prompt: "Find two proverbs, in any language you know, that give opposite advice. Write them in the original with a translation. For each, describe the situation in which it is right. What is the deeper rule that tells you which to use?"
+        minWords: 80
+    recall:
+      - { prompt: "Name the four responses to a counterexample. Which one is dishonest unless you can show it separately?", answer: "Drop the rule, narrow it, deepen it, or protect it by blaming the evidence. Protecting it needs its own separate support." }
+
+  - id: m1-transfer
+    week: 1
+    day: 4
+    title: Transfer to a business
+    question: Can my understanding survive a change of subject?
+    why: "If you understand something, you can still use it when the example changes."
+    steps:
+      - id: shops
+        type: attempt
+        title: Two shops
+        prompt: "Two fictional shops each sell ₦100,000 worth of goods in a day. Shop A incurs ₦65,000 in total costs. Shop B incurs ₦90,000. Explain their different profits to a teenager. Then predict what happens if B doubles its sales and its total costs rise to ₦195,000."
+        minWords: 40
+        confidence: How sure are you of your prediction for shop B?
+        hints: ["Work out what is left after costs, before and after."]
+        model: |
+          Shop A earns ₦35,000. Shop B earns ₦10,000. After B doubles its sales to ₦200,000 with costs of ₦195,000, it earns **₦5,000**. Its sales doubled while its profit fell by half.
+
+          A strong explanation shows which quantities changed, gives the arithmetic and states that the example assumes all relevant costs are included.
+        checks: ["I showed the arithmetic", "I said which quantity changed and which didn't", "I stated an assumption"]
+      - id: common-method
+        type: attempt
+        title: What do the camera and the shop share?
+        prompt: "The two examples have nothing to do with each other on the surface. What did a good explanation have to do in both?"
+        minWords: 30
+        model: |
+          In both, the first explanation used a word that hid a relationship. “Blur” hid movement *relative to the frame*. “Sales” hid the *gap* between money in and money out. In both, changing one condition exposed the difference between knowing the word and knowing the relationship.
+
+          Yours may be different and still be right. Test it: does it tell you what to do with a third subject?
+      - id: cash
+        type: attempt
+        title: The profitable shop that ran out of money
+        depth: 30
+        prompt: "Shop A now sells everything on credit. Customers pay 30 days later. It still sells ₦100,000 a day and pays ₦65,000 in costs the same day. It starts with ₦1,000,000 in cash. On which day can it no longer pay its costs? How much profit has it recorded by the end of the last day it could pay?"
+        minWords: 25
+        voice: false
+        confidence: How sure are you of the day?
+        hints: ["No customer money arrives until after day 30.", "Divide the starting cash by the daily costs."]
+        model: |
+          No customer pays until day 31, so cash only falls, by ₦65,000 a day. ₦1,000,000 ÷ ₦65,000 is about 15.4. The shop can pay for 15 days (₦975,000) and has ₦25,000 left. **On day 16 it is ₦40,000 short.**
+
+          By the end of day 15 it has recorded 15 × ₦35,000 = **₦525,000 in profit**. It is profitable, and it cannot pay its bills. Profit records what was earned. Cash records what arrived. Many real businesses close in the space between those two.
+        checks: ["I kept profit and cash separate", "I showed how I found the day"]
+      - id: third-subject
+        type: attempt
+        title: Carry it to a third subject
+        depth: 60
+        prompt: "Choose a word people in your world use constantly: “engagement”, “decentralised”, “premium”, “community”. What relationship is it hiding? Describe two things that share the word and differ in the relationship. What would you measure to tell them apart?"
+        minWords: 100
+    recall:
+      - { prompt: "How can a shop double its sales and halve its profit? Use numbers of your own.", answer: "Costs must rise by more than the sales do. For example, sales go from 100 to 200 while costs go from 90 to 195, so profit falls from 10 to 5." }
+      - { prompt: "How can a business be profitable and unable to pay its bills?", answer: "Profit is recorded when a sale is made. Cash moves when someone pays. If customers pay late and costs are due now, recorded profit rises while cash runs out." }
+
+  - id: m1-debate
+    week: 1
+    day: 5
+    title: The debate
+    question: If I can't explain it simply, do I not understand it?
+    why: "This week has leaned on one idea: that explaining is the test of understanding. Today you attack it."
+    steps:
+      - id: debate
+        type: debate
+        title: Defend or oppose
+        claim: "If you cannot explain something simply, you do not understand it."
+        challenges:
+          - "Could an expert understand a subject yet struggle to teach it? Give a case, real or possible."
+          - "Could a persuasive storyteller explain a subject simply and get it wrong? What does that do to the claim?"
+          - "What independent test, using no explanation at all, would tell those two people apart?"
+          - "Write a narrower version of the claim that survives everything you have just said."
+      - id: tacit
+        type: reading
+        title: Knowing more than you can say
+        depth: 30
+        body: |
+          A tailor in Dugbe looks at a customer and cuts cloth that fits. Ask how, and you may get a shrug: *you just see it*. Is the tailor failing to understand cutting?
+
+          The philosopher Michael Polanyi argued that we know more than we can tell. Balance on a bicycle, a face in a crowd, the moment a pot of soup is ready: people do these reliably and explain them badly.
+
+          So there are at least two things we call understanding. One is **being able to do it** across changing conditions. The other is **being able to say why**. They often come apart. The tailor has the first without much of the second. A critic may have the second with little of the first.
+
+          What both can be tested by is *a changed case*. Give the tailor an unusual body. Give the critic an unfamiliar garment. If they handle it, something real is there, whether or not it comes with words.
+
+          *The tailor is an invented example.*
+      - id: two-kinds
+        type: attempt
+        title: Which kind do you have?
+        depth: 30
+        prompt: "Name one thing you can do well and explain badly, and one thing you can explain well and do badly. What would it take to have both, and is it worth it?"
+        minWords: 50
+      - id: steelman
+        type: attempt
+        title: The best version of the other side
+        depth: 60
+        prompt: "Write the strongest case for whichever side you did not take, in about 200 words. Its best advocate should read it and say “yes, that's my view”. Do not include a rebuttal."
+        minWords: 120
+        checks: ["I left out every sneer and every “supposedly”", "I used their best evidence", "I found something in it I can't fully answer"]
+    recall:
+      - { prompt: "Give one reason why failing to explain something simply does not prove you don't understand it.", answer: "Some understanding shows in action. A skilled person may handle new cases reliably without being able to say how. A changed case is a fairer test than an explanation." }
+
+  - id: m1-field
+    week: 1
+    day: 6
+    title: The field assignment
+    question: Does the world agree with my explanation?
+    why: "Until now every answer has come from your head. Today you make a prediction that the world can refuse."
+    steps:
+      - id: predict
+        type: attempt
+        title: Predict before you shoot
+        prompt: "You will photograph the same moving subject twice, changing one thing: a setting, or whether you follow the subject. Describe exactly what each picture will look like, and why. If you have no camera, sketch the path of an object across a frame in two situations and predict what each would record. If cameras are too easy for you, choose something you can't predict confidently, such as a mixed-light scene or a spinning fan at different shutter speeds."
+        minWords: 40
+        confidence: How sure are you that both predictions will hold?
+      - id: result
+        type: attempt
+        title: What happened
+        prompt: "Attach both pictures or describe them. Where did the result differ from your prediction? If it didn't differ at all, was your prediction too safe?"
+        minWords: 40
+        attach: true
+        checks: ["I compared against what I wrote before, not what I remember", "I named one thing I hadn't expected", "I changed only one thing between the two"]
+      - id: field-note
+        type: attempt
+        title: The field note
+        depth: 30
+        prompt: "Write four short lines. An observation: only what could be seen. An interpretation. A plausible alternative. A question to follow next."
+        minWords: 40
+        hints: ["Check your first line. If a stranger with the same photograph could dispute it, it is already an interpretation."]
+      - id: second-subject
+        type: attempt
+        title: Do it again, away from the camera
+        depth: 60
+        prompt: "Make one more prediction about something you can check today: how long a journey will take, how a dish will turn out, how someone will answer a question. Write it down with a confidence, check it, and record both."
+        minWords: 50
+    recall:
+      - { prompt: "What is the difference between an observation and an interpretation? Give an example of each from the same scene.", answer: "An observation is what anyone present could confirm, such as “the man stood by the door for ten minutes”. An interpretation adds a meaning, such as “he was waiting for someone”." }
+
+  - id: m1-defence
+    week: 1
+    day: 7
+    title: The defence
+    question: What changed, and what should not have?
+    why: "Answer your day 1 prompt again, unaided. Only then will you see what you first wrote."
+    steps:
+      - id: again
+        type: attempt
+        title: Answer it again
+        prompt: "The same prompt as day 1, from memory, to the same friend. About 120 words or 90 seconds."
+        minWords: 60
+        seconds: 90
+        exam: true
+        confidence: How sure are you this time?
+        optionsFrom: { lesson: m1-baseline, step: first-answer }
+      - id: side-by-side
+        type: compare
+        title: Then and now
+        lesson: m1-baseline
+        step: first-answer
+        now: again
+        intro: "Read both slowly. The later one is not automatically better."
+      - id: reflection
+        type: attempt
+        title: Account for the difference
+        prompt: "In about 150 words: one precise improvement, one uncertainty that survived the week, and one place where the first answer was already strong. If your view didn't change, defend that."
+        minWords: 90
+        checks: ["I quoted my own words from both versions", "The improvement is about content, not only style", "The uncertainty is specific enough to look up"]
+      - id: portfolio-page
+        type: attempt
+        title: What I mean by understanding
+        depth: 30
+        prompt: "Write the opening page of your portfolio. Finish this sentence and defend it: “I will say I understand something when I can…” Then leave one question for next week."
+        minWords: 80
+    recall:
+      - { kind: challenge, after: 7, prompt: "Choose an everyday thing you haven't explained in this course, such as a ballpoint pen, a pressure cooker or a rain cloud. Explain how it works in four sentences, then predict what would happen if one condition changed.", answer: "Judge yourself on three things. Did you give a cause and not just a name? Was your prediction clear enough to be wrong? Did you know where you started guessing? Now look it up." }

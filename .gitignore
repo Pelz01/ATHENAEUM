@@ -1,0 +1,7 @@
+node_modules
+dist
+test-artifacts
+*.log
+# Personal planning notes. Kept on this computer only.
+docs/SPEC.md
+.claude/

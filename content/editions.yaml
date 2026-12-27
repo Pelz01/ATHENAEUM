@@ -1,0 +1,129 @@
+- id: esusu
+  subject: Economic history
+  title: The loan hidden inside an ajọ
+  source: "https://en.wikipedia.org/wiki/Rotating_savings_and_credit_association"
+  body: |
+    Ten traders each put in ₦20,000 every month. Each month, one of them takes the whole ₦200,000. After ten months everyone has paid in ₦200,000 and received ₦200,000. It looks as if nothing happened except discipline.
+
+    Look at the order. The first person to collect has paid in ₦20,000 and holds ₦200,000. That is a loan of ₦180,000 with no interest and no paperwork. The last person has been lending to the others for nine months, and earned nothing for it. Position in the line is worth money, even though nobody names a price.
+
+    So what makes the first person keep paying after they've collected? Usually the other nine: they know the family, the shop and the street. The security for this loan is a reputation. That works very well among people who will meet again, and less well among strangers.
+  challenge: "If you were starting an ajọ with people who had never met, what would you need to replace?"
+  carry: "What am I lending without noticing?"
+  word: { term: Collateral, meaning: "Something promised as security for a loan. In an ajọ, it is your good name." }
+- id: drum
+  subject: Information theory
+  title: Why the drum says more than it needs to
+  source: "https://en.wikipedia.org/wiki/Talking_drum"
+  body: |
+    A talking drum can follow the rise and fall of a tonal language, but it can't make vowels and consonants. Many different words share the same melody. Heard across a valley, a single word would be hopelessly unclear.
+
+    Drummers solved this by saying more. In place of a short word, they play a longer stock phrase that names the thing and describes it. Each added word rules out some of the wrong meanings.
+
+    An engineer would recognise the method. When a channel is noisy, you send extra, predictable material so the listener can repair what was lost. It is called redundancy. In writing we treat it as a fault. On a bad phone line, or across a valley, it is what makes the message arrive.
+  challenge: "Where in your own work do you cut a repetition that the listener needed?"
+  carry: "Is this repetition waste, or is it protection?"
+  word: { term: Redundancy, meaning: "The part of a message you could remove and still, under good conditions, understand. It earns its place when conditions are bad." }
+- id: potcooler
+  subject: Thermodynamics
+  title: The fridge with no plug
+  source: "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+  body: |
+    Put a small clay pot inside a larger one. Fill the space between with wet sand and cover the top with a damp cloth. In dry air, the inside becomes noticeably cooler than the air around it. In the 1990s the Nigerian teacher Mohammed Bah Abba developed and spread a version that kept vegetables fresh for longer in the north of the country.
+
+    Nothing here makes cold. Turning water into vapour takes energy, and the water draws that energy from the pot. The heat leaves with the vapour. Sweat works the same way on your skin.
+
+    The idea has a condition. The vapour needs somewhere to go. In Sokoto's dry season the air accepts it easily. In Lagos in July the air is already full of water, and the pot does very little. Same pot, same physics, different result.
+  challenge: "Predict which would cool better in Ibadan: the pot in January or the pot in June. Why?"
+  carry: "What condition is my best idea depending on?"
+  word: { term: Latent heat, meaning: "Energy taken in or released when a substance changes state without changing temperature." }
+- id: library
+  subject: Architecture
+  title: A building that breathes
+  source: "https://en.wikipedia.org/wiki/Maxwell_Fry"
+  body: |
+    The early buildings of the University of Ibadan were designed by the British architects Maxwell Fry and Jane Drew. Look at the patterned screens. They are easy to take for decoration, and they are doing a job. They stop direct sun, let air pass, and turn glare into soft light.
+
+    When you visit, stand on both sides of a screen. Notice where the shade falls and whether you can feel the air move. Then find a newer building nearby with sealed glass, and listen for its air conditioners.
+
+    There is also a harder question. This style is often called tropical modernism, and it was built here in the last years of colonial rule. Shade and moving air were well understood in West African building long before that. Who gets the credit when an old answer returns in new material?
+  challenge: "Name one building you use weekly. What is it asking you to do with your body?"
+  carry: "Which decoration around me is secretly working?"
+  word: { term: Brise-soleil, meaning: "French for “sun breaker”. A fixed screen or fin that shades a building from outside." }
+- id: tones
+  subject: Linguistics
+  title: One spelling, a husband, a hoe and a car
+  source: "https://en.wikipedia.org/wiki/Yoruba_language"
+  body: |
+    Take the marks off three Yoruba words and they look identical. **Ọkọ** is a husband. **Ọkọ́** is a hoe. **Ọkọ̀** is a vehicle. The consonants and vowels are the same. What separates them is pitch: the second syllable is mid, high or low.
+
+    Speakers of languages without tone sometimes imagine it as a kind of singing laid over the words. It isn't an extra. It is part of the word, as much as the difference between *p* and *b* is in English.
+
+    Now think about most text messages in Yoruba, typed without marks. Readers usually manage, because the rest of the sentence rules out the wrong meanings. But the work hasn't disappeared. It has moved from the writer to the reader.
+  challenge: "When you leave something out in writing, who does the work instead? Find an example from a message you sent today."
+  carry: "What am I leaving for the reader to repair?"
+  word: { term: Minimal pair, meaning: "Two words that differ in only one sound, and so prove that the difference matters in that language." }
+- id: vultures
+  subject: Ecology
+  title: What a vulture was worth
+  source: "https://en.wikipedia.org/wiki/Indian_vulture_crisis"
+  body: |
+    In the 1990s, vultures in South Asia began to die in enormous numbers. The cause turned out to be diclofenac, an ordinary painkiller. Farmers gave it to sick cattle. When the cattle died, vultures ate them, and the drug destroyed the birds' kidneys.
+
+    Few people had thought of vultures as useful. But they had been clearing away dead animals for nothing. With them gone, carcasses lay longer, and feral dogs fed on them.
+
+    Notice the shape of the story. A sensible action, giving a cow pain relief, travelled through three steps nobody was watching. The service only became visible when it stopped. A good question for any system you run: *what is being done here for free, and who would notice if it ended?*
+  challenge: "Who or what is the vulture in your business or your home?"
+  carry: "What would only be noticed once it was gone?"
+  word: { term: Ecosystem service, meaning: "Something nature does that people benefit from, usually without paying or noticing." }
+- id: average
+  subject: Statistics
+  title: The room where everyone became rich
+  body: |
+    Ten people in a room each earn ₦200,000 a month. The average is ₦200,000. Then a guest walks in who earns ₦50 million. The average is now over ₦4.7 million, and ten of the eleven people earn less than a twentieth of it.
+
+    Nothing false has been said. The mean adds everything and shares it equally, so one enormous value can drag it anywhere. The median, the person in the middle when everyone lines up, still earns ₦200,000.
+
+    Neither number is the honest one in every case. If you're collecting a fixed share from the whole room, the mean is what you need. If you want to know what life is like for a person in it, take the median. When someone quotes an average, ask *which one*, and then ask *what question it answers*.
+  challenge: "Think of a figure from your industry, such as average earnings of creators. Which average is it, and who gains from that choice?"
+  carry: "Who is the guest in this average?"
+  word: { term: Median, meaning: "The middle value when all values are put in order. Half lie on each side." }
+- id: mimosa
+  subject: Chronobiology
+  title: The plant in the cupboard
+  source: "https://en.wikipedia.org/wiki/Jean-Jacques_d%27Ortous_de_Mairan"
+  body: |
+    A mimosa opens its leaves by day and folds them at night. The obvious explanation is sunlight. In 1729 the French scientist Jean-Jacques d'Ortous de Mairan put one in constant darkness. The leaves went on opening and closing.
+
+    So the plant wasn't simply answering the light. Either it was picking up some other signal, or it was keeping time by itself. It took a very long time to settle the question in favour of an internal clock, partly because the other explanation is so hard to rule out. How do you prove that nothing outside is giving the hour away?
+
+    The method is worth stealing. When two things always happen together, remove one and watch the other. You already do this when you turn off a light to find which switch controls it.
+  challenge: "Name something you believe causes your best working hours. How would you put it in the cupboard?"
+  carry: "What still happens when I take the obvious cause away?"
+  word: { term: Circadian, meaning: "Lasting about a day. From the Latin circa, about, and dies, day." }
+- id: repeated
+  subject: Game theory
+  title: The price you give a stranger
+  source: "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation"
+  body: |
+    A trader quotes one price to a tourist and another to a woman who buys from her every week. It isn't only kindness. With the tourist there is one round. With the regular there are hundreds, and a bad deal today can lose all the others.
+
+    Around 1980 the political scientist Robert Axelrod invited people to submit programs that would meet again and again, each time choosing to cooperate or cheat. The winner was one of the simplest: begin by cooperating, then do whatever the other did last time.
+
+    It is tempting to conclude that niceness wins. Be careful. The result depended on the programs meeting repeatedly, recognising each other and seeing clearly what the other had done. Take away any of those and cheating gets easier. Before trusting that someone will be fair, ask whether they expect to see you again.
+  challenge: "Which of your business relationships are one round, and which are hundreds? Do you behave as if you know?"
+  carry: "Does this person expect to meet me again?"
+  word: { term: Shadow of the future, meaning: "The influence that expected later meetings have on how people behave now." }
+- id: maps
+  subject: Geography
+  title: The map that shrank a continent
+  source: "https://en.wikipedia.org/wiki/Mercator_projection"
+  body: |
+    On many wall maps Greenland looks about as big as Africa. Africa is roughly fourteen times larger. The map isn't a forgery. You can't flatten a globe without distorting something, and this one gave up size to keep something else.
+
+    Gerardus Mercator published his projection in 1569, for sailors. On it, a constant compass direction is a straight line. At sea that is worth a great deal. On a classroom wall it is worth almost nothing, and the price is that countries near the poles swell.
+
+    So the question to ask of a map is what it was *for*. Most tools become misleading when they are moved, unlabelled, from the job they were built for to one they weren't.
+  challenge: "Find a tool, chart or measure in your work that is being used for a job it wasn't made for."
+  carry: "What was this made for?"
+  word: { term: Projection, meaning: "A rule for drawing a curved surface on a flat one. Every such rule distorts something." }

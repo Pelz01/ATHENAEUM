@@ -1,0 +1,43 @@
+# The title, author and first year of every book here were checked against Open Library on 2026-12-27.
+terms:
+  - id: thinking
+    title: Thinking
+    question: How does my mind arrive at what it believes?
+    alongside: Philosophy of knowledge, and writing one clear page every week
+    subjects:
+      - { id: metacognition, title: Metacognition, question: How do I know when I understand something?, weeks: 3, work: "Two recorded explanations of one idea, a calibration record and a defended belief", book: "Know Thyself, Stephen Fleming (2021)" }
+      - { id: cognitive-science, title: Cognitive science, question: "How much of what I know is in my own head?", weeks: 3, work: "A test of your own memory with an honest write-up", book: "The Knowledge Illusion, Steven Sloman and Philip Fernbach (2017)" }
+      - { id: statistics, title: Statistics and probability, question: When does a number mislead?, weeks: 3, work: "An investigation of one Nigerian statistic back to its source", book: "The Art of Statistics, David Spiegelhalter (2019)" }
+      - { id: neuroplasticity, title: Neuroplasticity, question: What can practice change, and what can it not?, weeks: 3, work: "A three-week skill diary with a before and after recording", book: "Livewired, David Eagleman (2020)" }
+      - { id: linguistics, title: Linguistics, question: Does the language I think in change what I notice?, weeks: 3, work: "One idea explained in two languages, with what was lost in each", book: "Through the Language Glass, Guy Deutscher (2010)" }
+  - id: people-and-money
+    title: People and money
+    question: Why do people, including me, choose what they choose?
+    alongside: Accounting, African economic history and public speaking
+    subjects:
+      - { id: behavioral-economics, title: Behavioral economics, question: When is my money decision not really about money?, weeks: 3, work: "A pricing decision re-examined, with the findings that failed to replicate marked", book: "Misbehaving, Richard Thaler (2015)" }
+      - { id: evolutionary-psychology, title: Evolutionary psychology, question: "How can I tell an evolved instinct from a good story about one?", weeks: 3, work: "Three rival explanations for one behaviour", book: "Mothers and Others, Sarah Blaffer Hrdy (2009)" }
+      - { id: social-psychology, title: Social psychology, question: Would I still want it if nobody could see it?, weeks: 3, work: "A field study of one room and its unspoken rules", book: "The Person and the Situation, Lee Ross and Richard Nisbett (1991)" }
+      - { id: game-theory, title: Game theory, question: What game am I in, and who else is playing?, weeks: 3, work: "A real negotiation mapped before and after it happens", book: "The Evolution of Cooperation, Robert Axelrod (1984)" }
+      - { id: network-science, title: Network science, question: How do chances reach some people and miss others?, weeks: 3, work: "A map of how five real opportunities reached you", book: "The Human Network, Matthew Jackson (2019)" }
+  - id: body
+    title: Body
+    question: How much of my day is decided by my body?
+    alongside: Philosophy of mind, cooking and the history of medicine in Africa
+    subjects:
+      - { id: chronobiology, title: Chronobiology, question: When am I at my best, and how would I find out?, weeks: 3, work: "A two-week record of alertness, analysed fairly", book: "Life Time, Russell Foster (2022)" }
+      - { id: endocrinology, title: Endocrinology, question: When is a character flaw really a symptom?, weeks: 3, work: "A guide to one hormone that corrects a popular claim", book: "Aroused, Randi Hutter Epstein (2018)" }
+      - { id: epigenetics, title: Epigenetics, question: What do I inherit besides genes?, weeks: 3, work: "One bold headline traced to the study beneath it", book: "The Epigenetics Revolution, Nessa Carey (2011)" }
+      - { id: microbiome, title: Gut microbiome, question: Where do I end and my microbes begin?, weeks: 3, work: "A sorted list of what is known, suspected and only marketed", book: "I Contain Multitudes, Ed Yong (2016)" }
+  - id: large-systems
+    title: Large systems
+    question: Why do things hold together, and why do they fall apart?
+    alongside: World history, art, architecture and photography in Ibadan
+    subjects:
+      - { id: anthropology, title: Anthropology, question: Which of my certainties are local customs?, weeks: 3, work: "A field account of one custom you had stopped noticing", book: "The Invention of Women, Oyèrónkẹ́ Oyěwùmí (1997)" }
+      - { id: systems-theory, title: Systems theory, question: What structure keeps producing this problem?, weeks: 3, work: "A map of one recurring problem and one tested change", book: "Thinking in Systems, Donella Meadows (2008)" }
+      - { id: information-theory, title: Information theory, question: What makes a message worth reading?, weeks: 3, work: "An audit of everything you read in one week", book: "The Information, James Gleick (2011)" }
+      - { id: complexity, title: Complexity science, question: Why can small causes have large effects?, weeks: 3, work: "A small simulation, explained to someone who cannot code", book: "Complexity: A Guided Tour, Melanie Mitchell (2009)" }
+      - { id: thermodynamics, title: Thermodynamics, question: Why does order cost energy?, weeks: 3, work: "One physical law taught properly, then its limits as a metaphor", book: "Four Laws That Drive the Universe, Peter Atkins (2007)" }
+      - { id: ecology, title: Ecology, question: What makes something hard to destroy?, weeks: 3, work: "A study of one living place in Ibadan over three visits", book: "The Serengeti Rules, Sean Carroll (2016)" }
+after: "Choose two or three subjects to study in depth. Produce one long essay, documentary or research project, revise it after serious criticism, and defend it aloud."
