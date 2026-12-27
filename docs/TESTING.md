@@ -6,7 +6,7 @@ Last full run: 27 December 2026, on Windows 11 with Node 24. Everything below pa
 
 Recall dates, time zones, calibration maths, backup and restore of every kind of record, refusal of damaged backups, and the structure and links of all course content.
 
-## In a browser: 11 checks (`npm run test:e2e`)
+## In a browser: 12 checks (`npm run test:e2e`)
 
 | Check | What it does |
 | --- | --- |
@@ -15,6 +15,7 @@ Recall dates, time zones, calibration maths, backup and restore of every kind of
 | entrance | The five opening questions are saved |
 | recall | Questions return on time, are answered before being shown, and are rescheduled |
 | microphone | A recording plays after a reload and after restoring a backup in a fresh browser |
+| quickHands | A double tap saves once. Words typed straight after saving are kept |
 | microphoneDenied | Everything works in writing if the microphone is refused |
 | keyboard | A first answer can be given without a mouse |
 | offline | The site reloads, saves and moves between pages with the network off |

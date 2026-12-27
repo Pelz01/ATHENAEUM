@@ -132,6 +132,22 @@ const parts = {
     ok(await page.evaluate(async () => (await document.fonts.load('700 20px "Gentium Book Plus"', 'Ọkọ́ ṣ')).every((f) => f.status === 'loaded') && document.fonts.check('700 20px "Gentium Book Plus"', 'Ọkọ́ ṣ')), 'Yoruba letters missing from the offline font')
     ok(!page.outside.length, 'outside request'); ok(!page.problems.length, page.problems.join()); return 'reloads, saves and navigates with the network off'
   },
+  async quickHands() {
+    const page = await open()
+    await btn(page, 'Begin the first lesson').click(); await page.locator('#answer').waitFor()
+    await page.getByText('The fridge').click(); await page.locator('#answer').fill('saved once only'); await page.locator('.scale input[aria-label="70 percent"]').click()
+    const twice = (name) => page.evaluate((n) => { const b = [...document.querySelectorAll('button')].find((x) => x.textContent === n); b.click(); b.click() }, name)
+    await twice('Save my answer'); await page.locator('.mine').first().waitFor(); await page.waitForTimeout(400)
+    await to(page, 'library/notes'); await page.locator('#words').fill('First entry')
+    // Save, then carry on typing at once: the new words must stay.
+    await page.evaluate(() => { [...document.querySelectorAll('button')].find((x) => x.textContent === 'Save').click(); const t = document.querySelector('#words'); Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(t, 'typed at once'); t.dispatchEvent(new Event('input', { bubbles: true })) })
+    await page.locator('.mine', { hasText: 'First entry' }).waitFor(); await page.waitForTimeout(400)
+    ok(await page.locator('#words').inputValue() === 'typed at once', 'words typed straight after saving were lost')
+    await twice('Save'); await page.locator('.mine', { hasText: 'typed at once' }).first().waitFor(); await page.waitForTimeout(400)
+    const n = await page.evaluate(async () => { const d = await new Promise((r) => { const q = indexedDB.open('athenaeum'); q.onsuccess = () => r(q.result) }); const c = (s) => new Promise((r) => { const q = d.transaction(s).objectStore(s).count(); q.onsuccess = () => r(q.result) }); const o = [await c('attempts'), await c('notes')]; d.close(); return o.join() })
+    ok(n === '1,2', `a double tap saved twice (answers, notes: ${n}, expected 1,2)`)
+    clean(page); return 'a double tap saves once, and typing straight after saving is kept'
+  },
   async microphone() {
     const page = await open({ permissions: ['microphone'] })
     await to(page, 'practice/speak'); await page.locator('#topic').fill('A test talk'); await btn(page, 'Start preparing').click(); await btn(page, 'I’m ready').click()

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { newId, now, save, type Debate as D } from '../lib/db'
+import { newId, now, once, save, type Debate as D } from '../lib/db'
 import { useApp } from '../lib/hooks'
 import { useDraft } from './useDraft'
 import { Mine, Scale } from './bits'
@@ -35,7 +35,7 @@ export function Debate({ id, lessonId, claim, challenges, onDone }: { id: string
       {s.at === 0 && <Scale name="start" legend="How sure are you of your position?" value={draft.confidence} onChange={(confidence) => edit({ confidence })} />}
       {last && <Scale name="end" legend={`How sure are you now? You began at ${draft.confidence}%.`} value={s.end} onChange={(end) => put({ end })} />}
       {missing && <p className="comment" role="alert">{missing}</p>}
-      <div className="row"><button type="button" className="main" onClick={() => void next()}>{last ? 'Save the debate' : 'Continue'}</button>{s.at > 0 && <button type="button" onClick={() => put({ at: s.at - 1 })}>Back</button>}</div>
+      <div className="row"><button type="button" className="main" onClick={() => void once(next)}>{last ? 'Save the debate' : 'Continue'}</button>{s.at > 0 && <button type="button" onClick={() => put({ at: s.at - 1 })}>Back</button>}</div>
     </div>
   )
 }

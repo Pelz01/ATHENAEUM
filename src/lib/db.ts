@@ -51,6 +51,14 @@ export const now = () => new Date().toISOString()
 
 export async function all<K extends StoreName>(s: K): Promise<Records[K][]> { return (await db()).getAll(s) }
 export async function get<K extends StoreName>(s: K, id: string): Promise<Records[K] | undefined> { return (await db()).get(s, id) }
+let busy = false
+/** Runs one save at a time, so a double tap can't store the same permanent record twice. */
+export async function once(work: () => Promise<unknown>) {
+  if (busy) return
+  busy = true
+  try { await work() } finally { busy = false }
+}
+
 export async function save<K extends StoreName>(s: K, r: Records[K], quiet = false) {
   if (PERMANENT.includes(s)) await (await db()).add(s, r) // `add` fails if the record already exists
   else await (await db()).put(s, r)

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { EDITIONS, LESSONS } from '../lib/curriculum'
 import type { EditionT } from '../lib/content'
 import { addDays, daysBetween, longDay } from '../lib/dates'
-import { newId, now, save } from '../lib/db'
+import { newId, now, once, save } from '../lib/db'
 import { byDate, useAll, useApp } from '../lib/hooks'
 import { dueToday } from '../lib/recall'
 import { Prose } from '../ui/Prose'
@@ -73,7 +73,7 @@ export function Edition({ e }: { e: EditionT }) {
         <p className="prompt">{e.challenge}</p>
         <div className="field"><label htmlFor="reply">Your reply</label><textarea id="reply" value={reply} onChange={(x) => setReply(x.target.value)} /></div>
         <div className="row">
-          <button type="button" className="main" disabled={!reply.trim()} onClick={() => void keep(reply.trim(), `In reply to: ${e.challenge}`, 'thought').then(() => { setReply(''); say('Saved to your commonplace book') })}>Save my reply</button>
+          <button type="button" className="main" disabled={!reply.trim()} onClick={() => void once(() => keep(reply.trim(), `In reply to: ${e.challenge}`, 'thought').then(() => { setReply((r) => (r === reply ? '' : r)); say('Saved to your commonplace book') }))}>Save my reply</button>
           <button type="button" onClick={() => void save('cards', { id: `edition/${e.id}`, lessonId: `edition/${e.id}`, prompt: `From “${e.title}”: ${e.challenge}`, answer: `The idea to rebuild: ${e.word.term}. ${e.word.meaning}`, kind: 'recall', stage: 1, due: addDays(today, 7), createdAt: now(), updatedAt: now() }).then(() => say('This will come back in seven days'))}>Ask me again in a week</button>
         </div>
       </section>

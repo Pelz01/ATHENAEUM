@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { COURSE, LESSONS, lesson as find } from '../lib/curriculum'
 import type { LessonT, StepOf, StepT } from '../lib/content'
 import { addDays } from '../lib/dates'
-import { get, newId, now, save, type Attempt, type Progress } from '../lib/db'
+import { get, newId, now, once, save, type Attempt, type Progress } from '../lib/db'
 import { byDate, useAll, useApp, wordCount } from '../lib/hooks'
 import { DEFAULT_INTERVALS } from '../lib/recall'
 import { inline, Prose } from '../ui/Prose'
@@ -190,7 +190,7 @@ function AttemptStep({ s, l, p, write, attempts, mine }: { s: StepOf<'attempt'>;
           </div>
           {s.confidence && <Scale name="confidence" legend={s.confidence} value={draft.confidence} onChange={(confidence) => edit({ confidence })} />}
           {missing && <p className="comment" role="alert">{missing}</p>}
-          <div className="row"><button type="button" className="main" onClick={() => void submit()}>{revising ? 'Save this version' : 'Save my answer'}</button>{revising && <button type="button" onClick={() => setRevising(false)}>Cancel</button>}</div>
+          <div className="row"><button type="button" className="main" onClick={() => void once(submit)}>{revising ? 'Save this version' : 'Save my answer'}</button>{revising && <button type="button" onClick={() => setRevising(false)}>Cancel</button>}</div>
           {!mine.length && <p className="soft small">Once saved, this answer can’t be edited. You can always add a new version beside it.</p>}
         </div>
       )}

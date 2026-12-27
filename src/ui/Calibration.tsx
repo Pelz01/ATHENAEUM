@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { calibrate, simulateQuartiles } from '../lib/calibration'
 import { QUIZ } from '../lib/curriculum'
-import { newId, now, save, type Quiz } from '../lib/db'
+import { newId, now, once, save, type Quiz } from '../lib/db'
 import { byDate, useAll, useApp } from '../lib/hooks'
 import { useDraft } from './useDraft'
 import { Scale } from './bits'
@@ -58,10 +58,10 @@ export function Calibration({ set, compareWith, onDone }: { set: string; compare
   const qs = QUIZ[set]
   const s = (draft.text ? JSON.parse(draft.text) : { done: [], pick: '' }) as { done: { pick: string; confidence: number }[]; pick: string }
   const at = s.done.length
-  if (at === qs.length) return <Guess n={qs.length} onSave={async (guess) => {
+  if (at === qs.length) return <Guess n={qs.length} onSave={(guess) => once(async () => {
     await save('quizzes', { id: newId(), set, guess, answers: s.done.map((d, i) => ({ qid: qs[i].id, confidence: d.confidence, correct: d.pick === qs[i].answer })), createdAt: now() })
     await clear(); setAgain(false); say('Result saved'); onDone?.()
-  }} />
+  })} />
   const q = qs[at]
   const next = () => edit({ text: JSON.stringify({ done: [...s.done, { pick: s.pick, confidence: draft.confidence! }], pick: '' }), confidence: undefined })
   return (

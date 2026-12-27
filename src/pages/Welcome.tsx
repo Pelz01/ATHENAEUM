@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { COURSE, LESSONS } from '../lib/curriculum'
-import { newId, now, save } from '../lib/db'
+import { newId, now, once, save } from '../lib/db'
 import { go, useApp } from '../lib/hooks'
 import { Scale } from '../ui/bits'
 
@@ -41,10 +41,10 @@ export function Welcome() {
       <h1 style={{ fontSize: '1.7rem' }}>{t.q}</h1>
       <div className="field"><label htmlFor="w">Your answer</label><textarea id="w" value={mine.text} onChange={(e) => put({ text: e.target.value })} /></div>
       {t.sure && <Scale name="wsure" legend="How sure are you?" value={mine.sure} onChange={(sure) => put({ sure })} />}
-      <div className="row"><button type="button" className="main" disabled={!ready} onClick={async () => {
+      <div className="row"><button type="button" className="main" disabled={!ready} onClick={() => void once(async () => {
         await save('attempts', { id: newId(), courseId: COURSE.id, contentVersion: COURSE.version, lessonId: 'baseline', stepId: t.id, prompt: t.q, text: mine.text.trim(), confidence: mine.sure, mediaIds: [], hintsSeen: 0, sawModel: false, createdAt: now() })
         if (at === TASKS.length - 1) say('Saved'); setAt(at + 1)
-      }}>Save and continue</button><button type="button" onClick={() => setAt(at + 1)}>Skip</button></div>
+      })}>Save and continue</button><button type="button" onClick={() => setAt(at + 1)}>Skip</button></div>
     </div>
   )
 }

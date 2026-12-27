@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { PRACTICE } from '../lib/curriculum'
-import { newId, now, save, type Talk } from '../lib/db'
+import { newId, now, once, save, type Talk } from '../lib/db'
 import { useAll, useApp } from '../lib/hooks'
 import { answer, dueToday, type Verdict } from '../lib/recall'
 import { Debate } from '../ui/Debate'
@@ -32,11 +32,11 @@ function Recall() {
   const [shown, setShown] = useState(false)
   if (!cards) return null
   const due = dueToday(cards, today), c = due[0]
-  const finish = async (v: Verdict) => {
+  const finish = (v: Verdict) => once(async () => {
     await save('recallLog', { id: newId(), cardId: c.id, lessonId: c.lessonId, verdict: v, text, day: today, createdAt: now() }, true)
     await save('cards', answer(c, v, today, settings.intervals))
     setText(''); setShown(false); window.scrollTo(0, 0)
-  }
+  })
   const wait = c && daysBetween(today, answer(c, 'explained', today, settings.intervals).due)
   return (
     <div className="narrow stack">

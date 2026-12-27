@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { LESSONS, lessonTitle, lesson as find } from '../lib/curriculum'
 import { addDays, longDay, stamp } from '../lib/dates'
-import { newId, now, save } from '../lib/db'
+import { newId, now, once, save } from '../lib/db'
 import { byDate, useAll, useApp } from '../lib/hooks'
 import { AttemptView, Mine, Scale } from '../ui/bits'
 import { CalibrationResult } from '../ui/Calibration'
@@ -58,7 +58,7 @@ function Judgments() {
     <div className="stack-lg">
       <div className="stack"><p>Beliefs, predictions and decisions, kept as you first wrote them. When the date comes, judge the reasoning as well as the result.</p>
         {!open ? <button type="button" className="main" onClick={() => setOpen(true)}>Record a judgment</button> : (
-          <form className="stack" onSubmit={(e) => { e.preventDefault(); if (ready) void save('judgments', { id: newId(), claim: f.claim.trim(), reasons: f.reasons.trim(), changeMind: f.changeMind.trim(), confidence: f.confidence!, revisit: f.revisit, createdAt: now() }).then(() => { set(blank); setOpen(false); say('Judgment recorded') }) }}>
+          <form className="stack" onSubmit={(e) => { e.preventDefault(); if (ready) void once(() => save('judgments', { id: newId(), claim: f.claim.trim(), reasons: f.reasons.trim(), changeMind: f.changeMind.trim(), confidence: f.confidence!, revisit: f.revisit, createdAt: now() }).then(() => { set(blank); setOpen(false); say('Judgment recorded') })) }}>
             <div className="field"><label htmlFor="jc">What I believe or predict</label><textarea id="jc" className="short" value={f.claim} onChange={(e) => set({ ...f, claim: e.target.value })} /></div>
             <div className="field"><label htmlFor="jr">My reasons</label><textarea id="jr" className="short" value={f.reasons} onChange={(e) => set({ ...f, reasons: e.target.value })} /></div>
             <div className="field"><label htmlFor="jm">What would change my mind</label><textarea id="jm" className="short" value={f.changeMind} onChange={(e) => set({ ...f, changeMind: e.target.value })} /></div>
@@ -82,7 +82,7 @@ function ReviewForm({ id }: { id: string }) {
   const { say } = useApp()
   const [f, set] = useState({ outcome: '', reasoning: '', confidence: undefined as number | undefined })
   const ok = f.outcome.trim() && f.reasoning.trim() && f.confidence != null
-  return <details><summary>Add a review</summary><form className="stack" onSubmit={(e) => { e.preventDefault(); if (ok) void save('reviews', { id: newId(), judgmentId: id, outcome: f.outcome.trim(), reasoning: f.reasoning.trim(), confidence: f.confidence!, createdAt: now() }).then(() => { set({ outcome: '', reasoning: '', confidence: undefined }); say('Review added') }) }}>
+  return <details><summary>Add a review</summary><form className="stack" onSubmit={(e) => { e.preventDefault(); if (ok) void once(() => save('reviews', { id: newId(), judgmentId: id, outcome: f.outcome.trim(), reasoning: f.reasoning.trim(), confidence: f.confidence!, createdAt: now() }).then(() => { set({ outcome: '', reasoning: '', confidence: undefined }); say('Review added') })) }}>
     <div className="field"><label htmlFor={`o${id}`}>What has happened</label><textarea id={`o${id}`} className="short" value={f.outcome} onChange={(e) => set({ ...f, outcome: e.target.value })} /></div>
     <div className="field"><label htmlFor={`g${id}`}>Was my reasoning good, whatever the result?</label><textarea id={`g${id}`} className="short" value={f.reasoning} onChange={(e) => set({ ...f, reasoning: e.target.value })} /></div>
     <Scale name={`c${id}`} legend="How sure am I now?" value={f.confidence} onChange={(confidence) => set({ ...f, confidence })} />

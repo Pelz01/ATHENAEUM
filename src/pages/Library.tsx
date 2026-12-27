@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { BOOK, EDITIONS, LESSONS, SOURCES, lessonTitle } from '../lib/curriculum'
-import { newId, now, remove, save, type Note } from '../lib/db'
+import { newId, now, once, remove, save, type Note } from '../lib/db'
 import { byDate, useAll, useApp } from '../lib/hooks'
 import { stamp } from '../lib/dates'
 import { Mine, SourceLine } from '../ui/bits'
@@ -33,7 +33,7 @@ function Notes() {
   const list = byDate(notes).reverse()
   return (
     <div className="stack-lg">
-      <form className="stack" onSubmit={(e) => { e.preventDefault(); if (!f.words.trim()) return; void save('notes', { id: newId(), ...f, words: f.words.trim(), links: [], createdAt: now(), updatedAt: now() }).then(() => { set(empty); say('Saved') }) }}>
+      <form className="stack" onSubmit={(e) => { e.preventDefault(); if (!f.words.trim()) return; void once(() => save('notes', { id: newId(), ...f, words: f.words.trim(), links: [], createdAt: now(), updatedAt: now() }).then(() => { set((c) => (c === f ? empty : c)); say('Saved') })) }}>
         <div className="field"><label htmlFor="kind">What is it?</label><select id="kind" value={f.kind} onChange={(e) => set({ ...f, kind: e.target.value as Note['kind'] })}>{Object.entries(KINDS).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></div>
         <div className="field"><label htmlFor="words">{f.kind === 'quotation' ? 'The exact words' : 'Write it down'}</label><textarea id="words" className="short" value={f.words} onChange={(e) => set({ ...f, words: e.target.value })} /></div>
         <details open={f.kind === 'quotation' || undefined}><summary>Add a source or a comment</summary><div className="stack">
@@ -81,12 +81,12 @@ function Books() {
   const add = (title: string, author: string, pages: number) => save('books', { id: newId(), title, author, pages, page: 0, createdAt: now(), updatedAt: now() })
   return (
     <div className="stack-lg">
-      {!books.some((b) => b.title === BOOK.title) && <p>This course goes with <em>{BOOK.title}</em> by {BOOK.author}. <button type="button" className="link" onClick={() => void add(BOOK.title, BOOK.author, 304)}>Add it to my books</button></p>}
+      {!books.some((b) => b.title === BOOK.title) && <p>This course goes with <em>{BOOK.title}</em> by {BOOK.author}. <button type="button" className="link" onClick={() => void once(() => add(BOOK.title, BOOK.author, 304))}>Add it to my books</button></p>}
       {books.length > 0 && <ul className="list">{byDate(books).map((b) => (
         <li key={b.id} className="stack"><div><h3>{b.title}</h3><p className="soft">{b.author}</p></div>
           <div className="row"><label htmlFor={b.id}>I’m on page</label><input id={b.id} type="number" min={0} max={b.pages || undefined} style={{ width: '6.5rem' }} value={b.page} onChange={(e) => void save('books', { ...b, page: Math.max(0, Math.min(+e.target.value || 0, b.pages || 1e5)), updatedAt: now() })} />{b.pages > 0 && <span className="soft">of {b.pages}</span>}<button type="button" className="link soft" onClick={() => void remove('books', b.id)}>Remove</button></div></li>
       ))}</ul>}
-      <form className="stack" onSubmit={(e) => { e.preventDefault(); if (f.title.trim()) void add(f.title.trim(), f.author.trim(), Math.max(0, +f.pages || 0)).then(() => set({ title: '', author: '', pages: '' })) }}>
+      <form className="stack" onSubmit={(e) => { e.preventDefault(); if (f.title.trim()) void once(() => add(f.title.trim(), f.author.trim(), Math.max(0, +f.pages || 0)).then(() => set((c) => (c === f ? { title: '', author: '', pages: '' } : c)))) }}>
         <h2>Add a book</h2>
         <div className="field"><label htmlFor="bt">Title</label><input id="bt" value={f.title} onChange={(e) => set({ ...f, title: e.target.value })} /></div>
         <div className="field"><label htmlFor="ba">Author</label><input id="ba" value={f.author} onChange={(e) => set({ ...f, author: e.target.value })} /></div>
