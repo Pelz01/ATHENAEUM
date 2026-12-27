@@ -7,11 +7,12 @@ import { extname, join } from 'node:path'
 import { homedir } from 'node:os'
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' }
-const server = createServer((q, r) => {
-  const p = join('dist', decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'))
+const serve = (q, r) => {
+  const p = join(process.env.DIST ?? 'dist', decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'))
   if (!existsSync(p)) return r.writeHead(404).end()
   r.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' }).end(readFileSync(p))
-}).listen(0)
+}
+const server = createServer(serve).listen(0)
 const base = `http://localhost:${server.address().port}/`
 const root = join(homedir(), 'AppData/Local/ms-playwright')
 const shell = existsSync(root) && readdirSync(root).filter((d) => d.startsWith('chromium_headless_shell')).sort().at(-1)
@@ -121,6 +122,26 @@ const parts = {
     await btn(page, 'See all the lessons').click(); await page.getByRole('heading', { name: 'Metacognition' }).waitFor(); await to(page, 'portfolio/work')
     await page.getByText('Before the course (5)').click(); ok((await page.locator('main').innerText()).includes('baseline 5'), 'baseline answers missing')
     clean(page); return 'five opening questions saved and shown in the portfolio'
+  },
+  async publishing() {
+    const own = createServer((q, r) => { if (!mode(q, r)) serve(q, r) }).listen(0), at = `http://localhost:${own.address().port}/`
+    const html = (r) => { r.writeHead(200, { 'content-type': 'text/html' }).end(readFileSync((process.env.DIST ?? 'dist') + '/index.html')); return true }
+    // 1. While publishing, the host answers a program file with a web page. Nothing may be kept.
+    let mode = (q, r) => q.headers['sec-fetch-dest'] !== 'script' && /\.js$/.test(q.url) && !q.url.includes('sw.js') && html(r)
+    const ctx = await browser.newContext(), page = await ctx.newPage(); page.setDefaultTimeout(8000)
+    await page.goto(at); await page.locator('h1').waitFor(); await page.waitForTimeout(800)
+    ok(!(await page.evaluate(async () => (await caches.keys()).length)), 'a bad set of files was kept')
+    await page.reload(); await page.locator('h1').waitFor()
+    // 2. A browser already holding a bad file must repair itself and keep the student's work.
+    mode = () => false
+    await page.reload(); await page.evaluate(() => navigator.serviceWorker.ready); await page.locator('h1').waitFor()
+    await btn(page, 'Begin the first lesson').click(); await page.locator('#answer').fill('kept through the repair'); await page.waitForTimeout(600)
+    await page.evaluate(async () => { const c = await caches.open((await caches.keys())[0]); for (const q of await c.keys()) if (q.url.endsWith('.js')) await c.put(q, new Response('<html></html>', { headers: { 'content-type': 'text/html' } })) })
+    const next = readFileSync((process.env.DIST ?? 'dist') + '/sw.js', 'utf8').replace(/athenaeum-[0-9a-f]{12}/, 'athenaeum-nextversion1')
+    mode = (q, r) => q.url.includes('sw.js') && (r.writeHead(200, { 'content-type': 'text/javascript', 'cache-control': 'no-cache' }).end(next), true)
+    await page.reload(); await page.locator('#answer').waitFor()
+    ok(await page.locator('#answer').inputValue() === 'kept through the repair', 'work lost in the repair')
+    await ctx.close(); own.close(); return 'bad files are refused, and a damaged copy repairs itself with work intact'
   },
   async offline() {
     const page = await open(); await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForFunction(async () => (await caches.keys()).length > 0)

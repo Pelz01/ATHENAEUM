@@ -27,10 +27,13 @@ const offline = (): Plugin => ({
   name: 'offline',
   apply: 'build',
   generateBundle(_, bundle) {
-    const files = [...Object.keys(bundle), ...readdirSync('public')].filter((f) => f !== 'index.html' && !f.startsWith('_') && !f.endsWith('.map') && !f.endsWith('.woff'))
+    const files = [...Object.keys(bundle), ...readdirSync('public')].filter((f) => f !== 'index.html' && f !== '404.html' && !f.startsWith('_') && !f.endsWith('.map') && !f.endsWith('.woff'))
     const hash = createHash('sha256')
     for (const f of Object.values(bundle)) hash.update(f.type === 'chunk' ? f.code : f.source)
-    const src = readFileSync('src/sw.template.js', 'utf8')
+    const template = readFileSync('src/sw.template.js', 'utf8')
+    hash.update(template).update(readFileSync('index.html'))
+    for (const f of readdirSync('public')) hash.update(readFileSync(`public/${f}`))
+    const src = template
       .replace('__VERSION__', hash.digest('hex').slice(0, 12))
       .replace('__FILES__', JSON.stringify(['./', ...files]))
     this.emitFile({ type: 'asset', fileName: 'sw.js', source: src })

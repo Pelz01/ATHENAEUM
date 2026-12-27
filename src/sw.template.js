@@ -1,8 +1,36 @@
 const CACHE = 'athenaeum-__VERSION__'
 const FILES = __FILES__
-self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))))
+const isPage = (r) => (r.headers.get('content-type') ?? '').includes('text/html')
+let healing = false
+
+/** Keeps a full, matching set of files or nothing. Hosts can answer with a web page in place of a missing file while a new version is being published. */
+async function collect() {
+  const c = await caches.open(CACHE)
+  try {
+    await Promise.all(FILES.map(async (f) => {
+      const r = await fetch(f, { cache: 'reload' })
+      if (!r.ok || isPage(r) !== (f === './')) throw new Error(`Unexpected answer for ${f}`)
+      if (f === './') { const html = await r.clone().text(); if (!FILES.some((x) => x.endsWith('.js') && html.includes(x))) throw new Error('The page belongs to another version') }
+      await c.put(f, r)
+    }))
+  } catch (e) { await caches.delete(CACHE); throw e }
+}
+/** True if an earlier version stored a web page where a program file should be, which leaves a blank screen. */
+async function damaged() {
+  for (const k of await caches.keys()) {
+    if (!k.startsWith('athenaeum-') || k === CACHE) continue
+    const c = await caches.open(k)
+    for (const q of await c.keys()) if (/\.(js|css)$/.test(new URL(q.url).pathname) && isPage(await c.match(q))) return true
+  }
+  return false
+}
+self.addEventListener('install', (e) => e.waitUntil(collect().then(damaged).then((bad) => { if (bad) { healing = true; return self.skipWaiting() } })))
 self.addEventListener('activate', (e) =>
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('athenaeum-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())),
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (k.startsWith('athenaeum-') && k !== CACHE) await caches.delete(k)
+    await self.clients.claim()
+    if (healing) for (const w of await self.clients.matchAll({ type: 'window' })) void w.navigate(w.url).catch(() => {})
+  })()),
 )
 self.addEventListener('message', (e) => e.data === 'update' && self.skipWaiting())
 self.addEventListener('fetch', (e) => {

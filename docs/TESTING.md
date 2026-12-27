@@ -6,7 +6,7 @@ Last full run: 27 December 2026, on Windows 11 with Node 24. Everything below pa
 
 Recall dates, time zones, calibration maths, backup and restore of every kind of record, refusal of damaged backups, and the structure and links of all course content.
 
-## In a browser: 12 checks (`npm run test:e2e`)
+## In a browser: 13 checks (`npm run test:e2e`)
 
 | Check | What it does |
 | --- | --- |
@@ -18,6 +18,7 @@ Recall dates, time zones, calibration maths, backup and restore of every kind of
 | quickHands | A double tap saves once. Words typed straight after saving are kept |
 | microphoneDenied | Everything works in writing if the microphone is refused |
 | keyboard | A first answer can be given without a mouse |
+| publishing | Files that arrive wrong during an update are refused. A damaged offline copy repairs itself and keeps the work |
 | offline | The site reloads, saves and moves between pages with the network off |
 | layout | 66 page views at phone (360 px, largest text), tablet (dark) and laptop sizes. Nothing is cut off, and the automatic accessibility checks (WCAG AA) find no violations |
 
