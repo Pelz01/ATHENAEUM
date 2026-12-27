@@ -8,13 +8,13 @@ Read this first when picking the work up again. Last updated 27 December 2026.
 - Metacognition: 21 lessons over three weeks, rewritten as notes. Day 1 takes about 9 minutes and the others 20 to 24. 15 drawings, a word list, and questions that come back on later days
 - 10 short pieces, a book chosen for each of the 20 subjects, and a list of every source used
 - Work saved in the first version (answers, notes, recordings) can still be opened from Settings
+- Hosting: live at https://athenaeum.pelz.fyi, see [docs/DEPLOY.md](docs/DEPLOY.md)
 - Checks: see [docs/TESTING.md](docs/TESTING.md)
 
 ## Not done
 
 - Lessons for the other 19 subjects. They are outlines only
 - Trying it on a real phone, and in Safari or Firefox
-- Hosting: the subdomain still has to be connected, see [docs/DEPLOY.md](docs/DEPLOY.md)
 
 ## Next task
 

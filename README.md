@@ -26,7 +26,7 @@ Then open http://localhost:5190.
 
 The browser test needs Chromium once: `npx playwright-core install chromium-headless-shell`.
 
-## Put it on your own address
+## Where it's hosted
 
 See [docs/DEPLOY.md](docs/DEPLOY.md).
 

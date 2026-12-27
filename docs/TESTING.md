@@ -20,6 +20,8 @@ Recall dates, time zones, backup and restore of every kind of record, and refusa
 | offline | The site reloads, saves and moves between pages with the network off |
 | layoutPhone, layoutLaptop, layoutTabletDark | 96 page views, including every lesson. The phone view is 360 px wide with the largest text. Nothing is cut off, drawings included, and the automatic accessibility checks (WCAG AA) find no violations |
 
+On the live address, all 21 lessons were opened at phone and laptop size, and the site reloaded with the network off.
+
 The main pages and all the drawings were also looked at by eye.
 
 ## Not tested
@@ -27,5 +29,4 @@ The main pages and all the drawings were also looked at by eye.
 - A real phone or tablet. Phone size was simulated on a computer
 - Safari and Firefox. Only Chromium, the engine behind Chrome and Edge, was used
 - A screen reader used by a person
-- The final web address, because hosting isn't connected yet
 - Whether the course improves anyone's thinking. Only use will show that
