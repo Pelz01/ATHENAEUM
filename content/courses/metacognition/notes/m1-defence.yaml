@@ -1,0 +1,219 @@
+id: m1-defence
+week: 1
+day: 7
+title: Changing your mind well
+question: What changed this week, and what shouldn't have?
+why: "Learning means that something in your mind has changed. Today you'll see why we're so bad at noticing our own changes, how to tell a good change from a bad one, and how the whole week fits together."
+minutes: 21
+sources: [hindsight-bias, loftus-palmer, planning-fallacy, drew-2013, spacing-effect]
+parts:
+  - title: “I knew it”
+    body: |
+      It's Sunday evening, and the match is over. Your team has lost 2–1. Your friend leans back and says, “I knew it. As soon as I saw that they'd left him on the bench, I knew it.”
+
+      You remember that before the match your friend said, “We'll win this one easily.” You mention it. Your friend looks honestly surprised. “No, no. I said that we *could* win it. I had a bad feeling the whole time.”
+
+      Your friend isn't lying. That's what makes it interesting. The memory of Sunday morning has quietly been repaired to agree with Sunday evening, and your friend was never told that any repairs had been carried out.
+
+      Once something has happened, it seems as though it was always going to happen. The clues that pointed to it stand out, and the ones that pointed elsewhere fade. Of course the business failed: look at that location! Of course they divorced: did you see them at the party? If the business had thrived, the same location would be “up and coming”, and if the marriage had lasted, nobody would remember the party.
+
+      This is known as **hindsight bias**, or the “I knew it all along” effect. It might seem harmless, a small vanity over a football match. In fact it does something serious to anyone who is trying to learn. It hides your mistakes from the only person who could correct them.
+  - title: The president's journey
+    body: |
+      In 1972 the American president, Richard Nixon, was about to visit Beijing and Moscow. The visits were a very big event, and nobody knew how they would go. Would he meet Chairman Mao? Would the two countries reach an agreement?
+
+      Two researchers, Baruch Fischhoff and Ruth Beyth, saw their chance. Before the trip, they asked people to say how likely various results were. Someone might say, for example, that there was a 30% chance of a certain meeting taking place.
+
+      After Nixon had come home and everybody knew what had happened, the researchers asked the same people a simple question: what did you say last time? They weren't asked what they thought now. They only had to remember their own answer.
+
+      People's memories had moved. For things that had happened, they remembered having given a *higher* chance than they really had. In their own minds, they'd seen it coming.
+
+      Fischhoff also tested it in another way. He gave people a description of a historical event that they knew nothing about. Some were told how it had ended, and others weren't. Those who'd been told an ending thought that this ending had been much easier to predict. When he asked people to ignore what they'd been told and answer as if they didn't know, they couldn't do it. Knowing the answer had leaked into everything, and they didn't notice the leak.
+
+      Now here is the part that should bother us. Being warned about this doesn't cure it. Research suggests that people who know all about hindsight bias still show it. So the fact that you've now read about it isn't going to protect you either. We'll come to what might.
+  - title: Memory isn't a recording
+    body: |
+      How can a memory change without our noticing?
+
+      Most of us think of memory as something like a video. The event is filmed and stored, and when we remember, we play it back. The picture may fade or be hard to find, but whatever we find is what was filmed.
+
+      In 1974, Elizabeth Loftus and John Palmer showed that this picture is wrong. They showed people a short film of a car accident and then asked them questions about it. Some were asked, “About how fast were the cars going when they *hit* each other?” For others, one word was different: “…when they *smashed into* each other?”
+
+      Everyone had seen the same film. But the people who heard “smashed” said that the cars had been going faster.
+
+      You might think that the word had only influenced their *guess*. So the researchers brought people back a week later and asked whether they had seen any broken glass in the film. There was no broken glass. Of those who'd been asked about cars that “hit” each other, 14 in every 100 said yes. Of those who'd heard “smashed”, it was **32 in every 100**.
+
+      A single word, heard once, a week earlier, had put glass on the road.
+
+      What seems to be happening is this. When you remember something, you don't play it back. You *build it again*, out of the pieces you kept, and you fill the holes with whatever fits. If you know that the cars “smashed”, broken glass fits. If you know that your team lost, a bad feeling on Sunday morning fits. The finished memory comes with no marks to show which parts were kept and which were filled in. It feels, all of it, like remembering.
+
+      This isn't a fault in you or a sign of age. Most of the time it works well, because what fits is usually what happened. But it means that **feeling sure of a memory tells you little about whether it's right**. You've met this shape before. On day 1 it was the feeling of understanding, and today it's the feeling of remembering. Both of them feel the same whether they are true or false.
+  - title: Why this matters if you want to get better
+    body: |
+      Imagine that you're learning to throw darts, but there's something wrong with your eyes. Every time you miss, by the time you look at the board, you see the dart nearer to the centre than it really is. You'd practise for years and wonder why you never improved. In fact, you wouldn't even wonder. You'd think that you were doing nicely.
+
+      Hindsight does this to judgment. You expected one thing, and another thing happened. That gap between the two is the most valuable thing in the world for a learner, because it shows you exactly where your picture of the world is off. And before you can look at it, your mind has tidied it away.
+
+      It does other harm, too.
+
+      **It makes us unfair to others.** After a building collapses, everyone can see the warning signs. The engineer “should have known”. Maybe so. But we're looking at five warnings that turned out to matter, and not at the five hundred others that the engineer saw that month, which turned out to mean nothing.
+
+      **It makes the past look simple, and so it makes the future look simple.** If everything that happened was obvious, then surely what's going to happen next should be obvious too. We get bolder than we have any right to be.
+
+      **It takes the surprise out of learning.** You read about an experiment and think, “Well, that's just common sense.” Is it? If you'd been told the opposite result, would you also have called it common sense? “Of course people don't notice the link between the general and the tumour,” you might have said on day 4. But before you read the result, what would you have guessed?
+  - title: What helps
+    body: |
+      You can't cure it, but you can work around it. Three things help, and none of them asks you to have a better memory.
+
+      **Say it out loud before.** If you tell someone what you expect, there's a witness. A quick message to a friend, “I think they'll offer me the job, I'd say 70%,” will still say 70% next month, whatever you've come to believe by then. You don't have to do this for everything. Do it for the few things where you'd really like to know how good your judgment is.
+
+      **Ask how it could have gone the other way.** This has been tested more than most methods, and it's the one that seems to help. When you catch yourself thinking “that was bound to happen”, make up an honest story in which it didn't. The team lost. How might they have won? He could have started the match. The shot that hit the post could have gone in. Once you can see the other story clearly, the real one stops looking as though it was fixed from the beginning.
+
+      **Notice surprise while it lasts.** Surprise is a short-lived thing. For a few seconds, before the repairs begin, you can feel the difference between what you expected and what you got. “Oh! I didn't think she'd say yes.” If you stop there for a moment, and ask, “What did I think would happen, and why did I think so?”, you get a look at your own mistake before it's covered up.
+
+      The last one costs nothing, and you can start today. **When you're surprised, don't hurry to explain it. First, notice what you had expected.**
+  - title: Three chances to catch yourself
+    body: |
+      Let's try it now. Here are three real studies that you'll meet later in this course. For each one, make a guess in your head, a proper number, before you read the next paragraph. Nobody will know what it was except you.
+
+      **One.** Some university students were asked when they would finish the long essay they were working on. On average, they said about 34 days. How long did it really take, on average?
+
+      It took them **about 55 days**. Fewer than a third finished by the time they'd said.
+
+      **Two.** Twenty-four doctors, whose job is to read scans, were asked to look for signs of cancer in pictures of lungs. In the last set, the researchers had hidden a picture of a gorilla, 48 times the size of the marks that the doctors were looking for. How many of the 24 missed the gorilla?
+
+      **Twenty of them**, which is 83 in every 100. A device that followed their eyes showed that most of those had looked straight at it.
+
+      **Three.** Researchers gathered 271 comparisons between people who studied in one long sitting and people who spread the same study over several sittings. In how many did spreading it out win?
+
+      In **259** of them.
+
+      Now, what happened in your mind just after each answer? There may have been a small jolt, and very soon after it a voice saying, “Well, yes, that makes sense, people are always late,” or “Of course, they weren't looking for a gorilla.” That voice is the repair team arriving. It will have its work finished within a minute.
+
+      Try to remember your three guesses. If you never quite settled on a number, that's worth noticing too. It's how we usually go through life: without a guess, there's nothing to be wrong about, and nothing to learn from. **A guess that you've really made is like a hook. It gives the true answer something to catch on.**
+  - title: What a real change looks like
+    body: |
+      Suppose you've learned something this week. How would you know? “I feel that I understand better” won't do. By now you know what that feeling is worth.
+
+      Let's look at two answers to one small question: *why does ice float?*
+
+      **Before:** “Ice floats because it's lighter than water.”
+
+      **After:** “Ice floats because a piece of ice weighs less than the same amount of space filled with water.”
+
+      They look nearly the same. Is the second any better, or is it just longer? Let's test the first one the way we did on day 3 and look for a case that breaks it. A small stone is lighter than a lake. So by the first answer, a small stone should float on a lake. It doesn't.
+
+      So “lighter than water” was hiding something. Lighter than *how much* water? The words that do the work in the second answer are “the same amount of space”. Take a cup of ice and a cup of water. The cup of ice weighs less. Take a cup of stone and a cup of water. The cup of stone weighs more, so stone sinks, however small the piece is.
+
+      Here is a real change, and you can point at it. Four or five words have been added, and they rule out a mistake that the old answer allowed.
+
+      Now a third version. **“Ice floats because of its molecular structure.”** It sounds the most advanced of all. But what does it tell you? It's phototropism again. It's a label with an empty box behind it. An answer can become more *impressive* without getting any better.
+
+      So when you want to know whether your thinking has improved, don't ask whether it sounds better. Ask, **“What mistake would I have made before that I wouldn't make now?”** If you can name one, you've learned something. If you can't, you may only have learned some new words.
+  - title: And why does ice take up more space?
+    body: |
+      It would be a pity to leave that box empty, so let's fill it.
+
+      Almost everything shrinks when it gets cold and turns solid. The tiny pieces it's made of slow down and pack closer together. If water behaved like that, ice would be heavier than the same space of water, and it would sink.
+
+      Water is odd. It's made of tiny pieces called molecules, and each one is slightly sticky at certain points. In liquid water, the molecules are jostling and tumbling over one another. They stick for an instant, break apart and stick to another. Since they're always moving, they can crowd in quite close.
+
+      When water freezes, they stop tumbling, and each one takes a fixed place. But because they're sticky only at certain points, they can't settle just anywhere. Each holds on to four neighbours, at particular angles, and the pattern that results is an open one, with gaps in it.
+
+      Think of people at a crowded party. While they're moving about and squeezing past one another, a lot of them can fit in the room. Now ask everyone to stand still and hold hands with four others, with their arms stretched out. They'll need a bigger room.
+
+      So ice is water with its arms stretched out. The same number of molecules takes up roughly a tenth more space. That's why an iceberg floats with only about a tenth of it showing. It's also why a full glass bottle cracks if you forget it in the freezer. The water has to expand, and the glass can't.
+
+      And because the ice floats, it stays on top. In cold countries, a lake freezes from the top down, and the ice covers the water beneath like a lid. Fish can live under it all winter. If ice sank, a lake would freeze from the bottom up. All of this follows from molecules that hold hands at an awkward angle.
+
+      Now “because of its molecular structure” means something. It has become a label with a full box.
+  - title: Good reasons and bad reasons to change your mind
+    body: |
+      This week's lessons have been asking you to change your mind, again and again. But changing isn't good in itself. A leaf in the wind changes direction all day.
+
+      What matters is what moved you.
+    table:
+      columns: ["Good reasons to change", "Bad reasons to change"]
+      rows:
+        - ["You met a case that your idea can't explain", "Someone repeated the opposite very confidently"]
+        - ["You found a gap when you tried to say how it works", "You were tired of arguing"]
+        - ["A prediction you had made didn't come true", "Everybody around you believes something else"]
+        - ["You found that you'd been using one word in two ways", "The new idea is more exciting, or more fashionable"]
+        - ["You heard the strongest version of the other side", "You wanted to please somebody"]
+    after: |
+      Look at the difference between the columns. Everything on the left is about *the idea*. Everything on the right is about *you*, or the people around you.
+
+      That gives you a question to ask at the moment when you feel your opinion moving: **“If the person who told me this were rude and unpopular, would it still be a good point?”** If so, let it move you. The question works in the other direction as well. If a person whom you can't stand tells you something true, it's still true, and it's cheap of us to throw it away because we don't like the packaging.
+
+      Now, what about an opinion that *didn't* change? Is that a failure to learn? Not at all. Perhaps you believed something on Monday, tested it hard for a week, and still believe it. The belief may be word for word the same, but you hold it differently. On Monday you held it because you'd always done so. Today you know what the best argument against it is, and why it doesn't win. From outside, stubbornness and well-tested confidence can look alike. There's one easy way to tell them apart. **Ask the person what would change their mind.** The stubborn one says, “Nothing.” The other can tell you exactly.
+  - title: The whole week on one problem
+    body: |
+      We've picked up a tool each day. Let's use all of them on something new, so that you can see them working together.
+
+      You're on a long, straight expressway. The traffic slows, then stops. You crawl for twenty minutes, thinking that there must have been a terrible accident ahead. Then, suddenly, the road clears, and everybody speeds up. There's no accident. No police, no broken-down lorry, no hole in the road. Nothing at all.
+
+      What was that?
+
+      **Take the word away (day 2).** Someone says, “That's just traffic.” Or someone who's read a little says, “It's a phantom traffic jam.” Now we have a name for it, and we still know nothing. What actually happened, one step at a time?
+
+      Picture a line of cars, all moving at the same speed, all rather close together. One driver brakes slightly. Maybe they looked at their phone, or a lorry drifted. The driver behind sees the brake lights and brakes. But it takes a moment to react, so by then they're a little too close, and they brake a bit *harder*. The third driver has to brake harder still. Go back far enough in the line, and somebody has to stop completely.
+
+      The first driver has long since sped up and gone, and has no idea. But the stop is still there, travelling *backwards* along the road, as each car arrives at the stopped ones and stops, while those at the front drive away.
+
+      **Look for a case that breaks it (day 3).** If one small tap on the brakes is enough, then there should be jams everywhere, all the time. There aren't. At six in the morning, people brake and nothing happens. What's different? The *gaps*. When the cars are far apart, the second driver has room to slow gently and needn't copy the braking at all. The disturbance shrinks as it passes back. When they're close together, it grows. So we deepen the idea: a jam appears by itself when the cars are close enough for each reaction to be bigger than the last.
+
+      **Change the subject (day 4).** Where have we seen this shape before? A delay, followed by too strong a reaction. It's the slow shower! It's also the rice trader who ordered too much. In each case, somebody reacts late, and so they react too hard.
+
+      **Listen to the other side (day 5).** “But surely it's just that there are too many cars.” That's a strong point, and it's half right. Without a lot of cars, it can't happen. But the same number of cars can sometimes flow smoothly. So many cars make a jam *possible*, and the late reactions *make* it. Both sides were right about a different part.
+
+      **Ask the world (day 6).** What does this predict? If large gaps absorb the braking, then a driver who leaves plenty of space and slows gently should help the cars *behind* to keep moving. This is something you could watch for on your next journey. Another prediction: you should be able to stand on a bridge and see the jam moving backwards, against the direction of the cars. If it stayed in one place, we'd be wrong, and we should go and look for a hole in the road.
+
+      You didn't know any of this ten minutes ago, perhaps. And you could now explain it to somebody else, say where it stops being true, find the same thing in a kitchen or a shop, and name what would prove you wrong. **That's what it means to understand something.** It's the question we began with on day 1.
+  - title: The tools in one place
+    body: |
+      Here is the week on a single page. You may want to come back to this one.
+    table:
+      columns: ["Day", "Ask yourself", "It protects you from"]
+      rows:
+        - ["1", "What would happen if something changed?", "Thinking that familiar means understood"]
+        - ["2", "What's left if I take the word away?", "Labels with nothing behind them"]
+        - ["3", "What would break this?", "Seeing only the cases that fit"]
+        - ["4", "Where else does this shape appear?", "Good ideas filed under the wrong name"]
+        - ["5", "What's the best case for the other side? Is one word doing two jobs?", "Winning arguments and learning nothing"]
+        - ["6", "What would I expect to see? Compared with what?", "Clear explanations that are wrong"]
+        - ["7", "What did I expect before I knew?", "“I knew it all along”"]
+    after: |
+      You won't use all seven every time. That would be exhausting, and dinner would get cold. In most situations, one of them is the right one, and with practice you'll feel which. When somebody dazzles you with a term, it's number 2. When everyone in the room agrees, it's number 3. When you're surprised, it's number 7.
+
+      Don't try to learn the table by heart, either. If you did, you'd have *remembered* the tools. The way to understand them is to use one of them, this week, on something that you care about.
+  - title: What a week can do, and what it can't
+    body: |
+      Let's be honest about where you are.
+
+      One week won't make anyone a different thinker. There's a danger after a course like this, and it's a funny one. You've learned about the illusion of understanding, and so you feel that you understand the illusion of understanding. You may find yourself spotting other people's empty words all day long, and never your own.
+
+      If there's a sign of real progress, it's smaller and quieter than that. It's the moment when you're about to say something in your usual confident way, and you hear a little voice asking, “Could I actually explain that?” It might come once a day at first. It'll be slightly annoying. Let it annoy you.
+
+      Next week, we'll turn to a different question. This week you learned how to test what you understand. But how *sure* should you be? When you say, “I'm 90% certain,” what does the number mean, and are you right nine times out of ten? It turns out that your confidence can be measured, just like your weight, and most people are surprised when they see the reading.
+plain:
+  - "Once we know how something turned out, we believe we saw it coming. Knowing about this doesn't cure it."
+  - "Memory is rebuilt each time, and the filled-in parts feel just as real as the rest."
+  - "Notice surprise. Before you explain it, ask what you'd expected."
+  - "You've learned something if you can name a mistake you would have made before and wouldn't make now."
+  - "Change your mind because of the idea, not because of who said it. If nothing could change it, that's a warning."
+terms:
+  - { term: Hindsight bias, meaning: "The feeling, once you know the answer, that you knew it all along." }
+  - { term: Revision, meaning: "Changing your view or your words for a reason you can state." }
+  - { term: Density, meaning: "How much something weighs for the space it takes up. Ice is less dense than water, so it floats." }
+questions:
+  - q: Your friend says, “I always knew that business would fail.” Why might they believe this sincerely and still be wrong?
+    a: "Memory is rebuilt, not replayed. Now that they know it failed, the warning signs stand out and their old hopes fade, so they remember more doubt than they really had. Nothing tells them that the memory has been changed."
+  - q: How do we know that the word “smashed” affected people's memory and not only their guess about the speed?
+    a: "A week later, they were more than twice as likely to say they'd seen broken glass, 32 in 100 against 14 in 100. There wasn't any glass in the film."
+  - q: “Ice floats because it's lighter than water.” What case breaks this, and how does the better version deal with it?
+    a: "A small stone is lighter than a lake, but it sinks. The better version compares equal amounts of space: a cup of ice weighs less than a cup of water, while a cup of stone weighs more."
+  - q: Two people both refuse to change their opinion. How could you find out which of them is only being stubborn?
+    a: "Ask what would change their mind. Someone with a tested belief can tell you what evidence would do it. Someone who's stubborn will say that nothing would."
+recall:
+  - { prompt: "What did Fischhoff and Beyth find when people remembered their predictions about Nixon's trips?", answer: "For things that had really happened, people remembered giving them a higher chance than they had given. This is hindsight bias." }
+  - { prompt: "What question shows whether your understanding has really improved?", answer: "“What mistake would I have made before that I wouldn't make now?” If you can't name one, you may only have learned new words." }

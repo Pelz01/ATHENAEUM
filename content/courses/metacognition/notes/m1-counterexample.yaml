@@ -1,0 +1,223 @@
+id: m1-counterexample
+week: 1
+day: 3
+title: The counterexample
+question: What would break my explanation?
+why: "One case that doesn't fit can teach you more than a hundred that do. Today is about how to look for that case, and what to do when you find it."
+minutes: 22
+sources: [confirmation-bias, neptune-vulcan, popper-sep, semmelweis]
+parts:
+  - title: The sharp runner
+    body: |
+      A friend shows you a photograph of a race. The woman in front is perfectly sharp. You can read the number on her shirt and see the sweat on her forehead. But the crowd behind her is one long smear of colour.
+
+      “That's been edited,” your friend says. “She's the one who's running. *She* should be blurred, and the crowd should be sharp.”
+
+      Your friend's reasoning isn't silly. It goes like this. Moving things come out blurred in photographs. The runner is moving. The crowd is standing still. In this picture, the runner is sharp and the crowd is blurred. So the picture must be a fake.
+
+      Every step follows from the one before. If the first sentence is true, the conclusion is hard to escape. And the first sentence *feels* true, because it has been right hundreds of times: with cars, with children who won't keep still, with a waving hand.
+
+      But if you read yesterday's lesson, you know another way to get this picture. The photographer turned the camera to follow the runner. She stayed in the same part of the frame the whole time, so her light kept landing in the same place. The crowd slid across the frame, so the crowd was smeared.
+
+      This doesn't prove that *this particular* photograph is real. It might still have been edited. What it shows is that the picture doesn't have to be a fake. Your friend went from “this breaks my rule” to “this picture is lying”, and there was another possibility in between: **the rule might be wrong**.
+
+      A case like the sharp runner has a name. It's called a **counterexample**: a real case that a rule says shouldn't happen. Counterexamples are awkward and a bit annoying. They're also the best teachers you'll ever have, and this lesson is about how to use them.
+    figure: panning
+  - title: Why one bad case can outweigh a hundred good ones
+    body: |
+      Imagine you've lived all your life in a town where every swan is white. You've seen five hundred of them. You'd be quite confident in saying, “All swans are white.”
+
+      How much stronger does your rule become when you see swan number 501, and it's white too? Hardly at all. You already expected it. You could see a thousand more and learn almost nothing.
+
+      Now somebody takes you to Australia, where there are black swans. You see one. In a single moment, your rule is finished. Five hundred white swans couldn't prove that it was right, and one black swan is enough to prove that it's wrong.
+
+      This is a strange and important imbalance. **No number of cases that fit can prove a general rule. One case that doesn't fit can break it.**
+
+      The philosopher Karl Popper built much of his thinking on this. As a young man in Vienna, around 1919, he was surrounded by exciting new theories about history and the human mind. He noticed something odd about several of them. Whatever happened, their supporters could explain it. If a man pushed a child into a river, the theory explained it. If another man jumped in to save the child, the theory explained that as well. The supporters saw this as a great strength. Everything confirmed the theory!
+
+      In the same period, Popper heard Albert Einstein lecture. Einstein's theory of gravity was different. It made predictions so exact that a measurement could come out wrong and sink the whole thing. It took a risk.
+
+      Popper came to think that this was the real difference. A theory that can explain *anything that could possibly happen* isn't telling you what *will* happen. Suppose I say, “Tomorrow it will either rain or not rain.” I'll certainly be right. I've also told you nothing, and you still don't know whether to take an umbrella.
+
+      So here is an idea that goes against our instincts. We tend to admire an explanation when nothing can defeat it. We should be more impressed by one that *could easily* have been defeated, and wasn't.
+  - title: The game with three numbers
+    body: |
+      If counterexamples are so useful, you'd think that people would go looking for them. In 1960 the English psychologist Peter Wason tested this with a small game. Play it in your head as you read.
+
+      I'm thinking of a rule about sets of three numbers. The set **2, 4, 6** fits my rule. Your job is to find out what the rule is. You may suggest other sets of three numbers, and each time I'll tell you truthfully whether they fit. When you're sure, you tell me the rule.
+
+      What would you try first?
+
+      Most people have an idea almost at once: *even numbers going up by two*. So they try 8, 10, 12. “Yes, that fits.” Good. They try 20, 22, 24. “Yes, that fits.” Better and better. They try 100, 102, 104. “Yes.” By now they feel certain, and they announce it: “The rule is even numbers that go up by two.”
+
+      “No,” says the experimenter. “That's not the rule.”
+
+      This is usually a shock. Every single test came out right! How can it be wrong?
+
+      The rule was simply **any three numbers that get bigger**. So 1, 2, 3 would have fitted. So would 5, 90, 4,000.
+
+      Look at what happened. Every set that people tried was one that *their own idea* said would fit. When the answer was yes, it felt like proof. But 8, 10, 12 fits *many* rules: even numbers, numbers going up by two, numbers that get bigger, numbers under a million. A yes couldn't tell these rules apart.
+
+      What would have helped? A test that their idea said should *fail*. If you believe the rule is “even numbers going up by two”, try 3, 5, 7. Or try 1, 2, 50. If your idea is right, the answer will be no. When the answer comes back “Yes, that fits,” you've learned something huge in one move. Your idea is too narrow.
+
+      The lesson isn't that people are stupid. Testing what you expect to work is natural, and in daily life it's often a sensible way to go. If you think a shop is open, you walk to the door and push. But it has a blind spot, and the blind spot is exactly the size of your own idea. You will never find out that your rule is too small if you only ever look inside it.
+
+      So, whenever you feel sure of something, there's a question worth asking: **“What would I try if I wanted to be proved wrong?”**
+  - title: Four things you can do when a case doesn't fit
+    body: |
+      Suppose you've found a case that breaks your rule. What now? You have four choices, and it helps to know them by name, because you'll make one of them in a second without noticing.
+
+      Let's use the rule “moving things blur”, and the photograph of the sharp runner.
+    table:
+      columns: ["Response", "What it sounds like", "What it costs"]
+      rows:
+        - ["Drop it", "“So moving things don't blur after all.”", "You throw away something that was mostly right."]
+        - ["Narrow it", "“Moving things blur when the camera is still.”", "The rule covers less, but what it says is true."]
+        - ["Deepen it", "“Things blur when they move across the frame.”", "You have to think hard. The new rule explains the old cases and the strange one."]
+        - ["Protect it", "“That picture must be a fake.”", "Nothing, today. You keep your rule and learn nothing."]
+    after: |
+      **Dropping** a rule is right when it was simply mistaken. If you believed that a certain street was safe and you've been robbed there three times, let it go. But we sometimes drop good rules too quickly, because one exception was so surprising. A friend who smoked all his life and died at 95 doesn't mean that smoking is harmless. The rule was never “every smoker dies young”. It was that smoking makes it much more likely.
+
+      **Narrowing** is honest and often enough. You add a condition: “this works *when*…” You've lost some territory and gained some truth.
+
+      **Deepening** is the best result, and it's rarer. You find a new idea which explains why the old rule worked in the usual cases *and* why it failed in the odd one. With “across the frame”, both the ordinary blurred car and the sharp runner come out of the same sentence. You now understand more than you did before the trouble started.
+
+      **Protecting** is the one to watch. Every rule can be saved this way. You just blame the case. The photo is fake. The customer was difficult. The study was badly done. The person who failed “didn't really want it”. Sometimes it's true! Photos *are* sometimes fake. The test is whether you have a separate reason to think so. If your *only* reason for calling the photo a fake is that it breaks your rule, then you're using the rule to protect the rule, and nothing could ever get through.
+  - title: The planet that was there
+    body: |
+      Is it always wrong to protect a rule? A true story from astronomy shows how delicate this is. It comes in two halves.
+
+      In the early 1800s, Isaac Newton's law of gravity was the most successful idea in science. It could predict where every planet would be, years in advance. There was one problem. The planet Uranus wouldn't behave. It kept drifting slightly away from the path that Newton's law gave it.
+
+      Here was a counterexample. What were astronomers to do? They could have dropped the law, or narrowed it: “Newton's law works, except far from the Sun.” Some people did wonder about that.
+
+      But two men tried something else. Urbain Le Verrier in Paris, and John Couch Adams in England, each asked separately: what if the law is right, and there's something we haven't seen? Suppose another planet is out there, even further away, and its gravity is tugging Uranus off its path. Le Verrier worked backwards from the drift. He calculated where the unknown planet would have to be in order to cause exactly that much pull. Then he wrote to the observatory in Berlin and told them where to point the telescope.
+
+      On the night of 23 September 1846, Johann Galle looked. There it was, close to the place Le Verrier had given. It was a new planet, and it was named Neptune.
+    figure: neptune
+    after: |
+      Now, notice that Le Verrier *protected* the rule. He said, in effect, “Newton's law isn't wrong. Something else is going on.” We just called that the response to be suspicious of. So why was it such a triumph?
+
+      Because he didn't stop there. He said *what* the something else was, and *where* it was, so precisely that anybody with a good telescope could prove him wrong in one evening. He took a risk. If Galle had seen nothing but empty sky, the idea would have been in serious trouble.
+
+      That's the difference between an excuse and an explanation. **An excuse saves the rule and asks for nothing more. An explanation saves the rule and then puts itself in danger.**
+  - title: The planet that wasn't
+    body: |
+      The second half of the story is less famous, and I think it's the better half.
+
+      There was another planet that misbehaved: Mercury, the closest to the Sun. Its path was shifting very slightly more than Newton's law allowed. The extra amount was tiny, but the measurements were good, and it wouldn't go away.
+
+      Who better to solve it than Le Verrier, the man who had found Neptune with a pen? In 1859 he published his answer, and it was the same answer as before. There must be something unseen, this time between Mercury and the Sun, pulling Mercury off its path.
+
+      Very soon, a country doctor who loved astronomy wrote to say that he'd seen it: a small dark spot crossing the face of the Sun. Le Verrier took a train to visit him, questioned him closely and came away convinced. The new planet was announced to the world, and it even received a name: Vulcan.
+
+      Astronomers searched for Vulcan for decades. Now and then someone reported seeing it. But it was never there when others looked. It wasn't there because it didn't exist.
+
+      The answer to Mercury finally came in 1915, from Einstein. His new theory of gravity gave Mercury exactly the path that it really follows, with no hidden planet needed. This time the counterexample had been telling the truth. Newton's law itself was not quite right. It is an extremely good approximation, but close to something as heavy as the Sun, a deeper rule is needed.
+
+      Put the two halves side by side. The same man, using the same method, on the same kind of problem. The first time, the rule was right and something was hidden. The second time, nothing was hidden and the rule needed to be deepened. **From the inside, at the beginning, the two situations looked exactly alike.**
+
+      There's no trick that would have told Le Verrier in advance which was which. What tells you in the end is whether the prediction comes true when people go and look. Neptune was seen on the first night. Vulcan was looked for, over and over, and it kept not being there. At some point, “we just haven't found it yet” stops being patience and becomes protection.
+
+      It's worth asking about your own beliefs: how long have I been saying that the evidence is about to arrive?
+  - title: When nobody wants to see it
+    body: |
+      Not every counterexample is a tiny drift in a planet's path. Sometimes it's a matter of life and death, and people still look away.
+
+      In the 1840s, the General Hospital in Vienna had two clinics where women gave birth. In the first, where doctors and medical students worked, far more mothers died of a terrible fever than in the second, where there were only midwives. Women knew this, and were frightened of being sent to the first clinic.
+
+      A young doctor named Ignaz Semmelweis couldn't leave it alone. The two clinics were in the same hospital, with the same air and the same kind of patients. Whatever theory of the fever you held, it ought to give the same result in both. The difference between them was a counterexample to nearly everything that people believed about the disease.
+
+      The clue came in 1847, when a colleague was accidentally cut by a student's knife during the examination of a dead body. He fell ill and died, and his body showed the same signs as the mothers'. Semmelweis saw the connection. The doctors and students were examining dead bodies and then going straight to women in labour. The midwives never touched the dead. Something was being carried on the doctors' hands.
+
+      He made everyone wash their hands in a strong chlorine solution. In April 1847, before the washing began, about 18 of every 100 mothers in the first clinic died. In June it was about 2 in every 100. In the months that followed, it stayed low.
+
+      You'd expect the rest of the story to be happy. It wasn't. Semmelweis couldn't explain *why* it worked, because nobody yet knew that disease could be caused by living things too small to see. Some doctors found his claim absurd. Some were offended at the suggestion that a gentleman's hands could be dirty, or that they themselves had been causing the deaths. His idea was widely ignored during his lifetime. He died in 1865, in an asylum.
+
+      There are two lessons in this. One is about them: the evidence was strong, and people protected their beliefs because the truth was too painful. **We're most likely to protect a rule when giving it up would say something bad about us.**
+
+      The other is about Semmelweis. He was right that it worked, but he couldn't give the steps that led from dirty hands to fever. That gap made it easier for people to dismiss him. It wasn't a good reason to dismiss him, and people died because of it. But it shows why an explanation matters even when you already have the result. It's what allows other people to follow you.
+  - title: "An everyday rule: “the customer is always right”"
+    body: |
+      Let's bring this down to earth, with an invented example.
+
+      A designer lives by the rule that the customer is always right. One day a client asks for a flyer with eleven colours, four kinds of lettering and every service the company has ever offered. The designer obeys. The flyer goes out, and nobody calls. It turns out that people couldn't find the phone number. The client is angry, about a flyer that is *exactly what the client asked for*.
+
+      The rule is in trouble. Let's go through the four responses.
+
+      **Drop it.** “Customers know nothing. From now on I'll ignore them.” This goes too far. The client knew many things that the designer didn't: who would read the flyer, which service makes the most money, what people usually ask on the phone.
+
+      **Protect it.** “That was just a bad client.” Perhaps so. But if every failure is a bad client, then no failure can ever teach the designer anything. In five years they'll have a long list of bad clients and exactly the same skills.
+
+      **Narrow it.** “The customer is right about simple jobs.” This is true, more or less. But what makes a job simple? We've moved the question without answering it.
+
+      **Deepen it.** Now ask what was *different* about this case. When customers say, “I need more people to call me,” they're usually right. This client said something else: “Use eleven colours.” That isn't a need. It's a method. So here is a better rule: **the customer is the expert on what they need, and the designer is the expert on how to get it.**
+
+      Test the new rule on the old cases. When a customer says, “Our buyers are older people,” listen, because that's about the need. When a customer says, “Make the logo bigger,” ask what they're worried about. Maybe they fear that nobody will remember the name. *That* is the need, and a bigger logo is only one way to meet it.
+
+      The deeper rule explains why the old one usually worked, why it failed this time and what to do next time. It came from asking one question, and it's the most useful question in this lesson: **what is different about the case that broke the rule?**
+  - title: How to look for a case that breaks your rule
+    body: |
+      Waiting for counterexamples to find you is slow, and the lesson is often expensive when they arrive. It's better to go out and look. Here are four places where they tend to hide.
+
+      **Look at the extremes.** A rule that works in the middle often breaks at the ends. “The more you practise, the better you get.” What about someone who practises sixteen hours a day? They get injured or exhausted. So the rule needs something about rest.
+
+      **Look at the opposite success.** Think of someone who did the reverse of what your rule says, and did well. If you believe that a business must post every day to grow, look for one that grew without posting at all. There's sure to be one. What did they do in place of posting?
+
+      **Look at the faithful failure.** Think of someone who followed your rule perfectly and still failed. They're harder to find, because people who fail don't write books about it. But they'll teach you more than the winners will.
+
+      **Look at old proverbs.** People have been noticing that rules break for thousands of years, and they stored what they noticed in pairs. “Many hands make light work,” but “too many cooks spoil the broth.” “Look before you leap,” but “he who hesitates is lost.” They seem to cancel each other out. They don't. Each is right *in some situations*, and the interesting question is what decides which. Extra hands help when the work can be divided into separate pieces, like washing plates. They get in the way when everything depends on everything else, like seasoning one pot of soup. You could take almost any language, Yoruba or English or Hausa, and find pairs like this. Between every such pair, there is a deeper rule waiting for someone to say it.
+  - title: A hunt from beginning to end
+    body: |
+      Let's do one slowly, with a belief that sounds like common sense: **“If I lower my price, I'll get more customers.”** Imagine that you do hair, or repair phones, or take photographs for a living.
+
+      **Say what the belief rules out.** This is the step that people skip. If the belief is true, then what should *never* happen? A lower price should never leave you with the same number of customers, or fewer. So that's what we're looking for: someone who lowered their price and got no more customers, or someone who raised it and got more.
+
+      **Look in the likely places.** Start with the extremes. A wedding photographer who normally charges ₦400,000 suddenly offers to do it for ₦15,000. Would you hire them for your wedding? Most people would wonder what was wrong. So at the extreme, a lower price can frighten people away.
+
+      Now the opposite success. Do you know anybody who raised their prices and became busier? It isn't hard to think of one. A hairdresser who puts up the price and moves to a cleaner place may start to attract people who had never considered them before.
+
+      Now the faithful failure. Somebody halves the price of phone repairs in a street where nobody's phone is broken. Nothing happens, since nobody was staying away because of the price.
+
+      We have three cases that don't fit. **What's different about them?**
+
+      With the wedding, people *can't judge the quality beforehand*, and a mistake can't be put right. So they use the price as a clue, and a low price is a bad clue. With the bag of rice in the next shop, it's a brand they know, they can see exactly what they're getting, and a lower price is simply a better deal. With the phones, price was never the thing in the way.
+
+      **So here's the deeper rule.** Lowering a price brings in people who already want the thing, already trust it, and are held back by the cost. If they don't trust it, a lower price may make things worse. If they don't want it, the price makes no difference.
+
+      Compare this with where we began. “Lower the price and customers will come” gave you one thing to do in every situation. The new version makes you ask a question before you touch the price: *what is actually stopping people?* Is it cost, or trust, or have they simply no need of it? Each answer leads to a different action. For trust, you might show your past work, or let people pay half when they collect. For need, you may be standing in the wrong street.
+
+      And we haven't done any research yet. All we did was take a belief seriously enough to ask what would break it. It took a few minutes, and it might have saved a month of working for half the money.
+  - title: Keep your balance
+    body: |
+      As with yesterday's lesson, this can be overdone. Two warnings.
+
+      **Not every odd case is a good one.** Sometimes the measurement really was wrong. Sometimes the person telling the story left something out. If your bathroom scale says that you lost ten kilos overnight, you should check the scale before you rewrite biology. The stronger and better-tested a rule is, the more you should ask from the case against it. One blurry photograph shouldn't overturn physics.
+
+      But be honest about the direction in which you're checking. If you only inspect the scale when you don't like the number, it isn't really checking. We'll come back to this in week 3, because it's one of the hardest habits to see in yourself.
+
+      **“Not always” isn't a reply to “usually”.** Many true and useful rules have exceptions, and they never claimed otherwise. If a doctor says that this medicine usually helps, and you know somebody it didn't help, you haven't refuted the doctor. A counterexample breaks a rule that says *always*, *never*, *all* or *none*. Against a rule that says *usually*, you need more than one case. You need to show that “usually” is wrong.
+
+      This gives you a practical tip about your own speech. If you catch yourself saying “always” or “never”, stop and check whether you mean it. “He never listens.” Never? Not once? A single counterexample will sink you, and the person you're arguing with is certain to have one ready.
+plain:
+  - "A counterexample is one real case that your rule says shouldn't happen."
+  - "Cases that fit can't prove a rule. One that doesn't fit can break it, so go looking for it."
+  - "When you find one, you can drop the rule, narrow it, deepen it, or protect it by blaming the case."
+  - "Protecting a rule is fair only if you have a separate reason, and you're willing to be proved wrong."
+  - "To find the deeper rule, ask what's different about the case that broke the old one."
+terms:
+  - { term: Counterexample, meaning: "One real case that a rule says should not happen." }
+  - { term: Falsifiable, meaning: "Able to be shown wrong. A claim is falsifiable if something could happen that would count against it." }
+  - { term: Ad hoc, meaning: "Made up on the spot to save an idea from one awkward fact, with no other support." }
+questions:
+  - q: You think the rule is “even numbers going up by two”. You've tried 8, 10, 12 and it fits. What would be a more useful thing to try next, and why?
+    a: "Something your idea says should fail, such as 3, 5, 7 or 1, 2, 50. If it turns out to fit, you learn at once that your idea is too narrow. Another set that you expect to fit can't tell you that."
+  - q: Le Verrier protected Newton's law twice by suggesting an unseen planet. Why was this good science the first time?
+    a: "He said exactly where the planet should be, so anyone with a telescope could prove him wrong. He did much the same the second time, too. The real failure came later, when people went on believing in Vulcan although it was never there when they looked."
+  - q: Your uncle smoked all his life and lived to 95. Does this show that smoking isn't dangerous?
+    a: "No. The claim about smoking is that it makes illness much more likely, not that every smoker dies young. One case can break an “always”, but it can't break a “more likely”."
+  - q: What single question helps most in finding a deeper rule?
+    a: "“What is different about the case that broke the old one?” The answer usually points to the thing that the old rule had left out."
+recall:
+  - { prompt: "Name the four responses to a counterexample. Which one is dishonest unless you can support it separately?", answer: "Drop the rule, narrow it, deepen it, or protect it by blaming the evidence. Protecting needs its own separate support." }
+  - { prompt: "In Wason's game with 2, 4, 6, what mistake did most people make?", answer: "They tried only sets of numbers that fitted their own idea. Every yes felt like proof, but it couldn't show them that the real rule (any three numbers that get bigger) was wider." }

@@ -4,40 +4,39 @@ Everything taught in the site is in `content/`, as YAML text. Copy the shape of 
 
 | File | Holds |
 | --- | --- |
-| `course.yaml` | Title, introduction and the reading plan for the book |
-| `week-1.yaml` to `week-3.yaml` | The lessons, seven a week |
-| `companion.yaml` | For each lesson: a worked example, the words used, and a plain summary |
+| `course.yaml` | Title, introduction, the question for each week, and the book |
+| `notes/<lesson id>.yaml` | One lesson each, seven a week |
 
-Lessons use ids, such as `m1-baseline`. **Never change an id once it has been used.** Saved answers are attached to it.
+**Never change a lesson's id once it has been used.** Saved progress is attached to it.
 
-## Kinds of step
+## What a lesson file holds
 
-| `type` | Use it for |
+| Key | What it is |
 | --- | --- |
-| `attempt` | A question to answer in writing or by voice. Can have `hints`, `model`, `checks`, `options`, `confidence` |
-| `reading` | Teaching text, with `sources` |
-| `text` | A passage from an original work. Public domain only |
-| `table` | Results or figures |
-| `debate` | A claim and at least two challenges |
-| `calibration` | A confidence quiz from `calibration.yaml` |
-| `simulation` | The self-estimate simulation. It's specific to Metacognition |
-| `compare` | An old answer beside a new one |
+| `id`, `week`, `day`, `title` | Where it belongs |
+| `question`, `why` | The question at the top, and two or three sentences on why it matters |
+| `minutes` | Reading time at 200 words a minute. `npm test` checks it against the real length |
+| `parts` | The teaching. Each part has a `title` and a `body`, and may have a `table`, a `figure`, and text that comes `after` them |
+| `plain`, `terms` | A short summary, and each new word in plain language |
+| `questions` | Two to four, with answers. They're folded away until the reader opens them |
+| `recall` | Questions that come back on later days |
+| `sources` | Ids from `content/sources.yaml` |
 
-`depth: 10`, `30` or `60` is the shortest session in which a step appears. Leave it out for the essential steps.
+Text can use paragraphs, `- ` and `1. ` lists, `>` quotations, `**bold**` and `*italic*`. Drawings are in `src/ui/Figures.tsx`. A new one also needs its name in `src/lib/content.ts`.
 
 ## Rules that keep the quality up
 
-1. **Question first.** The student commits to an answer before the teaching.
-2. **Teach fully on the page.** Someone who opens no link must still understand it.
-3. **Plain words.** Define each technical term the first time and list it in `companion.yaml`.
-4. **Every factual claim needs a source you have opened.** Add it to `sources.yaml` with the date you checked it. If the evidence is disputed, say so.
-5. **Label invented examples** as invented.
-6. **Don't copy modern books or papers.** Explain them in your own words and link.
-7. **End the week by returning to its first question.**
-8. Refer to "day 2", never to a weekday.
+1. **Notes only.** Never ask the reader to write, record or submit anything. Nothing here could mark it.
+2. **Teach first.** Questions come at the end, and are optional.
+3. **About 20 minutes of real teaching:** 3,900 words or more. Make a lesson longer with examples, history and explanation, never with padding.
+4. **Plain words, from zero.** Explain each technical word the first time.
+5. **Teach fully on the page.** Someone who opens no link must still understand it.
+6. **Every factual claim needs a source you have opened.** Add it to `sources.yaml` with the date. Say so if you relied on a summary, or if the evidence is disputed.
+7. **Label invented people and numbers** as invented.
+8. **Don't copy modern books or papers.** Explain them in your own words and link. Only public-domain passages are printed at length.
 
-Run `npm test` after editing. It checks the structure, that every link between lessons and sources exists, and that each lesson is complete.
+Run `npm test` after editing.
 
 ## Adding a second course
 
-At the moment `src/lib/curriculum.ts` loads one course. Adding the next means loading its files there, and letting Study and Today choose the current course. That is the first job in [PROGRESS.md](../PROGRESS.md).
+At the moment `src/lib/curriculum.ts` loads one course. Adding the next means loading its files there, and letting Lessons and Today choose the current course. That is the first job in [PROGRESS.md](../PROGRESS.md).

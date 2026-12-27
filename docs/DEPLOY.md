@@ -25,6 +25,6 @@ After that, every push to `main` updates the site.
 
 ## Three things to know
 
-- **Use HTTPS.** Browsers only allow the microphone and offline use on a secure address. The hosts above set it up automatically.
+- **Use HTTPS.** Browsers only allow offline use on a secure address. The hosts above set it up automatically.
 - **Choose the final address before you start studying.** Your work is stored per address. Answers written at `localhost` or on the temporary address don't appear on the subdomain. If you've already begun, download a backup in Settings and restore it at the new address.
 - **Anyone with the link can open the site, but they can't see your work.** They get their own empty copy. The page asks search engines not to list it.

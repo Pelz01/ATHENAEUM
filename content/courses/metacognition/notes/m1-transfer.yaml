@@ -1,0 +1,232 @@
+id: m1-transfer
+week: 1
+day: 4
+title: The same idea in new clothes
+question: Can my understanding survive a change of subject?
+why: "An idea is much more valuable when you can use it far from the place where you learned it. Most people can't, and it isn't because they're slow. Today you'll see why, and how to get better at it."
+minutes: 22
+sources: [gick-holyoak-1983, transfer-learning]
+parts:
+  - title: The doctor and the tumour
+    body: |
+      Here is a problem. Give yourself a minute with it before you read on.
+
+      A patient has a tumour deep inside the stomach. The doctors can't operate, but they have a machine that sends out rays. If the rays are strong enough, they'll destroy the tumour. Unfortunately, rays that strong will also destroy all the healthy flesh they pass through on the way in. Weaker rays wouldn't hurt the healthy flesh, but they wouldn't hurt the tumour either.
+
+      How can the doctors destroy the tumour without destroying everything around it?
+
+      Most people find this hard. When the psychologists Mary Gick and Keith Holyoak gave it to university students, fewer than 10 in every 100 came up with the solution that they were looking for.
+
+      Now here is a story, which seems to have nothing to do with it.
+
+      A small country is ruled by a dictator who lives in a strong fortress. Many roads lead to the fortress, like the spokes of a wheel. A general wants to capture it, and has enough soldiers to do so if they all attack together. But the dictator has put mines on every road. They're set so that a small group of people can walk over them safely, while a large army would set them off. So the general can't march everyone down one road.
+
+      The general divides the army into small groups and sends each group down a different road. Every group is small enough to pass safely. They all arrive at the fortress at the same moment, and together they're strong enough to take it.
+
+      Do you see it?
+
+      Put many weak rays around the patient, each coming from a different direction, and aim them all so that they meet at the tumour. Each ray is too weak to harm the flesh it passes through. Where they meet, their strength adds up, and the tumour is destroyed.
+    figure: converge
+  - title: The surprising part
+    body: |
+      The clever solution isn't the most interesting thing about this experiment. What's interesting is what happened when people were given the story.
+
+      Some students read the story of the general first. Then they were given the tumour problem, and they were told that the story might help. About **75 in every 100** solved it. So the story is very useful, and nearly everyone is able to use it.
+
+      Other students read the same story and then got the same problem, but nobody told them that there was a link. Only about **30 in every 100** solved it.
+
+      Stop and think about how strange this is. They had read the story *a few minutes before*. The answer to the problem was sitting in their heads. They were clever enough to use it, as the first group showed. And most of them never noticed that they had it.
+
+      They hadn't forgotten the story, and they hadn't misunderstood it. They had stored it under “war”, and the problem in front of them was about medicine.
+
+      This is what makes the subject so important for you. You're about to spend a long time learning things. You could fill your head with a thousand good ideas, and most of them could sit there, filed under the wrong name, while you struggle with a problem that they would have solved. The question isn't only *how much do I know?* It's also **will it come to me when I need it?**
+
+      Using something you learned in one place to help you in another is called **transfer**. People used to think that it happened by itself. For a long time, schools taught Latin in the belief that it strengthened the mind in general, as lifting stones strengthens your arms, so that a pupil who had struggled through Latin would be better at reasoning about anything. In 1901, Edward Thorndike and Robert Woodworth tested ideas of this kind and were not impressed. Practice at one task helped with another when the two had particular things in common. There didn't seem to be a general mental muscle that got stronger with any exercise at all.
+
+      So transfer doesn't come free. But the two parts of the experiment also show that it's possible, and they hint at how to get it.
+  - title: What you see, and what's underneath
+    body: |
+      Every situation has two layers.
+
+      The **surface** is what it's about: the people, the objects, the place, the words. A tumour, a doctor, some rays. A fortress, a general, some soldiers.
+
+      The **structure** is how the parts are related to each other. *A strong force is needed at the centre. A strong force does damage on the way. So send many weak forces by different paths, and let them join at the centre.*
+
+      Read that last sentence again, and notice that you can't tell whether it's about medicine or war. This is the sign that you've reached the structure.
+
+      Our attention goes to the surface first, and usually that's fine. If something looks like a snake, it's quite likely to be a snake. But it means that memory works like a cupboard sorted by colour. When we meet a new problem about money, up come the other things we know about money. The perfect idea may be on the shelf marked “cooking”, and we don't look there.
+
+      Look at the two layers side by side.
+    table:
+      columns: ["", "The fortress", "The tumour"]
+      rows:
+        - ["What must be reached", "The dictator's fortress", "The tumour"]
+        - ["What does the job", "A large army", "Strong rays"]
+        - ["Why it can't go straight in", "It sets off the mines", "It destroys healthy flesh"]
+        - ["The way round", "Small groups on many roads", "Weak rays from many directions"]
+        - ["Where they join up", "At the fortress", "At the tumour"]
+    after: |
+      A table like this is the simplest tool there is for seeing whether two situations really match. Put the *jobs* in the left column. Then ask who does that job in each story. If every row can be filled in, and the rows are connected in the same way, you have a real match. If a row stays empty, you've found a place where the comparison breaks down, and that's worth knowing too.
+  - title: "First idea: when more makes you poorer"
+    body: |
+      Let's practise with ideas you can use. We'll take one structure, learn it in one place, and then go looking for it somewhere else.
+
+      Mama Nkechi (an invented person, like everyone in these examples) sells jollof rice at lunchtime. Each plate sells for ₦1,500. The rice, oil, gas and container for one plate cost ₦1,100, so each plate leaves her ₦400. She also pays ₦16,000 a day for her space and one helper, and she pays that whether she sells one plate or fifty.
+
+      She sells 60 plates a day. Sixty plates at ₦400 is ₦24,000. Take away the ₦16,000, and she keeps **₦8,000 a day**.
+
+      Everybody loves the food. There's a queue. Her cousin says, “You should be selling a hundred plates!” It seems obvious that more customers must mean more money.
+
+      But her small space and one helper can manage only about 75 plates. To serve a hundred, she needs a bigger space and two more helpers. Now her fixed cost is ₦50,000 a day.
+
+      She does it, and she sells a hundred plates. A hundred plates at ₦400 is ₦40,000. Take away ₦50,000, and she is **losing ₦10,000 a day**. The queue is longer, the food is just as good, everyone is congratulating her, and she's getting poorer.
+
+      What happened? Selling one more plate always adds ₦400. That part of the cousin's thinking is right. But the cost of being *able* to sell more doesn't rise smoothly with each plate. It stays flat for a while and then jumps, like a stair.
+    figure: steps
+    after: |
+      Once she has climbed the stair, she needs to sell a lot more in order to pay for it. How many plates bring her back to where she was? She needs ₦50,000 for the fixed cost and ₦8,000 to keep, which is ₦58,000. At ₦400 a plate, that's **145 plates**. If she can sell 145 or more, the move was wise. If the neighbourhood wants only a hundred, she was better off with the little space and the queue.
+
+      So what's the structure, with the rice taken out? Try this: **each extra unit brings in a little, but being able to handle more units costs a big jump. Just after a jump, you're worse off, until there are enough extra units to pay for it.**
+  - title: The same idea, far from the kitchen
+    body: |
+      Now let's look for the staircase in places that have nothing to do with rice.
+
+      **A photographer.** Dare photographs events. After transport and printing, each one leaves him ₦80,000. He pays ₦200,000 a month for his studio and equipment. He can shoot and edit eight events a month by himself, so in a full month he keeps ₦640,000 minus ₦200,000, which is ₦440,000. Then the bookings grow, and he hires an editor and a second photographer. His monthly fixed cost goes up to ₦600,000. If he now does ten events, he keeps ₦800,000 minus ₦600,000, which is **₦200,000**. He's working more, he's managing people, and he's earning less than half of what he did. He needs thirteen events before he is back at ₦440,000. The question for Dare isn't “Can I get two more bookings?” It's “Can I get *five* more, every month?”
+
+      **A bus.** A transport company's bus has 14 seats. Passengers one to fourteen are cheap to add. Passenger fifteen needs another bus, another driver and another tank of fuel. The most expensive passenger in the world is the fifteenth.
+
+      **A classroom.** One teacher can manage 30 children. At 31, does the school need a second teacher? Perhaps it squeezes the child in. At 40 it can't. For a while after the second teacher arrives, the school pays two salaries for classes that are half empty.
+
+      **Your own week.** You take on one small extra duty, and then another. Each fits into a gap. Then one more, no bigger than the others, and suddenly you can't cook any more, so you buy food, and you're sleeping less, so everything takes longer. The last duty wasn't larger than the rest. It was the one that needed a new stair.
+
+      The four examples share nothing on the surface: weddings, buses, children, tiredness. If you had learned “the jollof lesson” as a fact about selling food, you'd never have found it in your own diary. Once you have the structure, you begin to see stairs everywhere, and you know what to ask: *where is the next jump, how big is it, and what would pay for it?*
+  - title: "Second idea: rich and out of money"
+    body: |
+      Here's another one. A tailoring shop wins a contract to make school uniforms. The work will take 20 days and cost ₦65,000 a day for cloth, wages and diesel. That's ₦1,300,000 in all. The school will pay ₦1,800,000. So the profit is ₦500,000, which is excellent.
+
+      The shop has ₦1,000,000 in the bank, and the school will pay on day 45.
+
+      Follow the money, day by day. After 15 days, the shop has spent ₦975,000. It has ₦25,000 left. On the morning of day 16, it needs ₦65,000. It is **₦40,000 short**, and there are still five days of work to do.
+
+      Nothing has gone wrong with the business. The price was good, the customer is honest, the profit is real. But the workers can't be paid with money that will arrive a month from now. If nobody will lend the shop anything, the work stops, the uniforms aren't delivered, and the profit never arrives.
+
+      The structure: **having enough in total doesn't help, if it comes later than you need it.** *How much* is one question. *When* is another.
+
+      Where else does this live?
+
+      **On a farm.** A family's harvest will feed them for a whole year, with some to spare. But the last harvest ran out in July, and the new one comes in September. Over the year there's plenty. In August there's hunger.
+
+      **With electricity.** Suppose a house with solar panels collects more power in a day than it uses. The panels work at noon, and the family needs light at nine in the evening. Without a battery, they sit in the dark, owners of more than enough electricity.
+
+      **With sleep.** You can't stay up all week and “make it up” on Sunday in time to drive safely on Thursday night.
+
+      **With help.** A friend who will certainly come and help you move house, but only next week, hasn't helped you with Saturday's move.
+
+      Now notice what the battery is doing in the second case. It takes something from when there's plenty and holds it until it's needed. So what is the “battery” in the tailor's case? It's a loan, or some savings, or a deposit paid by the school in advance. And on the farm? It's a store of grain. This is the pleasure of transfer. **A solution in one place becomes a question to ask in another.** “What would a battery look like here?”
+  - title: "Third idea: the slow shower"
+    body: |
+      One more, because it causes trouble in so many lives.
+
+      You step into a shower in a hotel, and the water is cold. You turn the tap towards hot. Nothing happens, so you turn it further. Still cold. You turn it all the way. Then, suddenly, the water is scalding. You jump back and turn it all the way to cold. Nothing happens. Still scalding, so you leave it on cold. Then it's freezing.
+
+      Neither you nor the tap is broken. The water you've changed has to travel along the pipe before it reaches you, and that takes several seconds. You were reacting to the *old* water, as if it told you about your latest move.
+
+      The structure: **when there's a delay between what you do and what you see, you'll do too much, and then too much in the other direction.**
+
+      Now meet a trader who sells rice. Customers are asking for more than she has, so she orders 20 bags. They'll take three weeks to arrive. A week later, she's still short, so she orders 20 more. Another week, still short, 20 more. Then sixty bags arrive within a few days of each other, just as the demand falls back to normal. The shop is full of rice, all her money is in it, and she stops ordering completely. Two months later, she runs out again.
+
+      She's in the shower.
+
+      So is the person who starts a new diet, sees nothing on the scale after four days, cuts their food in half, feels terrible and gives up. So is the manager who changes the plan every Monday because last Monday's plan hasn't shown results. So is anyone who posts online for two weeks, sees no growth, and changes their whole style, again and again, never keeping one style long enough to find out whether it works.
+
+      What's the cure in the shower? You turn the tap a little, and then you *wait*, for longer than feels comfortable. The cure is the same in all the other cases, and it starts with one question: **how long does it take before what I did can show up in what I see?** Until then, what you're looking at is old water.
+  - title: "Fourth idea: the slowest part decides"
+    body: |
+      A small bakery makes meat pies in three steps. One person can prepare 60 pies an hour. The oven can bake 40 an hour. Another person can pack 80 an hour.
+
+      How many finished pies can the bakery make in an hour? It isn't the average, and it isn't the sum. It's **40**. However fast the pies are prepared, they pile up in front of the oven. However fast the packer is, they can only pack what comes out of it.
+
+      The owner wants to grow, and buys a machine that prepares 120 pies an hour. It's a fine machine. How many finished pies does the bakery make now? Still 40. The pile in front of the oven is simply bigger.
+
+      Now suppose that they'd put the money into a second oven. Baking goes up to 80 an hour. What do we get? It isn't 80, because only 60 are being prepared. So the bakery makes **60**, and the slowest part has moved. It's now the person doing the preparing. *That* is when the machine becomes a good idea.
+
+      The structure: **when steps follow one another, the slowest step sets the speed of the whole. Improving any other step changes nothing.** This slowest step is often called the bottleneck, because it's the narrow neck of the bottle that decides how fast it empties, and not the size of the bottle.
+
+      Look for it elsewhere.
+
+      **On the road.** A new expressway with six lanes ends at a bridge with two. The journey takes as long as the bridge allows. People then ask for eight lanes.
+
+      **In a shop.** A shop spends heavily on advertising, and more people come in. But there's one person at the till, the queue is long, and people leave without buying. More advertising will only make a longer queue.
+
+      **In learning.** A student who reads quickly, in good light, with excellent books, and never sleeps enough to remember any of it, doesn't need a faster way to read.
+
+      **In your body.** If you're out of breath and your legs are fine, stronger legs won't help you to run further.
+
+      You can see why this idea is worth carrying around. We nearly always improve the part that we *like* improving, or the part that we're already good at. The idea asks a colder question: **which step is everything else waiting for?** Start there. When you've fixed it, ask again, because the answer will have changed.
+  - title: When two things only look alike
+    body: |
+      We've been collecting situations that look different and are the same underneath. The opposite mistake is just as common, and often more dangerous: situations that look the same and are different underneath.
+
+      “A company is like a family.” It sounds warm. Let's fill in the table. In both, people spend a lot of time together, help one another and share good and bad days. But look at one more row. *Can you be asked to leave because there isn't enough money this year?* In a company, yes. In a family, no. That row matters a great deal, and it's usually the one that nobody mentions until it is needed.
+
+      “My friend got rich selling phones, so I'll sell phones.” On the surface, it's the same business. But the friend started when there were two sellers on the street, and now there are twenty. The products match. What made it *work* doesn't.
+
+      “Our country should do what that small rich country did.” Perhaps it should. Before copying, though, you'd want to know which things made it work there, and which of them you have.
+
+      The danger with a comparison is that it's so persuasive. A good one lights up everything at once, and we stop looking. So here's a rule for handling comparisons, your own and other people's: **every comparison breaks somewhere. Find out where before you lean on it.** Even our best one breaks. Soldiers can turn round and go home if the plan changes. Rays can't. This doesn't matter for the tumour problem, because nothing in the solution depends on turning round. It would matter for a different question.
+
+      So the test isn't “Are these two things the same?” No two things are. The test is **“Are they the same in the parts that do the work?”**
+  - title: How to make ideas travel
+    body: |
+      Let's go back to Gick and Holyoak, because they went on to test what helps.
+
+      In one of their experiments in 1983, some students read *two* stories with the same structure before they saw the tumour problem. One might be about a general and the other about firefighters putting out a blaze with many small hoses. They were asked to describe how the two stories were alike. Others read just one of those stories, along with a second story that had nothing to do with it.
+
+      Before getting any hint, **45 in every 100** of the first group solved the tumour problem. In the second group it was **21 in every 100**. Two examples were more than twice as good as one.
+
+      And it wasn't simply that two is more than one. The researchers looked at what people had written about how the stories were alike. Those who managed to describe the shared idea well, in general terms, were much more likely to solve the new problem.
+
+      This makes sense when you think about the two layers. With one story, how would you know which parts matter? The mines, the dictator, the roads, the soldiers all come glued together. When a second story has the same idea and none of the same objects, everything that *doesn't* matter falls away, and what is left is the structure.
+
+      From this we get some practical advice.
+
+      1. **When you learn an idea, don't settle for one example.** Find a second one from as far away as possible. If you learned it in business, look for it in cooking, in football, in your family.
+      2. **Say what they share without naming either one.** If your sentence still contains the word “rice” or “customers”, you're still on the surface.
+      3. **Give it a nickname.** “The staircase.” “The slow shower.” “Many weak rays.” A nickname makes it easy to call to mind when the subject has changed.
+      4. **When you're stuck, change the question.** In place of “What do I know about this subject?”, ask, “Where have I seen this *shape* before? Something strong that can't go straight in. Something that comes too late. Something that reacts slowly.”
+
+      You've noticed, perhaps, that these notes have been doing this to you. Each idea came with one main story and then three or four others from different parts of life. That's the reason they're here. If you skip the extra examples because you've “already got it”, you're skipping the part that makes it travel.
+  - title: What this means for the rest of your studies
+    body: |
+      There's a bigger point here, and it's the reason why one person would study many subjects.
+
+      Every field has worked hard on a few structures. Engineers have thought deeply about delays and feedback. Economists have thought about what people do when prices change. Biologists understand slow change over many generations. Doctors know a lot about acting when you can't be sure. Photographers know how much depends on what you leave out.
+
+      If you learn a subject on the surface, you get the facts of that subject, and they're useful in that subject. If you learn its structures, you get a set of tools that you can carry anywhere. A person who has really understood the slow shower understands something about cooking, about raising children and about running a country.
+
+      But be a little careful with yourself as well. It's tempting to learn one clever structure and then see it in everything. When you've just met the staircase, every problem looks like a staircase. The table will keep you honest. Fill in the rows. If one doesn't fit, say so, and look for a better match.
+
+      And remember that knowing a structure is no replacement for knowing the subject itself. Seeing that a tumour is like a fortress gave the students a promising idea. It didn't tell anyone how strong the rays should be, or where exactly to aim them. For that you need someone who knows medicine. **A borrowed idea is a very good place to start, and a poor place to stop.**
+plain:
+  - "Every situation has a surface (what it's about) and a structure (how the parts are related)."
+  - "We store ideas by their surface, so a useful one often doesn't come to mind when the subject changes."
+  - "To make an idea travel, compare two very different examples and say what they share without naming either."
+  - "Four to keep: costs that rise like stairs, enough that comes too late, the slow shower, and the slowest step that sets the pace."
+  - "Every comparison breaks somewhere. Check that it holds in the parts that do the work."
+terms:
+  - { term: Transfer, meaning: "Using something you learned in one situation in a different one." }
+  - { term: Structure, meaning: "How the parts of a situation are related, whatever the situation happens to be about." }
+  - { term: Analogy, meaning: "A comparison that says two different things work in the same way." }
+  - { term: Fixed cost, meaning: "A cost you pay however much you sell, such as rent." }
+questions:
+  - q: The students had read the story of the general minutes earlier. Why did most of them fail to use it on the tumour problem?
+    a: "They had stored it as a story about war, and the problem was about medicine. Nothing on the surface linked the two. When they were told that the story might help, most of them could use it, so the trouble was in noticing."
+  - q: Mama Nkechi makes ₦400 on every plate. How can she sell 100 plates instead of 60 and end up with less money?
+    a: "To serve more than about 75 plates, she needs more space and helpers, and her fixed cost jumps from ₦16,000 to ₦50,000. At 100 plates she earns ₦40,000 and pays ₦50,000. She needs 145 plates to keep the ₦8,000 that she used to keep."
+  - q: You changed the opening hours of your shop four days ago and nothing is different. Which idea from this lesson should come to mind?
+    a: "The slow shower. Customers need time to notice the new hours, so what you see now may still be the result of the old ones. Work out how long it should take to show before you change something else."
+  - q: What makes two examples better than one for learning an idea that travels?
+    a: "With one example, you can't tell which details matter. When a second one has the same idea and different objects, the details that don't matter fall away and the structure is left."
+recall:
+  - { prompt: "What happened in the tumour experiment when people were, and weren't, told that the story might help?", answer: "About 75 in 100 solved it when told that the story might help, about 30 in 100 when not told, and fewer than 10 in 100 without the story. Most people had the idea and didn't notice." }
+  - { prompt: "What are the surface and the structure of a situation?", answer: "The surface is what it's about: the people, objects and place. The structure is how the parts are related. Ideas travel when you store them by structure." }

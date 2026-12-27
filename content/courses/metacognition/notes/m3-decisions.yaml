@@ -1,0 +1,239 @@
+id: m3-decisions
+week: 3
+day: 4
+title: Wise, or lucky?
+question: Was I wise, or was I lucky?
+why: "Good decisions sometimes end badly, and foolish ones sometimes end well. If you judge only by how things turned out, you'll learn the wrong lessons. Today you'll see how to judge a decision, and how to make better ones."
+minutes: 21
+sources: [baron-hershey-1988, premortem, planning-fallacy]
+parts:
+  - title: Two drivers
+    body: |
+      Tolu and Emeka leave the same party at two in the morning.
+
+      Tolu has had a lot to drink. She drives home anyway. The roads are empty and she knows the way. She arrives safely and sleeps well.
+
+      Emeka hasn't had a drop. He's checked his tyres, he's wearing his seat belt, and he's driving slowly. At a junction, somebody comes through a red light and hits him.
+
+      In the morning, Tolu is having her breakfast and Emeka is in hospital. Which of them made the better decision?
+
+      It's obvious when it's put like that. Emeka did everything right and had bad luck. Tolu did something terrible and had good luck.
+
+      But listen to how we usually talk. If Tolu tells the story to her friends, one of them will say, “Well, you got home, didn't you?” And *Tolu herself* has learned something from last night. She's learned that she can do it. Next Saturday, she'll be a little more relaxed about it.
+
+      That's the danger that this lesson is about. Life gives us results, and we treat them as marks for our decisions. Good result, good decision. Bad result, bad decision. **But between the decision and the result there's always something else, and it's called luck.** If you don't take it out, you'll praise yourself for recklessness and punish yourself for good sense.
+  - title: The surgeon's decision
+    body: |
+      How strong is this habit? In 1988, Jonathan Baron and John Hershey tested it at the University of Pennsylvania. Here's one of the cases that they gave to students. Imagine that you're reading it.
+
+      A man of 55 has a heart condition. He's had to stop working because of the pain. There's an operation that would relieve it, and that would probably let him live to 70 and not only to 65. But 8 people in every 100 who have this operation die from the operation itself. His doctor decides to go ahead. *The operation succeeds.*
+
+      How good was the doctor's decision?
+
+      At another point, in among other cases, the students read the same story. The same man, the same pain, the same 8 in 100, the same decision. But this time, *the operation fails, and he dies*.
+
+      How good was the doctor's decision?
+
+      It's the same decision. The doctor knew exactly the same things when he made it. He couldn't have known which it would be. Yet the students rated it **lower when the man died**. When the outcome was bad, they also tended to think worse of the doctor's thinking.
+
+      What makes this so interesting is that when they were asked directly, most people said that the result *shouldn't* count. They believed in judging by what the doctor knew. And they didn't do it.
+
+      This is called **outcome bias**. It's a cousin of something from the first week, but it isn't the same. With hindsight bias, you say, “I knew it would happen.” With outcome bias, you say, “It ended badly, so it was a bad decision,” even when you admit that nobody could have known.
+  - title: Four boxes
+    body: |
+      It helps to pull the two things apart, and look at them separately.
+    table:
+      columns: ["", "It turned out well", "It turned out badly"]
+      rows:
+        - ["Good decision", "Deserved success. Do it again.", "Bad luck. Do it again anyway."]
+        - ["Bad decision", "Good luck. Don't do it again.", "Deserved failure. Learn from it."]
+    after: |
+      Two of the boxes take care of themselves. If you decided well and it went well, you'll do the same again, and you should. If you decided badly and it went badly, you'll feel it, and you'll learn.
+
+      It's the other two that do the damage.
+
+      **Bad luck**, in the top right, makes people give up things that were working. Somebody saves carefully, starts a small business with a good plan, and there's a flood. They say, “I should never have tried.” Perhaps they should have. Someone tells a hard truth to a friend, kindly and in private, and the friend is angry. “I'll never do *that* again.”
+
+      **Good luck**, in the bottom left, is far worse, because it feels so good. Someone puts everything they own into one thing that a friend mentioned, and it goes up five times. They think that they've got a gift. They'll do it again with more money. **Nothing is as expensive as a foolish decision that worked the first time.**
+
+      So whenever something important has turned out well or badly, stop and ask which box it's really in. You can tell which *column* you're in by looking around you. To find out which *row* you're in, you have to go back to the moment when you decided. What did you know then? What could you have known? What did you do about it?
+  - title: A decision with numbers in it
+    body: |
+      So how should a decision be judged, if not by its result? By whether it made sense, **given what could be known at the time**. Sometimes you can even do a small sum.
+
+      Kemi is a photographer, and she has one free week. She has two choices. She could take a safe job that pays ₦300,000. Or she could spend the week, and ₦50,000 of her own money, on trying to win a big contract that would pay ₦1,500,000. She thinks that she has a 30% chance of getting it.
+
+      What should she do?
+
+      Here's a way to compare the two. Imagine that she could live this same week **a hundred times**.
+
+      If she took the safe job each time, she'd get ₦300,000 each time.
+
+      If she tried for the big contract each time, she'd win about 30 times out of the hundred. That's 30 times ₦1,500,000, which is ₦45,000,000. She'd spend ₦50,000 every time, which is ₦5,000,000 altogether. That leaves ₦40,000,000. Shared out over a hundred weeks, it's **₦400,000 a week**.
+
+      So *on average*, trying for the contract is better: ₦400,000 against ₦300,000. This average has a name, **expected value**, and it's one of the most useful ideas that anybody has ever had about decisions. It takes how good something would be, and how likely it is, and puts the two into one number.
+
+      A quicker way to do the same sum: 30% of ₦1,500,000 is ₦450,000. Take away the ₦50,000, and there it is.
+  - title: What the average hides
+    body: |
+      Before Kemi runs off to prepare her pitch, let's look at what this number doesn't tell her.
+
+      **She doesn't have a hundred weeks. She has one.** And in 70 out of the 100, she'll finish with *nothing*, and ₦50,000 less than she started with. If her rent is due on Friday and there's nothing in the bank, then “on average” won't keep the landlord happy. For her, this week, the safe job may well be the wise choice.
+
+      But suppose that she has three months of rent put aside. Then she can afford to lose, and go on trying. If she makes a bet like this one ten times over the year, the chance that she wins *at least one* is about 97%. The average begins to work for her.
+
+      So the same bet can be foolish for one person and wise for another. The numbers are the same. What differs is whether they can **survive the bad outcomes for long enough to reach the average**. This might be the best argument for savings that there is. Money put aside doesn't only protect you from disasters. It lets you say yes to good risks that other people have to refuse.
+
+      It gives us a rule that comes before all of the sums. **Never take a bet that could finish you, however good the average is.** If there's one chance in twenty that you'd lose your house, your health or your good name, then don't work out the expected value. Walk away. You can't play the next round if you're not at the table.
+  - title: The number that decides everything
+    body: |
+      There's something else to look at. In Kemi's sum, one number is much weaker than the rest. The ₦300,000 is certain. The ₦1,500,000 is written in the letter. The ₦50,000, she can check. But where did the **30%** come from?
+
+      She felt it. She'd thought, “I've got a decent chance, I'd say 30%.”
+
+      Suppose that it's really 20%. Then 20% of ₦1,500,000 is ₦300,000, and after the ₦50,000 it's **₦250,000**. Now the safe job wins. A small change in one feeling has turned the answer upside down.
+
+      Where exactly is the turning point? The two choices are equal when her chance is about **23%**. Above that, she should try. Below it, she shouldn't. So she doesn't need to know her chances exactly. She needs to answer an easier question: *Am I confident that it's better than about one in four?*
+
+      This is why the whole of last week matters. An honest 20 or a flattering 30 leads to a different life. And you know by now how to make that number more honest. **Start from outside.** How many people are likely to try for this contract? If it's ten, and they're all about as good as she is, then it's 10%. How many of the last ten things that she pitched for did she win? If it's two, that's 20%. *Then* she can move it up or down, for reasons that she can say out loud.
+
+      Most people do the sum the other way round. They want to do it, so they feel that the chances are good, and then the sum tells them to do what they wanted. The arithmetic is perfect, and it's only there for decoration.
+  - title: Imagine that it's already gone wrong
+    body: |
+      Suppose that you've decided, or nearly. Here's one of the best tools there is for the last hour before you commit yourself. It's called a **pre-mortem**, and we owe it to Gary Klein, the psychologist who studied the fire commanders.
+
+      When somebody has died and nobody knows why, a doctor may examine the body. It's called a post-mortem, which means “after death”. It helps everyone except the patient. Klein's idea was to hold it *before*, while the patient is still alive.
+
+      It goes like this. You're about to begin a project. Everyone's in the room, and everyone's excited. Then somebody says: **“Imagine that it's a year from now. We did it, and it was a complete disaster. It's finished. Now tell me: what happened?”**
+
+      Then each person says why it failed.
+
+      Look at how different that is from the usual question, “Does anyone see any problems?” In most rooms, silence follows. No one wants to spoil the mood, or seem disloyal. But when the disaster is *already a fact*, the person who has a worry isn't being negative any more. They're being clever. They're helping to solve a mystery.
+
+      There's some research behind it as well. In 1989, three researchers compared people who explained something that *might* happen with people who explained something that they were told had *certainly* happened. When the event was treated as certain, people came up with longer explanations, and more detailed and specific ones. The mind seems to work harder on a fact than on a possibility.
+
+      And it works if you're alone. Next time you're about to say yes to something big, find a quiet ten minutes. “It's next December, and I'm deeply sorry that I did this. Why?” The answer usually comes in seconds. You knew it already. You'd only been waiting for somebody to ask.
+  - title: One pre-mortem, from start to finish
+    body: |
+      Here's an invented one, so that you can see how quickly it works.
+
+      Aisha and two friends are going to open a small daycare for children, in a rented house. They have the money, they've found the house, and they're going to sign on Monday. On Saturday evening, Aisha says, “Just for ten minutes. It's a year from now, and it's failed. We've closed, and we've lost everything. What happened?”
+
+      There's some laughter. Then Halima says, “The landlord doubled the rent after six months. We'd only got a verbal promise.”
+
+      Nobody had mentioned it before. Halima had been worrying about it for a fortnight, and hadn't wanted to seem difficult.
+
+      Then Grace says, “We never got more than eight children. We needed fifteen. All those mothers who said that they'd *definitely* come were only being nice.”
+
+      Aisha herself is quiet for a bit. Then she says, “We fell out. I was doing the mornings and the evenings, and the two of you came when it suited you. We never talked about it, and then one day we did.”
+
+      It's taken four minutes, and they've got three real dangers on the table. Look at what each of them turns into.
+
+      *The rent* becomes something to do before Monday: get two years at a fixed price in writing, or don't sign.
+
+      *The eight children* becomes a test. Ask the mothers for a small deposit this week. Those who pay are customers. Those who don't were being nice.
+
+      *The quarrel* becomes a conversation, tonight, while they still like each other. Who works when? What happens if somebody stops?
+
+      Did the pre-mortem say that they shouldn't open? Not at all. They may open with more confidence than before. But an hour earlier, they had three friends, one plan and three secrets. **The dangers were in the room all along. They only needed a polite way to come out.**
+  - title: Doing nothing is a decision, too
+    body: |
+      There's a choice that we often forget to put on the list, because it doesn't feel like one. It's staying where you are.
+
+      “I'm thinking about whether to leave this job.” She's been thinking about it for four years. She feels that she hasn't decided yet. But she has. Every single morning, for four years, she's decided to stay. It's just that nobody ever asked her to defend that decision, so she never looked at what it cost.
+
+      When you compare your choices, put “carry on as I am” into the table together with the others, and treat it just as strictly. What are its chances? What will it have cost by this time next year? What would the pre-mortem say? “It's three years from now, I'm still here, and I'm miserable. What happened?” Nothing happened. That's the answer.
+
+      A good way to see it clearly is to turn it round. **If I weren't already doing this, would I start today?** If you weren't already in this job, would you apply for it? If you hadn't already bought this stock, would you buy it at today's price? If you weren't already in this quarrel, would you begin it?
+
+      The money and the years that you've already spent aren't in the question at all, and that's its beauty. They're gone, whatever you decide. It's natural to think, “I've put five years into this, I can't stop now.” But the five years are spent in both cases. The only thing that you're still able to choose is what to do with the *sixth*.
+  - title: How much deciding is enough?
+    body: |
+      It would be possible to read this lesson and never be able to choose a sandwich again. So here's a sense of proportion.
+
+      Remember the four corners from Monday: how much would it cost if I'm wrong, and how easily could I undo it?
+
+      **If it can be undone easily, decide quickly.** You'll learn more from one week of trying than from a month of thinking. If you're wrong, go back. Most of the decisions in a day are like this, and people who agonise over them are paying a great deal of time for very little.
+
+      **If it can't be undone, slow down.** It's here that you use the sums, the outside view and the pre-mortem. It's here that you sleep on it.
+
+      Also, ask what waiting would give you. If more information is on the way, and it could change your mind, then wait. If you already have everything that you're going to get, then waiting isn't being careful. It's only being afraid, and it's costing you.
+
+      And there's a stage at which two choices are so close that you can't separate them. People suffer the most over these, and it's quite unnecessary. If you've looked honestly, and you still can't tell which is better, then *there isn't much between them*. Toss a coin. (Look at how you feel while it's in the air, though. If you find that you're hoping for one side, you've got your answer.)
+  - title: What to remember when it's over
+    body: |
+      The result has arrived. A month or a year has gone by. How do you learn the right thing from it?
+
+      The trouble is that by now, you've got two problems that you know about. Your memory of what you expected has been quietly repaired. And the result is shining so brightly that you can't see anything else.
+
+      The best help would come from the past. If you'd told somebody at the time, “I'm going to try it. I'd say that my chances are about one in four. What worries me is the budget,” then you'd have it now. It would take one message to a friend, before the fact. You certainly don't need to do it for every decision. But for the three or four large ones in a year, it's a great gift to the person you'll be later.
+
+      Here's how it might look. A photographer is thinking about buying a lens for ₦450,000. Renting one costs ₦25,000 each time. She tells her brother: “I think that I'll use it for 18 jobs in the next year. I'm 60% sure. If it's fewer than that, I should have rented.” (She's right about the 18, because 18 times ₦25,000 is ₦450,000.) Her brother asks, “How many jobs would have needed it *last* year?” She counts. Fourteen.
+
+      Do you see what's just happened? She says 18, and the past says 14, and she hasn't got any reason why this year should be different. She'd never have noticed that in her own head. The excitement would have covered it up. **Saying a decision out loud doesn't make it for you. It shows you the weak spot, while you can still do something about it.**
+
+      And then, afterwards, whatever happens, ask these three things *before* you ask whether it went well.
+
+      1. What did I know at the time, and what could I have found out easily?
+      2. Did I do what a sensible person would have done with that?
+      3. How much of what happened next was luck?
+  - title: Being fair to other people
+    body: |
+      We've been talking about your own decisions. But outcome bias does its worst work when we judge others.
+
+      A goalkeeper dives to the left, and the ball goes to the right. “Terrible goalkeeper.” If it had gone left, he'd have been a hero for the very same dive.
+
+      A mother lets her son go swimming with his cousins, as she's done twenty times before, as every other mother in the street does. This time there's an accident. People whisper, “How could she?” They let their own children go the week before. *The only difference between them is what happened.*
+
+      A manager takes a sensible risk, it doesn't work, and she's removed. The next manager sees that, and never takes a risk again. The company gets slower every year, and nobody can work out why. If you punish people for bad luck, you'll soon be surrounded by people who do nothing.
+
+      And it works in the other direction as well. The boss who shouts at everyone, ignores all advice and happens to be in the right business in the right year, will be asked to write a book about leadership.
+
+      So before you judge someone, ask the question that you'd like people to ask about you: **“What did they know, when they had to choose?”** If you want to be a leader, a parent or a friend whom people can be honest with, it's hard to think of a more useful habit. People will tell you about their mistakes early, while there's still time, if they know that you won't confuse a mistake with bad luck.
+  - title: Deciding together
+    body: |
+      Many of the big decisions aren't made by one person. A couple, a family or three partners have to choose together, and there's a trap here that people hardly ever see.
+
+      Somebody has to speak first. Usually it's the oldest, the loudest or the one who's paying. “I think that we should take the house in Lekki.” From that moment on, everyone else isn't thinking about houses any more. They're thinking about *whether to disagree with Papa*. Some of them had a real worry about the house. They look around, see that nobody else looks worried, and keep it to themselves. All of the others are doing exactly the same.
+
+      In the end, five people have agreed, and it feels like five opinions. It may have been one.
+
+      There's an easy way to avoid this. **Let everybody make up their mind before anybody speaks.** “Think about it for two minutes, and then we'll go round. What would you choose, how sure are you, and what worries you most?” Begin with the youngest, or with the person who has the least power. The one whose word counts the most goes last.
+
+      You'll be surprised by how different the answers are. That's the whole benefit. If they'd all been the same, you wouldn't have needed five people.
+
+      And when you've finally decided, say aloud *why*. “We're taking it because of the school, and we know that the road is bad.” It takes ten seconds. In a year, when the road turns out to be bad, nobody will have to ask whose fault it was. You all knew, and you chose the school.
+  - title: The long run
+    body: |
+      I'd like to finish with something that I find comforting.
+
+      In any *one* decision, luck can beat you. You can do everything well and lose. Nothing in this lesson can change that, and anyone who tells you otherwise is selling something.
+
+      But you aren't going to make one decision. You'll make thousands. And over thousands, luck gets quieter and quieter. The good breaks and the bad breaks start to cancel out, and what's left is how well you chose. Someone who takes a slightly better bet every time will lose on many particular days, and after twenty years, will be in a very different place.
+
+      So you can let go of the results a little. Not because they don't matter. They're the whole point. But you don't *control* them. You control the choosing. When you've thought about it honestly, looked from the outside, listened to your worries and stayed at the table, then you've done your part. If it goes badly, you're allowed to be sad and still say, **“I'd do the same again.”**
+
+      And if it goes wonderfully, enjoy it. Then, before you tell people the secret of your success, just check that you weren't Tolu.
+plain:
+  - "Between a decision and its result, there's always luck. Judge the decision by what could be known at the time."
+  - "The most dangerous box is a bad decision that turned out well."
+  - "Expected value: multiply how good it would be by how likely it is, then take away the cost."
+  - "Never take a bet that could finish you, however good the average looks."
+  - "Before you commit, imagine that it has already failed, and ask what happened."
+terms:
+  - { term: Outcome bias, meaning: "Judging a decision by how it turned out, and not by what could be known when it was made." }
+  - { term: Expected value, meaning: "What a choice would bring in on average if you could repeat it many times." }
+  - { term: Pre-mortem, meaning: "Imagining, before you start, that the plan has already failed, and explaining why." }
+  - { term: Base rate, meaning: "How often something like this usually happens. It's the outside view to begin from." }
+questions:
+  - q: The students read the same story twice, and rated the doctor's decision lower when the patient died. What's wrong with that?
+    a: "The doctor knew exactly the same things in both cases and couldn't know how it would end. The quality of the decision was the same. Only the luck was different."
+  - q: You're offered a bet with a 10% chance of winning ₦2,000,000, and it costs ₦100,000 to try. What's the expected value, and what else should you ask?
+    a: "10% of ₦2,000,000 is ₦200,000, less ₦100,000 leaves ₦100,000, so on average it's a good bet. But you'd lose ₦100,000 nine times in ten. Ask whether you can afford that, and where the 10% came from."
+  - q: Why does “Imagine that it has already failed. What happened?” work better than “Does anyone see any problems?”
+    a: "Nobody wants to be the one who spoils the mood. When the failure is treated as a fact, raising a worry becomes helpful and not disloyal. People also give more detailed reasons for something certain than for something possible."
+  - q: Someone has spent five years on a business that's losing money, and says, “I can't stop now.” What could you ask?
+    a: "“If you weren't already in it, would you start it today?” The five years are gone whatever they decide. The only choice left is about the next year."
+recall:
+  - { prompt: "What is outcome bias, and which box in the table is the most dangerous?", answer: "Judging a decision by its result. The most dangerous box is a bad decision that turned out well, because it feels like skill and you'll do it again." }
+  - { prompt: "How do you hold a pre-mortem?", answer: "Before you begin, imagine that it's a year from now and the plan has failed completely. Then explain what happened." }

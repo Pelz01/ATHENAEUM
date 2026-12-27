@@ -1,0 +1,234 @@
+id: m1-familiar-word
+week: 1
+day: 2
+title: The comfort of a familiar word
+question: What is left when I put the technical term away?
+why: "Knowing the name of something feels very much like understanding it. Today you'll learn how to tell the two apart, using a photograph, a zip and the price of bread."
+minutes: 24
+sources: [rozenblit-keil-2002, fernbach-2013]
+parts:
+  - title: A word that sounds like an answer
+    body: |
+      A photographer shows a friend a picture of a river. The rocks are sharp, but the water looks like smooth white silk.
+
+      “How did you get the water to look like that?” the friend asks.
+
+      “Oh, that's a long exposure,” says the photographer.
+
+      “Ah,” says the friend, and nods.
+
+      Both of them are satisfied. A question was asked, an answer was given, and the conversation moves on. But what does the friend know now that they didn't know before? They know that this look has a name. If they see another picture like it, they can say, “That's a long exposure,” and sound like someone who knows about photography.
+
+      Now ask the friend something slightly different. In the same kind of photograph, what would a person look like if they walked across the bridge in the background? What if they stood still for half the time and then walked away? Would a street lamp look any different from usual?
+
+      The friend can't say. The words “long exposure” gave them a name for the effect, and the name came with a comfortable feeling that the matter was settled. Nothing about *how it happens* came with it.
+
+      This happens to all of us many times a day. Somebody asks why, somebody else answers with a word, and the asking stops. “Why is he always late?” “He's just disorganised.” “Why did the shop close?” “Poor management.” “Why did that video do so well?” “It went viral.” Each of these sounds like a reason. Look closely and each one is only another way of describing the thing we wanted explained. A video that “went viral” is a video that did very well, so the answer says that the video did well because it did well.
+
+      Yesterday you met three kinds of knowing: recognising, remembering and understanding. Today is about one particular trap between the second and the third. A technical word is easy to remember. Once you have it, you feel that you understand, and the feeling can last for years, because nothing in ordinary conversation will ever test it.
+  - title: What a word can do, and what it can't
+    body: |
+      It would be wrong to conclude that technical words are bad. Let's be fair to them, because they do two very useful jobs.
+
+      **A word points.** When a doctor says “the femur”, everyone in the room knows exactly which bone is meant. Without the word, they'd need a whole sentence.
+
+      **A word packs.** When two photographers who both understand the idea say “long exposure”, the term stands for a whole explanation that each of them already has. It's like a labelled box. The label saves them from unpacking the box every time they talk.
+
+      The trouble begins when someone hands you the label and there is no box behind it. You take the label, you put it on the shelf in your mind, and the shelf looks full.
+
+      So here is the thing to hold on to: **a word can carry an explanation between two people who both have it. It can't create the explanation in someone who doesn't.**
+
+      You can see this with a word nobody has told you about. Suppose I say that a plant leans towards a window because of its *phototropism*. If you've never met the word, you might feel you have just learned the reason. But the word only means “growing towards light” in Greek dress. I have told you that the plant grows towards the light because it grows towards the light.
+
+      A real answer would say something like this. The side of the stem that is in shade grows a little faster than the side that is lit. When one side of anything grows faster than the other, the whole thing bends, just as a strip of paper curls when you stretch one face of it. So the stem bends away from its faster side, and that means towards the light.
+
+      Now you can do something with it. You can ask what would happen if light came equally from all sides, and work out that the stem should grow straight. You can ask what would happen if you turned the pot around, and work out that the plant should slowly bend back the other way. The word gave you none of that. The explanation gave you all of it.
+
+      There is a simple way to tell which one you have. **Take the word away and see what's left.**
+  - title: Let's take the word away
+    body: |
+      We'll do it with the photograph. We aren't allowed to say “long exposure” or “motion blur”. We have to say what actually happens. You don't need to know anything about cameras.
+
+      Start with what a camera is. It is a dark box with a hole at one end and a surface at the other that is sensitive to light. When the hole is open, light comes in and lands on that surface. When the hole is shut, nothing lands.
+
+      Now think of the surface as thousands and thousands of tiny buckets laid side by side. Each bucket sits in one place and collects whatever light falls on it. When the hole closes, we look at how much light each bucket caught. A bucket that caught a lot becomes a bright dot in the picture. A bucket that caught very little becomes a dark dot. All the dots together make the photograph.
+
+      Here is the important part. **Each bucket keeps adding for as long as the hole stays open.** It doesn't know *when* the light arrived. If a bucket gets a bit of light from a white wave at the beginning and a bit from dark water at the end, it adds them together and shows something in between.
+
+      Usually the hole is open for a tiny moment, perhaps a hundredth of a second or less. In that time a river hardly moves. Each bucket receives light from only one little patch of water, so the drops and ripples look frozen.
+
+      Now leave the hole open for two whole seconds. In two seconds, a great deal of water goes past. The bucket in the middle of the river receives light from a bright splash, then a dark ripple, then foam, then dark water, then another splash. It adds them all up. The bucket beside it gets a slightly different mixture, but over two seconds the mixtures come out nearly the same. So neighbouring dots end up nearly the same brightness, and the water looks smooth.
+
+      And the rock? The rock doesn't move. For the whole two seconds, each bucket pointing at the rock receives light from the *same* small piece of rock. It adds the same thing to itself again and again. So the rock's cracks and edges stay exactly where they are, and the rock looks sharp.
+
+      That is the whole explanation. We used “bucket”, “light”, “adding” and “moving”. Nobody had to nod politely.
+    figure: buckets
+    after: |
+      Look at the drawing once more and follow one bucket at a time. The bucket under the rock is filled by one thing only. The bucket under the river is filled by many different things in turn. Everything about the finished picture comes from that difference.
+  - title: What the explanation can do that the word couldn't
+    body: |
+      An explanation proves its worth when you ask it something new. So let's go back to the questions the friend couldn't answer.
+
+      **What would a person look like walking across the bridge?** As they walk, they pass in front of many buckets, and each bucket sees them only for a moment. For the rest of the two seconds, that bucket sees the bridge behind them. So each bucket collects a little bit of person and a lot of bridge. The person will look like a faint ghost, or may vanish altogether.
+
+      This really happens. It's one way to photograph a busy place and make it look empty: leave the hole open for long enough, and everyone who keeps walking disappears, while the buildings stay.
+
+      **What if the person stood still for one second and then walked away?** Now the buckets where they stood collected one second of person and one second of bridge. You'd see a half-transparent figure standing there, with the bridge showing through them.
+
+      **What about a street lamp?** It doesn't move, so it stays in place. But its buckets are being filled with strong light for two full seconds, far longer than usual. They may fill to the top. The lamp would look like a glaring white blob, with no detail in it.
+
+      **And car headlights at night?** Each headlight moves across many buckets, and it's so bright that even a short moment is enough to fill each one. So you'd see an unbroken line of light along the road, with no car visible at all.
+
+      Four new situations, four answers, and nobody taught you any of them. You worked them out from the buckets. This is the clearest sign that you have an explanation and not just a name.
+
+      Notice too that these answers could be *wrong*. If you took the picture and the walking person came out perfectly sharp, you'd know there was a mistake in your thinking. A name can never be wrong in that way, because it never says what will happen. That is another good test: **if nothing could ever show your answer to be mistaken, it probably isn't saying much.**
+  - title: Where the simple version would mislead you
+    body: |
+      It would be tempting to stop here and make a neat rule: *moving things blur, still things stay sharp*. The rule is short, easy to remember and right most of the time. It can also let you down.
+
+      Suppose a cyclist rides past, and as they pass, you turn your camera to follow them, keeping them in the middle of the picture the whole time. The hole is open for a while, as before. What will you get?
+
+      If you use the neat rule, you'd say that the cyclist is moving, so the cyclist will be blurred, and the houses are standing still, so they'll be sharp.
+
+      Now ask the buckets. Because you're turning the camera with the cyclist, the light from the cyclist's shirt keeps landing on the *same* buckets. As far as those buckets are concerned, the cyclist is not moving at all. But the houses are sliding across the picture as you turn, so each bucket gets a bit of door, a bit of wall, a bit of window. The cyclist comes out sharp and the houses are streaked.
+
+      It is the exact opposite of what the neat rule said.
+    figure: panning
+    after: |
+      What went wrong with the rule? It said “moving”, but it never said *moving compared with what*. The cyclist is moving compared with the street. But the buckets don't care about the street. What matters is whether something moves compared with the picture.
+
+      So the better version is this: **things blur when they move across the frame while the light is being collected.** This covers the river, the rock, the bridge and the cyclist, all in one sentence.
+
+      Keep this small example in mind, because it shows something about learning in general. The word (“long exposure”) told us nothing about how it works. The neat rule (“moving things blur”) told us something, and was right in ordinary cases. The full explanation told us *why*, and so it kept working when the situation became strange. Tomorrow's lesson is entirely about those strange situations, and how much you can learn from them.
+  - title: The experiment with the zip
+    body: |
+      You may be thinking that this only happens to other people, or only with things like photography. In 2002 two psychologists at Yale University, Leonid Rozenblit and Frank Keil, tested it with ordinary objects.
+
+      They gave people a list of familiar things. Among them were a zip, a flush toilet, a cylinder lock and a helicopter. For each one, people gave themselves a score from 1 to 7 for how well they understood how it works.
+
+      Then came the uncomfortable part. For some of the items, they were asked to write out a full, step-by-step explanation, starting at the beginning and leaving no gaps. After that, they scored their understanding again.
+
+      The scores went down. People who had given themselves a comfortable number discovered, with the pen in their hand, that they couldn't get from the beginning to the end.
+
+      Two details make this result especially interesting.
+
+      **Nobody corrected them.** No teacher marked the page. The researchers didn't say, “That's wrong.” Simply trying to explain was enough to show people the hole. This is good news, because it means that you can carry out the same check on yourself, at any time, for free.
+
+      **It didn't happen equally with everything.** Rozenblit and Keil also asked about other kinds of knowledge: facts, such as the capitals of countries; stories, such as the plots of films; and procedures, such as how to cook something. There, people judged themselves much better. The big fall came with *things that have working parts*.
+
+      Why should that be? Think of the difference between a capital city and a zip. If I ask you the capital of Mongolia, either a name comes to mind or it doesn't. If it doesn't, you know at once that you don't know. But if I ask how a zip works, plenty of things come to mind. You can picture one. You can feel the little metal slider between your fingers. You know that pulling it up closes it and pulling it down opens it. All of that is real knowledge, and there's so much of it that you don't notice the one thing that's missing, which is how two rows of teeth come to hold each other.
+
+      The two psychologists gave this a name: **the illusion of explanatory depth**. (Notice that you have now been given a technical term. Do you have the box, or just the label? Try saying it without the words: *people think they can explain how things work in more detail than they really can, and they find out when they try*.)
+  - title: So how does a zip work?
+    body: |
+      It would be unfair to leave you hanging, and it's good practice in filling a gap once you have found it. Here is a zip without any technical words.
+
+      A zip is two strips of cloth, each with a row of teeth along its edge. Look closely at a tooth and you'll see that it isn't just a square block. It has a small bump on one side and a small hollow on the other.
+
+      When the zip is closed, the teeth from the left strip and the right strip sit in turns: left, right, left, right. The bump of each tooth sits in the hollow of the next one. Now try to pull the two strips straight apart. Each tooth is held by a neighbour above and a neighbour below, and to come loose it would have to slide out past a bump. It can't, because the neighbours are packed too tightly for it to move. That's why a closed zip is so strong even though each tooth is tiny.
+
+      So how do they ever come apart? Only one at a time, from the end of the row, where a tooth has a free side. You have to spread the teeth at a slight angle, so that each bump can roll out of its hollow. That's a very fiddly thing to do by hand.
+
+      This is what the slider is for. Inside it is a channel shaped like the letter Y. The two arms of the Y are where the separate strips go in, and the leg is where they come out joined. Pull the slider up, and it brings the two rows together at just the right angle, one tooth after another, so each bump drops into the next hollow. Pull it down, and the wedge between the arms of the Y pushes the teeth apart, again one at a time.
+
+      Now ask what would happen if something changed. If a single tooth in the middle breaks off, its neighbours have more space than they should. They can tilt a little, so their bumps can slip out. That is why a zip with one missing tooth tends to burst open at that spot, although all the other teeth are perfect. And if the slider gets old and its sides spread slightly, it no longer presses the teeth together firmly, so you can pull it all the way up and the zip opens behind it. If that has ever happened to one of your bags, you now know which part was at fault. The teeth were fine. The slider was tired.
+  - title: Reasons are not the same as explanations
+    body: |
+      The same thing happens with subjects much more serious than zips.
+
+      In 2013, Philip Fernbach and his colleagues asked people about political policies on which they held strong opinions. Like Rozenblit and Keil, they asked how well people thought they understood them. Then some people were asked to explain, step by step, *how* the policy would work: what it would cause, and what that would cause next, all the way to the final result.
+
+      Two things happened. People's sense of understanding fell, as with the zip. And their opinions became more moderate. Having discovered that they couldn't say how the policy worked, they were less certain that it was wonderful or terrible.
+
+      But here is the part worth remembering. Another group was asked something that sounds similar. They were asked to list the *reasons* for their opinion. In that group, the effect didn't appear. They didn't become more moderate at all.
+
+      Why would there be such a difference between “give me your reasons” and “tell me how it works”? Think about what each question asks you to do.
+
+      Imagine somebody says, “The government should fix the price of rice.” Ask for reasons, and you might hear: “Because people are suffering. Because rice is a basic need. Because traders are greedy.” All of these can be said with real feeling, and you could go on all day without ever running into a difficulty.
+
+      Now ask, “How would it work?” The person must begin a chain. The government announces a price. If the price is lower than what the trader paid, what does the trader do? Perhaps they stop bringing rice to that market. Then what happens to the amount of rice for sale? Who gets it, if there isn't enough for everyone? Does some of it get sold secretly at a higher price? Would the government need to give the traders money to make up the difference, and where would that come from?
+
+      The chain might end in success or in failure. The point is not that the policy is bad. The point is that *you can't walk along the chain without meeting your own gaps*. A reason is something you can hold up like a flag. An explanation has to be walked, one step at a time.
+
+      So when you want to find out what you really understand, don't ask yourself, “Why do I believe this?” Ask, **“How does this work, one step at a time?”**
+  - title: "A word from the news: inflation"
+    body: |
+      Let's practise on a word that everybody uses. Someone in a queue says, “Bread has gone up again. It's inflation.” Everyone nods.
+
+      **First, take the word away.** Inflation means that prices in general are rising. So the sentence says, “The price of bread is rising because prices are rising.” We've learned nothing yet about the bread.
+
+      **Next, say what causes what.** Let's follow one loaf, using an imaginary baker.
+
+      The baker buys flour. The flour is made from wheat, and in this story the wheat is bought from another country and paid for in dollars. Suppose a dollar used to cost the importer ₦1,000 and now costs ₦1,500. A sack of wheat that costs 20 dollars used to cost ₦20,000 and now costs ₦30,000. Nothing about the wheat has changed. It's the same grain from the same field. What has changed is how many naira it takes to buy one dollar.
+
+      The miller has paid more, so the miller charges the baker more. The baker's oven burns diesel, and suppose diesel has also gone up. The baker's worker now pays more to get to work and asks for higher wages. The baker looks at all of this and has three choices: raise the price, make the loaf smaller, or earn less. Perhaps a bit of all three.
+
+      **Then make a prediction.** If this explanation is right, foods that use local ingredients and little fuel should go up less than bread. That is something you could check at the market this afternoon.
+
+      **Finally, look for something that doesn't fit.** Suppose you check, and find that garri has risen just as much as bread, though it is made from cassava grown nearby. What now? The explanation isn't useless, but it is incomplete. Perhaps the lorry that carries the garri burns the same expensive diesel. Perhaps so many people have given up bread that more of them are now buying garri, and the sellers have noticed. Perhaps the farmers must pay more for everything *they* buy, and have raised their price to keep up.
+
+      See how much there is behind one short word. When the person in the queue said “it's inflation”, all of this was hidden, and the conversation ended. Without the word, the conversation could begin.
+  - title: Words that hide things in your own work
+    body: |
+      Every line of work has its comfortable words. They're used so often that nobody asks about them any more. Here are some, with the question that each one covers up.
+    table:
+      columns: ["When someone says…", "Ask this"]
+      rows:
+        - ["“It went viral”", "Who showed it to whom, and what made them pass it on?"]
+        - ["“Our engagement is good”", "Which people did what, how many times, and did any of them buy or come back?"]
+        - ["“The algorithm hates me”", "Who was shown the post, and what did they do when they saw it?"]
+        - ["“It's decentralised”", "Who can change the rules, and who could switch it off?"]
+        - ["“That's bad branding”", "What did a customer think it was, and what is it really?"]
+        - ["“The market is slow”", "Which customers stopped buying, and what are they doing with their money?"]
+        - ["“He's talented”", "What does he do, exactly, that the others don't?"]
+    after: |
+      None of these words is forbidden. “Engagement” is a perfectly good label *if* you can open the box. The question on the right is how you open it.
+
+      You'll find that the answers in the right-hand column are often things you can *do something about*. You can't do much about a market that is “slow”. But if you find out that three of your best customers have moved to a cheaper supplier across the road, you have something to work with. This is one of the most practical reasons to look behind words. A name tells you what to call a problem. An explanation shows you where to put your hands.
+  - title: Is it always worth it?
+    body: |
+      You could take this too far. If you stopped at every word to unpack it, you'd never finish a page or a conversation, and you'd be tiring company.
+
+      You already rely on thousands of things that you can't explain, and that's a sensible way to live. You use a phone without knowing how it finds a signal. You take medicine that you couldn't make. Even experts do this: a surgeon may not know how the operating lights work. Nobody has time to understand everything, and trusting others for the rest is part of how people manage to do so much together.
+
+      So when is it worth taking the word away? Here are three good moments.
+
+      **When you're about to act on it.** If you're putting money, time or your reputation into something, you should be able to say how it's supposed to work. “It's a passive income system” is a label. If nobody can tell you where the money comes from, step by step, that is important information.
+
+      **When you're about to argue about it.** A strong opinion about something you can't explain is resting on air. The experiment with the policies suggests that trying to explain it first will make you a more reasonable person to talk to.
+
+      **When it keeps coming up.** If a word appears again and again in your field, it's worth an hour of your life. You'll be using that box for years, so make sure there's something in it.
+
+      And a word of caution about people. Once you see this trap, you'll notice it everywhere, especially in others. Try not to use it as a weapon. If somebody uses a word they can't explain, they're doing what everyone does, including you, probably earlier today. “How does that work?” asked with real curiosity is a gift. The same question asked to embarrass someone teaches nobody anything.
+  - title: How to use this while you read
+    body: |
+      You'll read a great deal in this course and beyond it. Here is how to keep words from fooling you, without slowing down too much. It takes no writing. You can do it in your head, on a bus.
+
+      1. **Notice the nod.** When you meet a technical word and feel yourself agreeing smoothly, let that be the signal. The smooth feeling is exactly what we can't trust.
+      2. **Take the word away.** Say what it means using words that a twelve-year-old would know. If you can only find another technical word, you've swapped one label for another.
+      3. **Follow the steps.** What happens first? What does that cause? What does *that* cause? Listen for the place where you say “and then somehow”.
+      4. **Change something.** What would happen if there were more of it, or less, or if one part were missing?
+
+      If you get through all four, you have the box and you can use the label as much as you like. If you get stuck, you've found the exact spot that you need to read about, and the next page you read will have a job to do.
+plain:
+  - "A technical word can feel like an explanation when it's only a label."
+  - "A word carries an explanation between two people who already have it. It can't create one."
+  - "To test yourself, take the word away and say what causes what, one step at a time."
+  - "Asking “how does it work?” shows you your gaps. Asking “why do I believe it?” usually doesn't."
+  - "Do this for things you act on, argue about or meet again and again. You don't need to do it for everything."
+terms:
+  - { term: Jargon, meaning: "Special words used inside a field. Useful between people who already understand the idea, and a hiding place for people who don't." }
+  - { term: Illusion of explanatory depth, meaning: "Believing that you can explain how something works in more detail than you really can. It usually fades when you try." }
+  - { term: Exposure, meaning: "In photography, the light collected to make one picture, and the time during which it's collected." }
+questions:
+  - q: Someone says a plant bends towards the window “because of phototropism”. What is wrong with that as an explanation?
+    a: "The word only means “growing towards light”, so it repeats the question. An explanation would say what happens: the shaded side of the stem grows faster than the lit side, so the stem bends."
+  - q: In a photograph taken over ten seconds, a busy street looks empty. Where did the people go?
+    a: "Each small part of the picture adds up all the light it receives in ten seconds. A walking person covers each part only for a moment, so they add almost nothing, while the street behind them adds its light nearly the whole time. Anyone who stood still would show up."
+  - q: Why did people judge their knowledge of capital cities better than their knowledge of zips?
+    a: "With a capital city, either the name comes or it doesn't, so you know at once. With a zip, many true things come to mind, such as how it looks and feels, and they hide the one thing that's missing: how it actually works."
+  - q: You want to know whether you really understand a policy you support. Should you list your reasons for it, or explain how it would work?
+    a: "Explain how it would work, one step at a time. In the 2013 experiment, only the step-by-step explanation made people see their gaps. Listing reasons didn't."
+recall:
+  - { prompt: "What did people do in Rozenblit and Keil's study, and what happened to their ratings?", answer: "They rated how well they understood everyday things such as zips, wrote step-by-step explanations, then rated themselves again. The ratings fell after they tried to explain, though nobody had corrected them." }
+  - { prompt: "How can you tell whether you have an explanation or only a word?", answer: "Take the word away. Say what causes what in plain words, then work out what would happen if something changed. If you can only offer another technical word, you have a label." }

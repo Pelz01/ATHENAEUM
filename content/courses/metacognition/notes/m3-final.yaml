@@ -1,0 +1,239 @@
+id: m3-final
+week: 3
+day: 7
+title: What you can do now
+question: How has my way of thinking changed?
+why: "This is the last day. We'll walk back through the three weeks, see how the pieces fit together into one habit, hear the best objections to the whole thing, and talk about how to keep it."
+minutes: 21
+sources: [dunlosky-2013, fleming-know-thyself, feynman-cargo, plato-apology, spacing-effect]
+parts:
+  - title: A person at a table
+    body: |
+      Three weeks ago, we started with a bicycle. You were asked how well you understood it, and then you were shown what happens when people try to draw one. Most of them feel sure, and then find the chain going to the wrong wheel.
+
+      Imagine that somebody had come to you on that first day and said, “You don't know as much as you think you do.” It would have been true, and it would have been useless. It's true of everybody. It gives you nothing to do.
+
+      What you have now is different. You know *where* the gaps usually are, *why* you can't feel them, and *what to do* in order to find them. That's a set of skills and not an opinion about yourself.
+
+      Today there's nothing new to learn. We'll go back over the whole road from a little higher up, so that you can see its shape. And we'll ask the hard question that any honest course should ask about itself: **does this work, and what's wrong with it?**
+  - title: The first week, finding the gaps
+    body: |
+      The first week was about *knowing whether you understand something*.
+
+      You found out that there's a **feeling of knowing**, and that it isn't the same thing as knowing. It comes from having seen something often, from the thing being in front of you, and from being able to say its name. The way to check is to **explain it**, step by step, and see where you begin to wave your hands.
+
+      You learned that **words are boxes**. “Inflation”, “the algorithm”, “quality”. Some of the boxes have something inside, and some are only labels. You open one by asking, *what would I see if I were standing there?*
+
+      You learned to look for the **counterexample**. One black swan does more than a thousand white ones. And you met the people with the 2, 4, 6 who tested only what they already believed.
+
+      You saw how hard it is to **carry an idea from one place to another**. People read about the general and the fortress and then didn't think of it when they needed it a few minutes later. What helps is comparing two examples and finding the shape that they share.
+
+      And you met the idea that there are two sorts of knowledge, one that can be said and one that's **in the hands**. A tailor can't always tell you what he knows. That doesn't mean that he doesn't know it, and it doesn't mean that he understands why.
+
+      If you had to put the whole week into one sentence, it might be: *Don't ask yourself whether you know. Ask yourself to show it.*
+  - title: The second week, being the right amount of sure
+    body: |
+      The second week was about *confidence*. Once you've found out that you could be wrong, how sure should you be?
+
+      You learned to **put a number on it**. “Probably” can mean 55 or 95. A number can be checked. When you say 70%, you should be right about seven times in ten, and that's what it means to be calibrated.
+
+      You learned why **reading something twice** feels so good and does so little. It makes the page familiar. Closing the book and trying to remember feels worse, and works better. Spreading it over several days works better still.
+
+      You learned to ask, **how do I know this?** I saw it, somebody told me, I worked it out, or I've just always thought so. And how many people really found it out, and how many were only passing it on?
+
+      You learned about **luck and averages**. The child who came first will probably slip a bit, and the worst salesperson will probably improve, whether you shout or not. And you saw how a famous graph about foolish people is partly made by that same effect.
+
+      You learned to **say how sure you are** in ordinary words, without shouting and without hiding. And you learned **when a quick feeling can be trusted**: when the world is regular enough to learn from, and you've had plenty of practice with honest and fast feedback. The fire commander, yes. The person who tells you where the price of a share will be next year, no.
+
+      In one sentence: *Let your confidence follow your evidence, and say it out loud.*
+  - title: The third week, when it matters
+    body: |
+      The third week took all of this to the place where it's hardest, which is your own life.
+
+      You looked for **beliefs that hold up the roof**, and you opened up slogans until they said something that could be wrong.
+
+      You watched **Socrates** go looking for a wiser man, and you heard **Feynman** say that the easiest person to fool is yourself. You asked, *what do I leave out when I tell this story?*
+
+      You learned to **turn the evidence round**. Would I have believed this study if it had said the opposite?
+
+      You learned to separate **a good decision from a good result**, to look at the odds from outside, and to imagine the disaster before it happens.
+
+      You told **one idea to three people**, and saw that whatever refuses to change is the idea.
+
+      And yesterday you learned to design **a test that you could lose**.
+
+      In one sentence: *Go and look in the place where you'd least like to find something.*
+  - title: One habit underneath
+    body: |
+      It looks like a long list. Twenty lessons, thirty tools, a lot of names. If you tried to remember all of them while you were talking to someone, you'd never get to the end of a sentence.
+
+      But there's something underneath, and it's always the same. Look at these side by side.
+    table:
+      columns: ["When you think…", "Ask…"]
+      rows:
+        - ["I understand this", "Can I explain it, step by step?"]
+        - ["This is always so", "Where would it fail?"]
+        - ["I'm sure", "How sure? Out of ten times?"]
+        - ["Everyone knows that", "Who found it out?"]
+        - ["This proves it", "Would I say so if it had come out the other way?"]
+        - ["It worked, so I was right", "What did I know when I decided?"]
+        - ["They all like it", "Who isn't in the room?"]
+    after: |
+      On the left there's always a **feeling of being finished**. *I've got it. It's settled. I can stop now.* On the right there's always **one small question that opens it again**.
+
+      That's the whole course. Metacognition is a long word for a short movement. You notice that your mind has just shut a door, and you try the handle.
+
+      You don't have to do it every time. Most of the doors can stay shut. You only need to be able to *hear them closing*. Three weeks ago, you probably couldn't. A thought came, it felt true, and that was that. If you now sometimes catch yourself thinking, “Hm, that was quick,” then the course has done its job. Everything else can be looked up.
+  - title: A day with these tools
+    body: |
+      What does it look like in real life? It's much less dramatic than you'd think. Here's an invented day in the life of someone called Ada.
+
+      **At breakfast**, she reads on her phone that a certain tea prevents colds. She'd like it to be true, since she drinks it. *I'd like that,* she notices. *Would I have believed it if it had said that this tea causes colds?* She goes on eating. Two seconds.
+
+      **On the way to work**, her colleague says that the new manager is going to fire people. “How do you know?” “Everyone's saying it.” *How many of them have actually heard something?* She doesn't argue. She just doesn't pass it on.
+
+      **At eleven**, somebody asks her in a meeting how the new system works. She opens her mouth, and she notices a small foggy place in the middle. “I can explain the first part and the last part,” she says. “I'm not clear about what happens between them. Can somebody help me?” Two people look relieved. They hadn't understood it either.
+
+      **At three**, she has to say when a job will be finished. She feels Friday. *How long did the last three take?* Each was about a week late. She says Wednesday of next week, and adds, “I'm about 80% sure.”
+
+      **In the evening**, her brother says that their father has always preferred her. She begins to answer, and stops. *That's a belief that he's been carrying for a long time. What has he seen that I haven't?* She asks him. It's a long conversation, and a better one than they've had for years.
+
+      Did you count? There are five of them, and only the last took more than a few seconds. She didn't look clever. She didn't correct anyone. **From the outside, you'd hardly have noticed anything, except that she's somehow a restful person to talk to.**
+  - title: One big question, from beginning to end
+    body: |
+      Ada's day was made of small things. Let's also watch somebody use the tools on one large one. Chuka (invented) has saved ₦4,000,000. A friend tells him about a plot of land outside the city. “In three years, it'll be worth three times as much. A new road is coming. But you have to decide by Friday.”
+
+      **Does he understand it?** He tries to explain it to himself. The road comes, so people want to live there, so the price goes up. All right. But *which* road? Who's building it, and has it started? He finds that he's got a box with “new road” written on it, and nothing inside.
+
+      **How does he know?** His friend told him. How does his friend know? The seller told him. And three other people in their group have said the same, so it feels like four sources. When he asks, all of them heard it from the seller. *It's one source.*
+
+      **How sure is he?** On Monday it felt like 90%. He asks himself how many plots near the city really do triple in three years. He knows eleven people who've bought land. Two did very well, five did all right, and four are still waiting for the road that they'd been promised. Now he's nearer 20%.
+
+      **Who isn't in the room?** Everyone he's been told about got rich from land. Nobody has introduced him to the ones who didn't. Those four are quiet about it.
+
+      **What if it's already gone wrong?** It's three years from now, and the money's gone. What happened? The answer comes at once, and it isn't about the road at all. *The seller wasn't the owner.* He's heard that story many times. Why hadn't he thought of it before? Because it was exciting, and because of Friday.
+
+      **What would it cost if he's wrong, and can he undo it?** Everything he's saved, and no.
+
+      **What's a small knock?** He goes to see the place on a Wednesday. He asks a woman who's selling oranges how long they've been talking about the road. “Since my daughter was born,” she says. The daughter is fourteen. Then he asks a lawyer to check the papers, and tells the seller that he can't decide by Friday.
+
+      Perhaps the land is good. He still doesn't know that. But look at what happened to Friday. When he asked for two more weeks, the seller said that there were other buyers waiting. Two weeks later, the plot was still for sale.
+
+      He hadn't used any method from beginning to end, with a list in his hand. **He'd only kept asking the next small question, and each of them took less than a day.**
+  - title: Objection one, “Isn't this only doubt?”
+    body: |
+      Now for the other side. A course that tells you to look for counterexamples ought to bring some against itself. Here are the best ones I know.
+
+      The first: *“All of this is a way of never being sure about anything. People who change the world don't sit around asking whether they might be wrong. They believe, and they act.”*
+
+      There's something in it. Some people really do use questions in order to avoid living. They can always find one more reason to wait. If this course has made you slower at everything, then something's gone wrong.
+
+      But look at what the tools actually say. Being calibrated means that when the evidence is strong, you should be **very** sure, and say so. Someone who says 60% about everything is as badly calibrated as someone who says 100%. The lesson on decisions told you to decide *quickly* if you can undo it. The lesson on intuition told you when to *trust* your gut.
+
+      And as for the people who changed the world by believing, ask who isn't in the room. For each one who believed against all of the evidence and was right, how many believed just as hard and lost everything? No one makes films about them.
+
+      What I'd take from this objection is a warning. **If you're using these tools and you never *do* anything, you're not using them. You're hiding behind them.**
+  - title: Objection two, “Does it really work?”
+    body: |
+      The second is more serious: *“You keep telling us to ask for evidence. So where's the evidence that reading a course like this makes people think better?”*
+
+      That's exactly the right question, and I'll try to answer it as honestly as I can.
+
+      **Some of it stands on firm ground.** That trying to remember something helps you to keep it, and that spreading out your practice beats doing it all at once, are among the best-supported findings about learning that we have. They've been tested many times, with many kinds of people.
+
+      **Some of it rests on fewer studies.** That people overestimate how well they can explain things, or that asking them to consider the opposite helps them to judge more evenly, comes from good experiments. But these were often done with students at a handful of American universities, who aren't the whole of mankind.
+
+      **And some of it is uncertain.** Do people who learn these ideas go on using them years later, in their own lives, when they're tired and angry? That's hard to study, and I can't point to anything that settles it. You'll remember how badly ideas travel from one situation to another. It would be odd if this course were the one exception.
+
+      So what can I say? That the tools are sensible, that many of them have been tested one at a time, and that nobody can promise what they'll do *for you*. You'd have to try them, and look. It would be a little embarrassing if a course about not fooling yourself ended by asking you to take it on trust.
+  - title: Objection three, “Some things can't be thought about like this”
+    body: |
+      The third: *“You can't live by weighing evidence. Love, faith, loyalty, music. Put them under a microscope, and they die.”*
+
+      I agree with most of this. If someone you love is crying, you don't ask them how sure they are out of ten. When you listen to a song, you don't need to know who isn't in the room. A prayer isn't a prediction, and a promise isn't either. We said on Monday that a commitment isn't the sort of thing that evidence holds up.
+
+      These are tools for **finding out what's so**. It's one thing that a mind does, and it isn't the only one or always the best one. A person who used them on everything would be unbearable, and probably lonely.
+
+      Still, I'd put in a small word on the other side. Loving somebody well *does* depend on finding out what's so. What are they really worried about? Did I hear what they said, or what I expected to hear? Many people have been loved with great passion by somebody who never noticed who they actually were. A little doubt, of the right kind and at the right moment, isn't the enemy of love. Sometimes it's only another name for paying attention.
+  - title: The danger of having tools
+    body: |
+      There's one more danger, and it isn't an objection to the course so much as a warning about the people who finish it.
+
+      You now know the names of a good many mistakes. Confirmation bias. Hindsight. Survivorship. It's very pleasant to know the names of mistakes, because you begin to see them everywhere. In your boss. In your mother. In that man on the television. You'll be tempted to say, “Ah, that's just your confirmation bias.”
+
+      Try not to. For one thing, it has never once in history helped anybody to change their mind. For another, it's nearly always the wrong way round. You can see other people's mistakes from outside, and your own only from inside, where they look like good sense. So you'll find a hundred in others for every one in yourself, and it'll seem to you that you're surrounded by fools. **When that happens, it isn't a sign that you've learned a lot. It's the clearest sign there is that you've stopped.**
+
+      Remember the politician in Athens. He thought that he was wise, and that was the whole of his problem. It would be a sad thing to spend three weeks on this and turn into him.
+
+      So here's a simple rule. **Use the names on yourself, and the questions on others.** To yourself, you may say, “That's confirmation bias.” To someone else, say, “That's interesting. How did you find that out?” And mean it.
+  - title: How to keep it
+    body: |
+      You know what happens to things that you've read. You saw the curve. In a week, most of the details will have gone, and in a month you may have a warm memory of having once learned something about bicycles.
+
+      So how can you keep this? Everything you need is already in the course.
+
+      **Come back to it, with gaps.** Not tomorrow. Try a few days from now, then in two weeks, then in two months. Open a lesson, look only at the title and the question, and see what comes back to you *before* you read. What doesn't come is what you should read.
+
+      **Keep one tool at a time.** Nobody can carry thirty. Choose a single question for a week. “How do I know that?” would be a good one to begin with. Use it until it comes by itself, and then pick another.
+
+      **Tie it to a moment.** “I'll think more carefully” will be gone by lunchtime. “Whenever I say *obviously*, I'll ask myself how I know” has a chance, because there's something that sets it off. You can use a word, a place or a feeling. The small glow when you read something that agrees with you is a perfect one.
+
+      **Talk about it.** Tell somebody about the general and the fortress over dinner. If you can tell it so that they lean forward, you've got it. If you get lost halfway, you know which lesson to open.
+
+      **Expect to forget.** You'll go for days without thinking about any of this, and then you'll make a mistake that's straight out of the second week. That's all right. *Noticing it afterwards* is how it starts. After a while you'll notice it during. And one day, now and then, just before.
+  - title: What it feels like when it's working
+    body: |
+      You might expect to feel sharper. Most people who get better at this describe something else, and it's good to know about it beforehand, so that you don't take it for failure.
+
+      **You'll feel less sure than you used to.** It isn't because you know less. You've turned on a light in a room where you used to walk about in the dark, and now you can see the furniture. The person who feels surest is very often the one who hasn't looked.
+
+      **You'll say “I don't know” more often.** At first, it's a little embarrassing. After some time, you'll notice that nobody minds. In fact, people start to believe you more when you *do* say that you know.
+
+      **You'll lose some arguments that you used to win.** You used to win them by being louder, or by never admitting anything. Now you sometimes hear yourself saying, “That's a good point, I hadn't thought of that.” It costs you the argument. It gets you the point.
+
+      **You'll be slower for a while.** Someone who's learning to drive thinks about every movement. That passes. The questions that you now have to remember will start to turn up without being called.
+
+      **And you'll change your mind about something that matters,** perhaps in a year. You may not even notice it on the day. You'll look back and see that you were standing over there, and now you're standing here, and that nobody pushed you.
+  - title: Your belief, one last time
+    body: |
+      You've been carrying something since Monday. Let's have a look at it.
+
+      What did it sound like when you picked it up? Something like, “I need to do this every day,” or “She doesn't respect me,” or “I'm not the kind of person who…”
+
+      And what does it sound like now? It's probably a bit longer. It may have an “in some cases” in it, or an “I think”. Perhaps there's a number. You might know what you'd have to see in order to let it go. You might already have seen it.
+
+      Maybe it's fallen. If so, it's a good idea to notice that the roof is still there.
+
+      Maybe it's standing up very well. Then it isn't the same belief that you had on Monday, even if all the words are the same. On Monday, you were holding it because you'd always held it. Now you hold it because you've walked all the way round it. **Those are two different ways of being right, and only one of them will help you the next time that things change.**
+
+      And perhaps you never chose one, or you chose one and forgot. In that case, it's still there somewhere, holding something up. It isn't going anywhere, and neither is this page.
+  - title: Where the road goes from here
+    body: |
+      This was the first course, and there's a reason why it came first. Everything that you'll study from now on, you'll study *with this same mind*. If you know how to tell when you haven't understood, then a hard book is no longer an insult. It's only a series of places where you need to slow down.
+
+      The next subjects will use what you have here. Logic will take “Where would it fail?” and make it exact. Probability will take your 70% and show you how to do sums with it. History will ask “How do we know that?” about people who can't answer any more. Philosophy will take the questions that Socrates was asking, and keep going.
+
+      You won't feel any cleverer tomorrow morning. Nobody does. If something has changed, you'll find out in a small way, on an ordinary afternoon. Somebody will say something that you've heard a hundred times, and nod at you, expecting you to nod as well. And you'll be about to. And then there'll be a very short silence, about as long as a breath, in which you think: *wait. Do I actually know that?*
+
+      That silence is what you've been working on for three weeks. It isn't much to look at. But nearly everything worth knowing was found by somebody who had it, and didn't hurry to fill it.
+plain:
+  - "Week 1: don't ask yourself whether you know. Ask yourself to show it."
+  - "Week 2: let your confidence follow your evidence, and say it out loud."
+  - "Week 3: look in the place where you'd least like to find something."
+  - "Underneath is one habit: notice when your mind has shut a door, and try the handle."
+  - "Use the names of mistakes on yourself, and the questions on others."
+terms:
+  - { term: Metacognition, meaning: "Noticing and steering your own thinking: knowing what you know, how sure to be, and when to look again." }
+  - { term: Calibrated, meaning: "Being as sure as your evidence allows, no more and no less." }
+questions:
+  - q: What do “I understand this”, “I'm sure” and “This proves it” have in common?
+    a: "Each is a feeling of being finished. Each time, one small question opens it again: can I explain it, how sure am I, and would I say so if it had come out the other way?"
+  - q: Someone says that this sort of thinking only makes people doubt everything. What would you answer?
+    a: "Being calibrated means being very sure when the evidence is strong. Saying 60% about everything is as wrong as saying 100%. But it's a fair warning: if you only ask questions and never act, you're hiding behind them."
+  - q: Which parts of this course stand on the firmest ground, and which are uncertain?
+    a: "That remembering beats rereading, and that spreading out practice helps, have been tested many times. Whether people go on using all of these tools in their own lives for years is much less certain."
+  - q: Why is “That's just your confirmation bias” a poor thing to say to a friend?
+    a: "It won't change their mind, and it's easy to see mistakes in others that you miss in yourself. Use the name on yourself, and ask your friend a real question."
+recall:
+  - { prompt: "What is the one habit underneath the whole course?", answer: "Noticing the feeling of being finished, “I've got it, it's settled”, and asking one small question that opens it again." }
+  - { prompt: "How can you keep what you've learned?", answer: "Come back to it after growing gaps and try to remember before you read. Use one tool at a time, tied to a moment. Talk about it with somebody." }

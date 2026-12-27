@@ -47,5 +47,4 @@ export function useToday(tz: string) {
   useEffect(() => { const f = () => set(dayIn(tz)); f(); const t = setInterval(f, 30000); return () => clearInterval(t) }, [tz])
   return d
 }
-export const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length
 export const byDate = <T extends { createdAt: string }>(a: T[]) => [...a].sort((x, y) => x.createdAt.localeCompare(y.createdAt))

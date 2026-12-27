@@ -1,0 +1,248 @@
+id: m2-calibration
+week: 2
+day: 1
+title: How sure are you, really?
+question: When I say “I'm 90% sure”, am I right nine times out of ten?
+why: "Your confidence is a kind of instrument, like a scale or a fuel gauge. Today you'll learn what it means for that instrument to be accurate, and how to find out whether yours is."
+minutes: 22
+sources: [overconfidence, bickel-kim-2008, fleming-lau-2014, planning-fallacy, good-judgment]
+parts:
+  - title: What does “70% chance of rain” mean?
+    body: |
+      The weather app says that there's a 70% chance of rain tomorrow. You carry an umbrella all day, and not one drop falls. Was the app wrong?
+
+      Many people would say yes. It said rain, and there was no rain. But that isn't what it said. It said 70%, which also means that there's a 30% chance of no rain. You got the thirty.
+
+      Then how could you *ever* catch the app being wrong? If it rains, it can say, “I told you, 70%.” If it doesn't, it can say, “Well, I left room for that.” From day 3 of last week, you should be suspicious of anything that can't lose.
+
+      It *can* lose, but not on a single day. Take all the days when the app said 70%. Say that there were a hundred of them. If the app knows its business, it should have rained on about seventy. If it rained on ninety-five of them, the app is too timid: it should have been saying 95. If it rained on only forty, then the app is boasting. It says 70 when the truth is 40.
+
+      So a number like 70% makes a promise. It isn't a promise about tomorrow. It's a promise about *all the times you say it*.
+
+      The same goes for you. You say things like this all day long. “I'm pretty sure I locked the door.” “She'll almost certainly come.” “I'm 90% sure that the bank closes at four.” Each one carries a promise. And if somebody had been following you around with a notebook, we could find out whether you keep it.
+  - title: Being as sure as you should be
+    body: |
+      When your confidence matches how often you're right, we say that you're well **calibrated**. The word comes from instruments. If you put a one-kilo bag of sugar on a kitchen scale and it reads one kilo, the scale is calibrated. If it reads 1.3, it isn't, and everything you weigh on it will mislead you by the same sort of amount.
+
+      For a person, it works like this. Collect all the times you said “I'm 60% sure”. Were you right about 60% of the time? Collect all the times you said “90%”. Were you right on nine out of ten?
+
+      Notice what this *doesn't* ask. It doesn't ask you to be right a lot. Somebody who knows very little about football could be perfectly calibrated about football by saying “fifty-fifty” before each match, and being right half of the time. They aren't an expert. But they're telling the truth about how little they know, and you can rely on that.
+
+      So there are two different things here, and it's a pity that we usually mix them up. One is **how much you know**. The other is **how well you know how much you know**. A brilliant person can be terrible at the second. A modest beginner can be very good at it.
+
+      And in many situations, the second matters more. If a builder tells you, “I don't know whether this wall will hold,” you can get another builder. The builder who will hurt you is the one who doesn't know, and says, “It'll hold, trust me.”
+  - title: Try it now, in your head
+    body: |
+      Before we go on, let's take a reading of your own instrument. It'll take three minutes, and you needn't write anything down.
+
+      Below are ten questions, each with a number for an answer. You're not expected to know them. What I want is a **range**: a lowest and a highest number, so that you're *90% sure* that the true answer lies between them. If you've no idea, make the range very wide. If you know it well, make it narrow. Nobody can say that you did badly for having a wide range. Your only job is to get about nine out of ten inside.
+
+      For example, how old was the oldest person who ever lived? You might say, “Between 110 and 130.” The answer is 122, so that's one inside.
+
+      Now these:
+
+      1. How many bones are there in an adult human body?
+      2. How high is Mount Kilimanjaro, in metres?
+      3. In what year was *Things Fall Apart* first published?
+      4. How far away is the Moon, on average, in kilometres?
+      5. How many countries in Africa are members of the United Nations?
+      6. In what year did the first iPhone go on sale?
+      7. How deep is the deepest part of the ocean, in metres?
+      8. How fast does sound travel through ordinary air, in metres per second?
+      9. In what year did the Second World War begin in Europe?
+      10. How long is the River Niger, in kilometres?
+
+      Take your time. The answers are at the start of the next part, so settle on your ranges before you go down.
+  - title: How did you do?
+    body: |
+      Here are the answers.
+
+      1. 206 bones
+      2. 5,895 metres
+      3. 1958
+      4. About 384,400 kilometres
+      5. 54
+      6. 2007
+      7. About 11,000 metres
+      8. About 343 metres per second
+      9. 1939
+      10. About 4,200 kilometres
+
+      Count how many landed inside your ranges. If your “90% sure” is accurate, you'd expect about nine.
+
+      Most people get far fewer than nine. If you got six or less, something is off, and it's not your general knowledge. You could have made *every* range as wide as you liked. If your range for the Moon was “10,000 to 50,000”, the trouble isn't that you didn't know the distance. Hardly anyone does. The trouble is that you didn't know that you didn't know, and drew a narrow range around a guess.
+
+      Could six out of ten just be bad luck? Let's work it out. If you really were right 90% of the time, the chance of getting six or fewer out of ten is only about **1 in 78**. So it's possible, and it isn't likely.
+
+      But be fair to yourself. This is one test, with ten questions, on odd subjects that you may not care about. It's a first reading. You wouldn't decide that you had a fever after touching your forehead once.
+  - title: What the researchers found
+    body: |
+      Psychologists have been doing this kind of thing with people since the middle of the last century, and one result comes back again and again.
+
+      In 1960, a study asked people to spell difficult words and to say how sure they were of each. When people said that they were **100% certain** of a spelling, they were right about **80%** of the time. In another study, people were given statements about general knowledge and asked whether they were true or false. When they were completely certain, they were wrong about one time in five.
+
+      Think about what 100% means. It means *I can't be wrong. Don't bother to check. I'd bet my house.* One time in five, they'd have lost the house.
+
+      This is called **overconfidence**. It doesn't mean loud or arrogant. You can be a very quiet, polite person and be badly overconfident. All it means is that your number is higher than your results.
+
+      It isn't the same everywhere, though. It's worst with **hard questions on unfamiliar ground**, which is just what those ten questions were. On things you do every day, such as whether you can make it across the road before that car, you're likely to be much better. If you weren't, you wouldn't be here.
+
+      This tells us something about where to be careful. The feeling of certainty is most trustworthy where you've had years of practice and the world has corrected you many times. It's least trustworthy where you're new. Unfortunately, **it doesn't feel any different in the two places.**
+  - title: Two different ways to be wrong about yourself
+    body: |
+      Let's look at this more closely, because “overconfident” turns out to be only half of the story.
+
+      Ada and Bode (they're invented) each answer a hundred questions, and each gets seventy right.
+
+      Ada says “95% sure” about everything, all hundred. She's overconfident, by 25 points. But there's another problem. She says the *same thing* about the answers she got right and the ones she got wrong. If you were relying on her, her confidence wouldn't help you at all to know which answers to check.
+
+      Bode is overconfident as well. But he says “99%” about some and “75%” about others. When you check, nearly all of his 99s are right, and his 75s are right only half of the time. His numbers are too high. But they go *up and down in the right places*.
+
+      Researchers use two words for these.
+
+      **Bias** is when your confidence is too high or too low overall. It's like a scale that always adds 300 grams.
+
+      **Sensitivity** is whether your confidence goes up when you're right and down when you're wrong. A scale with no sensitivity shows the same weight whatever you put on it.
+
+      Which is worse? Bias is easy to fix. If you know that a scale always adds 300 grams, you subtract 300 grams. If Bode knows that his numbers run high, he can bring them all down a bit, and he'll be excellent.
+
+      But nothing can be done with a scale that always says “95”. Ada can lower all her numbers to 70, and on average she'll be correct. She still won't have any idea *which* thirty are wrong. So when you work on this, what you most want is to be able to feel the difference between knowing something and merely thinking that it sounds right.
+  - title: Reading a result
+    body: |
+      Here's what a real reading looks like. Sade (invented) answered twenty questions. For ten of them, she said “90% sure”. For the other ten, she said “60% sure”. She got six right in each group.
+    figure: calibration
+    after: |
+      Start with the whole picture. Half of her answers were at 90 and half at 60, so on average she was 75% confident. She got twelve out of twenty, which is 60%. There's a gap of **15 points**. On the whole, she's overconfident.
+
+      If we stopped there, we'd tell her to be less sure of everything. That would be bad advice. Look at her “60% sure” answers. She was right on 60% of them, which is perfect. The entire problem is in the 90s. When Sade says 90, the truth is 60.
+
+      So for her, *there's no difference between a 60 and a 90*. Something is making some of her answers feel much more certain, and that something has nothing to do with being right. Maybe it's that she's heard them often. Maybe they're about subjects that she's proud of knowing.
+
+      What does it mean for her life? If Sade is arranging an outdoor event and says, “I'm 90% sure that it won't rain,” she should book the tent. If she says, “I'm about 60% sure,” she can take herself at her word.
+
+      What should she do about it? She should stop at each 90 and ask one more question: **“Do I remember this, or does it only sound right?”** If she can say where she learned it, or how she'd work it out, the 90 may stand.
+
+      And a warning about the whole reading. Six out of ten is a small number. With a bit of luck it could have been eight. She'd need to see the same thing several times before she calls it a habit.
+  - title: The people who are good at this
+    body: |
+      Is anybody well calibrated? Yes, and it's worth looking at who, and why.
+
+      Weather forecasters are the famous example. Researchers in Texas checked the rain forecasts of an American weather channel for 42 places over 14 months. For the near future, when the forecast said something between 40% and 90%, it rained about as often as they'd said. That's a remarkable skill, given how messy the weather is.
+
+      They weren't perfect. At the ends of the scale, below 30% and above 90%, their numbers were off. And overall they predicted rain more often than it came. You can imagine why. If you say “no rain” and people get soaked, they're furious. If you say “rain” and it stays dry, nobody writes to complain. Even an expert's number can lean towards what's comfortable.
+
+      But why are they so good, when doctors, traders and politicians often aren't? They aren't wiser. Look at their *situation*.
+
+      They must give a **number**. They aren't allowed to say, “Some rain is not impossible.” They get an **answer the next day**. The answer is **clear**: it rained or it didn't. And they do it **every day**, for years.
+
+      Now compare somebody who gives business advice. They say, “This has great potential.” There's no number in it. The result comes three years later, if at all. When it comes, it's muddy: the business did fairly well, for a while, in one city. And the adviser is long gone.
+
+      It's no wonder that the adviser never improves. There's nothing to improve *from*. So here's the encouraging side of all this: **good calibration isn't a gift. It's what happens to ordinary people who give numbers and get quick, clear answers.** If you want it in some part of your life, that is what you need to arrange.
+  - title: Why we feel so sure
+    body: |
+      Where does too much certainty come from? There are at least four sources, and you already know most of them.
+
+      **Smoothness.** What comes to mind easily feels true. You've heard that the Great Wall of China can be seen from the Moon so many times that it slides in without friction. (It can't be. From the Moon, you can hardly make out the continents.)
+
+      **We look for one reason and stop.** You think that the bank closes at four. Why? Because you went there once and it was shut. That's a reason, so the search ends, with a feeling of certainty. You never asked, “Is there any reason why it might *not* be four?” It was a Friday. It was before a holiday. It was another branch.
+
+      **Nobody corrects us.** If you tell your friends that a certain actor is dead and he isn't, there's a good chance that you'll never find out. You'll walk around for ten years with that small error. From the inside, an uncorrected mistake feels like a fact.
+
+      **Doubt sounds weak.** In many meetings, families and places of worship, the person who says, “I'm about 60% sure,” is thought to be less competent than the person who says, “Definitely.” We learn to round up. After many years of saying “definitely”, we begin to believe ourselves.
+
+      The second one is the easiest to do something about, and it's worth making a habit. Before you say that you're sure, ask: **“What's one way in which I could be wrong?”** You don't have to find a good one. Just looking is usually enough to bring a 95 down to an 80.
+  - title: What “90% sure” costs
+    body: |
+      You may think that 90% is nearly as good as certain. Let's see what it adds up to.
+
+      You're planning a wedding. Ten things have to go right: the hall, the food, the generator, the cake, the photographer, the band, the clothes, the transport, the chairs, the pastor. You're 90% sure of each one. How likely is it that *all ten* will go right?
+
+      It feels as though it should be about 90%. But you have to multiply. The chance that the first two both go right is 0.9 times 0.9, which is 81%. For three, it's 73%. By the time you have multiplied all ten, you're at **35%**.
+
+      So with ten things that you're 90% sure about, it's more likely than not that *something* will go wrong. The planner who says, “I'm confident in every one of my suppliers,” may be perfectly right about each, and still be surprised on the day. Nobody made a mistake. It's just what happens when small doubts are put side by side.
+
+      This is why experienced event planners carry spare cables, and why they're calm when the cake is late. They haven't got better suppliers than you. They're expecting one thing out of ten to go wrong, and they only wonder which.
+
+      You can turn this around as well. If you need the *whole* thing to be 90% safe, and it has ten parts, then each part must be about 99% safe. When somebody shows you a plan with eight steps and says that each is “very likely”, do the multiplication in your head. At 80% each, eight steps come to about **17%**.
+  - title: "“Probably” is not a number"
+    body: |
+      Your brother says, “I'll probably be there by six.” What does he mean? You might take it as nine chances out of ten, and start cooking. He may have meant slightly better than even.
+
+      Words like *probably*, *likely*, *there's a good chance* and *almost certainly* feel clear when we say them, and they mean different amounts to different people. Try it at home. Ask three people what percentage they would give for “there's a good chance”. You'll be surprised at how far apart they are.
+
+      For small things, it doesn't matter. When something hangs on it, ask for the number, or give one. “When you say it'll probably be ready by Friday, is it more like 60% or more like 95%?” It might sound odd the first time. But look at what you get. If he says, “Oh, about 60,” you've just learned to make another plan, on Tuesday and not on Friday evening.
+
+      Some people object to this. “You can't put a number on it, it's just a feeling.” But the feeling already has a size. You'd happily bet ₦100 on it and not ₦100,000. The number only says out loud what your behaviour already shows. And saying it doesn't claim that you've calculated anything. “I'd say about 70%, and it's just my sense of it” is a perfectly honest sentence.
+  - title: "A special weak spot: how long things take"
+    body: |
+      There's one subject on which almost everybody's instrument reads wrong in the same direction.
+
+      In 1994, a group of psychologists led by Roger Buehler asked 37 students who were writing a long final essay when they expected to finish. They asked for three numbers: their honest estimate, their estimate if everything went as well as possible, and their estimate if everything went *as badly as it possibly could*.
+
+      The honest estimate was about 34 days on average. The best case was 27. The worst case was about 49.
+
+      They took **about 55**.
+
+      Look at that again. The average student took longer than their own *worst case*. They'd been asked to imagine everything going wrong, and they still hadn't imagined enough. Only about three in ten finished by the time they had honestly expected.
+
+      The same thing happens with large projects run by experts. The Sydney Opera House, one of the most famous buildings in the world, was supposed to be finished in 1963 at a cost of 7 million dollars. It opened in 1973, and it cost 102 million.
+
+      This is called the **planning fallacy**. When we plan, we tell ourselves a story: first I'll do this, then that, and then it's done. Every step in the story is reasonable. But the story has no room in it for the things that aren't in the story, such as the illness, the power cut, the person who doesn't reply, the part that turns out to be twice as hard. We can't name them beforehand, so we leave them out. And something like that *always* comes.
+
+      The cure is a little humbling. **Don't ask how long this one should take. Ask how long the last ones took.** If your last five jobs each ran over by a week, then this one probably will too, however clear the plan looks from here. The student who thinks, “My last three essays were all late, so I'll say 60 days,” will feel gloomy, and will be right.
+
+      It works for other people's promises as well. When a tailor says, “It'll be ready on Friday,” don't study the tailor's face. Ask someone who has used that tailor before.
+  - title: Ordinary people who beat the experts
+    body: |
+      Can you really get better at this, or are some people simply born careful?
+
+      In 2011, a part of the American intelligence services began a competition. They wanted to know who could best predict world events: elections, wars, prices, treaties. Several teams entered. One was led by Philip Tetlock, Barbara Mellers and Don Moore, and was called the Good Judgment Project. It didn't hire famous experts. It signed up thousands of volunteers, people with ordinary jobs who were willing to answer questions such as, “Will this country leave that agreement before the 1st of June?” They had to give a percentage, and they could change it as news came in.
+
+      Their answers were scored as the events happened. The best of the volunteers turned out to be extraordinarily good. It was reported that they did about 30% better than professional intelligence officers who could read secret information. (That figure comes from news reports, so treat it as ìgbàgbọ́. You'll learn that word the day after tomorrow.)
+
+      What helped them? They were given some short training in thinking about chances. They worked in teams, where people questioned one another. And they were scored, again and again. You'll recognise the recipe from the weather forecasters: a number, a clear answer, many repetitions.
+
+      Here's a way of working that you can borrow. Suppose the question is, “Will my friend's new restaurant still be open in two years?”
+
+      **Begin outside.** Forget your friend for a moment. Of new restaurants in this town, about how many last two years? Say that you think it's about half. Then start at 50%, however excited you are.
+
+      **Then look inside.** What's special about this one? The friend has run a kitchen before: go up a little. The rent is very high: go down a little. They have a year's savings behind them: up.
+
+      **Then stay ready to move.** After six months, it's full every Friday. Move up. Move a bit at a time. A single good week shouldn't take you from 50 to 95.
+
+      Most of us do this the wrong way round. We begin inside, with our friend's shining face and wonderful pepper soup, and we never get outside at all.
+  - title: How to improve, and how not to
+    body: |
+      Now you know what the instrument is and how to read it. Here is how to make it better.
+
+      1. **Use numbers for a few things a week.** Not for everything, or your friends will leave you. Choose things where you'll know the answer soon: whether the delivery will come today, who'll win on Saturday, whether that customer will come back.
+      2. **Before you settle, look for one way to be wrong.**
+      3. **When the answer comes, notice it.** Were you surprised? If you're *never* surprised by your 70s, you're being too timid, because three in ten should go the other way.
+      4. **Learn where you're good.** You might be excellent about people and hopeless about how long things take. Most people aren't overconfident in general. They're overconfident about *certain things*, and it helps a great deal to know which.
+
+      There's also a wrong way to improve, and it's tempting because it looks like humility. You could simply lower all of your numbers. Never say 90. Say, “Well, who can really know?” about everything.
+
+      You'll be overconfident less often. And you'll be useless. If a doctor answers every question with “it's hard to say”, they'll never be caught out and they'll never help anybody. When you know something, you should say so, clearly, and stand by it. **Refusing to be sure of anything isn't modesty. It's another way of getting the reading wrong.** The aim is to be sure of what you know, unsure of what you don't, and able to feel the difference.
+plain:
+  - "Being calibrated means that when you say “90% sure”, you're right about nine times in ten."
+  - "It's different from knowing a lot. It's knowing how much you know."
+  - "People are most overconfident on hard questions in unfamiliar areas, and it feels no different."
+  - "Ten things that are 90% likely have only a 35% chance of all going right."
+  - "You get better by giving numbers and getting quick, clear answers. Lowering everything doesn't help."
+terms:
+  - { term: Calibration, meaning: "How well your confidence matches how often you're right." }
+  - { term: Overconfidence, meaning: "Being surer than your results justify. A quiet person can have it too." }
+  - { term: Bias, meaning: "Here: confidence that's too high or too low overall, like a scale that always adds 300 grams." }
+  - { term: Sensitivity, meaning: "Whether your confidence rises when you're right and falls when you're wrong." }
+questions:
+  - q: The app said 70% chance of rain, and it stayed dry. How would you find out whether the app is any good?
+    a: "Gather all the days when it said 70% and see how often it rained. It should be about 70 days in every 100. One day can't tell you."
+  - q: Ada says “95% sure” about everything, and gets 70% right. Why won't it fix the problem if she says “70%” about everything?
+    a: "Her average would then be right, but she still says the same about her right answers and her wrong ones. Her confidence can't tell you which answers to check. She lacks sensitivity."
+  - q: Why are weather forecasters better calibrated than most people who give advice?
+    a: "They have to give a number, and they get a clear answer the next day, every day. An adviser who says “great potential” and hears the result three years later has nothing to learn from."
+  - q: A plan has eight steps, and each is 80% likely to work. About how likely is the whole plan?
+    a: "About 17%, because you multiply 0.8 by itself eight times. Each step can be “very likely” while the whole is unlikely."
+recall:
+  - { prompt: "What does it mean to be well calibrated?", answer: "Your confidence matches your results. Of all the things you say you're 90% sure of, about nine in ten turn out to be right." }
+  - { prompt: "What's the difference between bias and sensitivity in confidence?", answer: "Bias is being too sure or not sure enough overall. Sensitivity is whether your confidence goes up when you're right and down when you're wrong." }

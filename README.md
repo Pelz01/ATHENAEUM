@@ -1,6 +1,6 @@
 # Athenaeum
 
-A personal university that runs in the browser. You answer a question before you read, study the idea, test it, and answer again. Your first answers are never overwritten, so you can see how your thinking changes.
+A personal university that runs in the browser. It gives you one lesson a day, written as full notes: about 20 minutes of reading in plain language, with drawings, examples and sources. There's nothing to write or hand in.
 
 **Ready now:** one complete three-week course, Metacognition, with 21 daily lessons. The other 19 subjects are planned in outline and clearly marked as outlines in the site.
 
@@ -42,14 +42,14 @@ See [docs/DEPLOY.md](docs/DEPLOY.md).
 ## Where things are
 
 ```
-content/     every lesson, question, source and book, as plain text (YAML)
-src/lib/     dates, recall schedule, calibration maths, storage, backup
+content/     every lesson, source and book, as plain text (YAML)
+src/lib/     dates, recall schedule, storage, backup
 src/pages/   one file per area of the site
-src/ui/      shared parts: recorder, debate, quiz, answer boxes
+src/ui/      shared parts, including every drawing
 tests/       logic and content checks
 scripts/     the browser test
 ```
 
 ## Privacy
 
-There is no server, account or tracking. Answers, recordings and photos stay in the browser they were made in. Nothing you write goes into this repository.
+There is no server, account or tracking. Your progress stays in your browser. So does anything you wrote in the first version.

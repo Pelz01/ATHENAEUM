@@ -1,0 +1,245 @@
+id: m1-debate
+week: 1
+day: 5
+title: "Two sides: “If I can't explain it simply, I don't understand it”"
+question: If I can't explain it simply, do I not understand it?
+why: "It's a famous saying, and this whole week seems to agree with it. Today we'll put it on trial, hear both sides properly, and end up with something more exact and more useful."
+minutes: 22
+sources: [tacit-knowledge, knowledge-how-sep, curse-of-knowledge]
+parts:
+  - title: The tailor in Dugbe
+    body: |
+      Picture a tailor in Dugbe market, in Ibadan, who has been cutting cloth for forty years. (The tailor is invented, but you've probably met one like this.) A customer walks in. The tailor looks at him for a few seconds, takes three or four measurements and starts cutting. The jacket fits as if it had grown on him.
+
+      A young apprentice has been watching closely. “You cut the left shoulder lower than the right,” the apprentice says. “Why?”
+
+      The tailor looks at the cloth. “It needed it.”
+
+      “But how did you know?”
+
+      “When you look at a person, you see it.”
+
+      “What do you see?”
+
+      The tailor thinks for a while, shrugs and says, “You'll know when you've done it for some time.”
+
+      Now, does this tailor understand tailoring?
+
+      You've spent four days in this course hearing that understanding means being able to say how something works. By that standard, the tailor has failed. No steps, no causes, no plain words. And yet the jacket fits, and so did the last ten thousand. If the tailor doesn't understand tailoring, who does?
+
+      There's a well-known saying: *If you can't explain it simply, you don't understand it.* You'll see it on posters, often under a photograph of Albert Einstein. I haven't found where he is supposed to have said it, and for our purposes it doesn't matter. A famous name next to a sentence isn't evidence that the sentence is true.
+
+      So let's find out whether it is. We'll do it the way it should always be done: we'll make each side as strong as we can before we decide.
+  - title: The case for the saying
+    body: |
+      Let's begin in favour, and be generous.
+
+      **First, explaining finds the gaps.** You met this on day 2. People were sure that they knew how a zip works, until they tried to say it. The feeling of understanding is unreliable, and trying to explain is one of the best tests we have. The saying takes that test and turns it into advice.
+
+      **Second, complicated language is an excellent hiding place.** Suppose you ask someone about their business and they say, “We leverage a synergistic ecosystem to optimise value delivery.” You ask again, and get more of the same. There are two possibilities. Either they understand it and can't be bothered to be clear, or there's nothing there. The demand for simple words forces the question. People who understand what they do can nearly always say *something* plain about it: “We collect plastic bottles from restaurants and sell them to a factory.”
+
+      **Third, to make something simple, you have to know what matters.** A beginner who's asked about a football match tells you everything in order: this player passed, then that one, then the ball went out. Someone who understands football says, “They lost because their two central defenders kept getting pulled out to the left.” The second version is shorter *because* the person knows which of the thousand events decided the match. You can't cut a thing down unless you know which parts are holding it up.
+
+      **Fourth, it keeps experts honest.** If a doctor, a lawyer or a government minister can't tell ordinary people in ordinary words what they are doing and why, then ordinary people can't check them. The saying is a small piece of protection for everybody else.
+
+      These are four good reasons. If you'd stopped here, you would probably think that the matter was settled. That's what it feels like to hear only one side, and the feeling isn't a sign that the side is right.
+  - title: "The case against: knowing more than you can say"
+    body: |
+      Now for the other side. Begin with something you can do.
+
+      If you can ride a bicycle, explain how you keep from falling over. Be exact. When you start to tip to the left, what do you do with your hands, and when, and by how much?
+
+      Most people who ride perfectly well can't say. Some will say, “I lean the other way.” Riders actually do something less obvious: they steer a little *towards* the side they're falling to, which brings the wheels back underneath them. You've done that many thousands of times. Your body knows it. You may be learning it in words only now.
+
+      The scientist and philosopher Michael Polanyi put this in one sentence in 1966: “we can know more than we can tell.” He called this kind of knowledge **tacit**, which means silent or unspoken.
+
+      A story from Japan shows how real it is. In 1985, a company called Matsushita was trying to build a machine that would make bread at home. The hard part was the kneading, the pressing and folding of the dough. However the engineers built it, the machine's bread wasn't good. Bakers could do it beautifully, but they weren't able to tell the engineers what was missing.
+
+      So a member of the team, Ikuko Tanaka, went and became an apprentice to the head baker at the Osaka International Hotel, who was said to make the best bread in the area. She didn't interview the baker. She made bread alongside the baker, copying and practising. After some time she noticed something. The baker wasn't only stretching the dough, but *twisting it while stretching*. She brought this back to the engineers. It took about a year of trial and error, but they built a machine that could do the twisting stretch.
+
+      Think about what this means for our saying. The baker could not explain what made the bread good. By the rule on the poster, the baker didn't understand bread. But the knowledge was certainly *there*. It was real enough that a company spent a year copying it into metal.
+
+      The philosopher Gilbert Ryle had made a related point in 1949. He said that **knowing how** to do something is different from **knowing that** something is true. You could read every book about swimming, and pass any written exam on it, and still sink. The swimmer beside you may never have read a word.
+  - title: "The case against: explaining well and being wrong"
+    body: |
+      The tailor and the baker show that you can understand without explaining. What about the other way round? Can you explain beautifully without understanding?
+
+      Certainly. You've met such people. Here is one.
+
+      “Why is it hot in some months and cool in others? It's very simple. The Earth goes round the Sun in a path that isn't a perfect circle. When we're closer to the Sun, it's hot. When we're further away, it's cool.”
+
+      This is clear, it's short, it uses no difficult words, and a child could follow it. It's also wrong. If distance were the reason, the whole Earth would be hot at the same time. But when it's summer in London, it's winter in Johannesburg, and both cities are on the same planet at the same distance from the Sun. (The real cause is that the Earth is tilted, so that each half takes its turn at leaning towards the Sun.)
+
+      So a simple explanation can be simple *because* something has been left out. Being easy to follow is a fact about how it's told. It tells you nothing about whether it's true.
+
+      It gets worse, because of something in us. When a thing is easy to take in, we like it more and trust it more. You saw this on day 1: a smooth feeling gets mistaken for understanding. A confident speaker with a clean, simple story gives a whole roomful of people that feeling at once. The saying on the poster would tell us that this speaker *understands*. It gives the smooth talker a certificate.
+
+      Compare that with an honest scientist who says, “It depends on three things, and we aren't sure about the third.” That's harder to listen to, and it may be much closer to the truth.
+  - title: "The case against: simple for whom?"
+    body: |
+      There's one more problem, and it's hidden in the little word “simply”.
+
+      Imagine that you understand how to read a photograph's brightness graph, and you want to explain it. To another photographer, you need one sentence. To somebody who has never held a camera, you need ten minutes. To a four-year-old, you can't do it at all today. Your understanding hasn't changed from one listener to the next. What changed is the *listener*.
+
+      So “I couldn't explain it simply” may say something about you, or about the person listening, or about how far apart you are, or about how much time you had.
+
+      There's also a skill involved which has nothing to do with the subject. In 1990, a psychology student at Stanford University, Elizabeth Newton, ran a charming experiment. She asked people to tap the rhythm of a well-known song on a table with their fingers, while someone else tried to guess the song. Tappers chose easy songs, such as “Happy Birthday”. They expected listeners to guess right about half of the time.
+
+      Of 120 songs tapped, the listeners got **three**.
+
+      The tappers were astonished. How could anyone miss it? But a person who's tapping hears the whole song in their head. The listener hears *tap, tap, tap-tap, tap*. The tapper knew the song perfectly. The knowledge itself was what made it hard for them to notice how little was getting across.
+
+      This is known as the **curse of knowledge**. Once you know something, it's hard to imagine not knowing it. This is why a brilliant engineer can be a terrible teacher. The engineer isn't lacking in understanding. If anything, they've had it for so long that they've forgotten what it was like to be without it.
+  - title: So who wins?
+    body: |
+      Let's put the evidence in one place.
+    table:
+      columns: ["Who", "Can do it?", "Can explain it?", "What the saying says"]
+      rows:
+        - ["The tailor", "Yes", "No", "Doesn't understand"]
+        - ["The baker", "Yes", "No", "Doesn't understand"]
+        - ["The seasons expert", "Can't predict correctly", "Yes, beautifully", "Understands"]
+        - ["The engineer who teaches badly", "Yes", "Only to other engineers", "Doesn't understand"]
+        - ["Someone who fails to explain a zip", "No", "No", "Doesn't understand"]
+    after: |
+      Go through them one at a time, and look at what comes last. The saying gives a sensible answer in the last row only. In the other four, it's either wrong or at least very unfair.
+
+      It would be easy to say, “So the saying is rubbish.” But remember day 3. When a counterexample breaks a rule, dropping it is only one of four choices. The case *for* the saying was strong, and none of its four points has gone away. Explaining really does find gaps. Jargon really does hide emptiness.
+
+      When both sides of an argument have good points, it's often because one word is doing two jobs. Here that word is **“understand”**. Let's split it.
+
+      - **Skill:** being able to do the thing well.
+      - **Explanation:** being able to say how it works, and why.
+      - **Teaching:** being able to get it across to a particular person.
+
+      The tailor has the first. The engineer has the first and the second. A good teacher has the second and the third, and may be only average at the first; many great football coaches weren't great players. The seasons expert appears to have the second, but what they have is a *false* explanation, told well.
+
+      Most of the quarrel disappears once we've done this. People who love the saying are thinking about the second meaning. People who hate it are thinking about the first. They could shout at each other all night, and each would be right about something different. If you remember one thing from today for use in ordinary arguments, let it be this: **before you argue about whether a sentence is true, check whether you both mean the same thing by its most important word.**
+  - title: How to shrink a claim until it's true
+    body: |
+      Now let's repair the saying. The method is worth learning because big claims are everywhere, and most of them are half right.
+
+      We'll practise on a different one first: **“Travel makes you wiser.”**
+
+      *Attack it.* Some people travel for years, stay in the same kind of hotel everywhere, and come home with every opinion they set out with. So travel by itself doesn't do it.
+
+      *First repair:* “Travel sometimes makes some people wiser.” This is true, and useless. You could say the same about marriage, prison or eating fish. **When a claim has been made so careful that nothing could prove it wrong, it has stopped saying anything.** This is the mistake that cautious people make.
+
+      *Ask what was doing the work.* When travel did change someone, what happened? Usually they weren't just looking at new things. They had to live among people who did ordinary things differently, and they had to depend on them.
+
+      *Second repair:* “Living among people who do ordinary things differently, and needing their help, shows you which of your habits were only habits.” This says what has to happen and what changes as a result. It could be wrong, so it's worth arguing about.
+
+      *See whether it reaches further.* If that's what does the work, then you don't need an aeroplane. Moving in with your in-laws should do it. So should joining the army, or changing from an office job to a market stall. That feels right! And it's a sign of a good repair. It covers *less* than the first claim in one direction (hotel tourists are out) and *more* in another (in-laws are in).
+
+      So the method has four moves: attack the claim, repair it, check that you haven't made it empty, and ask what is really doing the work.
+  - title: The saying, repaired
+    body: |
+      Let's use the four moves on our own saying.
+
+      *Attack:* done. The tailor, the seasons and the tapping.
+
+      *What is doing the work?* When trying to explain shows you that you don't understand, what exactly is it that gives you away? You try to say how one step leads to the next, and there's a hole. It isn't that the words are too long. It's that something is *missing*. So “simply” was the wrong word all along. What matters is whether there are gaps.
+
+      And what separates the tailor from the person who can't explain a zip? Neither can explain. But give the tailor a new customer with an unusual body, and the jacket fits. Give the other person a broken zip, and they're lost. One of them can handle a **new case**.
+
+      Now the seasons expert. The explanation is smooth. Ask about a new case, “So when it's summer in London, what is it in Johannesburg?”, and it gives the wrong answer.
+
+      The same test sorts out all of them. So here's the repaired version:
+
+      **If you can't say how it works without gaps, there's something about it that you don't understand yet, even if you do it well. And whether you can explain it or not, the fairest test of understanding is a case you haven't met before.**
+
+      It's longer, and it won't fit on a poster. But look at what it can do. It gives the tailor credit for a real and deep skill, and still says that there's something the tailor doesn't know, namely *why* it works. It catches the smooth talker. It doesn't blame the engineer for a four-year-old's confusion. And it keeps the best part of the old saying: if you find a gap when you try to explain, take it seriously.
+  - title: Does the tailor lose anything?
+    body: |
+      You might feel that this is unkind to the tailor. If the jackets fit, who cares about *why*?
+
+      For making jackets, perhaps nobody needs to. But think about what happens in three situations.
+
+      **When something changes.** A new kind of cloth arrives, one that stretches. The old feeling in the hands was built on cloth that didn't. The tailor will have to start gathering experience again, and will spoil some jackets on the way. Someone who knows *why* the left shoulder was cut lower can work out in advance what stretching will do.
+
+      **When it has to be passed on.** The apprentice must stand there for years, because “you'll know when you've done it for some time” is the only lesson on offer. When the tailor retires, a great deal will be lost. Much of what people have known through history has disappeared in just this way. Ikuko Tanaka's work was valuable because she turned what one baker's hands knew into something that could be told.
+
+      **When it stops working.** If the jackets begin to come out wrong, the tailor feels that something is off, and has nowhere to look.
+
+      But it works in the other direction too. Someone with only the explanation is in a worse position still. If you've read about tailoring for a year, please don't cut my cloth. **Skill without explanation is limited. Explanation without skill is only talk.** The strongest position is to have both, and to use each to check the other. When your hands succeed and your explanation says they shouldn't, one of them has something to learn.
+  - title: How to disagree and get something from it
+    body: |
+      We've just had an argument, although nobody raised their voice. It's worth looking at how we did it, because you can use the same steps with a friend, or alone.
+
+      1. **We said exactly what was being claimed.** A lot of arguments are about a sentence that nobody has written down.
+      2. **We made each side strong.** We didn't mock the saying or call its supporters lazy. This is called a **steelman**. It's the opposite of a **straw man**, which is a weak version of someone's view that you build because it's easy to knock down. Beating a straw man teaches you nothing, since nobody ever believed it.
+      3. **We used cases, not feelings.** The tailor, the baker and the tapping did the arguing. A real case is harder to wave away than an opinion.
+      4. **We looked for a word that was doing two jobs.**
+      5. **We ended with a better claim, not a winner.** Neither side got what it started with.
+
+      There's a good test for step 2. Before you answer somebody, tell them what you think they believe, and ask if you've got it right. If they say, “Yes, exactly, and I couldn't have put it better,” you've earned the right to disagree. It's surprising how often they say, “No, that isn't what I meant,” and how often the quarrel ends right there.
+
+      You'll notice that this takes more time than shouting. That's true. Shouting is quicker because it leaves both people exactly where they were.
+  - title: A family argument, done properly
+    body: |
+      Here's an invented example, to show the five steps outside a classroom.
+
+      Bisi is 26 and has a steady job at a bank. She wants to leave it and open a small catering business. Her older brother Femi thinks that it's madness. This is how the conversation usually goes.
+
+      “You're throwing your life away.” “You've never believed in me.” “I believe in *salary*.” “You're just afraid of risk.” “And you're just dreaming.” Somebody leaves the room.
+
+      Now let's try it again.
+
+      **What exactly is being claimed?** Femi says that Bisi shouldn't leave. Shouldn't leave *ever*? No, he admits. He thinks that she shouldn't leave *in March, with two months of savings*. Bisi says that she should start the business. Does it have to be full-time, straight away? She hadn't thought of it as a separate question. Already the disagreement is half the size.
+
+      **Make each side strong.** Femi tells Bisi what he thinks she believes. “You think that if you wait until it's safe, you'll wait for ever, and that nobody builds anything on two evenings a week.” She nods. That *is* it. He had never said it before without making a face. Then Bisi does the same for him. “You think that most food businesses are slow at the start, and that if the money runs out in month three, I'll have to close something which might have worked in month nine.” He's quiet for a moment. It's a better version of his own worry than he had managed himself.
+
+      **Use cases.** They talk about people they really know. An aunt left her job and did well. When they look closer, she'd been selling food at weekends for two years before she left. A friend left with nothing arranged, and was back in an office by Christmas.
+
+      **Look for the word doing two jobs.** It's “risk”. Femi means *the chance of running out of money*. Bisi means *the chance of never finding out*. Both are real. They'd been using one word for two different fears, and each thought the other was denying theirs.
+
+      **End with a better claim.** “Bisi should leave when she has six months of costs saved, *or* when weekend orders reach half of her salary, whichever comes first.” Neither of them walked in with that sentence. It isn't a compromise in which both are a bit unhappy. It answers both fears, and it can be checked: on any given day, they can both look and see whether the time has come.
+
+      They may still be wrong. The numbers might need changing. But look at the difference in what they have at the end: a plan, and a brother and sister who are still speaking to each other.
+
+      Not every argument is worth all this. If you're arguing over where to eat, just eat. Save it for the ones that matter, with the people who matter.
+  - title: When “keep it simple” is a trick
+    body: |
+      One last thing in fairness to people who struggle to be simple.
+
+      Some subjects have several causes that push against each other. Why are some countries poorer than others? Why does one child in a family do well at school while another doesn't? If someone demands an answer in a single sentence, and treats any hesitation as proof that you don't know, they've set you a trap. Whoever is willing to leave out the most will look the wisest.
+
+      You can recognise the trap by what happens to the *leftovers*. An honest simplifier will tell you what has been left out: “Roughly speaking, it's this. It doesn't cover such-and-such, and there's an argument about that part.” A dishonest one, or one who doesn't know any better, tells you that this is all there is.
+
+      This gives you a way to be both simple and truthful, and you'll see it used all through this course. **Say the simple version, and then say where it stops working.** On day 2 we said that moving things blur, and then showed you the cyclist. You can do this in one breath: “It's mostly a money problem, though not only.” Those last three words cost nothing, and they are the difference between simplifying and misleading.
+  - title: Using this in ordinary life
+    body: |
+      Here are a few places where today's idea can save you from a mistake.
+
+      **When you're hiring or choosing someone.** The person who talks best about the work may not be the one who does it best. Give them a small piece of real work, and preferably something slightly unusual. The tailor will do badly in an interview and brilliantly with a needle.
+
+      **When you're learning from someone who can't explain.** Don't conclude that they've nothing to teach. Do as Tanaka did. Stand next to them, do the work, and watch their hands more closely than you listen to their words. Then ask about particular moments (“why did you stop just then?”) and not about the whole skill (“how do you do it?”).
+
+      **When someone's simple explanation delights you.** Enjoy it, and then ask it about a new case. If it's a real one, it will answer.
+
+      **When you can't explain something that you do well.** Don't be ashamed of it, but be curious. There's something in your hands that hasn't reached your head. Finding it will make you better at the thing, and it'll let you give it to somebody else.
+
+      **When you're about to put a clever saying on your wall.** Ask what it would say about the tailor.
+plain:
+  - "Trying to explain is a good test of understanding, but it isn't a perfect one."
+  - "Some people can do a thing and can't explain it. Others explain beautifully and are wrong."
+  - "The fairest test for both is a case they haven't met before."
+  - "Many arguments go on because one word is doing two jobs. Here it was “understand”."
+  - "To repair a claim, find out what was really doing the work, and don't shrink it until it says nothing."
+terms:
+  - { term: Tacit knowledge, meaning: "Knowledge you can use but can't easily put into words, such as how to balance on a bicycle." }
+  - { term: Curse of knowledge, meaning: "Once you know something, it's hard to imagine what it's like not to know it." }
+  - { term: Steelman, meaning: "The strongest honest version of a view you disagree with." }
+  - { term: Straw man, meaning: "A weak version of someone's view, made because it's easy to knock down." }
+questions:
+  - q: The baker couldn't say what made the bread good. How do we know that there was something to be known?
+    a: "Someone else was able to find it and use it. Ikuko Tanaka worked beside the baker, noticed the twist in the stretching, and the engineers built it into a machine. The knowledge was in the baker's hands, not in the baker's words."
+  - q: Why isn't “it's simple and clear” a good reason to believe an explanation?
+    a: "It can be simple because something was left out. The explanation of the seasons by distance from the Sun is clear and wrong. Being easy to follow is about how something is told. Whether it's true has to be tested on cases."
+  - q: What's wrong with repairing “Travel makes you wiser” to “Travel sometimes makes some people wiser”?
+    a: "It can no longer be wrong, so it no longer says anything. You could put almost any word in place of “travel”. A better repair says what does the work: living among people who do things differently and needing their help."
+  - q: You're arguing with a friend about whether someone is “successful”, and you're getting nowhere. What might you check first?
+    a: "Whether you both mean the same thing by “successful”. One of you may mean money and the other a good family life. You could both be right about different things."
+recall:
+  - { prompt: "What did Michael Polanyi mean by “we can know more than we can tell”?", answer: "Some knowledge is tacit. We can use it, as in riding a bicycle or kneading dough, without being able to put it into words." }
+  - { prompt: "What is a steelman, and why bother making one?", answer: "The strongest honest version of a view you disagree with. If you only beat a weak version, you've learned nothing, because nobody believed it." }

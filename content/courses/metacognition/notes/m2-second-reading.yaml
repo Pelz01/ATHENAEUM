@@ -1,0 +1,228 @@
+id: m2-second-reading
+week: 2
+day: 7
+title: Am I getting better, or only lucky?
+question: How can I tell whether I've really improved?
+why: "You try something new, and the next result is better. Does that mean it worked? Today you'll learn to tell improvement from luck and from self-deception, and you'll see the whole week fit together."
+minutes: 21
+sources: [brier-score, fleming-lau-2014, regression-mean, overconfidence]
+parts:
+  - title: Good news, perhaps
+    body: |
+      Chidi (invented, as usual) read Monday's lesson and took a test with twenty questions, saying how sure he was of each answer. On average, he said that he was 80% sure. He got 12 of the 20 right, which is 60%. So he was overconfident, by 20 points.
+
+      He thought about it all week. On Sunday he took another test, with twenty different questions. This time the gap was only 10 points. He'd cut it in half!
+
+      He's delighted, and he wants to tell everyone that a week of attention makes you a better judge of yourself. Should he?
+
+      Before we answer, notice how natural his conclusion is. Something was bad, he worked on it, and it got better. What else is there to say? But by now you've met the flight instructor who was sure that shouting worked, and the teacher whose special lesson improved the five weakest pupils in the class. They could have said just the same.
+
+      There are at least three different stories that could lie behind Chidi's new result. In one of them, he's improved. In the second he's fooled himself. In the third, nothing has happened at all. **From the outside, and from the inside as well, all three look alike.**
+
+      You'll be in Chidi's position many times over the next few years, in learning, in business and in health. So let's take his small result apart with some care.
+  - title: "Story one: he really got better"
+    body: |
+      In the first story, Chidi has learned something true about himself.
+
+      During the week, he noticed that he often said “90%” about things that he'd merely heard many times. So he started asking himself, before each 90, “Do I remember this, or does it only sound right?” On Sunday, he used that question. When he truly remembered, he said 90. When it only sounded right, he said 60.
+
+      If this is what happened, his numbers should show something in particular. It isn't only that the gap has shrunk. His **high-confidence answers should now be right much more often than his low-confidence answers**. The 90s should be nearly all right, and the 60s should be a mixture. His confidence has begun to *mean* something. It goes up and down in the right places.
+
+      You'll recognise this from Monday. It's called sensitivity, and we saw that Bode had it and Ada didn't.
+  - title: "Story two: he just turned everything down"
+    body: |
+      In the second story, Chidi remembers being told that people are overconfident. So on Sunday, whenever he's about to say 90, he says 70. Whenever he's about to say 70, he says 55. He doesn't feel any differently about the answers. He's just subtracting.
+
+      His average confidence drops from 80 to 70. He gets 60% right again. The gap has gone from 20 to 10. He's cut it in half!
+
+      But he can't tell his good answers from his bad ones any better than before. He's like a man whose watch is ten minutes fast and who has learned to subtract ten. It's useful, and he'll catch more buses. But he hasn't learned to tell the time.
+
+      How would you find out which story is true? The gap can't tell you, because it's the same in both. You have to look *inside* the result. Here are the two stories side by side. In both, he takes twenty questions, says he's 70% sure on average, and gets the same number right.
+    table:
+      columns: ["When Chidi said…", "Story one: right", "Story two: right"]
+      rows:
+        - ["About 85% sure (10 answers)", "8 out of 10", "6 out of 10"]
+        - ["About 55% sure (10 answers)", "4 out of 10", "6 out of 10"]
+        - ["Altogether", "12 out of 20", "12 out of 20"]
+        - ["The gap", "10 points", "10 points"]
+    after: |
+      The bottom two rows are the same in both stories. If those were all that you'd been shown, you couldn't have told them apart. The two rows above them are completely different. In story one, when Chidi sounds surer, you should listen to him. In story two, it makes no difference at all how sure he sounds.
+
+      Keep hold of this, because it reaches far beyond quizzes. **A single number at the bottom of the page can hide opposite things.** “Average income went up.” Did everybody get a little more, or did one person get a great deal? “Customers rate us 4 out of 5.” Does everyone think you're fairly good, or do most people love you while a quarter of them never want to see you again? When somebody gives you a total or an average, ask to see what's inside it.
+  - title: "Story three: nothing happened"
+    body: |
+      In the third story, Chidi is exactly the same as he was on Monday. The questions on Sunday just happened to suit him better.
+
+      Is luck really strong enough to do that? Let's work it out.
+
+      Suppose that Chidi's true level never changes, and that on questions of this kind he gets 60% right in the long run. If he took test after test with twenty questions, he wouldn't get exactly twelve each time. Sometimes it would be ten, and sometimes fourteen. A typical wobble is about **11 points** up or down.
+
+      So what's the chance that he'd do at least 10 points better on the second test, *with no improvement at all*? It's about **31 in 100**. Nearly one time in three. And ten points is all that it takes to cut his gap in half.
+
+      A result like Chidi's would turn up quite often in somebody who'd spent the week asleep.
+
+      This surprises people. Twenty questions feels like a proper test. It takes a while, and it gives you a number with a percent sign. But small samples jump about, and they do it far more than we expect. We met this with the coin tosses in the school hall. Here it is again, and this time it has happened to *you*, which makes it much harder to see.
+
+      Remember Friday's money test, too. Imagine that somebody says to Chidi, “A week's income says that your next result will be under 12 points.” I think he'd hesitate. He should.
+  - title: How to tell the three apart
+    body: |
+      So how could Chidi find out which one is his story? Each has its own weak spot.
+
+      **To tell story one from story two, look inside.** Do his surer answers come out right more often than his unsure ones? If so, the improvement is real knowledge of himself. If not, he's just turned the volume down.
+
+      **To tell either of them from story three, take more readings.** There's no clever trick that can do it with only two tests. Luck wobbles. A real change *stays*. If his gap is 20, then 10, then 11, then 9, then 12, something has changed. If it goes 20, 10, 22, 15, 20, nothing has.
+
+      **And ask where he started.** Chidi took an interest in all of this because Monday's score was bad. If it had been good, he might have shrugged and moved on. So he began from a low point, and you know what happens after low points. Some of his ten points would have come back for free.
+
+      Until he has more readings, what's the honest thing to say? It's something like this: “It looks better. It might be luck. I'll try again next month, and I'll look at whether my 90s are doing better than my 60s.”
+
+      I know that this isn't very exciting. You can't put it on a poster. But compare it with, “I've cut my overconfidence in half in a week!” That second sentence is *overconfident*. He'd be making the very mistake that he says he's cured.
+  - title: One score for everything
+    body: |
+      Wouldn't it be useful to have one number that rewards you for both things at once: for knowing a lot, *and* for being honest about how sure you are?
+
+      There is one. A weather scientist, Glenn Brier, suggested it in 1950, as a way of scoring forecasts. It's now used for all sorts of predictions, including the forecasting competition that you read about on Monday.
+
+      It works like this. You say how likely you think something is. Then you see whether it happened. If it did, count it as 1. If it didn't, count it as 0. Take the distance between your number and what happened, and multiply it by itself. **The lower your score, the better.** Zero is perfect, and 1 is as bad as it can be.
+
+      Here's what happens for four people who are asked whether it'll rain. It does rain.
+    table:
+      columns: ["What they said", "Distance from what happened", "Score"]
+      rows:
+        - ["“90% sure it will rain”", "0.1", "0.01"]
+        - ["“70%”", "0.3", "0.09"]
+        - ["“50%. Who can say?”", "0.5", "0.25"]
+        - ["“10%. It won't rain.”", "0.9", "0.81"]
+    after: |
+      Look at how the numbers grow. Being 90% sure and right earns you almost no penalty. Being unsure costs a little. But being **90% sure and wrong**, as in the last row, costs eighty-one times as much as being 90% sure and right.
+
+      That's what the multiplying is for. It forgives small errors and punishes large ones severely. And it means that there's no trick for getting a good score. If you say 90% when you really believe 70%, then in the long run you'll be punished for it. If you say 50% about everything to be safe, you'll get 0.25 every time, for ever, which is the score of somebody who knows nothing. The only way to do well is to know things *and* to tell the truth about how well you know them.
+
+      Do you remember Sade from Monday? She said “90” ten times and was right on six of them, and she said “60” ten times and was right on six. Her score comes to 0.285. If she'd said a plain 60 for all twenty, it would have been 0.24. So her extra confidence made her *worse* than if she'd had none. You can see why this is a useful thing to know about somebody before you lend them money.
+
+      You don't have to go about calculating this. It's enough to carry the shape of it in your mind. **Being unsure costs a little. Being sure and wrong costs a lot.** Life seems to keep score in roughly the same way.
+  - title: What counts as improvement?
+    body: |
+      Let's step back from quizzes. You're spending these months trying to become a better thinker. How will you know if it's working?
+
+      The danger is that you'll use the easiest measure, which is *how you feel*. You'll feel cleverer. You'd feel cleverer after reading anything for three weeks. We've seen that this feeling follows smoothness and familiarity, and it doesn't follow skill. The students who reread the page four times felt cleverest of all.
+
+      Here are four better signs. None needs a test paper.
+
+      **You can do something now that you couldn't do before.** You can explain why ice floats, or why a jam forms on an empty road. You couldn't a month ago. This is the strongest sign, since it isn't a matter of opinion.
+
+      **You notice your mistakes sooner.** At first you'd find out that you were wrong a month later, when somebody told you. Then a day later, in the shower. Then in the middle of the sentence. You're making the same *number* of mistakes, perhaps, but you're catching them earlier and earlier. The gap between making a mistake and seeing it may be the best single measure of a thinking person.
+
+      **Your questions get better.** Compare “Is inflation bad?” with “Who gains from inflation, and who loses?” A person who's learning asks questions that are more exact, and that somebody could actually answer.
+
+      **Things look more complicated, and then simpler.** First the subject seems easy. Then you learn some more, and it becomes a hopeless tangle. If you keep going, a new kind of simplicity appears on the far side, one that you've earned. If you're in the tangle at the moment, it's quite likely that you're in the middle and not lost.
+
+      You'll notice that “I feel less sure than I used to” isn't on the list. Many people think that it's the mark of wisdom. It may be. Or it may be story two. Someone who has merely turned everything down isn't wise. The mark is being less sure *about the right things*.
+  - title: How long should you give it?
+    body: |
+      “Take more readings” is good advice, and it leaves a practical question open. You've changed something. When may you decide whether it's working?
+
+      Look ahead, before you begin, and answer three small questions.
+
+      **How long does it take for the effect to show?** Remember the slow shower. If you've changed how you greet customers, you may see something within days. If you've changed how you eat, it's weeks. If you've started to read seriously, it's months. Judging before then is looking at old water.
+
+      **How much does it jump about by itself?** Look back at the time *before* the change. If your shop takes in between ₦40,000 and ₦90,000 on an ordinary day, then one day at ₦85,000 tells you nothing at all. Add up whole weeks. If your ordinary weeks run from ₦380,000 to ₦440,000 and you now see three in a row above ₦480,000, you have something.
+
+      **What result would make me stop?** Decide this while you're calm. “If I'm not above ₦450,000 for two of the next four weeks, I'll go back to the old way.” Otherwise you'll do what everybody does. When the results are good, you'll stop looking, because you've won. When they're bad, you'll keep looking, because it surely needs a little more time. Stop only on the good days, and *any* change will look like a success.
+
+      That last trick is so common, and so invisible from the inside, that it's worth saying it again. **If you choose when to stop looking, choose before you look.**
+  - title: When the number takes over
+    body: |
+      There's one more way to fool yourself, and it creeps up on people who care about measuring.
+
+      Suppose that a teacher wants pupils to understand history. Understanding is hard to measure, so she counts how many dates they can repeat. It's a reasonable sign: children who understand history generally know some dates. Then she begins to reward them for dates. Soon the pupils are reciting dates all evening. The number goes up and up. And they understand *less* history than before, because all of the time that used to go into stories now goes into lists.
+
+      The number was a good sign of the thing as long as nobody was aiming at the number.
+
+      It happens everywhere. Somebody counts followers, since followers were a sign that people liked the work. Then they work for followers, and the work gets worse. Somebody counts how many books they've read this year, begins to choose thin ones, and reads quickly, so as not to fall behind.
+
+      It could happen here, too. You could take pride in how many days in a row you've opened this course, and rush through a lesson at midnight in order to keep the row unbroken. You'd have kept the number and lost the lesson.
+
+      So measure things, but don't fall in love with the measure. Every now and then ask, **“If this number went up and nothing else changed, would I be glad?”** If more followers and the same work wouldn't make you happy, then followers are only a sign. Look past it, at what it was pointing to.
+  - title: The week on one real decision
+    body: |
+      As we did last Sunday, let's put the whole week to work on one problem.
+
+      Your cousin Ronke wants you to join her in a business selling frozen fish. You'd each put in ₦600,000. She's excited. “It can't fail. Everyone eats fish. My friend made a fortune last year.” You have until Friday to decide.
+
+      **How sure, and what does the number mean? (Monday)** “It can't fail” means 100%. When people are at 100%, they're often wrong one time in five. And how many things have to go right? You need steady electricity, a good supplier, a good spot, honest staff, and enough customers. Say that you're 85% confident of each. Five of those multiplied together come to about **44%**. You haven't found any reason to say no. But “it can't fail” has become “it's a bit less likely than not”, and that calls for a different sort of conversation.
+
+      **Do I really know this, or has it only been repeated to me? (Tuesday)** Ronke has explained the plan to you four times, and it feels very clear now. Put the paper away. What are the steps between your ₦600,000 and the first naira of profit? If you get stuck at “and then we sell it”, you've found the hole.
+
+      **Seen, or heard? (Wednesday)** “My friend made a fortune.” Did Ronke see the accounts? No. Did the friend say so? She said that business was “very good”. So what we have is a cheerful remark at a wedding that has travelled through two people and turned into a fortune.
+
+      **What would we expect if nothing special were going on? (Thursday)** The friend had her great year in a year when many people were buying freezers. Was it her skill, or was it the year? And why did you hear about *this* friend? Because she did well. Ronke must know other people who tried it. Ask about them.
+
+      **What strength does each claim have? (Friday)** Say them aloud with their proper voices. *People here eat a lot of fish*: I've seen it. *Electricity on that street is reliable*: I'm guessing. *We'll break even in six months*: I've no idea, and neither has she.
+
+      **Who can see what we can't? (Saturday)** Somebody within two kilometres of you has been selling frozen fish for ten years. Go and buy some from them on a quiet afternoon. “What do new people get wrong in this business?” It could be the most valuable fish that you ever buy.
+
+      And **today**: suppose that you do it, and the first month goes brilliantly. What will you conclude? One month is a small sample. Don't order the second freezer yet.
+
+      Did this tell you whether to join? No. It didn't, and it can't. What it did was to turn “Do you trust me or not?” into six questions, and most of them can be answered by Friday. You may well end up in the fish business. But you'll have walked in with your eyes open, and you'll still be speaking to your cousin.
+  - title: The tools in one place
+    body: |
+      Here's the second week on a page, to go with last Sunday's.
+    table:
+      columns: ["Day", "Ask yourself", "It protects you from"]
+      rows:
+        - ["1", "If I said this ten times, how often would I be right?", "“100% sure” that's really 80"]
+        - ["2", "Can I bring it back without looking?", "Mistaking a smooth page for learning"]
+        - ["3", "Did I see it, or did I receive it? How many people found it out?", "One witness, repeated"]
+        - ["4", "What would I expect if nothing special were going on?", "Giving credit to whatever you did last"]
+        - ["5", "Does my voice match my evidence?", "Guesses that sound like facts"]
+        - ["6", "Has this expert had quick, clear answers in a regular world?", "Trusting the wrong kind of confidence"]
+        - ["7", "Is it still there when I look again, and what's inside the number?", "Celebrating luck"]
+    after: |
+      If you compare this with last week's table, you'll see a difference in what the two are about. The first week's tools were about **ideas**: can this explanation stand up? This week's are about **you**: how good an instrument are you, and when should you be believed?
+
+      They need each other. There's no use in having excellent ideas if you can't tell which of them you ought to trust. And it's no use being beautifully modest if you've no ideas to be modest about.
+  - title: Being kind to your own instrument
+    body: |
+      This has been a week of bad news about the human mind. You're too sure of yourself. Your memory fills in the gaps. You can't feel yourself forgetting. You see patterns in luck. It might leave you wondering whether you can trust your own head at all.
+
+      So let's end with the other side of it, and it isn't just to be cheerful.
+
+      **Your mind does very well most of the time.** You read this sentence without effort. You can recognise a friend's walk from a hundred metres away. Every day, you judge distances, faces, voices and moods, thousands of times, and nearly always correctly. These lessons collect the *failures*, because failures are where there's something to learn. If you spent a week in a hospital, you'd get the impression that everybody is ill.
+
+      **The mistakes have a pattern.** It's the best thing about them. If your mind went wrong at random, there'd be nothing to be done. But it goes wrong in the same few places: on unfamiliar ground, with small numbers, when a story is pleasant, when nobody corrects you. A road with five potholes in known places is a good road. You learn where they are, and you slow down there.
+
+      **You can look at yourself.** Some other animals may have a little of this. But as far as we know, no other creature can sit down in the evening and think, “I was too sure of myself today.” To look at your own thinking and find a fault in it is an astonishing thing to be able to do. It takes one part of the mind to catch another part out. That's what the long word at the top of this course, *metacognition*, really means: thinking about your own thinking.
+
+      So don't be discouraged by finding errors in your instrument. A scale that didn't know that it was wrong would never be fixed.
+  - title: What comes next
+    body: |
+      For two weeks, we've been collecting tools, and trying them out on photographs, fish, horses and other people's experiments. Most of these had something in common: you didn't mind very much how they came out.
+
+      Next week is different. We'll take the same tools to the places where you *do* mind: the beliefs that you've built part of your life on, the decisions that you're proud of or ashamed of, the opinions that you'd hate to lose. The tools don't change. But your hands will shake a little more.
+
+      It begins with a simple question that's surprisingly hard to answer. *Which of my beliefs would cost me something if it turned out to be wrong?*
+
+      You might let it sit in the back of your mind until tomorrow.
+plain:
+  - "A better result can mean real improvement, or a trick you've played on yourself, or luck."
+  - "With twenty questions, a 10-point jump happens by luck alone nearly one time in three."
+  - "Look inside a total. Two opposite stories can have the same number at the bottom."
+  - "Being unsure costs a little. Being sure and wrong costs a lot."
+  - "A good sign of progress is that you catch your own mistakes sooner."
+terms:
+  - { term: Brier score, meaning: "A score for predictions. It rewards being right and being honest about how sure you were. Lower is better." }
+  - { term: Sample, meaning: "The cases you happen to have looked at. Small samples jump about." }
+  - { term: Metacognition, meaning: "Thinking about your own thinking." }
+questions:
+  - q: Chidi's gap fell from 20 points to 10. How could you find out whether he had only lowered all of his numbers?
+    a: "Look at his surest answers and his least sure ones separately. If he's really improved, the sure ones should be right much more often. If he only turned everything down, there'll be no difference between them."
+  - q: Why can't two tests rule out luck?
+    a: "Results on a small test wobble a lot. Even with no change at all, a second test of twenty questions would come out at least 10 points higher about 31 times in 100. A real change stays when you test again and again."
+  - q: Two people say “50%” and “90%” about something that doesn't happen. Who does worse, and by how much?
+    a: "The one who said 90%. The score is the distance multiplied by itself: 0.9 × 0.9 = 0.81, against 0.5 × 0.5 = 0.25. Being sure and wrong costs more than three times as much here."
+  - q: Someone says, “I'm much less sure about everything than I used to be.” Is this a sign of better judgment?
+    a: "Not by itself. They might only have turned everything down. The sign to look for is that they're less sure about the right things, and still clear about what they really know."
+recall:
+  - { prompt: "What three stories can explain an improved result?", answer: "You really got better, you fooled yourself by some trick such as lowering every number, or it was luck. Look inside the result, and test again several times." }
+  - { prompt: "In the Brier score, why does “90% sure” and wrong cost so much?", answer: "The distance from what happened is multiplied by itself, so large errors are punished far more than small ones: 0.81 for being 90% sure and wrong, 0.01 for being 90% sure and right." }

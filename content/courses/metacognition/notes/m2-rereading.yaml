@@ -1,0 +1,232 @@
+id: m2-rereading
+week: 2
+day: 2
+title: Why the harder way works better
+question: Why does the way of studying that feels worse work better?
+why: "You're going to spend hundreds of hours reading. It would be a pity to forget most of it. Today's notes are about what makes things stay, and why our own feelings point us in the wrong direction."
+minutes: 20
+sources: [roediger-karpicke-2006, karpicke-blunt-2011, dunlosky-2013, murre-dros-2015, spacing-effect]
+parts:
+  - title: Two students and a page about otters
+    body: |
+      Two students have to learn a page about sea otters. They both read it once, carefully.
+
+      Then the first student reads it again. And again. By the fourth time, the page feels like an old friend. Every sentence is familiar, and nothing causes any trouble.
+
+      The second student reads it once and puts it away. Then they try to remember everything that was in it, without looking. It's unpleasant. There was something about fur, and something about how much they eat. How much was it? They try again a while later, and then once more. It's just as awkward each time.
+
+      A week later, both are asked to recall as much as they can. Who will do better?
+
+      If you ask the students themselves, right after they've studied, the ones who reread are the more confident. And you can see why. They've been over the page four times. The other one has spent most of the time discovering what they'd forgotten.
+
+      This isn't a made-up story. Henry Roediger and Jeffrey Karpicke did this with university students in 2006, and what they found has changed how many people think about learning. Here are their results.
+  - title: What happened
+    body: |
+      In one experiment, 180 students learned a short passage in one of three ways. Each had four periods of the same length.
+
+      - The first group **read** in all four.
+      - The second group **read** in three, and in the last they put the passage away and tried to **recall** it.
+      - The third group **read** in only the first period, and spent the other three trying to **recall** it.
+
+      Then half of each group was tested five minutes later, and the other half a week later. The table shows how much of the passage they could remember.
+    table:
+      columns: ["How they studied", "After 5 minutes", "After 1 week"]
+      rows:
+        - ["Read, read, read, read", "83%", "40%"]
+        - ["Read, read, read, recall", "78%", "56%"]
+        - ["Read, recall, recall, recall", "71%", "61%"]
+    figure: forgetting
+    after: |
+      Read the middle column first. After five minutes, rereading *wins*. If the exam is in five minutes, go ahead and reread.
+
+      Now look at the last column. After a week, the order has turned upside down. Those who read it again and again have lost more than half of what they had. Those who recalled have lost very little.
+
+      There's more. During the experiment, the first group went through the passage about fourteen times on average. The third group went through it about three and a half times. So the winners had *seen* the material about a quarter as often as the losers.
+
+      And before the final test, the students were asked how well they thought they'd remember the passage in a week. The first group was the most confident, and the third was the least. **They had it exactly backwards.**
+  - title: Why our feelings get it wrong
+    body: |
+      You've met this problem from several sides by now. While you're studying, there's no way to feel how much you'll remember next week. So your mind answers an easier question: *how smoothly is this going right now?*
+
+      Rereading goes very smoothly. The words are familiar, you can almost say what's coming next, and you take that ease to mean “I know this”. But what you've learned is to *recognise the page*. On the day when you need it, there won't be a page. There'll be a question, or a customer, or a conversation, and you'll have to find the thing inside your own head with nothing in front of you.
+
+      That's what the students who recalled had been practising. They weren't only putting the information in. They were practising *getting it out*.
+
+      Think of your memory as a big field covered in tall grass, with something useful at the far side. Rereading is like having the thing carried to you again and again. You see it clearly, and you never learn the way. Recalling is like walking there yourself. The first time you get lost and scratched. But your feet flatten the grass, and the second time there's a faint path. By the fourth time, there's a road.
+
+      The picture also explains the bad feeling. The scratches *are* the learning. If it's completely easy, you're probably not making a path.
+  - title: What about real understanding?
+    body: |
+      Here's a fair objection. “Fine, but that's just memorising. I don't want to repeat facts about otters. I want to understand things.”
+
+      In 2011, Karpicke and another colleague, Janell Blunt, tested this. They took a method that many teachers recommend for deep understanding: drawing a **concept map**, in which you write the ideas in bubbles and draw lines to show how they're connected. You do it with the text open in front of you. It looks like serious thinking, and it is.
+
+      One group studied a science text by making a concept map. Another group read it, put it away, recalled as much as they could, read it again and recalled once more. Both had the same amount of time.
+
+      A week later, they weren't only asked for facts. Some of the questions needed them to draw conclusions that the text hadn't stated.
+
+      The group that had recalled got about **67%**. The group that had drawn maps got about **45%**. Recalling won on the facts, and it won on the questions that needed thinking.
+
+      Once again, the students had expected the opposite. They'd predicted that recalling would be the *worst* of the methods.
+
+      Why should pulling something out of memory help you to understand it? Because when you rebuild it, you can't just copy. You have to ask yourself, “What came next? Why did that lead to this?” You put it together again from the inside. When you draw a map with the book open, you can move words from the page to the paper without their passing through you at all.
+
+      This doesn't mean that drawing maps is bad. It means that *anything* you do with the book open is easier than it looks. Try drawing the same map with the book closed, and it becomes recall.
+  - title: The man who learned nonsense
+    body: |
+      The next piece of the story is much older. It starts with one of the most patient people in the history of science.
+
+      Around 1880, a German scholar named Hermann Ebbinghaus wanted to measure forgetting. The trouble was that some things are easier to remember than others, since they remind us of something. So he invented thousands of meaningless syllables, things like *wux* and *caz*. He learned long lists of them until he could say them without a mistake. Then he waited: twenty minutes, an hour, nine hours, a day, two days, six days, a month. And then he learned the list again, and measured how much less work it took the second time.
+
+      He was the only person in the experiment. He did this for years.
+
+      What he found is known as the **forgetting curve**. Most of the loss comes at the very beginning. A great deal goes in the first hour, and more by the next day. After that, the loss slows down, and whatever has lasted for a week tends to last much longer.
+
+      You might wonder whether a result from one man in 1880 can be trusted. In 2015, two researchers in Amsterdam repeated the whole thing. One of them spent 70 hours learning and relearning nonsense syllables, in just the same way. The curve came out very much the same. (It's still only a few people, and nonsense isn't what you want to learn. Things that mean something to you fade more slowly.)
+
+      The curve carries a piece of good news. If most of the loss comes early, then a small effort *early* is worth a lot. Going over something the next day, just as it's slipping away, saves more than an hour's work a month later when it's gone.
+  - title: Spread it out
+    body: |
+      This leads to the second big finding. Suppose that you have two hours to learn something. You could spend them all on Sunday. Or you could do half an hour on Sunday, half on Tuesday, half on Friday, and the last half the week after.
+
+      It's the same two hours. Does it make a difference?
+
+      A very large one. Researchers put together the results of many experiments comparing study in one sitting with study that was spread out. In **259 of 271** comparisons, spreading it out won. There aren't many findings about the human mind as steady as that.
+
+      And, of course, it feels worse. If you study for two hours in one go, the end of the session is wonderful. It's all there, warm and fresh. When you come back on Tuesday, you find that a third of it has gone, and you feel stupid. You aren't. You've come back at just the right time. Pulling something back when it's *half* gone makes the path much deeper than walking it again when it's still fresh.
+
+      So forgetting a bit isn't the enemy of learning. It seems to be part of how it works. If you never let anything begin to fade, you never get to practise bringing it back.
+
+      How far apart should the sessions be? There's no exact answer, but it helps to match the gap to how long you want to keep it. For next week, come back tomorrow. For next year, come back tomorrow, then next week, then next month.
+  - title: Forgotten isn't the same as gone
+    body: |
+      There's a detail in how Ebbinghaus measured forgetting that most people never hear about, and it's the most hopeful part of the story.
+
+      He didn't ask himself, “How many of these syllables can I still say?” After a month, the answer might well have been none. He asked something cleverer: “How much *less* work is it to learn this list now than it was the first time?” If a list had taken 20 minutes to learn, and a month later took 16, he had **saved** four minutes. So something was still there. He couldn't say the list. He couldn't feel that he knew it. And yet his mind had kept a part of the work.
+
+      Even after 31 days, there was a saving.
+
+      This happens to you, too. You studied chemistry at school and you'd swear that it has all gone. Pick up the book again, and it comes back far more quickly than it could for someone who had never seen it. You spoke a little Hausa as a child, and now you can't put a sentence together. Spend a month in Kano and you'll be ahead of everyone who's starting from nothing.
+
+      So there are really two questions about anything you've learned. *Can I reach it right now?* And *is it still in there?* The first goes up and down from day to day. The second changes much more slowly.
+
+      This should take some of the sting out of forgetting. When you open a lesson from three weeks ago and find that you can't remember a thing, you haven't wasted your time. You've lost the way in, and the house is still standing. A few minutes will bring back what took you half an hour, and the next time it'll stay longer.
+
+      And it should change how you think about old subjects that you “used to know”. They're the cheapest things in the world for you to learn.
+  - title: What about underlining?
+    body: |
+      In 2013, the psychologist John Dunlosky described what he and his colleagues had found when they went through the research on ten popular ways of studying. They wanted to know which ones really work, for many kinds of student and many kinds of material.
+
+      Two came out on top. You've just met them: **testing yourself** and **spreading your study out**.
+
+      Among those that did poorly were the ones that most of us use most: underlining, highlighting and reading again. It isn't that they do harm. They do little, and they make us feel as if they'd done a lot. A page that has been beautifully marked in yellow looks *learned*. But your hand can underline a sentence while your mind is thinking about lunch.
+
+      If you like a pen in your hand, there's no need to give it up. Just know what underlining is for. It marks a place that you intend to come back to. It's like putting an item in the basket. You still have to pay for it.
+
+      The habit of rereading is so strong because it's comfortable and it isn't completely useless. When you *don't understand* a paragraph, you should certainly read it again, slowly. The mistake is to go on reading what you already understand, in the hope that it'll sink in deeper. It doesn't sink. You have to pull.
+  - title: How to do it with one paragraph
+    body: |
+      Let's see what this looks like in practice. Here's a paragraph.
+
+      > When a river is dammed, the soil it carries settles behind the wall. Farms further down, which used to be renewed by floods, slowly lose their richness. The dam gives power at once, and takes fertility over decades.
+
+      **The comfortable way.** You read it. You nod. You underline “takes fertility over decades”, because it's a nice phrase. Next week you'll remember that there was something about a dam.
+
+      **The better way.** You look away from the page and ask yourself three questions.
+
+      *Why would a dam harm a farm that's a long way from it?* Now you have to rebuild the chain. The river carries soil. The wall stops the water, so the soil sinks there. The floods used to spread that soil over the farms. No floods, no new soil. Every season, the crops take something out, and nothing puts it back.
+
+      *Who gains, who loses, and when?* The city gains electricity now. The farmers lose slowly, later. This is what the writer cared about, and you'd have missed it if you had only collected facts.
+
+      *Where else have I seen this?* Something that gives now and takes later. A loan. Skipping sleep to finish work. Selling the tools to pay the rent. Now the idea has several paths leading to it.
+
+      Then look back at the page. Which bit did you miss? If you forgot that the soil settles *behind the wall*, that's the only bit you need to read again.
+
+      It took perhaps a minute, and no writing at all. You did it in your head. It works while you walk, wash plates or sit in traffic. In fact, it's better there, since the page isn't around to help you.
+  - title: Good questions to pull with
+    body: |
+      “What did I just read?” is a decent start. These work better, because they make you put the thing back together.
+
+      - **What was the main point, in one sentence?** If it takes four sentences, you haven't found it yet.
+      - **Why is that so?** Follow the steps, as you learned in week 1.
+      - **What was the example?** Examples stick well, and they often bring the idea along with them.
+      - **What would the writer say to someone who disagreed?**
+      - **What surprised me?**
+
+      And if nothing comes? Wait. Give it ten or fifteen seconds of honest searching, longer than is comfortable. Something often floats up. If it doesn't, look at the page. The trying wasn't wasted. A thing that you've searched for and failed to find goes in much deeper when you finally see it. You've probably noticed this with a name that was on the tip of your tongue all evening. Once somebody tells you, you don't forget it again.
+
+      One important point: do look back and check. Recalling makes things stick, and it will happily make a *mistake* stick as well. In the experiment with the otters, the students weren't corrected, and it still helped. But for anything that matters, look.
+  - title: Beyond books
+    body: |
+      This isn't only about studying. Anything that you'd like to have in your head when you need it works in the same way.
+
+      **Names.** You meet someone, hear “Ngozi”, say, “Nice to meet you,” and it's gone in ten seconds. Try pulling. A minute later, while the person is talking to somebody else, ask yourself, “What was her name?” Do it again on your way home, and once more the next morning. Three small pulls, and you'll have it next month.
+
+      **A talk or a presentation.** Most people prepare by reading their notes over and over. It feels better each time. Then they stand up, and the first sentence isn't there. Put the notes face down and give the talk to the wall, badly. It'll be horrible the first time. That's the horrible one you *would* have given on the day.
+
+      **A new language.** Listening again to a word that you know feels like progress. Looking at a cup and trying to find the word for it *is* progress.
+
+      **A skill.** After somebody has shown you how to do something on a computer, don't ask them to show you again. Say, “Let me try, and you watch.” You'll get stuck at step three, and now you both know where the hole is. Watching a second time would have hidden it.
+
+      **A sermon, a film, a good conversation.** On the way home, ask, “What were the two best things in that?” If you never ask, most of it will be gone by tomorrow, and all you'll have left is that it was good.
+
+      In every one of these cases there's a comfortable choice and a scratchy one. And in every one, the comfortable choice is the one where the information is still in front of you.
+  - title: Why nobody told you
+    body: |
+      If the evidence is as clear as this, why do so many people still prepare for exams by reading the same pages until two in the morning?
+
+      Partly because it *works*, for a very short time. Look at the table again. Five minutes after studying, rereading was ahead. If you cram all night and the exam is at nine, you may do well. You pass, so you decide that your method is good. Nobody tests you again in March. If they did, you'd find very little left. The exam rewarded you for the method, and hid what the method had cost.
+
+      Partly because the better way is discouraging. Imagine telling a child, “Try to remember it without looking.” The child gets four things out of ten and feels like a failure. Then let the child reread, and they feel clever. A kind teacher, or a kind parent, will naturally choose the way that makes the child feel clever.
+
+      And partly because we never compare. You've only ever studied each thing in one way. You don't get to see the other you, who did it differently. This is the question from the sixth day of last week: compared with what?
+
+      So this is one of those cases where your own long experience can mislead you. You've studied for years, and you know what feels right. But no one ever showed you the results after a week, with your two methods side by side. It took an experiment to do that.
+  - title: Where this stops being true
+    body: |
+      Having told you all this with some enthusiasm, I should show you the limits.
+
+      **These were short texts and short waits.** The passages were about 250 words long, and most of the tests came after two days or a week. Learning a profession takes years. It's reasonable to think that the same thing holds, and there's a lot of other evidence in its favour, but this experiment didn't test it.
+
+      **You have to understand it first.** Recalling something that you never understood only trains you to repeat nonsense. Ebbinghaus could do it for years. When a page is confusing, first get clear: read slowly, look for an example, ask someone. Only then close the book.
+
+      **It isn't the only thing that matters.** Being interested matters. Sleep matters. Having something to connect it to matters a great deal. Someone who has kept goats will remember a page about goats with no method at all.
+
+      **Not everything deserves it.** You'll read many things for pleasure, or to get a general idea, and that's a fine way to read. If you turned every article into an exam, you'd soon hate reading. Save this for the ideas that you want to own.
+  - title: How to use these notes
+    body: |
+      So what should *you* do with this course? You asked for good notes to read, and that's what these are. You don't have to write, record or hand in anything. But the reading will be worth far more if you add a few quiet minutes of pulling.
+
+      1. **Read a lesson once, properly.** Don't rush, and don't underline.
+      2. **When you finish, look away and go back through it.** What were the main parts? What was the story in each? The titles make good hooks. Do this in your head.
+      3. **Try the questions at the end before you tap on them.** That's what they're for. The answer is hidden so that you have the chance to pull first.
+      4. **The next day, before you start the new lesson, spend one minute on the last one.** What was it about? Which example do you remember? A minute is enough.
+      5. **A week later, come back to anything that you'd like to keep.** Don't start by rereading. Start by asking yourself what it said. Then open it and look at what you'd lost.
+
+      It's going to feel a bit worse than simply reading on. You'll have moments of thinking, “I've forgotten everything.” When that happens, remember the students in the third group. They felt the same, and they were the ones who still had it a week later.
+
+      Shall we test that, right now? Without looking back: how many of the 271 comparisons were won by spreading study out? What was the German scholar learning? What happened after five minutes that *didn't* happen after a week?
+
+      If you had to search for a moment, good. That was the path being made.
+plain:
+  - "Rereading feels better and works for a few minutes. Trying to recall feels worse and works for weeks."
+  - "We judge learning by how smooth it feels, and the feeling misleads us."
+  - "Most forgetting happens early, so a short return the next day is worth a lot."
+  - "The same hours spread over several days beat one long sitting almost every time."
+  - "Understand it first. Then look away and pull it back, and check what you missed."
+terms:
+  - { term: Retrieval practice, meaning: "Learning by pulling something out of your memory without looking." }
+  - { term: Spacing, meaning: "Spreading the same amount of study over several days." }
+  - { term: Forgetting curve, meaning: "The way we lose what we learn: quickly at first, then more and more slowly." }
+questions:
+  - q: In the experiment, which group did best after five minutes, and which did best after a week?
+    a: "After five minutes, those who read four times did best, 83% against 71%. After a week, those who read once and recalled three times did best, 61% against 40%."
+  - q: Why does rereading give us such a strong feeling of knowing?
+    a: "The words have become familiar, so reading goes smoothly, and we take the smoothness for knowledge. What we've learned is to recognise the page. We haven't practised finding the ideas without it."
+  - q: A friend says recalling is only good for facts. What evidence could you give?
+    a: "In 2011, students who recalled a science text did better a week later than those who had drawn concept maps, about 67% against 45%, and this included questions that asked for conclusions the text hadn't stated."
+  - q: You come back to something after two days and find you've lost a third of it. Has the method failed?
+    a: "No. Bringing something back when it has partly faded is what makes it last. If it were all still fresh, there'd be little to gain by going over it."
+recall:
+  - { prompt: "In Roediger and Karpicke's experiment, what happened to rereading and recalling after a week?", answer: "The order turned round. Rereading was ahead after five minutes (83% against 71%), but after a week recalling was ahead (61% against 40%)." }
+  - { prompt: "Which two study methods came out best in Dunlosky's review?", answer: "Testing yourself, and spreading your study over time. Highlighting and rereading did poorly." }

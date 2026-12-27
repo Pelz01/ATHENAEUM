@@ -1,0 +1,248 @@
+id: m2-field
+week: 2
+day: 6
+title: What an expert sees
+question: What does an expert see that I don't?
+why: "Two people can look at the same thing and one sees far more. Today is about what's in that difference, when you can trust it, and how to get some of it for yourself."
+minutes: 20
+sources: [chess-expertise, drew-2013, kahneman-klein-2009, curse-of-knowledge, klein-rpd]
+parts:
+  - title: The same head, twice
+    body: |
+      You're sitting in a barber's shop, waiting your turn. (The shop and the barber are invented.) A boy climbs into the chair. You look at him. What do you see? A boy with a lot of hair.
+
+      The barber looks for perhaps two seconds and picks up a different clipper from the one he used last. “Hm,” he says.
+
+      What did the barber see? If you asked him afterwards, he might tell you. The hair at the back grows in two directions, round a small whirl. If he goes straight up with the clipper, it'll look fine today and patchy tomorrow. The head is flatter on the left side. And the boy won't sit still, so the straight line at the front had better be left to the end.
+
+      The light that reached your eyes was the same as the light that reached his. There was nothing hidden. All of it was in front of you, and you didn't see it. It isn't that you weren't paying attention. You could stare at that head for ten minutes and still have only “a lot of hair”.
+
+      This is one of the strangest and most encouraging facts about learning. **Experts don't only know more. They see more.** Knowledge doesn't sit in a store at the back of the mind, waiting to be used. It changes what's there when you open your eyes.
+
+      How does it work? The best evidence comes from people who play chess.
+  - title: Five seconds with a chessboard
+    body: |
+      In 1973, William Chase and Herbert Simon published a study that has become a classic. They showed people a chessboard in the middle of a game, with about two dozen pieces on it, for only a few seconds. Then they covered it and asked people to put the pieces back from memory on an empty board.
+
+      A chess master could put most of them back correctly. A beginner could manage only a few.
+
+      The obvious explanation is that chess masters have wonderful memories. It seems natural: they've trained their minds for years. Chase and Simon found a beautiful way to test it. They did the same thing again, but this time the pieces were scattered over the board **at random**, in positions that would never come up in a real game.
+
+      Now the masters' great advantage almost vanished. They did little better than the beginners.
+
+      So their memory wasn't better in general. It was better for *chess*. Why?
+
+      Think about what happens when you look at this for a moment:
+
+      > T H E D O G R A N H O M E
+
+      It's thirteen letters. You could cover it up now and write them all down, and you'd be right. Now try the same letters in another order:
+
+      > G H D O N E A T R M H E O
+
+      It's much harder, isn't it? Your memory didn't get worse in the last ten seconds. But in the first line, you didn't see thirteen things. You saw *four words*, or even one little scene. In the second there's nothing to hold on to except the letters.
+
+      A chess master looks at the board and sees *words*. This group of pieces is a well-known way of protecting the king. That group is an attack that's about to happen. Where the beginner has twenty-five separate objects to remember, the master has five or six familiar groups. Psychologists call each group a **chunk**. When the pieces are scattered at random, there are no words any more, and the master is left with letters, just like you.
+  - title: What experts have in their heads
+    body: |
+      This gives us a good idea of what expertise is made of. It isn't mainly a stronger brain, a better memory or cleverer reasoning. For the most part, it's **a very large collection of patterns, learned by meeting them many times**, each with a meaning attached.
+
+      The barber has seen thousands of heads. “A whirl at the back” isn't something that he works out. He recognises it, in the same way as you recognise your mother's voice on the phone from a single “hello”. And with the pattern comes what to do about it.
+
+      Gary Klein, a psychologist who has spent his life studying people such as fire commanders and nurses, found the same thing in emergencies. We imagine that an experienced fire commander compares several plans and picks the best. Klein found that they mostly don't. They look at the fire, and it reminds them of a *kind* of fire. One course of action comes to mind. They run it quickly through their imagination, to see whether it would work here. If it would, they do it. If something goes wrong in the imagined version, they change it, or move on to the next idea.
+
+      The beginner is the one who has to compare a long list of options, because no pattern speaks up. This is why experts look so calm and so fast. They aren't thinking more quickly than you are. They have less to think about.
+
+      It also explains a few puzzles about experts.
+
+      **Why they can't tell you how they do it.** Nobody can explain how they recognise their mother's voice. The baker and the tailor from last week weren't hiding anything.
+
+      **Why they're sometimes terrible outside their field.** The collection is about chess, or fires, or hair. It doesn't transfer by itself. You remember how hard that was on the fourth day of last week.
+
+      **Why it takes so long.** There's no summary that you can read in place of meeting the patterns. You can be *told* about the whirl. You still have to see it on a hundred heads before you'll notice it on the hundred and first.
+  - title: The gorilla in the lungs
+    body: |
+      Before we get carried away with admiration, here's the other side.
+
+      Three researchers, Trafton Drew, Melissa Võ and Jeremy Wolfe, worked with 24 radiologists. These are doctors who read scans, and finding small abnormal spots in the lungs is part of their daily work. The researchers gave them sets of scans and asked them to look for exactly such spots. In the last set, they'd put in something extra: a small picture of a **gorilla**. It was 48 times as large as the average spot.
+
+      **Twenty of the 24 didn't see it.** That's 83 in every 100. And the equipment that followed their eyes showed that most of those who missed it had looked *straight at it*.
+
+      How is that possible? These are people with years of training, who can spot a shadow the size of a pea. But this is just the point. They were searching for small, pale, round spots. Their whole trained eye was tuned to that pattern. A gorilla isn't a small, pale, round spot, so it wasn't anything. The eye passed over it, and nothing came up to say, “Stop.”
+
+      To be fair, people with no medical training missed it as well. In fact, they did worse. All of us can fail to see something large and strange when we're busy looking for something else. What the study shows is that **expertise doesn't protect you from it**.
+
+      So the same thing that gives experts their power also gives them their blind spot. Patterns make you see what you've learned to expect, and they can hide what you haven't. A mechanic who has fixed the same fault five hundred times may walk in, see that fault, and miss the odd thing that's really wrong with your car. Sometimes it's the beginner, with no patterns at all, who asks, “Excuse me, what's that gorilla?”
+  - title: When should you believe an expert's feeling?
+    body: |
+      An experienced nurse looks at a baby and says, “Something's wrong. I can't say what.” Would you act on that?
+
+      An experienced investor looks at a company and says, “This one will double. I can feel it.” Would you act on *that*?
+
+      Both have decades behind them. Both are confident. Is there any reason to trust one feeling more than the other?
+
+      For years, two groups of psychologists gave opposite answers. Gary Klein, who studied fire commanders, had seen again and again how good an expert's feeling can be. Daniel Kahneman, whom you met in the story about the flight instructors, had spent his life collecting examples of experts whose feelings were worthless. They could have gone on attacking one another in journals. Instead, they sat down together over several years and tried to find out *where exactly* they disagreed. In 2009 they published the result, and its subtitle says that they had failed to disagree.
+
+      They agreed that an expert's feeling is worth trusting when two things are true.
+
+      **First, the world they work in must have regular patterns.** Babies' bodies do. An infection shows certain small signs before it becomes obvious. If there's nothing regular to learn, no amount of experience can teach it.
+
+      **Second, they must have had the chance to learn those patterns**, which means plenty of practice with quick, clear answers. The nurse sees, within hours, whether the baby really was ill.
+
+      Now take the investor. Share prices move for a thousand reasons, many of them new each time. And the answer comes after years, mixed up with everything else that happened. The feeling may be just as strong as the nurse's. But where could it have *learned* anything?
+
+      And there's one more thing that they agreed on, and it's an important one for this week. **How confident the expert feels isn't a good guide to whether they're right.** The feeling of “I just know” comes in both cases. So don't ask how sure they are. Ask what kind of world they learned in.
+  - title: Sorting the experts
+    body: |
+      Here is that idea turned into something you can use. For each kind of expert, ask the two questions.
+    table:
+      columns: ["Who", "Are there regular patterns?", "Quick, clear answers?", "How far to trust the feeling"]
+      rows:
+        - ["A nurse with sick babies", "Yes", "Yes, within hours", "A long way"]
+        - ["A mechanic listening to an engine", "Yes", "Yes, the same day", "A long way"]
+        - ["A chess master", "Yes", "Yes, the same game", "A long way"]
+        - ["A trader who knows one market street", "Mostly", "Yes, every week", "Quite far, in that street"]
+        - ["Someone who interviews people for jobs", "Some", "Rarely. They never see the ones they turned down.", "Not very far"]
+        - ["Someone who predicts elections years ahead", "Few", "Slow and unclear", "Hardly at all"]
+    after: |
+      The fifth row deserves another look, because it's a trap that many good people are in. Somebody has interviewed people for twenty years. “I can tell in five minutes,” they say. But what have they learned from? They saw how the ones they *hired* turned out. They never found out about those they sent away. Perhaps some of the best people in the city were among them. Half of the answers are missing, and they don't know that they're missing.
+
+      So twenty years of experience can mean twenty years of learning. Or it can mean the same year, twenty times over.
+
+      Put yourself in the table as well. In which parts of your life do you get quick, clear answers? There, your feelings deserve some respect, even when you can't explain them. Where are the answers slow, or missing? There, be careful of how sure you feel, however long you've been at it.
+  - title: Why experts are hard to learn from
+    body: |
+      You'd think that the best person to teach you something would be the one who's best at it. Often it isn't so, and you already know the reason. You met it last week with the people who tapped songs on the table: once you know the song, you can't hear the taps the way a stranger does.
+
+      An expert has two problems when teaching.
+
+      **They skip steps without knowing it.** “First you prepare the surface, and then you paint.” What is “prepare”? For the expert, it's a single thing, a chunk. For you, it's eleven separate things, and nobody has mentioned it. The expert isn't being unkind. They honestly no longer see eleven things.
+
+      **They answer the question that you should have asked.** You ask, “Which camera should I buy?” They reply, “It depends.” It's true, and it doesn't help you. They can see twenty things that it depends on, and they've forgotten that you can't see even one.
+
+      So if you go to an expert and ask, “How do you do it?”, you'll usually get one of three replies. “Practice.” “You just feel it.” Or a long speech about something else. They aren't being lazy. **You've asked them to describe the one thing that has become invisible to them.**
+
+      It's your job, then, not theirs, to ask in a way that makes it visible again.
+  - title: Four questions that open an expert up
+    body: |
+      Let's go back to the barber's shop. The boy has gone, and it's quiet. Here are four kinds of question that work much better.
+
+      **Ask about mistakes.** “What do new barbers always get wrong?”
+
+      *“They watch the clipper. You should be watching the head. People's heads aren't round.”*
+
+      Experts can't see their own skill, but they can see very clearly when somebody *doesn't have it*. A beginner's mistake makes the hidden step stick out.
+
+      **Ask about a difference.** “Was that boy's head harder than the last one?”
+
+      *“Oh yes. It grows in two directions at the back. If I go straight up, it'll look patchy tomorrow.”*
+
+      “What do you look at?” is hard to answer. “What's different about these two?” is easy.
+
+      **Ask about changing the plan.** “When would you do it in another order?”
+
+      *“If he keeps moving, I leave the front line for the end.”*
+
+      Now you've learned a rule that he has never said out loud before, perhaps not even to himself.
+
+      **Say it back wrongly.** “So you always go against the way it grows?”
+
+      *“No, no! Only at the sides. If you do that on top, you'll spoil it.”*
+
+      This is the best of them all. People who can't explain can nearly always *correct*. Say what you think you've understood, plainly, and be ready to be wrong. Each “no, no” is worth ten minutes of explanation.
+
+      Four questions, and we have a way of looking, a hidden problem, a rule for changing plans, and a limit. “How do you do it?” would have given us “practice”.
+
+      Notice something else, too. The barber *enjoyed* it. Most experts are never asked real questions. If you show that you've been watching, and ask about something small and exact, you'll have trouble getting away.
+  - title: An afternoon in the market
+    body: |
+      Let's use the four questions once more, on somebody whose skill is easy to overlook. This is an invented conversation, but you could have one like it tomorrow.
+
+      Mama Sikiru sells tomatoes and peppers from a wooden table. A lorry has just arrived with baskets from the north, and the women are choosing. She walks past the first five baskets, stops at the sixth, puts a hand deep inside, and says, “This one.” It takes her ten seconds. The basket looks just like the others.
+
+      “How do you choose?” gets you a laugh. “I've been doing this since before you were born.”
+
+      So you ask about *mistakes*. “What do people get wrong, when they're new to this?”
+
+      “They look at the top. The man who packed it knows that you'll look at the top.”
+
+      There's a whole theory of business in that sentence. The seller knows what the buyer checks, so what the buyer checks is the only part that has been made nice. That's why her hand went to the bottom.
+
+      You ask about a *difference*. “You passed that basket, and it's redder than this one.”
+
+      “Too red. It's for somebody who'll sell everything today. Today is Tuesday. My own people come on Thursday.”
+
+      So she isn't choosing good tomatoes. She's choosing *tomatoes that will be good on Thursday*. You'd never have guessed that there was a calendar in it.
+
+      You ask about *changing the plan*. “Would you ever take the red one?”
+
+      “If it's the day before a big party, yes. Or if he brings the price down. I'd make it into paste.”
+
+      Then you say it back wrongly. “So harder tomatoes are always better.”
+
+      “Always? No! In the rains, the hard ones rot from inside. You have to smell them.”
+
+      It took about three minutes. We've got a rule about where to look, a rule about timing, two exceptions, and a warning about the season. She has never been to a business school. But she's thinking about what the other side knows, about when the demand will come, about what to do with goods that don't sell, and about how the rule changes with the weather. If you put her words into long ones, you could sell them to a bank.
+
+      It isn't unusual. **The world is full of experts whom nobody has interviewed.** You pass a dozen of them every day.
+  - title: Learning to see
+    body: |
+      Suppose that you want some of this for yourself. How do you grow the patterns?
+
+      **Meet many cases, and not many facts.** If you want to understand what makes a good photograph, one hour with a hundred photographs is worth more than ten hours with the theory. The facts will help you to know what to look for. But the patterns come only from cases.
+
+      **Put cases side by side.** One portrait teaches you little. Two portraits of the same person, one that works and one that doesn't, teach you a great deal, because you can ask what's different. This is the same thing that you learned about ideas in week 1: two examples show you what one can't.
+
+      **Guess first, then look.** Before you hear what the mechanic says, listen to the engine and decide for yourself. You'll be wrong. But now the mechanic's answer has something to correct. If you simply wait to be told, it'll slide past. It's Tuesday's lesson again: pulling beats pouring.
+
+      **Get your answers quickly.** Look for the version of the task in which you find out soon. If you want to learn to judge people's writing, don't start with books that take a year to read. Start with opening paragraphs.
+
+      **Learn the names of things.** You may be surprised to hear me say this, after a whole lesson warning you about words. But once you *have* the thing, a name helps you to see it again. Before someone tells you that there's such a thing as a “whirl”, all hair is only hair. Afterwards, you'll see whirls on the bus. The order matters: first the thing, and then its name.
+
+      **Be patient with the middle.** At some point, you'll know enough to see how bad you are, and not enough to be good. It's unpleasant, and many people stop there. But look at what has happened. You used to look at your photographs and think, “Nice.” Now you see what's wrong with them. Your pictures haven't got worse. **Your eyes have got better, and your hands haven't caught up yet.**
+  - title: What the beginner has
+    body: |
+      It might sound as if being a beginner is simply being without something. Let's finish by being fair to beginners, since you'll be one many times in the next few years.
+
+      A beginner can still hear the taps. If you've just learned something, you know exactly where it was confusing. You remember which word nobody explained. In a year you'll have lost this. So, for somebody a little behind you, *you're a better teacher than the expert is*, for now.
+
+      A beginner asks why. “Why do we always do it on Thursdays?” Everybody stops. Nobody knows. It turns out that there was a reason eleven years ago.
+
+      And a beginner can see the gorilla.
+
+      The best experts seem to know this, and they go out of their way to stay beginners at something. They ask the new person what looks strange. They keep a few questions that they can't answer. They teach, because it makes them hear the taps again.
+
+      So when you're new to something, there are two mistakes you can make. One is to believe that the experts are fools, because you can't see what they see. The other is to believe that you're a fool, because you see something that they don't. Ask about it politely. “I'm new here, so I may have missed something, but what's that?” Most of the time there'll be a good reason, and you'll have learned a pattern. And every now and then the room will go quiet.
+  - title: One street, two walkers
+    body: |
+      Here's a last picture to take with you.
+
+      Two people walk down the same street in the evening. One is an electrician. She sees that somebody has joined a wire badly, up on that pole, and that the whole row of shops is hanging from a single line. The other one bakes. He notices that three different places are selling bread, that one of them has already sold out at six o'clock, and that the bread in the second window is yesterday's.
+
+      Each of them would swear that they'd seen the street. Each saw a different one. And then there's everything that neither of them noticed, such as the birds, or the sick tree, or the child who's always sitting alone on that step.
+
+      As you study more subjects, this is something you'll gain that's hard to put on a certificate. **You'll walk down the same street, and there'll be more in it.** After some economics, you'll see why the three bread shops stand next to one another. After some biology, you'll see the tree. After some history, you'll ask why the street bends just there.
+
+      People sometimes ask what the use is of learning so many different things. This is one of the answers. You only get one world to walk through. Each thing that you truly learn to see is another reason to look up.
+plain:
+  - "Experts see more, because they've met thousands of cases and recognise patterns in them."
+  - "Those same patterns can hide anything they aren't looking for."
+  - "Trust an expert's feeling when the field has regular patterns and gives quick, clear answers. Their confidence tells you little."
+  - "Don't ask “How do you do it?” Ask about mistakes, differences and changes of plan, or say it back wrongly."
+  - "To grow your own eye, meet many cases, compare them side by side, and guess before you're told."
+terms:
+  - { term: Chunk, meaning: "Several things that you've learned to see as one, such as letters in a word or a familiar group of chess pieces." }
+  - { term: Pattern recognition, meaning: "Knowing what something is, and often what to do about it, because you've met its kind before." }
+  - { term: Inattentional blindness, meaning: "Failing to see something in plain view because you're busy looking for something else." }
+questions:
+  - q: Chess masters remembered real positions far better than beginners. How do we know that it wasn't simply because they had better memories?
+    a: "When the same pieces were scattered at random, their advantage almost disappeared. A better memory in general would have helped with any arrangement. They were recognising familiar groups."
+  - q: A man has traded shares for thirty years and “just knows” that this one will rise. According to Kahneman and Klein, what should you ask?
+    a: "Whether share prices have regular patterns that can be learned, and whether he's had quick, clear answers about his past feelings. Without both, thirty years of experience and a strong feeling don't mean much."
+  - q: You'd like to learn from a brilliant cook who says, “I just cook.” What could you ask?
+    a: "“What do people get wrong when they make this?” “Why did you add water this time and not last time?” Or say it back wrongly and let the cook correct you: “So you always put the salt in first?”"
+  - q: Why might the newest person in an office notice a problem that everyone else has missed?
+    a: "The others have patterns that tell them what to look for, so anything outside of those can pass unseen, like the gorilla. The newcomer hasn't learned yet what to ignore."
+recall:
+  - { prompt: "What did Chase and Simon find when chess pieces were placed at random?", answer: "The masters' big advantage in memory almost disappeared. Their skill lay in recognising familiar groups of pieces, not in having better memories." }
+  - { prompt: "When can you trust an expert's gut feeling?", answer: "When their field has regular patterns, and they've had plenty of practice with quick, clear answers. How confident they feel isn't a good guide." }

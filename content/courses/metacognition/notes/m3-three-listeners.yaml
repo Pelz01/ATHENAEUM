@@ -1,0 +1,240 @@
+id: m3-three-listeners
+week: 3
+day: 5
+title: One idea, three listeners
+question: Can I change the words without changing the idea?
+why: "Explaining something to different people is one of the best ways to find out what it really is. Today you'll watch one idea being told to a child, a shopkeeper and an expert, and see what has to stay the same."
+minutes: 21
+sources: [curse-of-knowledge, transfer-learning]
+parts:
+  - title: The same story, three times
+    body: |
+      Your uncle has had an accident. He fell off a ladder and broke his arm. He's all right, but he'll be at home for six weeks.
+
+      You tell your grandmother. You begin with, “He's fine, he's fine.” Then you tell her what happened, slowly, and you leave out how high up he was.
+
+      You tell his boss. You begin with, “He'll be away for six weeks.” You mention the doctor's letter. You don't mention the ladder at all, unless you're asked.
+
+      You tell his small daughter. “Daddy hurt his arm, and the doctor has put a hard white cover on it so that it can get better. You can draw on it.”
+
+      Three completely different stories, with hardly a sentence in common. And *none of them is false*. You weren't deceiving anyone. You worked out, without even trying, what each person already knew, what they were worried about and what they needed to do next.
+
+      So you're already good at this. You've been doing it since you were about five years old. We only lose the skill when we begin to talk about *ideas*. Then, suddenly, we've got one version, usually the one in which we learned it, and we give it to everybody like a school uniform in one size.
+
+      Today we'll take an idea and dress it three times. There are two reasons for doing this. One is that you'll be better understood. The other, which matters more to us here, is that **you'll find out whether you understand it yourself.**
+  - title: The idea for today
+    body: |
+      We need something worth explaining. Let's take **compounding**. It has made some people very rich and many others very poor, and it's behind a lot of things that have nothing to do with money.
+
+      Let's first get it clear for ourselves.
+
+      Suppose you put ₦100,000 somewhere that grows by 10% a year. After one year, you've gained ₦10,000, and you've got ₦110,000. Now, in the second year, how much do you gain? It isn't ₦10,000 again. It's 10% of ₦110,000, which is ₦11,000. The extra thousand came from *last year's gain*. The growth has started to grow.
+
+      It seems a small thing. Here's what it does when you leave it alone.
+    table:
+      columns: ["After", "If you take the ₦10,000 out each year", "If you leave it in"]
+      rows:
+        - ["1 year", "₦110,000", "₦110,000"]
+        - ["10 years", "₦200,000", "About ₦259,000"]
+        - ["20 years", "₦300,000", "About ₦673,000"]
+        - ["30 years", "₦400,000", "About ₦1,745,000"]
+        - ["40 years", "₦500,000", "About ₦4,526,000"]
+    figure: compound
+    after: |
+      (The middle column counts what you've taken out together with what's still there.)
+
+      For ten years, there's not much to see between the two. After forty, one is nine times as large as the other. Nothing changed along the way. It was 10% every year. The difference is only that in one of them, *what came out was put back in*.
+
+      That last phrase is the heart of it. Everything else in the table comes from there. Keep it in mind, because we're about to change almost all of the words.
+  - title: First listener, a child
+    body: |
+      She's seven years old. She doesn't know about percentages or interest, and she's never had a bank account. What does she know? She knows mangoes.
+
+      > “You've got one mango. You could eat it. But if you plant it, and you wait a long, long time, you'll get a whole tree. And the tree gives you ten mangoes!
+      >
+      > “Now you've got ten. You could eat them all. Then next year, the tree gives you ten more. Ten every year. That's nice.
+      >
+      > “But what if you ate only some, and planted the others? Then you'd have more *trees*. And each of the new trees gives you mangoes too. And you can plant some of *those*…
+      >
+      > “After a while, there'd be so many mangoes that you couldn't count them. And you only started with one.”
+
+      Did you notice what we did? There isn't a single number in it that she needs to calculate. There's no word that she doesn't know. And there's a *choice* in it, between eating and planting, which any seven-year-old understands with her whole body.
+
+      What did we leave out? A great deal. Trees take years to grow. Some of them die. You'd run out of land. We didn't say how much more there'd be, or how fast.
+
+      Is it *false*? I don't think that it is. If she learns, one day, that the garden has a fence, she'll be able to add it to what she already has. She won't have to throw anything away.
+  - title: Second listener, a shopkeeper
+    body: |
+      He's 45, and he runs a busy little shop. He's quick with money, he doesn't have long, and he doesn't need mangoes. What does he care about? Customers, and whether next year will be better than this one.
+
+      > “You've got 100 regular customers. Some of them tell their friends about you. Say that every ten customers bring you one new one in a year. So by next year, you've got 110.
+      >
+      > “Here's the interesting part. Those ten new people have friends as well. So the year after, it isn't ten more. It's eleven. Then twelve. It looks like nothing at first. But in seven or eight years, you've got twice as many customers as you have now, and you never paid for an advert.
+      >
+      > “It goes the other way, too. If you're losing one in ten each year and nobody's replacing them, then in seven years you've lost half of them. You wouldn't notice it from one month to the next.
+      >
+      > “So the question I'd ask about your shop isn't, ‘How many customers have I got?’ It's, ‘Does each one bring somebody, or not?’”
+
+      It's the same idea. What's come out goes back in, and brings more. But this time there are numbers, since he likes numbers. There's a warning in it, because it matters to him. And it finishes with a *question he can use on Monday*.
+
+      What was left out? That in reality, some of those friends already come to his shop. That the street has only so many people in it.
+  - title: Third listener, an expert who doubts you
+    body: |
+      She's an economist. She's heard a hundred people get excited about compounding. You don't need to explain it to her. If you begin with mangoes, she'll look at her watch.
+
+      What does *she* need? She wants to know whether you're aware of where it breaks.
+
+      > “Compounding needs two things: a return, and the chance to put that return back in *at the same rate*. The first is common. The second is the difficult one.
+      >
+      > “A small business can earn 30% on its next ₦1,000,000, because the best opportunities haven't been used yet. By the time that it's putting in its hundredth million, those have gone, and it earns 8%. So real growth curves bend over. And if prices are rising by 20% a year, then 10% a year isn't growth at all.
+      >
+      > “So when someone shows me forty years at a steady 10%, I treat it as an assumption that needs to be defended, and I don't treat it as arithmetic.”
+
+      It's the shortest of the three in the time that it would take you to say it, and it carries the most. It uses words like “return” and “rate” without explaining them, because for her they're boxes with something inside. And look at what it *adds*. The limits that we quietly left out for the child and only hinted at for the shopkeeper have become the main subject.
+
+      Notice too that we didn't try to impress her. An expert isn't impressed by hearing what she knows. **She relaxes when she hears that you know what you don't know.**
+  - title: What stayed the same
+    body: |
+      Let's put the three next to each other and look for what's in all of them.
+    table:
+      columns: ["", "The child", "The shopkeeper", "The economist"]
+      rows:
+        - ["What grows", "Mangoes", "Customers", "Money put into a business"]
+        - ["What goes back in", "Mangoes that you plant", "New customers who tell others", "Profit that's invested again"]
+        - ["What stops it", "Eating them all", "Customers who leave", "Good opportunities running out"]
+        - ["What we left out", "Time, land, disease", "Overlap, the size of the street", "Almost nothing"]
+        - ["What they can do with it", "Save some and plant them", "Look at who brings whom", "Question the steady rate"]
+    after: |
+      The top three rows are the idea. In every version there's something that grows, there's something that goes back in, and there's something that can stop it. If any one of these were missing, it wouldn't be compounding any more. It would just be a story about mangoes.
+
+      That's what today's exercise is really for. When you change *all* of the words, and the audience, and the example, whatever refuses to change is the idea. You've met this before, on the fourth day of the first week. Two different stories with the same structure showed people what one couldn't. Here you're doing it from the other side. You're *making* the different stories, and finding the structure by doing it.
+
+      And if you can't do it? Suppose that you can give the economist's version perfectly, and when the child asks you, your mind goes blank. Then you've learned something important. What you have may be a set of words that experts use with each other, with not much underneath. **The mango version isn't the easy one. It's the one that shows whether you've got the idea or only the vocabulary.**
+  - title: "Again, with a harder idea"
+    body: |
+      One example is never enough, so let's do it once more, quickly. We'll take an idea that people find really difficult: **regression to the mean**, from last week. Whatever is extreme will probably be less extreme next time, because part of it was luck.
+
+      **To a boy who plays football.** “You know that day when you scored four goals? You were good. But everything went right as well, didn't it? The ball kept bouncing to you. So next week, you'll probably score one or two. That doesn't mean that you've got worse. Four was a *you* day and a *lucky* day at the same time, and you don't get those together very often.”
+
+      **To a mother whose daughter came first in class and then came sixth.** “To come first out of forty, you have to be good, and it also has to be your day. She's still good. If you look at the whole year, she's been near the top every time. I'd worry if she went down and *stayed* down. One sixth place after a first is just what I'd expect.”
+
+      **To a manager who rewards the best salesperson of each month and shouts at the worst.** “Before you decide that shouting works, look at what the worst ones do in a month when you're on holiday. If they come up anyway, then you've been taking credit for the weather.”
+
+      What stayed the same? In all three there's an *extreme result*, there's *a mixture of skill and luck* that made it, and there's *a second time, when the luck is ordinary*. The words “regression” and “mean” didn't appear once.
+
+      And look at what each of them needed. The boy needed not to be discouraged. The mother needed something to watch for. The manager needed a way to check. The idea is the same one, and it did three different jobs. **You can't choose the right words until you've asked what this person is going to do with them.**
+  - title: Leaving out, and putting in something false
+    body: |
+      Each time you make something simpler, you lose something. That's unavoidable. A map that showed everything would be as big as the country. But there are two very different things that can happen when you simplify, and it's worth being strict about the difference.
+
+      **Leaving out** gives people a picture with empty spaces in it. Later, they can fill in the spaces. “Ice floats because it weighs less than the same amount of water.” There's nothing there about molecules, and nothing in it will have to be taken back.
+
+      **Distorting** gives people a picture with something *wrong* in it. “When you're cold, you catch a cold.” “We use only ten per cent of our brains.” It's short, it's memorable, and one day it'll have to be dug out again. That's far harder than putting it in.
+
+      How can you tell which one you're doing? Ask yourself: **if this person learns more, will they have to add to what I've told them, or will they have to unlearn it?**
+
+      The girl with the mangoes will add. She'll add time, and land, and percentages.
+
+      Now suppose that we'd told her, “If you save one naira, you'll be a millionaire.” It's simple and it's exciting. And one day she'll have to be told that it isn't true, and she may decide that everything else you said about saving was nonsense, too.
+
+      Sometimes you can't avoid saying something that isn't *quite* right. Then say so. “It's a bit more complicated than that, but this is good enough for now.” Even a seven-year-old can carry this. In fact, children rather like to know that there's more behind the door.
+  - title: How to find out where someone's standing
+    body: |
+      Before you can choose the words, you need to know where your listener is. It's strange how often we skip this. We'd never give someone directions without asking, “Where are you now?”
+
+      There are three things to find out, and you can usually do it in about a minute.
+
+      **What do they already have?** “Have you come across this before?” isn't a great question, because people say yes to be polite. Try, “What have you heard about it?” You'll learn what they know, *and* what they've got wrong, and the second is more useful. If somebody thinks that inflation means that shopkeepers have become greedy, you can't just add your explanation on top. It will slide off.
+
+      **What do they want it for?** Somebody who asks how a car engine works may be a curious child, or a person who's stuck at the side of a road. Give the second one the child's explanation, and they'll be polite about it for about ten seconds.
+
+      **What do they know well?** This is your best tool of all. A farmer knows about seasons and waiting. A driver knows about gaps and timing. A mother of four knows more about negotiation than most diplomats. Find what they're already an expert in, and build the bridge *from there*. That's how the mangoes got into our story, and the customers.
+
+      And then watch the face. People hardly ever say, “I'm lost.” They say, “Mm. Mm.” They nod a little too regularly. If you see it, don't repeat the same thing more loudly. Go back to the last place where they were really with you, and take a different road.
+  - title: The tapping problem again
+    body: |
+      You may remember the people who tapped songs on a table. They thought that half of their listeners would recognise the song, and only 3 songs out of 120 were guessed. They were hearing the music, and the listeners were hearing taps.
+
+      Every time you explain something that you know well, you're tapping. And because the music in your head is so loud, you honestly can't hear how little is getting out.
+
+      What helps?
+
+      **Say it to a real person.** You can go over it in your head a hundred times and it'll sound better each time, just as rereading does. With a real person in front of you, you find out in the second sentence.
+
+      **Ask them to say it back.** Don't ask, “Do you understand?” Everyone says yes. Ask, “How would you explain it to your brother?” Then listen to what comes. It may be quite different from what you thought you'd said. Don't correct them straight away. What you're hearing is *what you actually said*, as opposed to what you meant.
+
+      **Watch for the word that isn't there.** In your own field, there are words that you've stopped noticing. A photographer says “stop down”, a programmer says “push it”, a tailor says “ease it in”. Each of them would be amazed to be told that this is jargon. Ask your listener to put up a hand at any word that they don't know. The first few will surprise you.
+
+      **Begin with a case, and not with the rule.** “Compounding is growth on previous growth” is a tap. “You've got one mango” is a song.
+  - title: When it doesn't survive
+    body: |
+      Sometimes you'll try this with an idea that you're fond of, and it won't go. You try to tell a child, and it comes out as nonsense. You try to tell a shopkeeper, and he says, “So what?” What does it mean?
+
+      There are three possibilities.
+
+      **You haven't understood it yet.** That's the most common one. There's a hole, and the long words were covering it. Good. Go back and read, now that you know which part to look at.
+
+      **You haven't found the right example yet.** The idea's clear to you, but you've got only one way in. Look for a second example, far away from the first. When you've got two, a third will usually come by itself.
+
+      **There's nothing there.** This one is rarer, and it's worth keeping in mind. Some sentences sound deep, and fall apart as soon as you change the words. “The brand must authentically inhabit its own narrative.” All right. Tell that to a seven-year-old. If you try really hard, you may get to “be yourself”, or perhaps “don't tell lies”. Those are fine things to say. But then that's all that it ever said.
+
+      It makes this a good test for *other people's* ideas, too. When you hear something that sounds impressive and you aren't sure why, try to translate it, in your head, for a shopkeeper. A real idea gets clearer when you do that. An empty one gets smaller and smaller, until you're holding nothing.
+  - title: Explaining when somebody's upset
+    body: |
+      There's a listener that we haven't talked about, and you'll meet this one more often than the economist. It's a person who's frightened, or angry, or hurt.
+
+      A father is in a hospital corridor. A doctor comes out and says, “Your daughter has a fracture of the distal radius, it's minimally displaced, we'll reduce it under sedation.” Every word is correct. What the father hears is a noise, with his daughter's name in it.
+
+      Another doctor says, “She's going to be fine. She's broken her wrist. We need to straighten it, and she'll be asleep while we do it, so she won't feel anything. You can sit with her now.”
+
+      It's the same information. But look at the **order**. The first thing that he needed to know came first. Until he'd heard that, there was no room in him for anything else.
+
+      When someone is upset, the question isn't only “What do they already know?” It's also, “**What are they afraid of?**” Answer that first, even if it isn't logically the first thing. Then give them one thing at a time. Leave out everything that they don't need today. And tell them what they can *do*, even if it's only to sit down.
+
+      Don't confuse this with hiding bad news. If she *weren't* going to be fine, the kind doctor wouldn't say that she was. Someone who's afraid can bear quite a lot of truth. What they can't bear is having to dig it out from under a heap of long words, while they watch your face.
+
+      It's a good test of whether you've understood something. When there's time and everyone's calm, you can talk your way around a gap. When a frightened person is looking at you, you have to know **which one sentence matters most**. To find that sentence, you have to understand the thing very well.
+  - title: Some things really are hard
+    body: |
+      To be fair, let's look at the limit.
+
+      Not everything will fit inside a mango. Some ideas rest on other ideas, which rest on others still. If somebody asks you to explain, in one minute, how the stars produce their heat, then you can say something true and useful. But you can't give them what a physicist has. There's a staircase, and no one can jump to the top.
+
+      So the honest claim isn't that *anything can be explained fully to anyone*. It's that **you can nearly always give somebody a true piece of it, one that's the right size for where they're standing now.** And you can tell them that it's a piece.
+
+      And think about which *direction* you're looking in. It's easy to feel that the economist's version is the real thing, and the others are for people who can't manage it. It isn't so. The three versions are good for different things. If a village wants to save money together, the mangoes will do more for them than the falling rate of return. The economist herself may have the mango somewhere at the back of her mind. Ask experts how they *think* about something, in private, and you'll often hear something surprisingly simple. The long words are for when they talk to each other.
+  - title: Doing it with your own belief
+    body: |
+      Take out the belief that you've been carrying this week. You've made the case against it, and you've turned the evidence round. Now try it on three listeners, in your head.
+
+      **To a child.** “I think that if I…, then…” Which part gives you trouble? If you can't tell a child what will happen and why, then perhaps the “why” is the part that's missing.
+
+      **To someone who's affected by it.** Your business partner, your sister, a customer. What do they need to know in order to act on it? What would they ask first?
+
+      **To someone who thinks that you're wrong,** and who's no fool. You can't begin with the mangoes. Begin with where it breaks. “I know that this hasn't always worked. It didn't work in March. I think that it holds when…”
+
+      If all three come out and the middle stays the same each time, then you know what you believe. If the middle keeps changing, if you tell the child one thing and the doubter another, then you've been carrying two or three different beliefs in one bag. That happens very often. It's nothing to be ashamed of, and it's the sort of thing that you can only find out in this way.
+
+      Tomorrow is the last test, and it's one that you can't argue with. We'll let the world have its turn.
+plain:
+  - "To find the heart of an idea, change all the words and see what refuses to change."
+  - "In compounding, what stays is this: what comes out goes back in, and brings more."
+  - "Leaving things out is fine. Putting in something false isn't. Ask whether they'd have to add to it later, or unlearn it."
+  - "First find out where your listener is standing, and what they already know well."
+  - "Ask people to say it back. What you hear is what you actually said."
+terms:
+  - { term: Compounding, meaning: "Growth that's put back in, so that it grows too." }
+  - { term: Simplifying, meaning: "Leaving things out so that the main point can be seen." }
+  - { term: Distorting, meaning: "Making something easier by saying something that isn't true." }
+questions:
+  - q: ₦100,000 grows by 10% a year. Why is the gain in the second year more than ₦10,000?
+    a: "Because the first year's gain of ₦10,000 is still in there and grows as well. 10% of ₦110,000 is ₦11,000."
+  - q: What are the three things that stayed the same in the versions for the child, the shopkeeper and the economist?
+    a: "Something grows, something goes back in and makes more, and something can stop it. Take one of these away and it isn't compounding any more."
+  - q: “We use only ten per cent of our brains.” Is this simplifying or distorting?
+    a: "Distorting. Someone who learns more about the brain would have to throw it away. A good simplification can be added to later without being taken back."
+  - q: You've explained something and your friend says, “Yes, I understand.” What could you ask to find out?
+    a: "“How would you explain it to your brother?” You'll hear what really got across. It also shows you what you actually said, which may not be what you meant."
+recall:
+  - { prompt: "How do you tell simplifying from distorting?", answer: "Ask whether the listener, on learning more, would only have to add to what you said, or would have to unlearn it. Adding is fine. Unlearning means that you put in something false." }
+  - { prompt: "What is the heart of compounding?", answer: "What comes out goes back in, and produces more." }

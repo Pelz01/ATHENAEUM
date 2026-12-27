@@ -9,24 +9,26 @@ import { Component, StrictMode, useCallback, useEffect, useRef, useState, type R
 import { createRoot } from 'react-dom/client'
 import { App, useRoute, useSettings, useToday } from './lib/hooks'
 import { all, save } from './lib/db'
+import { LESSONS } from './lib/curriculum'
 import { spread } from './lib/recall'
 import { exportBackup } from './lib/backup'
 import { download } from './ui/bits'
 import { Today } from './pages/Today'
-import { Study, Programme } from './pages/Study'
-import { Lesson } from './pages/Lesson'
-import { Library } from './pages/Library'
-import { Practice } from './pages/Practice'
-import { Portfolio } from './pages/Portfolio'
+import { Lessons, Subjects } from './pages/Lessons'
+import { Lesson } from './pages/Notes'
+import { Library, Search } from './pages/Library'
+import { Saved } from './pages/Saved'
 import { Settings } from './pages/Settings'
-import { Welcome } from './pages/Welcome'
 
-const NAV = [['today', 'Today'], ['study', 'Study'], ['library', 'Library'], ['practice', 'Practice'], ['portfolio', 'Portfolio']]
+const NAV = [['today', 'Today'], ['lessons', 'Lessons'], ['library', 'Library']]
+const TITLES: Record<string, string> = { subjects: 'All subjects', search: 'Search', settings: 'Settings', saved: 'Things you saved before' }
+/** Addresses used by earlier versions, so old bookmarks still open something sensible. */
+const MOVED: Record<string, string> = { study: 'lessons', practice: 'today', portfolio: 'saved' }
 
 function Site() {
   const { settings, update } = useSettings()
   const today = useToday(settings?.tz ?? 'Africa/Lagos')
-  const [page, a, b, ...rest] = useRoute()
+  const [first, a, b, ...rest] = useRoute(), page = MOVED[first] ?? first
   const [msg, setMsg] = useState('')
   const [fresh, setFresh] = useState<ServiceWorker>()
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
@@ -55,23 +57,22 @@ function Site() {
       reg.addEventListener('updatefound', () => look(reg.installing))
     }).catch(() => {})
   }, [])
-  const here = page === 'lesson' ? 'study' : page
-  useEffect(() => { document.title = `${NAV.find(([k]) => k === here)?.[1] ?? (page === 'settings' ? 'Settings' : 'Welcome')} | Athenaeum` }, [here, page])
+  const here = page === 'lesson' || page === 'subjects' ? 'lessons' : page, lesson = page === 'lesson' && LESSONS.find((l) => l.id === a)
+  const name = lesson ? lesson.title : TITLES[page] ?? NAV.find(([k]) => k === here)?.[1]
+  useEffect(() => { document.title = name ? `${name} | Athenaeum` : 'Athenaeum' }, [name])
 
   if (!settings) return null
   const id = [b, ...rest].filter(Boolean).join('/')
-  const body = !settings.onboarded && page === 'today' ? <Welcome />
-    : page === 'lesson' ? <Lesson id={a} /> : page === 'study' ? (a === 'programme' ? <Programme /> : <Study />)
-    : page === 'library' ? <Library view={a} id={id} /> : page === 'practice' ? <Practice key={`${a}${id}`} view={a} id={id} />
-    : page === 'portfolio' ? <Portfolio view={a} id={id} /> : page === 'settings' ? <Settings /> : page === 'today' ? <Today />
-    : <div className="narrow stack"><h1>There’s nothing at this address</h1><p><a href="#/today">Go to Today</a></p></div>
+  const body = page === 'today' ? <Today /> : page === 'lesson' ? <Lesson id={a} /> : page === 'lessons' ? <Lessons /> : page === 'subjects' ? <Subjects />
+    : page === 'library' ? <Library view={a} id={id} /> : page === 'search' ? <Search /> : page === 'settings' ? <Settings /> : page === 'saved' ? <Saved />
+    : <div className="narrow stack"><h1>There’s nothing at this address</h1><p><a href="#/today">Go to the first page</a></p></div>
   return (
     <App.Provider value={{ settings, update, today, say }}>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to the page</a>
       <header className="top">
         <a className="masthead" href="#/today">Athenaeum</a>
         {page !== 'lesson' && <nav className="nav" aria-label="Main">{NAV.map(([k, t]) => <a key={k} href={`#/${k}`} aria-current={here === k ? 'page' : undefined}>{t}</a>)}</nav>}
-        <div className="tools small">{page === 'lesson' ? <a href="#/study">Leave the lesson</a> : <><a href="#/library/search">Search</a><a href="#/settings">Settings</a></>}</div>
+        <div className="tools small">{page === 'lesson' ? <a href="#/lessons">All lessons</a> : <><a href="#/search">Search</a><a href="#/settings">Settings</a></>}</div>
       </header>
       {fresh && <p className="top small">A new version is ready. <button type="button" className="link" onClick={() => { navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true }); fresh.postMessage('update') }}>Load it now</button></p>}
       <main id="main" tabIndex={-1}><Guard key={location.hash}>{body}</Guard></main>
@@ -84,7 +85,7 @@ class Guard extends Component<{ children: ReactNode }, { broken: boolean }> {
   state = { broken: false }
   static getDerivedStateFromError() { return { broken: true } }
   render() {
-    return this.state.broken ? <div className="narrow stack"><h1>This page stopped working</h1><p>Your saved work is safe. Download a backup, then reload.</p><div className="row"><button className="main" onClick={async () => download('athenaeum-backup.json', await exportBackup(), 'application/json')}>Download a backup</button><button onClick={() => location.reload()}>Reload</button></div></div> : this.props.children
+    return this.state.broken ? <div className="narrow stack"><h1>This page stopped working</h1><p>Nothing you saved is lost. Download a backup, then reload.</p><div className="row"><button className="main" onClick={async () => download('athenaeum-backup.json', await exportBackup(), 'application/json')}>Download a backup</button><button onClick={() => location.reload()}>Reload</button></div></div> : this.props.children
   }
 }
 createRoot(document.getElementById('root')!).render(<StrictMode><Site /></StrictMode>)

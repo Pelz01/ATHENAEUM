@@ -1,6 +1,5 @@
 import { openDB, type IDBPDatabase } from 'idb'
 import type { Card } from './recall'
-import type { Answered } from './calibration'
 import type { Day } from './dates'
 
 export interface Settings {
@@ -20,7 +19,7 @@ export interface Note { id: string; kind: 'thought' | 'quotation' | 'question' |
 export interface Debate { id: string; lessonId?: string; claim: string; turns: { ask: string; reply: string }[]; confidence: number; final: string; finalConfidence: number; createdAt: string }
 export interface Judgment { id: string; claim: string; confidence: number; reasons: string; changeMind: string; revisit: Day; createdAt: string }
 export interface Review { id: string; judgmentId: string; outcome: string; reasoning: string; confidence: number; createdAt: string }
-export interface Quiz { id: string; set: string; guess: number; answers: (Answered & { qid: string })[]; createdAt: string }
+export interface Quiz { id: string; set: string; guess: number; answers: { qid: string; confidence: number; correct: boolean }[]; createdAt: string }
 export interface Talk { id: string; topic: string; takes: { mediaId?: string; text: string; seconds: number }[]; reflection: string; createdAt: string; updatedAt: string }
 export interface Book { id: string; title: string; author: string; pages: number; page: number; createdAt: string; updatedAt: string }
 export interface Media { id: string; type: string; seconds?: number; name: string; blob: Blob; createdAt: string }

@@ -1,0 +1,231 @@
+id: m2-trial
+week: 2
+day: 4
+title: A famous idea on trial
+question: Are the people who know least really the most confident?
+why: "You've probably seen the graph and the joke that goes with it. Today you'll look at what the study really found, meet the scientists who doubt it, and learn an idea that will protect you from false patterns for life."
+minutes: 21
+sources: [magnus-peresetsky-2022, jarry-dk, regression-mean, kahneman-nobel]
+parts:
+  - title: The idea everybody knows
+    body: |
+      Somebody online is explaining, very loudly, how a country should be run. They've got the basic facts wrong, and they've never been so sure of anything. Underneath, someone else has written three words: “Dunning–Kruger effect.”
+
+      Everybody laughs. No more needs to be said. The idea has become one of the most popular in all of psychology. Most people would put it like this: *stupid people are too stupid to know that they're stupid*. Often there's a graph along with it, showing a mountain of confidence at the very beginning of learning (“Mount Stupid”), then a deep valley, and then a slow climb.
+
+      It's a wonderful idea. It explains your uncle, your boss, and most of the internet. It feels true at once. And it has the special charm of being always about *somebody else*.
+
+      By now, a small bell should be ringing. It feels true, everybody repeats it, and it flatters the person who says it. When all three of these come together, it's worth looking more closely.
+
+      So let's have a trial. The idea is in the dock. We'll hear what the original study actually found, then what the doubters say, and then what's left standing. Along the way we'll pick up a tool that is worth more than the verdict.
+  - title: What the study found
+    body: |
+      In 1999, two psychologists at Cornell University, Justin Kruger and David Dunning, published a paper called “Unskilled and Unaware of It”. They gave students tests in several areas: logic, English grammar, and judging how funny jokes were. Afterwards, each student was asked to estimate how well they had done compared with everyone else.
+
+      Then the researchers lined the students up by their real scores and cut the line into four equal groups, from the lowest scorers to the highest. For each group, they looked at two things: how well they really did, and how well they *thought* they did.
+
+      Here's the general shape of what came out. (These numbers are made up, to keep it simple, but the shape is right.)
+    figure: dk
+    after: |
+      Look at the lowest group, on the left. They did very badly, and they thought that they'd done a bit better than average. There's a huge gap.
+
+      Look at the highest group, on the right. They did extremely well, and guessed a little *lower* than the truth.
+
+      Now look again, and notice something that the joke leaves out. **The line of guesses still goes up**, or at worst stays flat. The people who knew least did *not* think that they were the best. They thought they were a little above the middle. The people who knew most rated themselves highest, or as high as anybody.
+
+      There's no mountain. The graph with “Mount Stupid” isn't from this study. Somebody else drew it later, and it spread because it's funnier.
+
+      Kruger and Dunning offered an explanation. To know whether your sentence is grammatical, you need grammar. So the very skill that you lack is the one you'd need in order to see that you lack it. The weakest students, they said, carry a **double burden**: they make mistakes, and they can't see them. It's a clever explanation and it's quite believable. You can surely think of an example of your own.
+
+      But a believable explanation isn't yet a proven one.
+  - title: "First, a story about praise and shouting"
+    body: |
+      To understand what the doubters say, you need one idea. It comes with a good story.
+
+      In the 1960s, the psychologist Daniel Kahneman, who later won a Nobel prize, was giving a talk to flight instructors in the Israeli air force. He told them that praise works better than punishment when you're teaching a skill. When he'd finished, one of the most experienced instructors stood up and disagreed.
+
+      In short, he said: I've often praised a young pilot for a beautiful manoeuvre, and the next time they usually do *worse*. And I've often screamed at a pilot for a terrible one, and the next time they usually do *better*. So please don't tell us that praise works and shouting doesn't.
+
+      It's a serious argument. He had years of first-hand experience. He'd seen it with his own eyes, again and again. And he was quite right about *what happened*. But he was wrong about why.
+
+      Kahneman described it later as a joyous moment, since he suddenly saw what was going on. Think about a young pilot who has just done something *unusually* well. How did it come about? Partly through skill, and partly because everything happened to go right: the wind, the timing, a good night's sleep. Next time, the skill is still there. But the luck will probably be just ordinary. So the next attempt will most likely be *less* good, whatever the instructor says.
+
+      It's the same with the terrible one. That was partly a lack of skill, and partly bad luck. Next time the luck is likely to be ordinary, so the attempt will probably be better, whether or not anybody screams.
+
+      The pilots were going up and down by themselves. The instructor was shouting at the bottom and smiling at the top, and so it looked to him as if the shouting lifted them up and the smiling pushed them down. The poor man had been *punished by nature* for being kind, and rewarded for being harsh, for his entire career.
+  - title: Falling back to the middle
+    body: |
+      This is called **regression to the mean**. “Mean” is just another word for the average, and “regression” means going back. In plain words: **whatever is extreme will probably be less extreme the next time you measure it**, if luck had any part in it.
+
+      It was first described by Francis Galton in the 1880s, when he was comparing the heights of parents with those of their grown-up children. Very tall parents had tall children, but on average not *quite* as tall as they were. Very short parents had short children, but on average not quite as short.
+
+      You can see it with nothing but dice, and dice have no feelings to hurt. Roll ten of them and pick out the three highest. You might have 6, 6 and 5. Praise them warmly. Now roll those three again. Ninety-three times out of a hundred, the new total will be lower. Did the praise go to their heads?
+
+      Here's the same thing in a classroom. Suppose that thirty pupils take a test. The teacher takes the five with the lowest marks and gives them a special lesson. On the next test, their average goes up. Everyone's delighted with the special lesson.
+
+      I ran this on a computer, many thousands of times, with pretend pupils whose marks were partly ability and partly luck. The five lowest scored 32 on average the first time. The second time, they scored **39**. And in the computer, there wasn't any special lesson. Nothing happened to them at all between the two tests.
+
+      The top five went the other way, from 69 to 61. No one had spoiled them.
+
+      Once you know this, you'll begin to see it everywhere. A football player has a wonderful season, appears on the front of a magazine, and plays less well the next year. (“It's a curse!”) A shop has a dreadful month, so the owner hires an adviser, and the next month is better. A child has a high fever, somebody gives them a traditional drink, and by the morning it's gone down. People take action when things are at their *worst*, and the worst is just when things were about to improve anyway.
+
+      So before you give credit to the shouting, the lesson, the adviser or the drink, ask: **did we begin at an extreme?** If so, some of the change was coming for free. And then ask the question from last week: compared with what?
+  - title: Back to the courtroom
+    body: |
+      Now you can follow the case for the doubters.
+
+      Kruger and Dunning lined people up by their test scores, and picked out the group at the *very bottom*. How does somebody come to be at the very bottom? Partly because they know little, and partly because it was a bad day for them: unlucky questions, a bad guess, a headache. Their score is likely to be a bit *worse* than their real ability.
+
+      Then there's a second measurement, their own estimate of themselves. That's also a mixture. It's partly true self-knowledge, and partly noise. When you choose a group because one measurement is extreme, and then look at a *different* measurement, the second one will be less extreme. So the bottom group's estimates were always going to be above their scores. And the top group's estimates were always going to be below. This would happen even if both groups were equally good at judging themselves.
+
+      There's another, even simpler force. **If you're at the bottom, there's only one direction in which you can be wrong.** Someone who scored 5 out of 100 can hardly guess too low. Almost any mistake must be too high. For someone who scored 98, almost any mistake must be too low. It isn't about psychology at all. It's about having a floor and a ceiling.
+
+      How far can this go on its own? Let's push it to the limit. I had a computer invent a large number of pretend people. It gave each one a random score, and a *completely separate* random guess about that score. These people don't exist. They've no minds, and there's no link whatever between their scores and their guesses. Here's what they “thought” of themselves.
+    table:
+      columns: ["Group of pretend people", "Their average score", "Their average guess"]
+      rows:
+        - ["Lowest quarter", "13", "65"]
+        - ["Second quarter", "37", "65"]
+        - ["Third quarter", "62", "65"]
+        - ["Highest quarter", "88", "65"]
+    after: |
+      Look at the first and last rows. The lowest group “overestimates” itself by 52 points. The highest group “underestimates” itself by 23. It's a beautiful Dunning–Kruger graph, made out of nothing at all.
+
+      In 2022, two researchers, Jan Magnus and Anatoly Peresetsky, went further. They wrote down a simple mathematical model in which people make ordinary errors in guessing their scores, and the scores can't go below the floor or above the ceiling. There was no double burden in the model. It fitted the famous kind of data almost perfectly. Their conclusion was that you don't *need* a special psychological explanation to get this graph.
+  - title: What the defence can say
+    body: |
+      It would be very easy, at this point, to jump to the opposite side and announce, “Dunning–Kruger has been debunked!” Many people have, with as much confidence as the ones who used it to win arguments. Let's give the defence its turn.
+
+      **First, showing that noise *could* make the graph doesn't show that noise is *all* there is.** Suppose I prove that a wet street could be caused by a burst pipe. That doesn't prove that it didn't rain. Both could be true. To find out, you'd need to look at something that the two explanations disagree about.
+
+      **Second, people have looked.** In 2021, a group led by Rachel Jansen repeated the work with thousands of people. They found the same pattern, and they compared several explanations with the data. They concluded that weaker performers did seem to be a little less sensitive to whether they were right or wrong, though the whole thing could also be described as sensible people reasoning from too little information. That's a long way from “too stupid to know”.
+
+      **Third, the basic idea isn't silly.** To notice a mistake in French, you do need some French. No one disputes that.
+
+      What about the actual size of the group that the joke is about, the people who are both unskilled *and* completely unaware of it? Another researcher, Ed Nuhfer, looked for them in his own data on science knowledge. He found that they were about **5 or 6 in every 100**. They exist, and you've met one. But most people who knew little had a fair idea that they knew little. He also found that experts and beginners overestimated and underestimated themselves about equally often. The difference was that the experts' mistakes were *smaller*.
+
+      This last point is worth keeping. It may be the best short description of what learning does for you: **you don't stop misjudging yourself. You misjudge yourself by less.**
+  - title: The verdict
+    body: |
+      Let's separate the different claims, since they've all been travelling under one name.
+    table:
+      columns: ["The claim", "How well does it stand?"]
+      rows:
+        - ["The lowest scorers think they're the best", "False. Even the original study didn't say so."]
+        - ["Confidence starts as a mountain and falls into a valley", "Not from this study. Somebody drew it later."]
+        - ["The lowest scorers guess too high, on average", "True in most studies, but part of it, or perhaps nearly all of it, would happen anyway"]
+        - ["Lacking a skill makes it harder to see your mistakes", "Reasonable, and still being argued about"]
+        - ["Ignorant people are arrogant", "The study didn't measure arrogance at all"]
+        - ["We're all bad judges of ourselves where we know little", "Well supported by many kinds of study"]
+    after: |
+      See how much more you can say now than “it's true” or “it's been debunked”. The popular version is wrong. The original finding is real, but its explanation is in dispute. The modest version is probably right.
+
+      And what does David Dunning himself say? He was asked about it by a journalist at McGill University, and his answer should be printed under every one of those jokes. The effect, he said, is “about us, not them”. He meant it as a reason to be humble about *yourself*, in the areas where you know little. It was never supposed to be a stone to throw at a stranger.
+  - title: The version for you
+    body: |
+      So let's take it as he intended.
+
+      Each of us is in the bottom group *at something*. You're not in the bottom group in general, because nobody is. But there's something, perhaps tax, or electricity, or how to raise a teenager, or how your friend's illness works, where you know very little. In that area, what will it feel like?
+
+      It *won't* feel like darkness. It'll feel fairly clear. You'll have a few simple ideas that seem to cover everything. You won't see any difficulties, and so you'll wonder why the experts make so much fuss. **Seeing no difficulties is what being a beginner feels like.**
+
+      Compare it with something that you know well. If you take photographs, and someone asks, “What's the best camera?”, you don't have a quick answer. You think of twenty things that it depends on. A beginner has the answer immediately.
+
+      This gives us a useful warning sign. When a complicated subject looks simple to you, there are two possibilities. Either it's really simple, and thousands of specialists have wasted their lives, or there's something that you can't see yet. Ask an expert not “What's the answer?” but “**What do beginners usually get wrong about this?**” If their reply surprises you, then you've just learned which group you're in.
+  - title: Could, and did
+    body: |
+      There's something bigger to take from this trial than a verdict about one study. It's a distinction that you'll need again and again: the difference between **could** and **did**.
+
+      Noise *could* have produced the graph. That's been shown beyond doubt. *Did* it produce the graph, all by itself? That's a second question, and it needs its own evidence.
+
+      People slide from one to the other all the time.
+
+      “The money is missing, and Emeka had the key. He could have taken it.” Yes. So could three others with keys. *Did* he?
+
+      “Governments have lied before, so they could be lying about this.” They certainly could. Are they?
+
+      “This illness could have been caused by that food.” It could. What would we see if it had been? What would we see if it hadn't?
+
+      “Could” is a door. It tells you that a story isn't impossible. It's a good reason to go and look, and a bad reason to stop looking. If you ever feel that you've proved something, check whether you've only opened the door.
+
+      It works in the other direction as well. When a doubter shows that there's *another possible explanation*, they've done something useful. They've shown that your evidence isn't enough. They haven't shown that you were wrong. The honest response is, “You're right, that could explain it too. How would we tell the two apart?”
+  - title: How a false story gets so popular
+    body: |
+      Let's ask one last question, because it isn't only about this study. How did the wrong version become famous, when the right version was in print all along?
+
+      **It's shorter.** “Stupid people don't know they're stupid” fits in a message. “Self-estimates are only weakly related to scores, and this, along with a floor and a ceiling, leads to a pattern in which…” doesn't.
+
+      **It has a hero, and the hero is you.** Nobody who shares it thinks of themselves as the person on the left of the graph.
+
+      **It comes with a scientific name.** “I think that you're ignorant” is rude. “This is a classic case of the Dunning–Kruger effect” sounds like a diagnosis. It's last week's familiar word again, working as a hiding place, and this time also as a weapon.
+
+      **It came with a picture.** A graph looks like evidence. It has axes. Few people ask who drew it, or from which numbers.
+
+      **Each person got it from someone who seemed to know.** It's one witness, repeated a million times.
+
+      Any idea that's short, flattering, scientific-sounding and has a picture will travel a long way, whether it's true or not. This doesn't mean that it's false. Some true ideas are short and flattering, too. It means that **popularity isn't evidence, and the more fun an idea is to share, the more carefully you should look at it before you do.**
+
+      And there's something funny here. For more than twenty years, people have been confidently explaining the Dunning–Kruger effect to each other, without knowing what the study said, and with no idea that they didn't know. If you wanted an example of the effect, you could hardly find a better one. Dunning's own reading fits them all, and it fits us too.
+  - title: Using regression in your own life
+    body: |
+      The verdict about one study may not change your day. Regression to the mean will, if you let it. Here are a few places to look for it.
+
+      **When something was wonderful the first time.** The first meal at a new restaurant was the best you've ever had. You bring all your friends, and it's only good. Nothing has gone wrong with the restaurant. You told your friends about it *because* it was an unusually good night. If you go back to places only after a marvellous first visit, then most second visits will disappoint you.
+
+      **When somebody's first piece of work is brilliant.** Don't double their pay on the strength of one job, and don't be bitter when the next is ordinary. Look at five jobs.
+
+      **When you're at your lowest.** This one is a comfort. If this has been an exceptionally bad month, with a lost job, an illness and a broken phone all together, then next month is likely to be better, without any magic. You won't have to do anything heroic. Extremes don't usually last, because it takes a lot of bad luck, all at once, to make one.
+
+      **When you've just changed something.** You began the new diet, the new medicine or the new management style at the very worst point, because that was when you couldn't stand it any more. Whatever you'd started that day would have looked successful. Give it some of the credit if you like. But don't build a religion on it.
+
+      **When you're training people.** Remember the flight instructor. If you praise good work, it'll often be followed by something slightly worse. Praise it anyway. Kahneman was right about the praise. It's just that you'll never see it by watching what happens next.
+  - title: "One for you to judge: the dangerous corner"
+    body: |
+      Here's a case to practise on. Give yourself a moment before you read the answer.
+
+      A city has 200 road junctions. Last year, the ten with the most accidents were chosen, and warning signs were put up at each of them. This year, accidents at those ten fell by 30%. The official in charge says, “The signs have saved lives. Let's buy two hundred more.”
+
+      What do you think?
+
+      Start with where the ten came from. They were picked *because* they'd had an unusually bad year. How does a junction come to be in the worst ten out of two hundred? Partly because it really is more dangerous, and partly because of luck: a wet week, a lorry with bad brakes, one terrible night. The danger is still there the next year. The bad luck usually isn't. So you'd expect the accidents at these ten to fall *even if the signs had been blank*.
+
+      Does that mean that the signs were useless? Remember “could” and “did”. Regression could explain the fall. We haven't shown that it explains all of it. Perhaps it would have fallen by 20% anyway, and the signs did the rest.
+
+      How could the city find out? It could take the *twenty* worst junctions, toss a coin for each pair, and put signs at only ten. Both groups start out equally unlucky, so both will drift back to normal in the same way. If those with signs improve *more* than those without, the extra part belongs to the signs.
+
+      Somebody will object that it's cruel to leave ten dangerous corners without signs. It's a serious objection. But look at the other side of it. If the signs don't work, and nobody ever checks, the city will spend its entire road budget on signs, for years, while people go on dying at the same corners. **Being kind isn't only about doing something. It's also about finding out whether what you're doing helps.**
+  - title: What the trial taught us
+    body: |
+      Let's look back at how the trial was run, since you can hold one for any popular idea.
+
+      1. **Find out what was really claimed.** The study and the joke turned out to be two different things. This is true more often than you'd believe.
+      2. **Ask what would happen if nothing special were going on.** What would the graph look like if it were pure chance? You can't tell whether a result is surprising until you know what *boring* would look like.
+      3. **Let the defence answer.** The doubters had a strong case, and still didn't have everything.
+      4. **Break the claim into parts and judge each one.** “Is it true?” is often too blunt a question. “*Which bits* are true?” gets you further.
+      5. **Turn it towards yourself.**
+
+      Number 2 deserves its own place in your pocket. **What would I expect to see if nothing special were going on?** If your cousin's investment went up last year, ask whether everything went up. If a prayer was followed by rain in the rainy season, ask how often it rains in the rainy season. If a pupil improved after the special lesson, ask what happened to those who didn't have one.
+
+      It's a slightly deflating question. It'll cost you some good stories. What you'll have in return are the ones that remain, and those are worth telling.
+plain:
+  - "The 1999 study didn't find that the lowest scorers think they're the best. They thought they were slightly above average."
+  - "Extreme results tend to be followed by more ordinary ones, with no cause except luck running out."
+  - "Pure random numbers can make a graph very like the famous one."
+  - "“It could have happened this way” isn't “it did”. The first is only a reason to look."
+  - "Ask what you'd expect to see if nothing special were going on."
+terms:
+  - { term: Regression to the mean, meaning: "Extreme results tend to be followed by less extreme ones, because part of any extreme result is luck." }
+  - { term: Dunning–Kruger effect, meaning: "The finding that low scorers overestimate their results, on average, and high scorers underestimate theirs. Why it happens is disputed." }
+  - { term: Noise, meaning: "The part of a measurement that comes from luck and accident." }
+questions:
+  - q: An instructor shouts after every bad flight, and the next one is usually better. Why doesn't this show that shouting works?
+    a: "A very bad flight is partly bad luck. Next time, the luck will probably be ordinary, so the flight will probably be better, whether anyone shouts or not. To find out, he'd need to compare with bad flights after which nobody shouted."
+  - q: In the original study, how did the lowest scorers rate themselves compared with the highest scorers?
+    a: "They rated themselves a bit above average, not above the highest scorers. Their mistake was thinking that they were ordinary when they were near the bottom."
+  - q: The computer's pretend people had no minds, and they still produced the famous pattern. Does this prove that the effect isn't real?
+    a: "No. It proves that noise could make the pattern. It doesn't prove that noise is the only thing at work in real people. To decide, you'd need to look at something where the two explanations predict different results."
+  - q: A subject you've just started looks very simple to you. What might that be a sign of?
+    a: "That you can't yet see the difficulties. Try asking an expert what beginners usually get wrong. If the answer surprises you, there was something you were missing."
+recall:
+  - { prompt: "What is regression to the mean?", answer: "Extreme results tend to be followed by more ordinary ones, because part of any extreme result is luck, and luck doesn't usually repeat." }
+  - { prompt: "What does it prove if random numbers can produce the same graph as a study?", answer: "That noise could explain the graph, so the graph alone isn't enough evidence. It doesn't prove that noise is the whole explanation. “Could” isn't “did”." }

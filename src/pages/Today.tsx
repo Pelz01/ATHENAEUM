@@ -1,28 +1,23 @@
 import { useState } from 'react'
-import { EDITIONS, LESSONS } from '../lib/curriculum'
+import { EDITIONS, LESSONS, lessonTitle } from '../lib/curriculum'
 import type { EditionT } from '../lib/content'
-import { addDays, daysBetween, longDay } from '../lib/dates'
+import { daysBetween, longDay } from '../lib/dates'
 import { newId, now, once, save } from '../lib/db'
-import { byDate, useAll, useApp } from '../lib/hooks'
-import { dueToday } from '../lib/recall'
-import { Prose } from '../ui/Prose'
-import { Mine } from '../ui/bits'
+import { useAll, useApp } from '../lib/hooks'
+import { answer, dueToday, type Card } from '../lib/recall'
+import { inline, Prose } from '../ui/Prose'
+import { Words } from '../ui/bits'
 
-export const editionFor = (start: string, day: string) => { const n = EDITIONS.length; return EDITIONS[((daysBetween(start, day) % n) + n) % n] }
+export const editionFor = (day: string) => EDITIONS[daysBetween('2026-01-01', day) % EDITIONS.length] ?? EDITIONS[0]
 
 export function Today() {
-  const { settings, today } = useApp()
-  const progress = useAll('progress'), attempts = useAll('attempts'), cards = useAll('cards')
-  if (!progress || !attempts || !cards) return null
+  const { today } = useApp()
+  const progress = useAll('progress'), cards = useAll('cards')
+  if (!progress || !cards) return null
   const done = new Set(progress.filter((p) => p.completedAt).map((p) => p.id))
   const l = LESSONS.find((x) => !done.has(x.id))
-  const open = l && progress.find((p) => p.id === l.id)
-  const due = dueToday(cards, today)
-  const said = l && byDate(attempts).filter((a) => a.lessonId !== l.id && a.text && LESSONS.find((x) => x.id === a.lessonId)?.week === l.week).at(0)
-  // On the last day of a week the earlier answer has to stay hidden until the new one is saved.
-  const quote = l && l.day < 7 && said ? said.text.split(/(?<=[.!?])\s/)[0].slice(0, 220) : ''
-  const ed = editionFor(settings.startDate, today)
-  const stale = attempts.length > 0 && (!settings.lastBackup || Date.now() - Date.parse(settings.lastBackup) > 14 * 864e5)
+  const started = l && (progress.find((p) => p.id === l.id)?.step ?? 0) > 0
+  const due = dueToday(cards, today), ed = editionFor(today)
   return (
     <div className="today">
       <section className="lead">
@@ -30,54 +25,52 @@ export function Today() {
         {l ? <>
           <h1 className="question">{l.question}</h1>
           <p className="prompt">{l.why}</p>
-          <div className="row"><a className="button main" href={`#/lesson/${l.id}`}>{open?.done.length ? 'Continue where you stopped' : 'Begin'}</a><span className="soft">Week {l.week}, day {l.day}: {l.title}</span></div>
+          <div className="row"><a className="button main" href={`#/lesson/${l.id}`}>{started ? 'Carry on reading' : 'Read today’s lesson'}</a><span className="soft">Week {l.week}, day {l.day}. About {l.minutes} minutes.</span></div>
+          {!done.size && !started && <p className="soft">There’s one lesson for each day. Everything is here to read, and there’s nothing to fill in.</p>}
         </> : <>
-          <h1 className="question">What would you now correct?</h1>
-          <p className="prompt">You’ve finished Metacognition. Read your first answer beside your last one, and keep up your recall. The next course hasn’t been written yet.</p>
-          <div className="row"><a className="button main" href="#/portfolio">Open your portfolio</a></div>
+          <h1 className="question">You’ve finished Metacognition</h1>
+          <p className="prompt">The next course hasn’t been written yet. Until then, open an old lesson, look only at its question, and see what comes back to you before you read.</p>
+          <div className="row"><a className="button main" href="#/lessons">See all the lessons</a></div>
         </>}
       </section>
-      <div className="cols">
-        <section className="stack">
-          <h2>Recall</h2>
-          {due.length ? <><p className="prompt">{due[0].prompt}</p><p><a className="button" href="#/practice/recall">{due.length === 1 ? 'Answer it' : `Answer ${due.length} questions`}</a></p></>
-            : <p>{cards.length ? 'Nothing is due today.' : 'Questions from finished lessons come back here, first after a day and then at longer gaps.'}</p>}
-          {quote && said && <><h2 style={{ marginTop: '2.5rem' }}>Earlier this week you wrote</h2><Mine>{quote}</Mine><p className="small"><a href={`#/portfolio/work/${said.lessonId}`}>Read all of it</a></p></>}
-        </section>
+      <div className={due.length ? 'cols' : undefined}>
+        {due.length > 0 && <Remember key={due[0].id} c={due[0]} left={due.length} />}
         <section className="stack">
           <h2>{ed.title}</h2>
-          <p className="soft">A three-minute piece on {ed.subject.toLowerCase()}, from outside your current course.</p>
-          <p className="prompt">{ed.body.trim().split('\n\n')[0].replace(/\*/g, '')}</p>
+          <p className="soft">A short piece on {ed.subject.toLowerCase()}, about three minutes.</p>
+          <p className="prompt">{inline(ed.body.trim().split('\n\n')[0].replace(/\s+/g, ' '))}</p>
           <p><a className="button" href={`#/library/edition/${ed.id}`}>Read the piece</a></p>
         </section>
       </div>
-      {stale && <p className="soft">Your work lives only in this browser. <a href="#/settings/backup">Download a backup</a> so that you can’t lose it.</p>}
     </div>
   )
 }
 
-export function Edition({ e }: { e: EditionT }) {
-  const { today, say } = useApp()
-  const [reply, setReply] = useState('')
-  const keep = async (words: string, comment: string, kind: 'thought' | 'question') => save('notes', { id: newId(), kind, words, comment, source: `Athenaeum: ${e.title}`, place: '', links: [], createdAt: now(), updatedAt: now() })
+/** One question from a finished lesson. The reader thinks, looks, and says which it was. */
+function Remember({ c, left }: { c: Card; left: number }) {
+  const { settings, today } = useApp()
+  const [open, setOpen] = useState(false)
+  const finish = (verdict: 'explained' | 'missed') => void once(async () => {
+    await save('recallLog', { id: newId(), cardId: c.id, lessonId: c.lessonId, verdict, text: '', day: today, createdAt: now() }, true)
+    await save('cards', answer(c, verdict, today, settings.intervals))
+  })
   return (
-    <article className="narrow stack">
-      <p className="small"><a href="#/library/editions">All short pieces</a></p>
-      <h1>{e.title}</h1>
-      <p className="soft">{e.subject}. An original lesson from the library, not news.</p>
-      <Prose text={e.body} />
-      <dl><dt>{e.word.term}</dt><dd>{e.word.meaning}</dd></dl>
-      <p className="prompt"><strong>Carry this through the day:</strong> {e.carry}</p>
-      <section className="stack" style={{ marginTop: '2.5rem' }}>
-        <h2>Challenge it</h2>
-        <p className="prompt">{e.challenge}</p>
-        <div className="field"><label htmlFor="reply">Your reply</label><textarea id="reply" value={reply} onChange={(x) => setReply(x.target.value)} /></div>
-        <div className="row">
-          <button type="button" className="main" disabled={!reply.trim()} onClick={() => void once(() => keep(reply.trim(), `In reply to: ${e.challenge}`, 'thought').then(() => { setReply((r) => (r === reply ? '' : r)); say('Saved to your commonplace book') }))}>Save my reply</button>
-          <button type="button" onClick={() => void save('cards', { id: `edition/${e.id}`, lessonId: `edition/${e.id}`, prompt: `From “${e.title}”: ${e.challenge}`, answer: `The idea to rebuild: ${e.word.term}. ${e.word.meaning}`, kind: 'recall', stage: 1, due: addDays(today, 7), createdAt: now(), updatedAt: now() }).then(() => say('This will come back in seven days'))}>Ask me again in a week</button>
-        </div>
-      </section>
-      {e.source && <p className="small"><a href={e.source} target="_blank" rel="noreferrer">Read more about this subject on Wikipedia</a></p>}
-    </article>
+    <section className="stack">
+      <h2>Do you remember?</h2>
+      <p className="soft">{lessonTitle(c.lessonId)}{left > 1 && `. ${left} questions today`}</p>
+      <p className="prompt">{c.prompt}</p>
+      {!open ? <p><button type="button" onClick={() => setOpen(true)}>Show the answer</button></p>
+        : <><p className="prompt" role="status">{c.answer}</p><div className="row"><button type="button" onClick={() => finish('explained')}>I remembered</button><button type="button" onClick={() => finish('missed')}>I’d forgotten</button></div></>}
+    </section>
   )
 }
+
+export const Edition = ({ e }: { e: EditionT }) => (
+  <article className="notes">
+    <header><p className="soft">{e.subject}. About three minutes to read.</p><h1>{e.title}</h1></header>
+    <Prose text={e.body} />
+    <section><h2>Something to think about</h2><Prose text={`${e.challenge}\n\n**Carry this through the day:** ${e.carry}`} /></section>
+    <section><h2>A word to keep</h2><Words list={[e.word]} /></section>
+    <footer>{e.source && <a href={e.source} target="_blank" rel="noreferrer">Read more about this on Wikipedia</a>}<a href="#/library/pieces">All the short pieces</a></footer>
+  </article>
+)

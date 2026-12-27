@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { addDays, dayIn, daysBetween } from '../src/lib/dates'
 import { answer, spread, type Card } from '../src/lib/recall'
-import { calibrate, simulateQuartiles } from '../src/lib/calibration'
+import { calibrate } from '../src/lib/calibration'
 import { all, db, get, save, STORES, type Attempt } from '../src/lib/db'
 import { applyBackup, exportBackup, exportMarkdown, previewBackup } from '../src/lib/backup'
 
@@ -47,20 +47,10 @@ describe('recall', () => {
   })
 })
 
-describe('calibration', () => {
-  it('matches the worked example in the lesson', () => {
-    const rows = [...Array(10)].flatMap((_, i) => [{ confidence: 90, correct: i < 6 }, { confidence: 60, correct: i < 6 }])
-    const r = calibrate(rows)
-    expect([r.confidence, r.accuracy, r.gap]).toEqual([75, 60, 15])
-  })
-  it('scores constant 50% as 0.25, as the lesson says', () => expect(calibrate([{ confidence: 50, correct: true }, { confidence: 50, correct: false }]).brier).toBe(0.25))
-  it('shows the famous pattern with pure noise', () => {
-    const q = simulateQuartiles(4000, 0, 7)
-    for (const x of q) expect(Math.abs(x.estimated - 50)).toBeLessThan(5)
-    expect(q[0].estimated).toBeGreaterThan(q[0].actual)
-    expect(q[3].estimated).toBeLessThan(q[3].actual)
-    const honest = simulateQuartiles(4000, 1, 7)
-    expect(Math.abs(honest[0].estimated - honest[0].actual)).toBeLessThan(0.01)
+describe('saved confidence tests', () => {
+  it('works out average confidence and the number right', () => {
+    expect(calibrate([{ confidence: 90, correct: true }, { confidence: 60, correct: false }])).toEqual({ confidence: 75, right: 1 })
+    expect(calibrate([])).toEqual({ confidence: 0, right: 0 })
   })
 })
 

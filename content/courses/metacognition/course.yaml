@@ -2,18 +2,14 @@ id: metacognition
 version: 1
 title: Metacognition
 question: How do I know when I understand something?
-about: "Metacognition means thinking about your own thinking. Every later course depends on it, because it is how you notice that you have only recognised an idea and not yet understood it. Week one tests your explanations. Week two tests your confidence. Week three tests a belief you live by."
+about: "Metacognition means thinking about your own thinking. Every later course depends on it, because it is how you notice that you have only recognised an idea and not yet understood it. Week one is about telling real understanding from the feeling of it. Week two is about how sure to be. Week three uses all of it on the beliefs you live by."
 book:
   source: fleming-know-thyself
   plan:
-    - "Week 1: read the first third. Keep a list of claims you could not explain to a friend."
-    - "Week 2: read the second third. Mark one finding you would want to see repeated before trusting it."
-    - "Week 3: finish the book. Write down the strongest disagreement you have with it."
-# The reading session that closes each full-hour lesson. One prompt per day; day 7 has none.
-bookSessions:
-  - "Read for 20 minutes. Close the book. In your own words, what is the author trying to convince you of, and what is the best support they gave?"
-  - "Read for 20 minutes. Close the book. Write three questions these pages answer, then answer them without looking."
-  - "Read for 20 minutes. Close the book. Find one claim that might be too strong. What case would break it?"
-  - "Read for 20 minutes. Close the book. Take one idea from these pages and use it on your work, your money or your family."
-  - "Read for 20 minutes. Close the book. Write the strongest objection you can to what you just read, then the author's likely reply."
-  - "Read for 20 minutes. Close the book. Which claims here did the author observe, and which did they accept from others? How could you tell?"
+    - "Week 1: read the first third."
+    - "Week 2: read the second third."
+    - "Week 3: finish the book."
+weeks:
+  - { week: 1, question: "How do I know when I understand something?", faculty: Philosophy, connects: "photography, physics and business" }
+  - { week: 2, question: "How often am I right when I feel sure?", faculty: Science and Technology, connects: "Yoruba philosophy, statistics and memory" }
+  - { week: 3, question: "What would change my mind?", faculty: Philosophy, connects: "decision-making, rhetoric and personal conduct" }

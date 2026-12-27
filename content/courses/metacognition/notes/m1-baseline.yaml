@@ -1,0 +1,123 @@
+id: m1-baseline
+week: 1
+day: 1
+title: What understanding means
+question: What does it mean to understand something?
+why: "We say “I know that” all day long, but it can mean three very different things. Today you'll learn to tell them apart, and how to check which one you have."
+minutes: 9
+sources: [lombrozo-2015, rozenblit-keil-2002]
+parts:
+  - title: A small test with a bicycle
+    body: |
+      You have seen a bicycle thousands of times, so let's begin with one.
+
+      Look at the three drawings. In each one, the chain is in a different place. Only one of these bicycles would work. Which one?
+    figure: bicycles
+    after: |
+      The answer is B. The chain goes from the pedals to the back wheel, and nowhere else.
+
+      Now look at why the other two fail. The front wheel has to turn left and right so that you can steer. In A, a chain is tied to that wheel, and a chain can't bend sideways to follow it round a corner. C has the same problem, because its chain goes round both wheels.
+
+      If you had to stop and think, you're in good company. The psychologist Rebecca Lawson showed people drawings like these and asked them to pick the right frame, the right place for the pedals and the right place for the chain. In one of her studies, about 40 people in every 100 got at least one wrong. Many of them were university students.
+
+      They weren't foolish. They had seen so many bicycles that they felt they knew how one worked, and nothing had ever made them check.
+  - title: Three things we call “knowing”
+    body: |
+      We use one word, “know”, for three different things. It helps a lot to pull them apart.
+
+      **Recognising** means it feels familiar. You see it or hear it, and you know you've met it before. You have heard the word “inflation” on the news, so it doesn't sound strange.
+
+      **Remembering** means you can repeat it without help. “Inflation is a general rise in prices.” You could write that in an exam and get the mark.
+
+      **Understanding** means you can say how it works, and use it in a situation you haven't met before. Suppose a trader keeps ₦500,000 in cash at home for a year while prices rise by 20%. Someone who understands inflation can tell you what happened. The trader still has ₦500,000, but it now buys only what about ₦417,000 would have bought a year ago. Nobody stole anything, and yet some of its value is gone.
+
+      Here are the three again, using the bicycle.
+    figure: knowing
+    after: |
+      All three are useful. You don't need to understand everything you meet. If you see a snake, recognising it is enough.
+
+      The trouble starts when you have one and believe you have another. Most often, we recognise something and believe we understand it.
+  - title: Why it's so easy to be fooled
+    body: |
+      The mistake is easy to make because, from the inside, the two feel almost the same.
+
+      When something is familiar, it goes into your mind smoothly. Nothing stops you and nothing confuses you. We take that smooth feeling to mean “I've got this”. But all it really tells you is “I've met this before”.
+
+      You'll have been in situations like these:
+
+      - **You read a page twice.** The second time feels much easier, so you think you've learned it. What got easier was the reading. You may still be unable to say what the page said.
+      - **Someone explains something clearly.** You nod all the way through. But the clear thinking was theirs. Following it is not the same as being able to do it alone.
+      - **You use something every day.** Your fridge has always worked, so you've never needed to ask how.
+
+      Notice what's missing from all three. Nothing feels wrong. A gap in your understanding doesn't hurt, and it doesn't warn you. It stays quiet until something tests it.
+  - title: What understanding looks like
+    body: |
+      Let's understand one thing properly, so you can see the difference. We'll use the fridge.
+
+      If you ask how a fridge works, many people say, “It makes cold air.” That sounds like an answer. Let's build a better one from the beginning.
+
+      First, **cold is not something you can make**. “Cold” is only our word for having less heat. So a fridge can't pour cold in. It has to take heat out.
+
+      Second, heat moves by itself in one direction, from hotter things to colder things. A cup of hot tea left on the table cools down. It never gets hotter by itself. But the inside of a fridge is already colder than your kitchen, so the heat has to be carried the wrong way, a bit like carrying water uphill. That takes two things: something to carry the heat, and energy to do the work.
+
+      The carrier is a special liquid that travels round and round in a loop of pipes. Let's follow it once around.
+
+      1. **Inside the fridge, it picks up heat.** Here the liquid is very cold. It takes heat from the air and the food, and turns into a gas. Turning into a gas uses up heat. That's also why you feel cooler when sweat dries on your skin.
+      2. **The compressor squeezes the gas.** This is the humming you hear. Squeezing a gas makes it hotter. You may have felt a bicycle pump get warm when you pump fast.
+      3. **Outside the fridge, it gives the heat away.** The gas is now hotter than your kitchen, so heat flows out of it into the room. It cools down and becomes a liquid again. This is why the back or the sides of a fridge feel warm.
+      4. **It goes through a very narrow opening.** On the other side, the pressure drops and the liquid becomes very cold again. Then it goes back inside to collect more heat.
+    figure: fridge
+    after: |
+      So here is our better answer. **A fridge moves heat from the inside to your kitchen, and it uses electricity to do it.**
+
+      Compare that with “it makes cold air”. The first answer only names the result. The second one tells you what is happening.
+  - title: The question that tests it
+    body: |
+      How do you find out whether you understand something, when feeling sure proves nothing? Ask this: **what would happen if something changed?**
+
+      Try it on the fridge. It's a hot afternoon. You close the kitchen door and the windows, and leave the fridge wide open to cool the room. An hour later, is the kitchen cooler or warmer?
+
+      If your answer is “a fridge makes cold air”, you would expect the room to be cooler. Now use the better explanation. The fridge takes heat from the air in front of it and puts that same heat back into the room behind it. Those two cancel out. But the compressor has been running on electricity the whole time, and that energy ends up as heat in the room too.
+
+      So **the kitchen gets warmer**. You'd feel cool air if you stood right in front of the fridge, but the room as a whole would heat up.
+
+      Look at what just happened. You worked out the answer to a new question. A name can't do that for you, and neither can a sentence you memorised. This is what understanding gives you: answers to questions nobody has taught you yet.
+  - title: The same test in business
+    body: |
+      This works on anything, so let's try it on money.
+
+      Two shops each sell ₦1,000,000 worth of goods in a month. Shop A paid ₦900,000 for those goods. Shop B paid ₦600,000. Before rent and other costs, A keeps ₦100,000 and B keeps ₦400,000.
+
+      Most people can repeat the rule here: profit is what's left when you take costs away from sales. That's remembering. So let's change something. **What would happen if both shops cut their prices by 10% and sold exactly the same number of items?**
+
+      Sales in each shop drop to ₦900,000, but the goods cost the same as before. Shop A now keeps nothing at all. Shop B still keeps ₦300,000. The same discount is a small sacrifice for one shop and a disaster for the other.
+
+      The owner of Shop A may have known the rule for years. The question shows whether they can use it.
+  - title: How to check yourself
+    body: |
+      When something matters to you, and you want to know whether you really understand it, do three things.
+
+      1. **Say it in plain words.** Leave out the technical terms, as if you were talking to a twelve-year-old.
+      2. **Say what causes what.** Listen for the place where you say “somehow” or “it just does”. That's where your understanding stops.
+      3. **Change one thing.** Ask what would happen, and see if you can work it out.
+
+      You'll get stuck sometimes, and that's the useful part. Before, you had a gap you couldn't see. Now you know exactly which part to go back and read.
+plain:
+  - "“I know it” can mean three things: you recognise it, you remember it, or you understand it."
+  - "Familiar things feel understood even when they aren't, and nothing warns you."
+  - "You understand something when you can say what causes what, and work out what would happen if something changed."
+  - "Getting stuck is useful. It shows you exactly what to read next."
+terms:
+  - { term: Mechanism, meaning: "The parts of something and how each one acts on the next to produce a result." }
+  - { term: Prediction, meaning: "A clear statement of what will happen, made before you know. It has to be possible for it to turn out wrong." }
+  - { term: Confidence, meaning: "How likely you think it is that you're right, from 0 (surely wrong) to 100 (surely right)." }
+questions:
+  - q: You can repeat the rule for profit, but you can't say what a 10% discount would do to your own shop. Is that recognising, remembering or understanding?
+    a: "It's remembering. You can repeat the rule, but you can't yet use it in a new situation. Being able to work out the discount would be understanding."
+  - q: Why does a fridge with its door open make a closed room warmer?
+    a: "It only moves heat. It takes heat from the air in front and gives the same heat back to the room behind. On top of that, the electricity it uses also turns into heat, so the room ends up with more than it started with."
+  - q: A friend watches a video about car engines and says, “I get it now.” What could you ask to find out?
+    a: "Ask about something the video didn't cover, by changing one thing. For example, “What would happen if no air could get into the engine?” A friend who understands can work it out: fuel needs air to burn, so the engine would stop. A friend who only remembers can repeat the video, but gets stuck here."
+recall:
+  - { prompt: "What is the difference between recognising, remembering and understanding something?", answer: "Recognising means it feels familiar. Remembering means you can repeat it without help. Understanding means you can say how it works and use it in a situation you haven't met before." }
+  - { prompt: "Which question tests whether you understand something, and why does it work?", answer: "“What would happen if something changed?” A memorised sentence can't answer it. You need to know what causes what." }
