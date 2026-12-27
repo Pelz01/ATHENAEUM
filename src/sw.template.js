@@ -20,7 +20,7 @@ async function damaged() {
   for (const k of await caches.keys()) {
     if (!k.startsWith('athenaeum-') || k === CACHE) continue
     const c = await caches.open(k)
-    for (const q of await c.keys()) if (/\.(js|css)$/.test(new URL(q.url).pathname) && isPage(await c.match(q))) return true
+    for (const q of await c.keys()) if (/\.(js|css)$/.test(new URL(q.url).pathname) && isPage(await c.match(q, { ignoreVary: true }))) return true
   }
   return false
 }
@@ -38,7 +38,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || url.origin !== location.origin) return
   e.respondWith(
     caches.open(CACHE).then(async (c) => {
-      const hit = await c.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true })
+      const hit = await c.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true, ignoreVary: true })
       return hit || fetch(e.request)
     }),
   )

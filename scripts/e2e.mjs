@@ -10,7 +10,7 @@ const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const serve = (q, r) => {
   const p = join(process.env.DIST ?? 'dist', decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'))
   if (!existsSync(p)) return r.writeHead(404).end()
-  r.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' }).end(readFileSync(p))
+  r.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream', vary: 'Origin' }).end(readFileSync(p))
 }
 const server = createServer(serve).listen(0)
 const base = `http://localhost:${server.address().port}/`
@@ -133,6 +133,11 @@ const parts = {
     await page.goto(at); await page.locator('h1').waitFor(); await page.waitForTimeout(800)
     ok(!(await page.evaluate(async () => (await caches.keys()).length)), 'a bad set of files was kept')
     await page.reload(); await page.locator('h1').waitFor()
+    // 1b. After an update the old files are gone from the host. The saved copy must still open.
+    mode = () => false
+    await page.reload(); await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForFunction(async () => (await caches.keys()).length > 0); await page.waitForTimeout(500)
+    mode = (q, r) => /assets\//.test(q.url) && html(r)
+    await page.reload(); await page.locator('h1').waitFor().catch(() => { throw new Error('blank page after the host replaced its files') })
     // 2. A browser already holding a bad file must repair itself and keep the student's work.
     mode = () => false
     await page.reload(); await page.evaluate(() => navigator.serviceWorker.ready); await page.locator('h1').waitFor()
