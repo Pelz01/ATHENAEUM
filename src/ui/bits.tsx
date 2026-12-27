@@ -36,8 +36,8 @@ export function SourceLine({ id }: { id: string }) {
   return (
     <div className="stack" style={{ ['--g' as string]: 0 }}>
       <p><strong>{s.title}</strong>, {s.author} ({s.year})</p>
-      <p className="small" style={{ marginTop: '.3rem' }}>{s.note}</p>
-      <p className="small soft" style={{ marginTop: '.3rem' }}>
+      <p className="small" style={{ marginTop: '.25rem' }}>{s.note}</p>
+      <p className="small soft" style={{ marginTop: '.25rem' }}>
         {s.url && <><a href={s.url} target="_blank" rel="noreferrer">Open the {s.kind === 'book' ? 'publisher’s page' : 'original'}</a>. </>}{s.access}.{s.checked && ` Link checked ${shortDay(s.checked)}.`}
       </p>
     </div>

@@ -60,10 +60,10 @@ function Player({ l, p, attempts }: { l: LessonT; p: Progress; attempts: Attempt
         <span>Week {l.week}, day {l.day}: {l.title}</span>
         <span className="soft">{s ? `Step ${at + 1} of ${steps.length}` : 'Finished'}</span>
       </div>
-      <div className="progress" aria-hidden><i style={{ width: `${(at / steps.length) * 100}%` }} /></div>
+      <div className="progress" aria-hidden><i style={{ transform: `scaleX(${at / steps.length})` }} /></div>
 
       {s ? (
-        <div className="stack" style={{ paddingTop: '2.25rem' }}>
+        <div className="stack" style={{ paddingTop: '2rem' }}>
           {at === 0 && (
             <header className="stack" style={{ paddingBottom: '1rem' }}>
               <h1 ref={head} tabIndex={-1}>{l.question}</h1>
@@ -85,7 +85,7 @@ function Player({ l, p, attempts }: { l: LessonT; p: Progress; attempts: Attempt
           )}
         </div>
       ) : (
-        <div className="stack" style={{ paddingTop: '2.25rem' }}>
+        <div className="stack" style={{ paddingTop: '2rem' }}>
           <h1 ref={head} tabIndex={-1}>What to take away</h1>
           <ul className="prose">{l.plain.map((x) => <li key={x}>{inline(x)}</li>)}</ul>
           {steps.some((x) => x.type === 'attempt' && !attempts.some((a) => a.lessonId === l.id && a.stepId === x.id)) && <p className="comment">You skipped some questions. They’re still open: use Back to return to them.</p>}
@@ -164,7 +164,7 @@ function AttemptStep({ s, l, p, write, attempts, mine }: { s: StepOf<'attempt'>;
     <div className="stack">
       <p className="prompt">{s.prompt}</p>
       {options && !mine.length && !earlier && (
-        <fieldset><legend>Choose one prompt</legend><div style={{ marginTop: '.6rem' }}>
+        <fieldset><legend>Choose one prompt</legend><div style={{ marginTop: '.5rem' }}>
           {options.map((o) => <label key={o.id} className="choice"><input type="radio" name="option" checked={optionId === o.id} onChange={() => edit({ optionId: o.id })} /><span><strong>{o.label}</strong><br />{o.prompt}</span></label>)}
         </div></fieldset>
       )}

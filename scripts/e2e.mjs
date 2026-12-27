@@ -40,6 +40,7 @@ const words = (n, tag) => Array.from({ length: n }, (_, i) => `${tag}${i}`).join
 /** Does one step the way a student would, checking that model answers stay hidden first. */
 async function step(page, tag) {
   const area = page.locator('#answer')
+  if (await btn(page, 'Skip this for now').count()) await area.waitFor() // an unanswered step loads its saved draft first
   if (await page.locator('#turn').count()) {
     for (let i = 0; i < 12 && await page.locator('#turn').count(); i++) {
       await page.locator('#turn').fill(`${tag} reply ${i}`)

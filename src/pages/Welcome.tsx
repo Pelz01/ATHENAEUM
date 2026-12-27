@@ -19,8 +19,8 @@ export function Welcome() {
   const start = async (path: string) => { await update({ onboarded: true, startDate: today }); go(path) }
   if (at < 0) return (
     <div className="lead narrow">
-      <h1 className="question">Learn to think, one question at a time.</h1>
-      <p className="prompt">Each day begins with a question. You answer it first, before you read anything. Then you study, test the idea and answer again. Your first answers are kept, so later you can see exactly how your thinking changed.</p>
+      <h1 className="question">Answer first, then read</h1>
+      <p className="prompt">Each day begins with a question you answer from memory. Then you study, test the idea and answer again. Your first answers are kept, so later you can see exactly how your thinking changed.</p>
       <div className="row"><button type="button" className="main" onClick={() => void start(`lesson/${LESSONS[0].id}`)}>Begin the first lesson</button><button type="button" onClick={() => setAt(0)}>Answer five questions first</button></div>
       <p className="soft">Everything you write stays on this device. There’s no account and no tracking.</p>
     </div>
@@ -38,7 +38,7 @@ export function Welcome() {
   return (
     <div className="narrow stack" key={t.id}>
       <p className="soft">Question {at + 1} of {TASKS.length}</p>
-      <h1 style={{ fontSize: '1.7rem' }}>{t.q}</h1>
+      <h1>{t.q}</h1>
       <div className="field"><label htmlFor="w">Your answer</label><textarea id="w" value={mine.text} onChange={(e) => put({ text: e.target.value })} /></div>
       {t.sure && <Scale name="wsure" legend="How sure are you?" value={mine.sure} onChange={(sure) => put({ sure })} />}
       <div className="row"><button type="button" className="main" disabled={!ready} onClick={() => void once(async () => {

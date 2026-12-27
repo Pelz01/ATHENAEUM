@@ -14,3 +14,4 @@
 | White page, black text, serif for teaching and sans for your own words | Easy to read, and you can always tell your words from the course's |
 | Addresses use `#/` | Works on any host without special server settings |
 | Modern papers and books are linked, not copied | Copyright. Only public-domain passages are printed in full |
+| Headings are light and large, not bold. One reading size, spacing on a 4px grid, one accent colour | From a design review with the [Unslop](https://github.com/heydamir/unslop) skill by Damir Sokolovsky. Size and space show what matters, so nothing has to shout |

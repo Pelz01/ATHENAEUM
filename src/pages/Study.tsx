@@ -44,8 +44,8 @@ export function Programme() {
           <p>Alongside: {t.alongside.charAt(0).toLowerCase() + t.alongside.slice(1)}.</p>
           <ul className="list">{t.subjects.map((s) => (
             <li key={s.id}><div className="row between"><h3>{s.id === COURSE.id ? <a href="#/study">{s.title}</a> : s.title}</h3><span className="soft">{s.id === COURSE.id ? 'Ready to study' : 'Outline only'}</span></div>
-              <p style={{ marginTop: '.35rem' }}>{s.question}</p>
-              <p className="soft small" style={{ marginTop: '.35rem' }}>You’ll produce: {s.work.charAt(0).toLowerCase() + s.work.slice(1)}. Book: {s.book}.</p></li>
+              <p style={{ marginTop: '.25rem' }}>{s.question}</p>
+              <p className="soft small" style={{ marginTop: '.25rem' }}>You’ll produce: {s.work.charAt(0).toLowerCase() + s.work.slice(1)}. Book: {s.book}.</p></li>
           ))}</ul>
         </section>
       ))}
