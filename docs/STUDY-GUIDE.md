@@ -8,6 +8,8 @@
 
 If you stop halfway, the lesson offers to take you back to the same section next time. If you miss a day, carry on from where you were.
 
+You begin at day 1 on the day you first open a lesson, whenever that is. To go back to the beginning, choose **Start again from day 1** on Today or Lessons. It clears what you've finished on that device.
+
 If you have more time, read the day's lesson again a few days later. Look only at its title and question first, and see what comes back to you before you read.
 
 ## What each part is for

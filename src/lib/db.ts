@@ -12,7 +12,7 @@ export interface Attempt {
   text: string; confidence?: number; mediaIds: string[]; hintsSeen: number; sawModel: boolean; revises?: string; createdAt: string
 }
 export interface Draft { id: string; text: string; optionId?: string; confidence?: number; mediaIds: string[]; hintsSeen: number; updatedAt: string }
-export interface Progress { id: string; step: number; done: string[]; revealed: string[]; readingMode: boolean; completedAt?: string; updatedAt: string }
+export interface Progress { id: string; step: number; done: string[]; revealed: string[]; readingMode: boolean; startedAt?: string; completedAt?: string; updatedAt: string }
 export interface SelfCheck { id: string; attemptId: string; ratings: Record<string, string>; note: string; createdAt: string; updatedAt: string }
 export interface RecallLog { id: string; cardId: string; lessonId: string; verdict: string; text: string; day: Day; createdAt: string }
 export interface Note { id: string; kind: 'thought' | 'quotation' | 'question' | 'observation'; words: string; comment: string; source: string; place: string; links: { to: string; relation: string; why: string }[]; createdAt: string; updatedAt: string }
@@ -64,6 +64,13 @@ export async function save<K extends StoreName>(s: K, r: Records[K], quiet = fal
   if (!quiet) changed()
 }
 export async function remove(s: Exclude<StoreName, 'attempts'>, id: string) { await (await db()).delete(s, id); changed() }
+
+/** Back to day 1. Clears what was read and the questions that came from it, both or neither. Nothing the reader once wrote is touched. */
+export async function startAgain() {
+  const tx = (await db()).transaction(['progress', 'cards'], 'readwrite')
+  await Promise.all([tx.objectStore('progress').clear(), tx.objectStore('cards').clear(), tx.done])
+  changed()
+}
 
 export const defaults = (today: Day): Settings => ({
   id: 'settings', name: '', tz: 'Africa/Lagos', startDate: today, minutes: 60, recallCap: 8, intervals: [1, 3, 7, 21, 60],

@@ -7,6 +7,7 @@ import { useAll, useApp } from '../lib/hooks'
 import { answer, dueToday, type Card } from '../lib/recall'
 import { inline, Prose } from '../ui/Prose'
 import { Words } from '../ui/bits'
+import { StartAgain } from '../ui/StartAgain'
 
 export const editionFor = (day: string) => EDITIONS[daysBetween('2026-01-01', day) % EDITIONS.length] ?? EDITIONS[0]
 
@@ -32,6 +33,7 @@ export function Today() {
           <p className="prompt">The next course hasn’t been written yet. Until then, open an old lesson, look only at its question, and see what comes back to you before you read.</p>
           <div className="row"><a className="button main" href="#/lessons">See all the lessons</a></div>
         </>}
+        <StartAgain progress={progress} />
       </section>
       <div className={due.length ? 'cols' : undefined}>
         {due.length > 0 && <Remember key={due[0].id} c={due[0]} left={due.length} />}

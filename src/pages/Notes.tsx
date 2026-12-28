@@ -8,7 +8,7 @@ import { FIGURES } from '../ui/Figures'
 import { inline, Prose } from '../ui/Prose'
 import { Sources, Words } from '../ui/bits'
 
-const blank = (id: string): Progress => ({ id, step: 0, done: [], revealed: [], readingMode: false, updatedAt: now() })
+const blank = (id: string): Progress => ({ id, step: 0, done: [], revealed: [], readingMode: false, startedAt: now(), updatedAt: now() })
 
 export function Lesson({ id }: { id: string }) {
   const l = LESSONS.find((x) => x.id === id), progress = useAll('progress')
@@ -48,7 +48,7 @@ function Notes({ l, p }: { l: LessonT; p: Progress }) {
         const id = `${l.id}/${i}`
         if (!(await get('cards', id))) await save('cards', { id, lessonId: l.id, ...r, kind: 'recall', stage: -1, due: addDays(today, settings.intervals[0]), createdAt: now(), updatedAt: now() }, true)
       }
-      await save('progress', { ...p, completedAt: now(), updatedAt: now() })
+      await save('progress', { ...((await get('progress', l.id)) ?? p), completedAt: now(), updatedAt: now() })
     }
     go(next ? `lesson/${next.id}` : 'today')
   })

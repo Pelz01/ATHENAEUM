@@ -1,9 +1,9 @@
 import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
-import { addDays, dayIn, daysBetween } from '../src/lib/dates'
+import { addDays, dayIn, daysBetween, plainDay, startDay } from '../src/lib/dates'
 import { answer, spread, type Card } from '../src/lib/recall'
 import { calibrate } from '../src/lib/calibration'
-import { all, db, get, save, STORES, type Attempt } from '../src/lib/db'
+import { all, db, get, save, startAgain, STORES, type Attempt } from '../src/lib/db'
 import { applyBackup, exportBackup, exportMarkdown, previewBackup } from '../src/lib/backup'
 
 const card = (id: string, due: string, stage = -1): Card => ({ id, due, stage, lessonId: 'l', prompt: 'p', answer: 'a', kind: 'recall', createdAt: `2027-01-01T00:00:0${id.length}Z`, updatedAt: '' })
@@ -16,6 +16,22 @@ describe('dates', () => {
   it('crosses months and leap years', () => {
     expect(addDays('2028-02-28', 2)).toBe('2028-03-01')
     expect(daysBetween('2027-12-31', '2028-01-01')).toBe(1)
+  })
+})
+
+describe('starting', () => {
+  it('counts from each reader’s own first reading, on their own calendar', () => {
+    expect(startDay([], 'Africa/Lagos')).toBeUndefined()
+    const read = [{ startedAt: '2027-03-04T09:00:00Z', updatedAt: '2027-03-05T09:00:00Z' }, { startedAt: '2027-03-01T23:30:00Z', updatedAt: '2027-03-09T09:00:00Z' }]
+    expect(startDay(read, 'Africa/Lagos')).toBe('2027-03-02')
+    expect(startDay([...read, { updatedAt: '2027-02-10T09:00:00Z' }], 'Africa/Lagos')).toBe('2027-02-10')
+    expect(plainDay('2027-03-02')).toBe('2 March 2027')
+  })
+  it('clears the reading and its questions, and nothing else', async () => {
+    const d = await db(); for (const s of STORES) { await d.clear(s); await d.put(s, { id: s }) }
+    await startAgain()
+    const left = await Promise.all(STORES.map(async (s) => [s, await d.count(s)] as const))
+    expect(left.filter(([, n]) => !n).map(([s]) => s)).toEqual(['progress', 'cards'])
   })
 })
 

@@ -1,6 +1,7 @@
 import { BOOK, COURSE, LESSONS, PROGRAMME } from '../lib/curriculum'
 import { useAll } from '../lib/hooks'
 import { SourceLine } from '../ui/bits'
+import { StartAgain } from '../ui/StartAgain'
 
 export function Lessons() {
   const progress = useAll('progress')
@@ -8,7 +9,7 @@ export function Lessons() {
   const by = new Map(progress.map((p) => [p.id, p]))
   return (
     <div className="page stack-lg">
-      <header className="stack"><h1>{COURSE.title}</h1><p className="prompt">{COURSE.about}</p></header>
+      <header className="stack"><h1>{COURSE.title}</h1><p className="prompt">{COURSE.about}</p><StartAgain progress={progress} /></header>
       {COURSE.weeks.map((w) => (
         <section key={w.week} className="stack">
           <h2>Week {w.week}. {w.question}</h2>

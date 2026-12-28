@@ -2,16 +2,17 @@
 
 Last full run: 27 December 2026, on Windows 11 with Node 24. Everything below passed.
 
-## Logic and content: 59 checks (`npm test`)
+## Logic and content: 61 checks (`npm test`)
 
 Recall dates, time zones, backup and restore of every kind of record, and refusal of damaged backups. For every lesson: its length, that its reading time matches that length, that its text displays properly, and that its sources and tables are complete. The sums used in the lessons are worked out again.
 
-## In a browser: 13 checks (`npm run test:e2e`, under a minute)
+## In a browser: 14 checks (`npm run test:e2e`, under a minute)
 
 | Check | What it does |
 | --- | --- |
 | week1, week2, week3 | Opens and finishes all 21 lessons. None asks for writing or recording, and answers stay folded until opened |
 | place | A long lesson opens again at the section where the reader stopped. A double tap finishes it once |
+| again | A reader sees the day they started. Starting again asks first, clears lessons and questions, and keeps anything they once wrote |
 | remember | Questions return on the first page, and a remembered one waits longer |
 | saved | Answers, notes, debates and recordings from the first version can be read, played, backed up and restored in a fresh browser |
 | search | Finds words inside lessons, with or without tone marks |

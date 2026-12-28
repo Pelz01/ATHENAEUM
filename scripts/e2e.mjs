@@ -111,6 +111,30 @@ const parts = {
     await to(page, 'today'); await page.getByRole('link', { name: 'Carry on reading' }).waitFor()
     clean(page); return 'a long lesson opens again at the section where the reader stopped'
   },
+  async again() {
+    const page = await open({ viewport: { width: 360, height: 740 } }), start = () => page.getByRole('button', { name: 'Start again from day 1' })
+    ok(!(await page.getByText('You started on').count()), 'shows a start date before anything was read')
+    await to(page, 'settings'); await page.locator('input[name=size]').nth(3).check(); await to(page, 'today')
+    await begin(page); await btn(page, 'Next lesson').click(); await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word'))
+    // Pretend day 1 was read long ago, and that something from the earlier version is still kept.
+    await store(page, 'progress', (await store(page, 'progress')).map((p) => ({ ...p, startedAt: '2026-01-05T09:00:00.000Z' })))
+    await store(page, 'drafts', [{ id: 'm2-imo/two', text: 'half a thought', mediaIds: [], hintsSeen: 0, updatedAt: '2026-01-05T09:00:00.000Z' }])
+    await to(page, 'lessons'); await page.reload(); await page.getByText('You started on 5 January 2026.').waitFor(); await page.getByText('Finished').first().waitFor()
+    await start().click(); ok(await page.evaluate(() => document.activeElement.textContent.startsWith('Start again from day 1?')), 'the question is not where the keyboard is')
+    await page.evaluate(readFileSync('node_modules/axe-core/axe.min.js', 'utf8'))
+    const v = await page.evaluate(async () => ({ over: document.documentElement.scrollWidth - innerWidth, axe: (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa'] })).violations.map((x) => x.id) })); ok(v.over <= 0 && !v.axe.length, `layout: ${JSON.stringify(v)}`)
+    await page.screenshot({ path: 'test-artifacts/again-ask.png' })
+    await btn(page, 'Cancel').click(); await start().waitFor(); ok((await store(page, 'progress')).length === 1, 'cancel cleared something')
+    await to(page, 'today'); await start().waitFor(); await page.screenshot({ path: 'test-artifacts/again-today.png' }); await start().click(); await btn(page, 'Yes, start again').click()
+    await page.getByText('Week 1, day 1.').waitFor(); await page.getByRole('link', { name: 'Read today’s lesson' }).waitFor()
+    ok(!(await page.getByText('You started on').count()), 'the old start date is still shown'); ok(!(await store(page, 'progress')).length && !(await store(page, 'cards')).length, 'something was left behind'); ok((await store(page, 'drafts')).length === 1, 'old writing was lost')
+    // A second person, on another device, is not affected; and reading again starts a new date and new questions.
+    const other = await open(); ok(!(await other.getByText('You started on').count()), 'a new visitor sees someone else’s start')
+    await begin(page); await btn(page, 'Next lesson').click(); await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word')); await to(page, 'today')
+    const day = await page.evaluate(() => new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))
+    await page.getByText(`You started on ${day}.`).waitFor(); ok((await store(page, 'cards')).length === 2, 'questions did not come back')
+    clean(page); clean(other); return 'a reader sees their own start date and can go back to day 1, with old writing kept'
+  },
   async remember() {
     const page = await open(); await begin(page); await btn(page, 'Next lesson').click(); await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word'))
     await to(page, 'today'); await page.locator('h1').waitFor(); ok(!(await page.getByText('Do you remember?').count()), 'asked on the same day')
