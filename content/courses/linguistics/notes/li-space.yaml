@@ -1,0 +1,277 @@
+id: li-space
+week: 3
+day: 3
+title: "The ant on your south-west leg"
+question: "Does somebody who says “north” instead of “left” live in another space?"
+why: "This is the strongest evidence that there is for the idea that a language trains its speakers. Today you’ll meet people who always know where north is, even indoors and at night. You’ll see what they do with a row of toys that you’d do quite differently. And you’ll find out where yesterday lies: behind you, in front of you, or in the east."
+minutes: 24
+sources: [language-glass-book, guugu, thaayorre, haun-2006, boroditsky-2010, returning-tables-2002, aymara-2006, kangaroo]
+parts:
+  - title: "The capsized boat"
+    body: |
+      In 1770, Captain Cook ran his ship aground on the east coast of Australia and had to mend it for weeks. The people there were called the **Guugu Yimithirr**. His men pointed to a large hopping animal. “*Gangurru*“, said the people. That was how “kangaroo” came into every language in the world.
+
+      (You may have heard that it means “I don’t understand you”. It’s a lovely story, and it’s nonsense. It means a big grey kangaroo.)
+
+      Two hundred years later, a linguist noticed something about this language that was far stranger than the animal. *There was no left or right in it.* Not for things, not for directions. There were four words: north, south, east, west.
+
+      One old man, Jack Bambi, told how his boat had once capsized in a storm, with sharks in the water. It was filmed. Two years later, he told the story again, and it was filmed again. The first time, he was sitting facing **west**. When the boat rolled over, his hands rolled forwards, away from his body. The second time, he was facing **north**. His hands rolled *from the right to the left*.
+
+      He hadn’t told it differently. **The boat had gone over from east to west, both times.** It was only he who was sitting differently. His hands were lying in the world, not in front of his chest.
+  - title: "Three ways of saying where the cup is"
+    body: |
+      Let’s put it in order. Where’s the cup? There are three quite different kinds of answer.
+
+      **By the thing itself.** “In front of the television.” The television’s got a front, so that’s enough. No matter where you’re standing.
+
+      **By me.** “Left of the plate.” That’s only true *from my side*. If you’re sitting opposite me, it’s on the right. That’s why there’s always trouble with removal men.
+
+      **By the world.** “North of the plate.” It’s true for everybody. If you go round the table, it’s still true. If you turn the *table* round, it isn’t.
+    table:
+      columns: ["How", "Example", "What happens when you turn round?"]
+      rows:
+        - ["By the thing", "in front of the television", "stays"]
+        - ["By me", "left of the plate", "changes"]
+        - ["By the world", "north of the plate", "stays"]
+    after: |
+      English has got all three, but they’ve been given jobs. For a city, you’ll say “north of Ibadan”. For a cup, never. *“The salt’s to the west of you”* sounds like a joke.
+
+      In perhaps a third of the world’s languages, that isn’t a joke, it’s supper. In Australia, in Mexico, in Namibia, in the Pacific. Sometimes, it isn’t north and south but “uphill and downhill”, “towards the sea and towards the mountain”, “up the river and down the river”. Children in Bali learn to dance with it: *“Move the little finger of your mountain-side hand!”*
+  - title: "“Where are you going?”"
+    body: |
+      In Pormpuraaw, on the other side of the same tip of Australia, live the **Thaayorre**. They’ve got sixteen words for directions, and they put them into nearly every sentence.
+
+      “Good morning” there goes more or less like this: “*Where are you going?*“ And a sensible answer’s, “A long way to the south-south-west. And you?”
+
+      So you can’t even get past “Hello” without knowing where you are.
+
+      The researcher Lera Boroditsky once told how she asked a five-year-old girl there, “Point to the north!” The girl pointed at once, precisely. Then she tried it in lecture halls, at Stanford and elsewhere, with famous professors. “Please close your eyes and point to the north.” *They pointed in every direction.* Some thought about it for a long time first. Some refused. A few had been giving lectures in this same room for forty years.
+
+      After a week or so there, she told people, something happened to her as well. She was walking along, and suddenly, she had a small window in the top corner of her mind, like in a video game, *with a little red dot that was she herself, from above*, moving across the landscape. She told somebody about it, a bit embarrassed. They looked at her in astonishment. “**Of course. How else would you do it?**“
+  - title: "What have you got to have for that?"
+    body: |
+      Now think through what such a language asks of its speakers.
+
+      You want to say, “Move over a bit.” You need the direction. You can’t look it up and you can’t say, “Moment, please.” You’ve got to *know* it: in the house, in the forest, at night, in fog, in the middle of an argument.
+
+      And that’s not all. You want to tell somebody about something that happened **three years ago**, in a shop in a town that you’d been to once. “There was a man standing to the north of me.” *So you’ve got to have stored it back then.* When you didn’t yet know that you’d ever talk about it! So you’ve got to store it for everything, always, in case of need.
+
+      You’ve got to make a note of something nonstop that nobody else on earth makes a note of.
+
+      You do something similar, by the way, only you don’t notice it. When you tell somebody about a woman in Yoruba, you’ve got to know if she’s older than you. So you remember it, straight away, at the first handshake. An Englishman’s met her five times and can’t tell you, “Older? No idea.” *He never needed it for a sentence.*
+
+      That’s Jakobson’s rule, in the flesh. **What you must say, you must first have noticed.** The language can’t build walls. But it can hand you a list every morning, and on it, it says what you’ve got to keep an eye on today.
+  - title: "The row of toys"
+    body: |
+      How do you test it, without talking? With a table. Or rather with two.
+
+      On table A, somebody sets up a row: a cow, a pig, a horse. All of them are looking to the right, and to the right’s the *south*. “Remember that!” Then you’ve got to turn round, **180 degrees**, to table B. “Set it up again in the same way.”
+
+      *What would you do?* You’d put them so that they’re looking to the right again. The same picture, as seen from you. But right’s now in the **north**.
+
+      Speakers of Dutch, Japanese and English did it like that, nearly all of them.
+
+      In Guugu Yimithirr and in some other languages like it, people set them up so that they were looking to the **left**. *For that’s where the south is.* “The same” is for them: the same in the world.
+
+      And neither of them thinks for even a second that there’s any other way. The one says, “But I’ve done it exactly right!” So does the other one. If you tell them, both of them are surprised.
+
+      Do you see why it’s so beautiful? *Nobody said a word.* There’s no word in it, no “left”, no “south”. There are only three plastic animals and two people who’ve got a different idea of what “**the same**“ means.
+  - title: "The objection with the blinds"
+    body: |
+      And now, as always, comes somebody and says, “Wait a moment.”
+
+      In 2002, Peggy Li and Lila Gleitman did the same thing with American students. Once in a room with the *blinds down*. Once with the blinds **up**, so that one could see outside. And then more did it “by the world”! So perhaps it isn’t the language at all. Perhaps it’s just that those people live out of doors, with a mountain in view and the sun overhead, and the students in a lecture theatre. *Whoever sits in rooms all day uses left and right.*
+
+      That’s a good objection. You know it: what else is different?
+
+      The others answered in the same year: your experiment was much too easy, people had guessed what was wanted. When we do it again more strictly, with the blinds up, your students do it by themselves after all, just like always.
+
+      And they came with another argument. There are villages out in the country, in the same landscape, with the same kind of life, but a different language. And there are townspeople whose language does it by the world. **It went by the language, rather than by the landscape.** Mostly.
+
+      It isn’t quite over. I’d put it like this: the two hang together so closely that you can hardly pull them apart. But the language isn’t just a spectator, for it’s *the only thing that a child can hear*.
+  - title: "The apes hide something"
+    body: |
+      There’s a clever experiment on that which goes further back.
+
+      Two tables again. On the first, three cups upside down, and somebody hides something under one. You turn round to the second table with three cups. *Where do you look?*
+
+      In 2006, researchers from Leipzig and Nijmegen did it with chimpanzees, gorillas, orang-utans, with four-year-old German children, and with adults.
+
+      All of the *apes* looked more easily where it’s the same **in the world** or by the surroundings. The *small German children*, too! So that seems to be our factory setting. It’s what’s lying at the bottom in all of us.
+
+      The Dutch *grown-ups* did it by themselves, by left and right. The *grown-ups* of the Hai||om, a hunting people in Namibia, whose language does it by the world, stayed with the world.
+
+      So it isn’t as though the Hai||om had learned something exotic. **We’re the ones who’ve been retrained.** You came into the world with a feeling for the world. Then came school, a sheet of paper, a page with a left-hand and a right-hand side, “Shake hands with the *right* one!”, and pushed something else over it.
+
+      And how long did that take you? Do you remember how you stood there and held out your hands to see which one makes an “L”? *That was the sound of a brain being rebuilt.*
+  - title: "Is it a sixth sense?"
+    body: |
+      “So they’ve got a compass in their heads!” No. There isn’t a special organ for that. There’s something better: they’re **paying attention**.
+
+      The sun, of course. But also the wind, which comes from a certain side at a certain time of year. How the sand’s lying. On which side of the tree the bark’s lighter. How the termite hills are standing. Which way the birds are flying in the evening. And then above all: *a running account.* “I’ve just turned a bit to the left. So now, I’m facing east-south-east.” It runs along with everything, like breathing.
+
+      Researchers drove some of the people out into the bush in a car, let them get out in a wood without a view, and asked, “Where’s home?” *They were out by 13 degrees on average.* It’s like a clock that’s two minutes slow. Dutch people who’d been driven around in a wood were pointing just anywhere.
+
+      You can do something like that as well, in another field. You know at any time what day it is, more or less, and roughly how late. If somebody woke you out of a deep sleep, you’d be close. *Nobody finds that supernatural.* You get asked for it all day long. In a place without clocks and calendars, they’d stand open-mouthed around you. “He’s got a sense for *Tuesday*!”
+  - title: "A small thing at the airport"
+    body: |
+      You know somebody who can do it, by the way. It’s the older people in many of our towns and villages.
+
+      “Go down towards the river, then up to the side of the sunrise.” In Yoruba, east is *ìlà oòrùn*, where the sun comes out, and west *ìwọ̀ oòrùn*, where it goes in. The church and the mosque have always known it. Whoever prays five times a day towards Mecca has to know where he is, in the hotel, at the airport, in the hospital. *He asks for the direction as naturally as you ask for the Wi-Fi.*
+
+      So you can also get this without the language, if something reminds you to do it five times a day. **It’s the repeating that does it, not the word.** The language is only the most effective reminder that there is, as you can’t open your mouth without it.
+
+      And you can lose it. You’ve got a blue dot on your phone. It turns the map so that “ahead” is always on top. That’s convenient, and it’s the purest “by me” that there’s ever been. *The whole world turns round you.* You drive to your sister’s for the fifth time, and if the battery’s flat, then you’re standing in a strange town.
+
+      You had that in the last course with the taxi drivers. Turn it so that north’s at the top, just once. It’ll annoy you. You’ll arrive all the same, and you’ll have *been* somewhere.
+  - title: "Where’s yesterday?"
+    body: |
+      And now the floor’s going to move a bit. For we use space for something that you can’t see at all. **Time.**
+
+      “That’s *behind* us. I’m looking *forward* to it. The *coming* week. Let’s put it *back*.” You’re standing on a road and looking ahead. In front of you’s the future. *Naturally!* How else?
+
+      In the Andes, in Bolivia, Peru and Chile, over two million people speak **Aymara**. There, the past’s called *nayra*: eye, sight, **in front**. The future’s *qhipa*: back, **behind**.
+
+      At first, people thought, “That’s just how they say it.” Then, in 2006, Rafael Núñez and Eve Sweetser looked at their *hands*. They’d filmed old Aymara people telling stories. When they were speaking of last year, their hand went a little forwards. Of their great-grandparents: far forwards, with the arm stretched out. And of tomorrow? *The thumb went back over the shoulder.*
+
+      And it’s completely sensible! You can **see** the past. You were there. You know what it looks like. And the future? Nobody’s ever seen it. It’s coming up on you from behind.
+
+      Think about it for a minute, and “looking into the future” is suddenly the odder one. *What are you looking at?*
+
+      You’re walking backwards through time. We all are. The Aymara have only said so.
+  - title: "Which way does time run?"
+    body: |
+      Take three photos: a banana, a peeled banana, a banana skin. Put them in order.
+
+      You began on the left, didn’t you? *English goes from left to right, and so time does as well.*
+
+      If somebody does it in **Hebrew** or **Arabic**, then the unpeeled one’s lying on the right. In Mandarin, one can say “the upper month” for the last one and “the lower month” for the next, and some people put time from the top to the bottom.
+
+      And in Pormpuraaw? In 2010, Lera Boroditsky and Alice Gaby gave people there picture cards: a man growing older, a crocodile growing, a banana being eaten. Each one did it twice, sitting in different directions.
+
+      If they were facing *south*, then the cards went from left to right. Facing *north*: from right to left. Facing *east*: **towards their own body**. At first, it looked like chaos.
+
+      Then it fell into place. Whichever way they sat, time ran **from east to west**. *Like the sun.* Nobody’d told them which way they were facing. Many hadn’t been asked about it.
+
+      Read that once more slowly. For you, time turns with you. Tomorrow’s always in front of your nose, and if you swivel in your chair, you take your whole life along with you. *For them, it’s lying there, across the land.* You can walk around in it. It was there before you, and it doesn’t depend on you.
+  - title: "What’s language, and what’s writing?"
+    body: |
+      Careful, let’s look at what’s doing the work here. It isn’t always the language.
+
+      That time runs from left to right for you: is that in the words? No. In English, you can’t say “the left week”. *It’s the writing.* The hand going over the page, thousands of times. With children who can’t read yet, it’s still all jumbled. And people who read in mirror writing for a few minutes for an experiment became a bit less certain about it.
+
+      With the Aymara, it’s in the words. *Eye, back.* But probably also in something else that this language insists on: you’ve got to say in Aymara **whether you saw something yourself** or not. Whoever has to pay attention to that all day long finds it natural that what one’s seen is in front of one. (More about that tomorrow.) And the younger ones who speak a lot of Spanish more often make the gesture forwards.
+
+      With the Thaayorre, it’s in both of them: in the words for direction, and in the sun.
+
+      *Do you notice how the question’s getting finer?* On Monday, it was still, “Does language influence thinking, yes or no?” Now we’ve got words, gestures, writing, the sun, prayer, a phone. All of that’s a **habit of attention**. The language is one of them. It’s the one that you can never put down.
+  - title: "“Which leg?”"
+    body: |
+      One detail I haven’t told you yet, and it’s my favourite.
+
+      If you haven’t got any “left” and “right”, what do you call your own hands? In Guugu Yimithirr, there are words for the left and the right hand. But they’re *only names for the hands*, like “thumb”. You can’t say with them that the tree’s on the left.
+
+      So your leg’s got a side of the world. “There’s an ant on your south-west leg.” You turn round, *and now it’s another leg.* I mean: it’s the same leg, but it’s now called north-east.
+
+      In our eyes, my body’s the firm thing, and the world’s going round me. For them, the world’s the firm thing. **And I’m something that’s moving about in it.**
+
+      You could make a whole philosophy out of that, and people do. “They aren’t as selfish as we are!” Stop. *That’s the old suit again.* The Guugu Yimithirr quarrel over money and women like everybody else. Nobody’s ever shown that saying “north” makes you a better person.
+
+      But for a moment, on the bus, you can try it. Not “the man on my left”. Just: the bus is driving to the south. The man’s to the east. And there’s one other, who’s sitting to the west of him, with a bag on their lap. *That’s you.* It’s strangely restful.
+  - title: "And what if you only speak English?"
+    body: |
+      Can you do it, then? You’ll already know what I’m going to say. *Yes.*
+
+      In 2015 or so, researchers did what Boroditsky had noticed in herself. Some people wore a belt for several weeks that always buzzed at the place where north was. At first, it only tickled. After a few weeks, they were saying things like, “The town’s got **bigger** in my head. I now know where my house is in relation to the office.” When they took the belt off, some missed it.
+
+      And there are professions in which everybody’s got it: pilots, sailors, soldiers. “Enemy at three o’clock” goes by me. “Ship to the north-east” goes by the world. *They can do both, and they know when they need which.*
+
+      That’s perhaps the most sensible attitude to the whole thing. “By me” is quick and good for parking. “By the world” is good if two people who are standing in different places want to understand each other. **How many quarrels are nothing but this?** “It’s on the left!” “No, on the right!” They’re both right. They’re only standing on different sides of the table.
+
+      And nobody says, “It’s in the north.” Because then somebody’d have to get up and look at where north is.
+  - title: "Something that got lost"
+    body: |
+      The Guugu Yimithirr were nearly wiped out. In the 1870s, somebody found gold. Within a few years, most were dead: shot, starved, ill. A German missionary gathered the survivors, wrote down their language and preached in it. In the Second World War, he was locked up as a German, and *they* were all put on trucks and taken away to the south, more than a thousand kilometres. Within a few years, more than a quarter of them had died, mostly of disease. It took years until they were allowed back.
+
+      Today, there are around a thousand who still speak it a bit. The young ones say “left” and “right”. They learned it at school, in English, from a sheet of paper.
+
+      Those who filmed Jack Bambi were just about in time. *The film with the hands is from 1980 and 1982.*
+
+      I’m telling you that because of Sunday. If they’d come twenty years later, then today, there’d be a sentence in every textbook on psychology: “**Human beings think of space from their own body outwards. That’s universal.**“ It was actually in there, for nearly two hundred years. Kant had written it. Everybody could see that it was true: *you’ve only got to look at yourself.*
+
+      It wasn’t true. There was a man with a boat who’d have known better. Nobody’d asked him.
+  - title: "How strong is it now?"
+    body: |
+      Let’s weigh it up, the way you’ve learned.
+
+      *Is there a difference in talking?* Yes, a huge one.
+
+      *Is there a difference in doing, without words?* Yes. In the row of toys, people nearly all go one way or the other. It isn’t a tenth of a second! It’s a different result.
+
+      *Is it big in everyday life?* I think so. Pointing home out of a strange wood, always knowing where you are: that’s an ability that you haven’t got.
+
+      *Is it a prison?* No. In some experiments, people from both groups could be taught the other way in a short time. Children can do both. Everybody understands both if you explain it to them.
+
+      *Is it the language alone?* That’s what they’re still arguing about. The language, the landscape, the way of life, the school: they grew up together like the roots of two trees. But a child doesn’t learn it by looking at the landscape. **It learns it because Mum’s saying “Your shoe’s in the west”, and it wants its shoe.**
+
+      So here, the habit’s got more muscle than with the colours. That fits what I promised you. *The less your eye can help you, the more the language has to say.* North can’t be seen. And yesterday can’t be, either.
+  - title: "An evening on the veranda"
+    body: |
+      I’ve made this up, but it could be like that.
+
+      A grandfather and his granddaughter are sitting on the veranda. She’s nine, she’s here on holiday, and she lives in Port Harcourt.
+
+      “Where did Great-Grandfather come from?”
+
+      “From there.” He lifts his arm and points, over the road, past the mast, a bit to the right of the mango tree.
+
+      “But that’s the Okafors’ garage.”
+
+      “*Behind* the garage. Two days on foot. There’s a river. He was sitting under a tree there, and somebody came and told him that they’d taken his brother.”
+
+      She looks at the garage. She’s never thought that anything’s lying behind it.
+
+      “And Port Harcourt?” He points, without looking round, over his left shoulder. “And Mum’s office?” The same direction, a little to the side. “And *London*?” He has to laugh. He thinks for a moment. Then he points down at an angle, into the floor, to the north. “**The earth’s round, isn’t it?**“
+
+      That night, she’s lying in bed. The bed’s got a head and a foot. Now it’s also got a south. Somewhere behind the wardrobe, there’s a river. *The room’s got no more walls.*
+
+      He didn’t teach her anything. He only pointed.
+  - title: "What you can take along"
+    body: |
+      Three things for the coat pocket.
+
+      **First:** when something’s quite obvious to you, “Time runs forwards”, “The same means the same from where I’m sitting”, then that’s not a proof that it’s how the world is. *It’s a sign that you’ve been doing it for a long time.* What’s most obvious of all is where one’s got to ask others.
+
+      **Second:** what you’ve got to say every day, you’ll begin to notice. Turn it round, and you’ve got a tool. If you want to notice something, *build yourself a sentence that you’ve got to say every day*. “What went well today?” at supper. “Who’s been quiet?” at the end of a meeting. “Where does that number come from?” After three months, you’ll see it before you’re asked. You’ll have made yourself a small grammar.
+
+      **Third:** if two people are quarrelling about left and right, look for the north. *What’s the thing that’s true from both chairs?* It’s often there. You’ve only got to stand up for it.
+
+      And you can take the Aymara’s thumb along with you as well. When you’re worrying about next year, all of the plans, all of the what-ifs. It’s behind you. You can’t see it. **But what’s in front of you, spread out as far as the horizon, is everything that you’ve already come through.**
+  - title: "Tomorrow, how do you know that?"
+    body: |
+      You’ve met languages today that ask you *where*. Tomorrow, we’ll take ones that ask you about something else, again and again, and won’t let you finish your sentence until you’ve answered.
+
+      “The neighbour’s been drinking.” All right. In English, that’s a sentence. In a language in the Amazon, it’s half of one. *How do you know that?* Did you see it? Did you hear the bottles? Did you see him lying there this morning and work it out? Did somebody tell you? Or are you assuming it because it’s Friday? There’s an ending for each. **Five endings. And there isn’t one for “I just said it”.**
+
+      Imagine the news like that. Imagine your family group like that.
+
+      And then we’ll go into the market at Oje with a bag of cowries, and we’ll find out why “forty-five” is a small sum in Yoruba, *five from ten from three twenties*. And whether a bridge in Germany’s more elegant than one in Spain, only because it’s a “she” there. That one’s gone round the world. *Then somebody did it again.*
+plain:
+  - "In many languages, you say “north” and “south” where English says “left” and “right”. Their speakers always know where they are."
+  - "In tests without words, too, they arrange things differently: “the same” means the same in the world, not the same as seen by me."
+  - "How strongly the language itself causes this is still being argued about. It’s part of a bundle with landscape, way of life and school."
+  - "Time gets laid out in space differently: from left to right, from right to left, from east to west, or with the future behind you."
+  - "What you’ve got to say all day long, you begin to notice. You can use that for yourself."
+terms:
+  - { term: "Relative frame of reference", meaning: "Saying where something is from my own point of view: left, right." }
+  - { term: "Absolute frame of reference", meaning: "Saying where something is by fixed directions of the world: north, uphill, towards the sea." }
+  - { term: "Mental timeline", meaning: "The way in which people lay out time in space in their minds." }
+questions:
+  - { q: "How did Jack Bambi’s hands show that he was thinking in directions of the world?", a: "He told the same story twice, facing different ways. His hands moved differently in front of his body but both times from east to west." }
+  - { q: "What did Li and Gleitman object, and what was the answer?", a: "That it might depend on the surroundings, for American students behaved differently when they could see outside. The answer was that the task had been too easy, and that people in similar surroundings but with different languages behave according to their language." }
+  - { q: "What did the experiment with the apes and the four-year-olds suggest?", a: "That it’s natural for us to go by the world or the surroundings. Going by left and right is something that some of us learn on top of that." }
+  - { q: "Why is it sensible that the past’s in front of you in Aymara?", a: "Because you’ve seen it and know it. The future’s unseen, like something behind your back." }
+  - { q: "In what order did people in Pormpuraaw lay out picture cards?", a: "From east to west, no matter which way they were sitting." }
+recall:
+  - { prompt: "What are the three ways of saying where the cup is?", answer: "By the thing itself, by me, and by the world." }
+  - { prompt: "What does a sentence that you must say every day do to you?", answer: "It makes you notice beforehand what you need for it." }

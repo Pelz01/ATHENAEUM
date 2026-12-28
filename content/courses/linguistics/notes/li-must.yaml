@@ -1,0 +1,306 @@
+id: li-must
+week: 3
+day: 4
+title: "How do you know that?"
+question: "What does your grammar force you to pay attention to?"
+why: "Every language has a few questions that it asks you in every sentence. English asks, “When?” Yoruba asks, “Older or younger?” Others want to know how you found out, or whether the bridge is a he or a she. Today you’ll collect those questions, look at which ones leave a trace in people, and see a famous experiment fall over."
+minutes: 24
+sources: [language-glass-book, evidentiality, tuyuca, yoruba-numerals, grammatical-gender, gender-review-2019, fausey-2010, roberts-2015, oyewumi, jakobson, blame-2010]
+parts:
+  - title: "Five endings"
+    body: |
+      In the north-west of the Amazon, on the border between Colombia and Brazil, there live around a thousand people who speak **Tuyuca**. There, somebody’s looking at a game of football. “He played football.” You can’t say that. The sentence isn’t finished.
+
+      *How do you know that?*
+    table:
+      columns: ["Ending", "What it means"]
+      rows:
+        - ["-wi", "I saw it"]
+        - ["-ti", "I heard it, but I didn’t see it"]
+        - ["-yi", "I’ve worked it out: there are his footprints, there’s the ball"]
+        - ["-yigɨ", "Somebody told me"]
+        - ["-hĩyi", "It’s reasonable to assume so"]
+    after: |
+      You’ve got to take one of them. You can’t get out of it, as little as you can get out of saying “plays” or “played” in English. If you leave it off, then it’s not rude or vague. **It’s wrong**, like “he football”.
+
+      Imagine that. A witness in court. A journalist. Your uncle in the family group: “*They’re putting something into the vaccine*-yigɨ.” There it is, right on the end of the verb: *somebody told me*. He can’t hide it. And if he takes the ending for “I saw it”, then he’s no longer mistaken. **He’s lying.** Everybody knows it.
+
+      When linguists found that, many of them wished for the same thing on the same evening: *that English could do that.*
+  - title: "A quarter of the world"
+    body: |
+      It’s not a curiosity. About **a quarter** of the languages in the world have got something like it in their grammar: in the Amazon, in the Caucasus, in Tibet, in the Balkans. It’s called *evidentiality*.
+
+      The nearest big one’s **Turkish**. There, there are two pasts. *Geldi*: he came, and I know that first-hand. *Gelmiş*: he came, *apparently*. I was told so, or I can see his shoes in the hall.
+
+      Children learn it before they go to school. Fairy tales begin with it: “*Once there was-miş, once there wasn’t-miş.*“ With this little ending, the whole tale steps to one side: I’m not vouching for it.
+
+      And it can do more. If somebody plays the piano for you for the first time, and it’s wonderful, then you say, “You play beautifully-*miş*!” *I didn’t know that! It’s just come to me!* And if you say about yourself, “I fell asleep-miş”, then it means: apparently. I wasn’t there.
+
+      With gossip, it’s perfect. “He’s left her-*miş*.” It says everything. And nobody can come to you afterwards.
+
+      In English, we’ve got words for it: “apparently”, “they say”, “it seems”. In Yoruba, there’s *wọ́n ní*, “they said that”. *But you can leave them out.* And we do. Listen to any conversation for five minutes: nearly everything that people say as if they knew it, they heard somewhere.
+  - title: "Do they believe less nonsense, then?"
+    body: |
+      There’s the question that we’ve been asking all week. *Does it do something?*
+
+      It’d be so nice. A people that has to give its source with every sentence would have to be a people of detectives!
+
+      It’s been tested, mainly with Turkish children and grown-ups. Do they remember better **from where** they know something? Some studies said yes, a little: Turkish speakers were a bit less sure of things that they’d read in the “apparently” form. Others found *no difference at all*. Turkish three-year-olds aren’t any better than American ones at saying whether they’ve seen something or only been told. They use the endings long before they’ve really understood what’s behind them.
+
+      And if you look at the news from the countries concerned: there’s as much rubbish in the family groups there as there is here.
+
+      So you can say “it’s said” a thousand times a day *without thinking anything of it*. You know that from English. “How are you?” is a question. Do you ask it?
+
+      I find it an important warning. **What you’ve got to say, you’ve got to have noticed. But you haven’t got to have thought about it.** The Guugu Yimithirr really need north in order to find their way. The Turks need their *-miş* mostly in order to be polite.
+  - title: "When?"
+    body: |
+      Now to the question that *you’re* being asked all the time. “I eat, I ate, I’m eating, I’ve eaten, I’ll eat.” English is really quite crazy about it. You can’t open your mouth without looking at your watch.
+
+      In Mandarin, that’s not needed. “*Yesterday, I go.* *Tomorrow, I go.*“ It’s said once, and that’s enough. In Yoruba, too, “*Mo jẹun*“ doesn’t tell you by its form if it’s over, except that one assumes so.
+
+      Do English people think more about time, then?
+
+      In 2013, an economist called Keith Chen published something that went right round the world. Some languages have got a separate form for the future: “It **will** rain tomorrow.” In others, you simply say, “It rains tomorrow”, like in German or Finnish or Chinese. He compared what people do. And look at that: whoever’s got *no* future of their own **saves more**! They smoke less. They’re less fat. They’ve got more in the bank when they retire.
+
+      The explanation sounded good. If tomorrow’s got the same form as today, then it feels *closer*. “I save tomorrow.” With “will”, it’s far away and is somebody else’s business.
+
+      He’d got data from millions of people, whole countries, and he’d worked out a great deal. The talk about it’s been watched millions of times. “*Your language determines how rich you’ll be!*“
+
+      You’ve done Statistics. *What’s itching you?*
+  - title: "Cousins again"
+    body: |
+      Right. Languages aren’t separate people! They’re **relatives**.
+
+      The Germans, the Dutch, the Swedes, the Norwegians, the Danes and the Finns: they haven’t got a proper future, and they’ve got money in the bank. But the first five speak the same grandmother’s language, and all six share winters, churches, schools and trade. If you count them as six pieces of evidence, *then you’ve asked the same family six times*.
+
+      You met that two weeks ago with the 520 languages. And you know it from the second course as Galton’s old problem: neighbours copy from each other.
+
+      In 2015, Seán Roberts, James Winters and Chen himself did it again, *with the family tree included*. That’s decent of him. In the first, more careful tests, most of the effect **melted away**. In some calculations, a bit was left, in others nothing. Their conclusion was more or less: it’s probably an accident of history.
+
+      And somebody else had shown for fun that with this method, one can find links between nearly anything. *Languages with acacia trees in the country and tone. Siesta and word endings.* If you put together enough lists of the world, then something always fits.
+
+      It doesn’t prove that it’s wrong. **It only means that it’s nothing that you should base your pension on.** Save anyway. In whatever tense you like.
+  - title: "Is the bridge a woman?"
+    body: |
+      And now for the most famous one of all, the one with the bridge.
+
+      In many languages, *every thing* has got a sex. In Spanish, the key’s female and the bridge male. In German, it’s just the reverse. The sun’s a woman in German, a man in French. A German girl’s neuter, a turnip’s female. Mark Twain made fun of that for a whole essay.
+
+      You ask yourself, “Doesn’t that do something? If you’ve been calling the bridge ‘she’ for forty years?”
+
+      At the beginning of the 2000s, Lera Boroditsky and her colleagues reported on this: they’d asked Germans and Spaniards for adjectives, *in English*. For the Germans, bridges were “beautiful, elegant, slender, fragile”. For the Spaniards, “big, dangerous, strong, sturdy”. With the key, the other way round: for the Germans “hard, heavy, jagged”, for the Spaniards “golden, little, lovely”.
+
+      That’s *magnificent*! It’s in textbooks, in talks, in hundreds of articles, and in the book for this course, too.
+
+      There was only one small thing. The experiment was described in a chapter of a book, and it said there that the full report would be coming later. *It never came.* For years, everybody quoted something that nobody had ever been able to read properly.
+  - title: "Somebody does it again"
+    body: |
+      In 2014, Anne Mickan, Maren Schiefke and Anatol Stefanowitsch in Berlin tried it. Germans, Spaniards, the same objects, adjectives. Their essay has got one of the prettiest titles in the whole subject: “*Key is a llave is a Schlüssel.*“
+
+      **Nothing.** The bridge was neither more of a woman nor more of a man.
+
+      In 2019, others gathered everything that had been published on the topic: dozens of studies with thousands of people. In the end, about a third supported it. The others gave mixed results or found nothing. It worked best when the task itself was hinting at the sex: “*Should this apple get a man’s voice or a woman’s in a cartoon?*“ Well, then of course you’ll reach for the “she” that’s lying there already. It’s like a crossword: you take whatever helps you.
+
+      When nobody’s asking you about man or woman, *hardly anything’s left*.
+
+      So I’ve got to tell you honestly: the book for this course is good and I like it. But where it comes to the bridges, it was written before somebody’d done it again.
+
+      You see the pattern of this week? **The nicer the story, the more often it’s worth asking who’s repeated it.** The snow, the Himba, the savings, the bridge. And the ones that held? They were usually a bit more boring. A tenth of a second. A row of toy animals.
+  - title: "And if there’s no “he” or “she”?"
+    body: |
+      In Yoruba, there’s no “he” and “she”. *Ó* is everybody. In Igbo as well: *ọ*. And also in Turkish, Finnish, Chinese when spoken, Swahili. That’s more than half of the world’s languages!
+
+      So those must be the countries where men and women are equal. **Finland! And… Turkey? And Iran?** You see that it doesn’t work so easily.
+
+      But something interesting’s hidden there. The Nigerian sociologist **Oyèrónkẹ́ Oyěwùmí** wrote a famous book on it. In Yoruba, she says, the language doesn’t ask you, “Man or woman?” It asks you, “*Who was here first?*“ Older or younger. *Ẹ̀gbọ́n* is the older one, *àbúrò* the younger one, and whether that’s a brother or a sister, you’ve got to ask separately. You can talk about somebody for ten minutes, and the English listener’s getting nervous, “Is that a *woman*, then?” “Oh, sorry. Yes.”
+
+      She draws a big conclusion from that: before the British came, sex wasn’t at all what people were sorted by there. Others have contradicted her firmly, for the proverbs and the kitchen say something else. *(She’ll come up again: there’s a whole course on it, called Anthropology.)*
+
+      But you can take the question with you. **What does your language ask for first when a person comes in through the door?** And is that what’s most important about them?
+  - title: "The oldest question in Yoruba"
+    body: |
+      Let’s stay there for a moment, for it’s the best example that I know, and you may have it in your own mouth.
+
+      *“O” or “Ẹ”?* Before you’ve said one sentence to somebody, you’ve got to have decided: is he older than me? In a higher position? By how much? You can’t get round it. “You” without rank **doesn’t exist**.
+
+      That’s Tuyuca, only with respect instead of evidence.
+
+      And what does it do? I don’t know of any experiment. But watch what two Yoruba people do who meet for the first time. *How quickly they find out!* “Which year did you finish school?” “Ah, then you must know my sister…” Two minutes, and it’s settled. An American’s been working next to somebody for three years and hasn’t got a clue how old she is.
+
+      It’s just like that in Korean and Japanese. There, whole verbs change. In Korean aeroplanes, by the way, it was said that junior pilots spoke too politely to tell the captain that they were flying into a mountain, and that things got better when they switched to English. That’s told everywhere. There’s something in it about rank in cockpits all over the world. *But that it was the grammar, nobody’s ever shown.* There are other reasons why the crews got better: new training, new rules.
+
+      It’s a very good story. **You know by now what that means.**
+  - title: "Fifty minus five"
+    body: |
+      Let’s go to the market. How do you say 45 in Yoruba?
+
+      *Márùndínláàádọ́ta.* Let’s take it apart. *Ọ̀ta* is three twenties: sixty. *Àádọ́ta*: ten less than that: fifty. *Márùn-dín*: five less.
+
+      **Five from ten from three twenties.** 60 – 10 – 5.
+
+      Twenty’s the base, and from fifteen on, one counts *backwards*. 16 is four from twenty. 35 is five from two twenties. 50 is ten from three twenties. 300 is a hundred from four hundred.
+
+      In 1887, an Englishman called Adolphus Mann wrote an article about it. He was beside himself with admiration, and also a bit dizzy. How had anybody come up with that?
+
+      He had an idea about it. *Cowries.* If you’ve got a heap of thousands of shells in front of you, then you count them out in fives, quickly, with the hand. Four times five is a little heap of twenty. Five of those are a hundred. And if one’s missing at the end, then you say so: “Twenty, *less* one.” It’s the arithmetic of somebody who’s sitting on the ground and pushing shells about.
+
+      So it isn’t awkward at all. It’s **the trace of a hand**. Like “eleven” in English, by the way, which once meant “one left over”.
+
+      And today? Nearly everybody says “forty-five”, in the middle of the Yoruba sentence. *With the number, the hand’s gone as well.*
+  - title: "Does it matter how you say it?"
+    body: |
+      Does it make a difference how the numbers are built? This time, there’s something to report.
+
+      In Chinese, eleven’s called “ten-one”, twelve “ten-two”, twenty-three “two-ten-three”. *There’s nothing to learn after ten!* You’ve understood it, and you’re done. In English, there’s “eleven, twelve, thirteen”: three little riddles. In French, 97 is “four-twenty-seventeen”. In German, 23 is “three-and-twenty”, back to front, and Germans really do mix up the digits more often when they’re writing them down.
+
+      Chinese children can count to twenty earlier than American ones. Up to ten, there’s no difference. *It’s in the riddles after that.* In Wales, one can compare it especially well, for there, there are schools in both languages in the same town, under the same rain. Welsh counts like Chinese: “ten-one”. The children there read two-digit numbers a little more surely.
+
+      A little. The gap closes with the years. And the reason why children in Shanghai are later so good at maths is called, more than anything else, **practice**.
+
+      So Yoruba children had it harder on that point? In the market, no. On paper, perhaps. In the last sixty years, several people have suggested a simplified Yoruba way of counting for schools. *It never really caught on.* It’d been easier to take English.
+  - title: "“The vase broke”"
+    body: |
+      One more question that English asks and that you’ve never noticed.
+
+      Your friend’s standing there. At her feet, there are bits of glass. It was an accident. What do you say? In English, “**She broke the vase.**“ In Japanese or Spanish, people say rather, “*The vase broke itself.*“ “Se rompió.” If she’d thrown it, then you’d say who. If not, then it’s impolite and also not very interesting to name her.
+
+      Around 2010, Caitlin Fausey and Lera Boroditsky showed people little films. Somebody pops a balloon, spills some juice. Sometimes on purpose, sometimes by accident. Afterwards came a surprise: “**Who was it?**“
+
+      When it was on purpose, English and Japanese speakers were equally good. When it was an *accident*, the English speakers remembered more often who it had been. The Japanese hadn’t noted it down so well. It was the same with Spaniards.
+
+      That fits what you know: whoever’s got to say it has kept it.
+
+      And think about what comes after that. In another experiment, people read a report about an accident at a restaurant, with a burnt tablecloth. In one, it said, “She knocked over the candle”, in the other, “The candle fell over”. *Same accident.* With “she”, people wanted her to pay **more**.
+  - title: "One, two, many"
+    body: |
+      A small question that you answer in every English sentence without noticing it: *one or several?* “There’s a dog.” “There are dogs.” You can’t leave it open. If you’ve only heard it barking in the dark, you’ve got to say, “There’s a dog or dogs”, and everybody laughs.
+
+      In Yoruba, “*Mo rí ajá*“ can be one dog or five. If it matters, then you add *àwọn*. If it doesn’t, you don’t. In Chinese and Japanese, it’s the same. Other languages want to know it still more exactly: Arabic’s got a form of its own for **exactly two**. Two eyes, two parents, two friends. Some in the Pacific have even got one for three.
+
+      Children notice what’s being asked of them. In one comparison, small English-speaking children understood the word “one” as “exactly one” a little earlier than Japanese and Chinese ones. Their grammar had been holding up a finger the whole time. And children learning a kind of Arabic or Slovene with a “two” form learned the *number two* earlier.
+
+      It evens out within a year or so. *But it’s a lovely picture of what grammar does.* It doesn’t build the room. It goes ahead with a torch and shines it on one thing. “Look, there. And there again.” By the time that you’re four, you’ve been round the whole house. In every language. **Only the order of the rooms was different.**
+  - title: "The passive voice of the powerful"
+    body: |
+      You’ll now hear that everywhere.
+
+      “*Mistakes were made.*“ By whom?
+      “*The money has been misplaced.*“ It got up and left.
+      “*Shots were fired, and two students died.*“ Somebody fired. Somebody hit.
+      “*The meeting got a bit heated.*“ The meeting, yes. And who was shouting?
+
+      English *lets* you leave out who it was. It’s got the passive for that. And you can nearly tell from this what’s being said about whom. “**He** broke the window” if it’s the boy from downstairs. “The window got broken” if it’s your own.
+
+      Read the newspaper with a pencil in your head. Two headlines on the same day: “*Policeman shot by robber*“ and “*Man dies after encounter with police*“. In the one, somebody did something. In the other, there was an encounter. Death came along, all by itself.
+
+      I don’t mean that you always have to name somebody. The Spaniards are right: if it was an accident, then “The vase broke” is kinder and nearer to the truth. **The question’s only whether you give it to everybody.** The same kindness for the boy from downstairs as for the minister. And if a sentence has got no culprit in it, then ask, politely, like a Tuyuca: *how do you know that, and who was it?*
+  - title: "What yours is asking you"
+    body: |
+      Let’s put the list together.
+    table:
+      columns: ["Language", "It wants to know, in nearly every sentence"]
+      rows:
+        - ["English", "When was that? One or several?"]
+        - ["Yoruba", "Do you owe this person respect?"]
+        - ["Turkish", "Did you see it yourself?"]
+        - ["Tuyuca", "How exactly do you know it?"]
+        - ["Guugu Yimithirr", "In which direction?"]
+        - ["German, French, Arabic", "Is the thing a he or a she?"]
+        - ["Swahili, Zulu", "Which class does the thing belong to?"]
+    after: |
+      You see that not one of these questions is silly. And not one of them’s the only one possible.
+
+      If you speak two languages, then you’ve got two lists. Switch in the middle of a sentence, *and the examiner changes*. “I saw my aunt yesterday” is in the one *when*, and in the other *with which respect*.
+
+      What did we find out, then, about what sticks?
+
+      *It sticks* if you really need it for the sentence, if you can’t see it, and if it’s useful as well: where’s north, who was it.
+      *It hardly sticks* if it’s only an ornament: a feminine bridge, a neuter girl.
+      *It’s unclear* with big things such as saving, respect, truth. There, too much else is hanging on to it.
+  - title: "Things that are counted, and stuff that’s poured"
+    body: |
+      And one last one, because you can try it out at supper.
+
+      English divides the whole world into two heaps. *Things*: a cup, two cups. And *stuff*: water, sand, rice. “Two waters” only works in a restaurant. So for each noun, you’ve got to know, “Has that got edges?”
+
+      In Yucatec Maya in Mexico, nearly everything’s stuff. You don’t say “one candle”. You say, “**one long thin wax**“. “One flat paper”.
+
+      John Lucy and Suzanne Gaskins put three things in front of people. A cardboard box. A *plastic* box of the same shape. A flat piece of *cardboard*. “Which of the two’s more like the first one?” The Americans mostly took the other **box**. It’s the shape that counts. The Maya mostly took the **cardboard**. It’s what it’s made of that counts.
+
+      And the best part’s this: with *seven-year-old* children, there wasn’t any difference. Both went for the shape. It only came apart from about nine years old. *That’s just what it’d look like if it was the language.* It needs time until it’s worn a path.
+
+      It’s a small study from a few villages, and Japanese children gave a more mixed picture. So don’t frame it and hang it on the wall. But look at your own table this evening. Is that “a loaf”, or is it “bread”? You’ll notice that you’ve never asked yourself. **Your grammar has always answered for you.**
+  - title: "A question that’s missing"
+    body: |
+      There’s a game that linguists play when it gets late. *If you were allowed to put one more question into the grammar of the whole world, which would it be?*
+
+      Many say straight away: Tuyuca’s. “How do you know that?” I would, too. Imagine a minister on television with the ending for “I’m assuming that”.
+
+      One said, “Whether you *mean* it.” An ending for irony! That’d have saved half of all the quarrels on the internet.
+
+      One said, “Whether it’s *your turn* to be right or you’d just like to be.”
+
+      A child to whom I’d put it in my mind would say, “An ending for whether you’re sad while you’re saying it.” *Then Mum’d have to put it on “I’m fine”.*
+
+      And I like this one, too: an ending for **whether the person whom you’re talking about could hear it**. You’d be sitting there with friends. “Tunde’s lost his job-*and-he-isn’t-here*.” You’d hear yourself saying it. Every time.
+
+      You can’t put any of it into the grammar. But you know since yesterday that you can make yourself *a sentence that you must say*. You’ve got to choose just one, and you’ve got to do it a thousand times. Choose well. **After forty years, it’ll be a sort of character.**
+  - title: "The doctor’s two languages"
+    body: |
+      This one’s invented, but you’ve met her.
+
+      Dr Adaeze works in a hospital in Owerri. In the morning, she’s speaking English to a colleague. “Patient presented late. Non-compliant. Blood pressure uncontrolled.” *That’s three sentences, and in not one of them’s there a person.*
+
+      At noon, she’s sitting next to the patient’s bed. He’s an old man. She says to him in Igbo, “*Nna anyị*, why didn’t you come earlier?” **Our father.** You can’t start otherwise. And he tells her: the bus. The daughter who’d fallen ill. The tablets that he’d cut in half so that they’d last. *He’d taken all of them, just only half each time.*
+
+      In the afternoon, she’s sitting at the computer. She’s got to write it up. “Non-compliant”, there it is already. She looks at it for a moment.
+
+      She’s the same person. She knew nothing at noon that she couldn’t have known in the morning. *But in the morning, nobody’d forced her to say “our father”.* And after that, one doesn’t ask in the same way.
+
+      She deletes the word. She writes, “Patient has been halving tablets because of cost.” It takes ten seconds longer.
+
+      No grammar made her do that. She could’ve thought it in English as well. **It’s only that one of the two languages had left the door open.**
+  - title: "Where we are"
+    body: |
+      Yesterday, it was a strong effect. Today, it was mostly small, sometimes nothing, and twice, a famous story fell off the shelf.
+
+      I hope that you’re not disappointed. I think that today was the most important day of the week. For it’d be so easy to tell you: “*Turks are more careful with the truth, Germans save because of their verbs, and in Spain, the bridges are men!*“ You’d have had a wonderful evening with that. *And it’d have been half a lie.*
+
+      What’s left is quieter. **Languages differ in what they ask you for.** Some of these questions form you, because you really need the answer. Most of them, you answer in your sleep.
+
+      And what does “form” mean? Nothing’s been locked up. The Japanese remembered who it had been when they’d been told to pay attention. The English could learn respect, and the Yoruba could learn “when”. It was never about *being able to*. It was about **what you do when nobody’s looking**.
+
+      So we’ve tested one person with one language, always. But you aren’t that. *You’ve got at least two of them in your head.* What happens in there? Do they fight? Do they help each other? Are you cleverer with two? And are you still **yourself** in the second one?
+  - title: "Tomorrow, two people in one skin"
+    body: |
+      A runaway trolley’s thundering towards five people. You’re standing on a bridge. Next to you’s a very large man. If you push him down, he’ll stop the trolley. He’ll die. The five will live.
+
+      *Do you push him?*
+
+      Most people say, “No!” Horrified. And now somebody asks the same people exactly the same question, only in their **second language**. And suddenly, far more say, “Hm. Well. Five’s more than one.”
+
+      The same person. The same man. The same five.
+
+      So who’s deciding there? And which of the two’s the real you?
+
+      Tomorrow belongs to everybody who’s ever dreamt in one language and counted in another. To the ones who can swear in English in front of their mother without going red. And to a question that was asked for decades, *are bilingual people cleverer?*, to which there was a beautiful answer. Eleven thousand people were asked. You’ll be able to guess it.
+plain:
+  - "Every grammar forces you to say certain things: when, with what respect, how you know it, which sex."
+  - "That leaves a trace above all where you really need it, such as “Who was it?”. Where it’s only a form, hardly anything’s left."
+  - "The famous experiment with the elegant bridges couldn’t be repeated. The one on saving and the future shrank when it was taken into account that languages are related."
+  - "Yoruba numbers above ten are built on twenty and count backwards. They carry the trace of counting cowries."
+  - "If a sentence doesn’t say who did it, ask. And ask it of the powerful as well as of the neighbour’s boy."
+terms:
+  - { term: "Evidentiality", meaning: "Grammar that shows how the speaker knows something: seen, heard, worked out, told." }
+  - { term: "Grammatical gender", meaning: "The sorting of nouns into groups such as “masculine” and “feminine”, which also shows in other words." }
+  - { term: "Vigesimal", meaning: "Counting on the base of twenty, as in Yoruba." }
+  - { term: "Honorific", meaning: "A form of a word that shows respect for the person addressed or mentioned." }
+questions:
+  - { q: "What would a Tuyuca speaker have to add to “He played football”?", a: "An ending that says how they know it: seen, heard, worked out from traces, told by somebody or assumed." }
+  - { q: "What was the mistake in the first calculation about language and saving?", a: "Related languages and neighbouring countries were counted as if they were independent. With the family tree included, most of the effect disappeared." }
+  - { q: "Why was the experiment with the bridge so weakly supported?", a: "The full report never appeared, and when others repeated it, they found nothing. In a review, only about a third of the studies clearly supported an influence of gender." }
+  - { q: "How is 45 built in Yoruba?", a: "Three twenties less ten less five." }
+  - { q: "What did the films with the burst balloon show?", a: "With accidents, English speakers remembered who’d done it better than Japanese and Spanish speakers did, whose languages tend not to name the person then." }
+recall:
+  - { prompt: "What does the Turkish ending -miş say?", answer: "That you didn’t witness it yourself but heard it or worked it out, or that it surprises you." }
+  - { prompt: "When does a question of grammar stick best in people’s behaviour?", answer: "When you really need the answer, can’t see it, and it’s useful." }

@@ -1,0 +1,292 @@
+id: np-taxi
+week: 1
+day: 6
+title: "Twenty-five thousand streets"
+question: "What does knowing a whole city do to a brain?"
+why: "This is probably the best-known study in the whole field, and it began with a film on television. We’ll take it apart slowly today, because it shows how you get from “that’s interesting” to “that’s pretty certain”. It took eleven years, three studies and one very unusual exam. At the end, you’ll also find out what it cost the drivers."
+minutes: 24
+sources: [livewired-book, maguire-2000, maguire-2003, maguire-2006, woollett-2011, eleanor-maguire, the-knowledge, place-cells, gps-2020, taxi-alzheimers-2024]
+parts:
+  - title: "The hardest exam in the world"
+    body: |
+      If you’d like to drive one of the black taxis in London, then you’ve got to pass an exam. It’s simply called **the Knowledge**.
+
+      You’ve got to know all the streets within six miles of Charing Cross station. There are about **25,000**. London isn’t New York, with its squares. It’s a heap of villages that have grown into one another, with alleys, one-way streets and streets that change their name in the middle. And you’ve got to know about 20,000 places as well: hotels, pubs, hospitals, clubs, statues.
+
+      You learn it on a moped. For three or four years, in the rain, with a map clipped onto the handlebars, you ride one route after another. In the evening, you sit in front of a wall with a gigantic map and a piece of string. Then you go to the examiner. He’s wearing a suit. He says, “From the Brompton Oratory to the Oval.” *And you’ve got to recite the whole way*, every turning, with your eyes closed, without a map. If you make a mistake, he says, “Come back in 56 days.” You go to twelve, twenty, thirty of these appointments.
+
+      It’s existed since 1865. More than half of those who start give up.
+
+      Nobody could’ve thought up a better experiment. *Grown-up, completely ordinary people stuff an entire city into their heads over years, and then there’s an exam that says if it’s in there.*
+  - title: "A film in the evening"
+    body: |
+      Eleanor Maguire came from Dublin. She was a young researcher in London, and she was studying the seahorse in the brain and how we find our way.
+
+      She herself wasn’t good at it, by the way. In *Who’s Who*, where important people list their hobbies, she put down “getting lost”. That’s perhaps why it interested her so much.
+
+      One evening in the 1990s, there was a comedy film on television, *The Knowledge*, about four men who are learning for this exam and whose wives are going mad because of it. She sat on the sofa and laughed. And then she thought, “**Wait a minute.**“
+
+      In animals, there was something that people already knew. Some birds hide food, thousands of seeds in thousands of places, and find it again in winter. *Their seahorse is larger* than that of related birds that don’t do it. In some of them, it even grows in autumn, when the hiding starts.
+
+      What about people, then? Who hides thousands of things in one city? And here, on the screen, there they were, on mopeds, in the rain.
+
+      I like that story because it shows where ideas come from. It wasn’t in the laboratory. She’d been carrying a question around with her for years, *and then, on some evening or other, the world held out something to her that fitted*. If you don’t have a question, you only see a comedy.
+  - title: "Sixteen men in a tube"
+    body: |
+      In 2000, she published the first study. She’d laid 16 taxi drivers in the magnet and compared their brains with those of 50 men of the same age who didn’t drive a taxi.
+
+      She didn’t look at everything (*you know why you shouldn’t do that*), but above all at the seahorse. And there it was.
+
+      The **back part was larger** in the taxi drivers. The *front* part was smaller.
+
+      And something else, which made the matter really exciting: the longer somebody had been driving, the bigger the difference. With somebody who’d been doing it for forty years, it was larger than with somebody after five.
+
+      The newspapers all over the world went wild. “Taxi drivers have got bigger brains!” (That isn’t right. The seahorse as a whole wasn’t larger. It was *shared out differently*.) In 2003, she was even given an *Ig Nobel Prize* for it, the prize for research that first makes people laugh and then makes them think. The drivers are said to have been proud. “My wife’s always told me that I’ve got a big head.”
+
+      And here a good student of statistics now leans back in their chair. *Sixteen people. One comparison. No beforehand.* What questions have you got?
+  - title: "The three objections"
+    body: |
+      I’d have three. Maguire had the same ones, and she worked through them one by one. It’s a joy to watch.
+
+      **First: perhaps it’s the other way round.** Perhaps people who’ve had a large back part from birth can find their way well and so become taxi drivers. Then the driving hasn’t done anything. It’s only sorted them.
+
+      **Secondly: perhaps it’s got nothing to do with the streets.** Taxi drivers sit all day. They breathe in exhaust fumes. They’re under stress. They’re turning their heads all the time. Perhaps that’s what makes the difference.
+
+      **Thirdly: perhaps it was luck.** Sixteen people!
+
+      A bad researcher gets annoyed at objections like these. A mediocre one writes at the end of the article, “Further research is needed.” A good one *takes them home and turns them into the next study*.
+
+      Please notice what it was that spoke against the first one from the start: the years. If it had only been sorting, then there’d have been no reason why it should become more from year to year. But it isn’t a proof either. Perhaps it was only the ones with the especially large ones who stuck at it for forty years. The others had given up long ago. **You know those from the planes that didn’t come back.**
+  - title: "The bus drivers"
+    body: |
+      For the second objection, she needed people who were *like the taxi drivers in everything*, except for one thing. Who’s that?
+
+      It’s obvious once somebody’s said it. **Bus drivers.**
+
+      They sit in the same traffic. They breathe the same air. They’ve got the same stress, the same passengers and the same shifts. They turn their heads as often. *But they always drive the same route.* They don’t need to have a city in their heads, only one line.
+
+      In 2006, she compared 18 taxi drivers with 17 bus drivers. The back of the seahorse was larger in the taxi drivers. And with the bus drivers, it made no difference how many years they’d been driving.
+
+      So it wasn’t the sitting. It wasn’t the fumes. **It was the city.**
+
+      She’d asked about the first objection earlier. In 2003, she examined people who weren’t taxi drivers, some of whom were very good at finding their way and others very bad. If a large back part made you good at it, then you ought to be able to see it there. *You saw nothing.*
+
+      Do you notice how elegant that is? She didn’t need expensive machines for these two steps. She only needed to think long enough about it: **“Whom would I have to compare with whom?”** Hold on to the bus drivers. When somebody shows you something that successful people do, then ask, “And where are the bus drivers?”
+  - title: "Beforehand, at last"
+    body: |
+      But only one thing really helps against the first objection. You’ve got to look *before* it starts, wait, and look again.
+
+      Together with Katherine Woollett, she did exactly that. They found 79 people who were *just beginning* with the Knowledge, and 31 others who weren’t doing it. They laid all of them in the tube. At this point, there was no difference between them, neither in their brains nor in tests.
+
+      And then they waited. **For three to four years.** That’s a long time in research. No article comes out of it in the meantime.
+
+      Of the 79, 39 passed. The others gave up, or failed. And now all of them who were willing were laid in the tube again.
+
+      In those who’d **passed**, the back of the seahorse had grown.
+      In those who’d *tried it and not passed*, there was nothing.
+      In those who’d never tried: nothing.
+
+      It’s wonderful, isn’t it? *There were the same people before and after.* And there was even a built-in comparison: those who’d wanted the same thing, had learned as well, and hadn’t got there.
+
+      They came out with it in 2011. Eleven years after the first one. From “Isn’t that funny?” to “That’s how it is.”
+  - title: "A hole in it, even so"
+    body: |
+      And now I’ll do something that Maguire would’ve done, too. I’ll keep on asking.
+
+      The 39 who passed, and the others who didn’t: *was it chance who passed?* No. Nobody tossed a coin. Those who made it had also, on average, **put in more hours a week**, 34 against 17. So it fits: more learning, more change.
+
+      But perhaps they were different in something that you couldn’t see on the first picture. Perhaps they had a brain that *lets itself be changed more easily*. That would explain why they passed **and** why something grew.
+
+      You can’t rule that out. You’d have to force people by lot to learn the Knowledge for four years. Nobody’s going to allow you to do that.
+
+      So what do we know? *We know that a grown-up’s brain can change visibly* if somebody learns something enormous over years. That’s solid, and it’s worth a great deal.
+
+      What we don’t know is if it’d be like that with **everybody**. Out of 79, half didn’t make it. In the nice version for the newspaper, they don’t appear. “Learn like a taxi driver, and your brain will grow!” It’d be more honest to say, “*Half of those who tried to learn like a taxi driver gave up. Nobody’s found out exactly why.*“
+  - title: "What Musa’s evening looked like"
+    body: |
+      Let’s leave the pictures of brains for a moment and look at one of those who passed. (He’s invented, but I’ve put him together out of what real drivers have told people.)
+
+      Musa’s 34. During the day, he works in a warehouse. At half past four, he gets on the moped. Today, it’s run number 87. He rides it *three times*. The first time with the list. The second time, he stops at every corner and looks behind him, because from the other direction, everything looks different. The third time without the list.
+
+      In the evening, his daughter hears him in the kitchen. “Leave on the left Gloucester Road, right into Cromwell Road, forward…” He’s washing up. He’s murmuring. He’s “calling over”, as they say, *with his eyes closed and a wet plate in his hand*. She corrects him. She’s nine, and by now, she knows run number 87 as well.
+
+      He’s got a partner, too, whom he meets on Saturdays. They ask each other. Whoever gets it wrong buys the tea.
+
+      Now count up what you’ve learned this week. *Spread out over years. Asked, and not reread. Wrong, and put right at once. Never the same direction twice. Repeated in his head. Spoken out loud. Always slightly too difficult.* Nobody had explained any of that to him. The taxi schools had found it out by themselves over 150 years, **because the ones who did it differently didn’t pass**.
+  - title: "What’s in there, then?"
+    body: |
+      What’s actually grown? Nobody knows precisely. In a magnet, you see how much space something takes up. You don’t see what it consists of.
+
+      It could be new cells. (You know how disputed that is.) It could be more little branches, more contact points. It could be more of the glue cells, or more blood vessels, because there’s more work being done there. *Probably a bit of everything.*
+
+      Yesterday, I told you about the cells that fire in a certain place. In a rat that’s running through a room, there’s one for the corner, one for the door. If it gets into a new room, the map’s laid out anew. After it’s run around a bit, *it plays through the routes in its sleep*, much faster than it ran them. You can see the cells firing in the same order.
+
+      I picture it like this. A driver’s lying in bed after eleven hours. His wife’s asleep. And in his head, a small light’s going from Brompton Road to the Oval, forty times a night.
+
+      There’s another kind of cell, by the way, that fires at regular distances, as if somebody had laid *squared paper* over the world (only with triangles). So a rat’s got something like coordinates. Both of these discoveries were given a Nobel Prize in 2014.
+
+      You’re walking around with a surveyor’s office in your head, and you’ve never paid them a penny.
+  - title: "And what did it cost?"
+    body: |
+      Now for the part that’s nearly always left out in the retelling.
+
+      *The front was smaller.* You read that above, and perhaps you read over it.
+
+      It wasn’t without consequences. Maguire gave the drivers other exercises. On everything to do with London, they were unbeatable. But when it came to learning **new** things that have to do with how things look and go together, such as copying a complicated drawing from memory or remembering which picture went with which word, they were *worse* than the others.
+
+      And with those who’d learned it over the four years, too: after passing, they were better at London and *worse* at this exercise than they’d been before.
+
+      So it isn’t a muscle that simply becomes more. There’s only so much space in the skull. **Something’s paying.**
+
+      I don’t want to make it more dramatic than it is. The drivers could live, love and do their tax returns. But it contradicts a sentence that you’ll find on every second poster: “Train your brain, and *everything* gets better!” It wasn’t everything. It was London.
+
+      If you become very good at something, then you don’t only become somebody who can do something. You also become somebody who can do other things a little less well, *because you weren’t there in that time*. That’s not a reason not to do it. It’s only a reason to choose it properly.
+  - title: "When they stop"
+    body: |
+      What happens when a driver retires?
+
+      Maguire examined that, too, with only a few people, so be careful with it. Those who’d **retired** lay in between. Their back part was smaller than that of the ones still driving and still a bit bigger than that of other people. In the tests on London, they’d got a little worse. In the *other* exercise, they’d got a bit better again.
+
+      So it seems to go back. Slowly. *The brain doesn’t pay rent for rooms that nobody uses any more.*
+
+      Is that sad? I’ve thought about it. I believe that it’s like with everything. You learned French at school. You could say quite a lot. Today, you can ask where the station is. “All for nothing!” No. If you started again, you’d be far quicker. The path has only grown over. It isn’t gone.
+
+      But it does mean something for you, and it’s a bit uncomfortable. **There’s nothing that you learn once and then “have”.** Not a language, not an instrument, not patience, not a faith, not a marriage. You’ve got it for as long as you do it.
+
+      You remember what I said on the first day about the coat. You don’t own French. *You’re somebody who’s speaking French at the moment.*
+  - title: "What the birds do in winter"
+    body: |
+      It isn’t only people. And with animals, you can see something that you can’t see with us.
+
+      There’s a little bird in North America, the *black-capped chickadee*. In autumn, it hides thousands of seeds, each in a different place: under bark, in moss, behind a leaf. In winter, when there’s nothing left, it finds them again. Not all of them, but far more than by chance, and weeks later.
+
+      It weighs as much as two coins. **It can’t afford a brain that’s a gram too heavy.** So what does it do?
+
+      Researchers have compared chickadees from the mild south with those from the harsh north. In Alaska, whoever forgets a hiding place dies. *There, the seahorse is larger, with more cells, and the birds are better at finding things.* If you raise young ones from both places by hand, in the same cage and with the same food, then the difference is still there.
+
+      So that’s something that was **inherited**. In the north, for thousands of winters, those with the bad memory froze to death.
+
+      But when you don’t let a young bird hide anything, its seahorse stays smaller than that of its brothers and sisters who may.
+
+      So it’s both, once again. *The parents gave it the possibility. The winter gave it the reason. And only the hiding made something of it.* When somebody asks you, “Is that inborn, or is it learned?”, then tell them about a bird that weighs as much as two coins.
+  - title: "The blue dot"
+    body: |
+      And that brings us to a question that everybody asks. *What about our phones?*
+
+      You’ve got a blue dot now. “In 200 metres, turn left.” You turn left. You get there. And if somebody asks you afterwards how you got there, you don’t know.
+
+      What does that do to a seahorse? In 2020, researchers in Canada looked at 50 drivers. Those who’d used a sat nav more in their lives **found their way less well** when they had to do it without. That could also be the reason *why* they’d used it! So they invited some of them again three years later. Those who’d used it a lot in between had got worse more quickly.
+
+      It was only 13 people the second time. That’s thin. It fits in with what we know, but it’s thin. If you read, “Sat navs make you stupid!”, then you know what to think of it.
+
+      But try it out some time. *Somewhere in the city, you put away your phone.* You look at where the sun is. You notice the green church, the woman with the oranges, the bend. You go wrong. You ask somebody. You’ve got a slight tightness in your stomach.
+
+      And later, you *know* the way. For years. It was the tightness that did it. (Being a little too difficult, remember?) **The blue dot doesn’t take away your way. It takes away the getting lost, and it was the getting lost that you were learning from.**
+  - title: "Taxi drivers and forgetting"
+    body: |
+      In 2024, there was a study that went round the world. Doctors in Boston had looked at the death certificates of nearly **nine million** Americans. Which job had they had? And what had they died of?
+
+      With Alzheimer’s, the first thing that you lose is often *finding your way*. The seahorse is hit early. So they wondered: what about people who train exactly that every day?
+
+      They compared 443 occupations. The lowest share of deaths from Alzheimer’s, after allowing for age and a few other things, was found among **ambulance drivers and taxi drivers**. About 1 per cent instead of almost 4.
+
+      And among *bus drivers*? Not especially low. Nor among pilots. So those who drive a fixed route didn’t have that advantage.
+
+      That’s the bus drivers again! It looks terribly convincing.
+
+      And now stop. You’ve got everything that you need. *Did the driving protect them? Or do people whose sense of direction’s failing give up driving a taxi early, and so they don’t have “taxi driver” on the certificate?* Alzheimer’s begins quietly, twenty years before anybody notices it. The researchers themselves wrote, “This doesn’t prove anything. It’s an idea.” There were only ten deaths from Alzheimer’s among the ambulance drivers. *Ten.*
+
+      It’s a wonderful idea. Somebody ought to throw a coin. But I’d not become a taxi driver because of it.
+  - title: "Which streets are yours?"
+    body: |
+      You’re probably not going to learn 25,000 streets. But you’ve got something of your own.
+
+      There’s a woman at the market who sells spare parts. Behind her, there are four thousand little plastic bags, *without a single label*. Somebody holds out a broken screw to her. She reaches behind her without turning round.
+
+      A nurse on a children’s ward hears from the crying which room it is and how bad it is.
+      A mechanic lays his hand on the bonnet, and says, “It’s the third cylinder.”
+      A pastor knows of four hundred people who’s related to whom, who isn’t speaking to whom, and since when.
+      A coder sees a page full of symbols and says, “Something smells there.”
+
+      Nobody’s ever laid them in a tube. But if you did, then I’d bet that you’d find something. Something that’s got larger, *and something else that’s had to move over*.
+
+      It isn’t measured in school. There’s no certificate for it. Many of them would tell you that they “never learned anything”. They’ve done their Knowledge, in the rain, for years, with an examiner in every customer.
+
+      So when you ask yourself whether you’re “good at learning”, don’t ask what marks you had. Ask yourself this: **what have I got twenty-five thousand streets of?** Everybody’s got something. For some, it’s something that they aren’t proud of. *But it shows you that it works.*
+  - title: "How she did it"
+    body: |
+      We’re slowly getting to the end of the lesson. I’d like you to look at the *way* once more, and not only at the result.
+
+      *2000:* Taxi drivers against others. There’s a difference. **Hm.**
+      *2003:* People with a good sense of direction against people with a bad one. No difference. **So it probably isn’t inborn.**
+      *2006:* Taxi drivers against bus drivers. There’s a difference. **So it isn’t the traffic.**
+      *2011:* The same people, before and after. **There it is.**
+
+      Every step answers a question that somebody could’ve asked angrily after the one before it. At each step, *it could have collapsed*. If the bus drivers had looked the same, then it would’ve been over, and she’d have had to write that.
+
+      It’s like a wall that somebody leans against, and leans against again, each time from a different side. At the end, you don’t say, “It’s true.” You say, “**I’ve leaned on it everywhere, and it’s still standing.**“
+
+      In this field, there are thousands of studies like the first one. There are very few like the fourth. When somebody says to you, “There’s a study…”, you can ask in a friendly way, *“Is it the first one, or is it the fourth?”*
+
+      Eleanor Maguire died in January 2025, at 54. She’d spent her life with the question of how people hold on to places. *Hobbies: getting lost.* I like to think that the two belonged together.
+  - title: "So can anybody do it?"
+    body: |
+      What does it mean for the big question of this course: what can practice change, and what can’t it?
+
+      *It can visibly change a grown-up’s brain.* That’s no longer in doubt. These were men and women of thirty or forty, with an average result in the intelligence test, bricklayers and lorry drivers. They weren’t chosen ones.
+
+      *It takes an awful lot.* Three to four years, more than thirty hours a week for those who passed. Not ten minutes on an app. When somebody shows you the taxi drivers in order to sell you ten minutes a day, then that’s as if they were showing you a marathon runner in order to sell you a pair of socks.
+
+      *It’s narrow.* London. It isn’t “memory”.
+
+      *It costs something.*
+
+      *It goes back if you stop.*
+
+      *And it doesn’t work for everybody*, or not with everybody in the same way.
+
+      That’s six sentences, and only the first one makes it into the newspaper. But I don’t find the other five discouraging. Quite the opposite. They’re **handles**. You now know what it depends on. That it’s got to be one thing, and not ten. That it’ll take years. And that you’d better choose something whose price you’d like to pay.
+  - title: "What the wife said"
+    body: |
+      There’s somebody in this story who’s in none of the four studies.
+
+      In the comedy film from the seventies, it’s really all about her. He’s up at five. He’s murmuring over breakfast. On Sundays, he’s got a string in his hand and is standing in front of the wall. He forgets the anniversary. He knows where the Hungarian embassy is, and *he doesn’t know that his son’s got a new teacher*.
+
+      I think that it belongs here. When somebody “stretches a map in their head”, they aren’t doing it alone. Somebody’s cooking. Somebody’s earning the money in the meantime. Somebody’s telling the children to be quiet because Dad’s learning. Of the 79 who started, half gave up, and I’d wager that a good few of them didn’t fail because of their memory. *They failed because there was nobody at home to keep the rest going.*
+
+      When you look at somebody who can do something incredible, a surgeon, a pastor, a founder, then you see one head. You ought to look for the other one. **Who did what for them during those four years so that they could be out there in the rain?**
+
+      And if you’re learning something big yourself at the moment: go and say thank you to somebody. They haven’t got a bigger seahorse out of it. They’ve got the dishes.
+  - title: "Recite the way"
+    body: |
+      Before you go, do one last thing. It doesn’t cost anything, and you only need your head for it.
+
+      Pick a way that you walked often as a child. From home to school. From the bus stop to your grandmother’s. *And now go along it.* Slowly. Out of the door. What’s on the left? Is there a gate? What does it sound like when it falls shut? Now the corner. There was somebody who sold something there. There was a dog that you were afraid of. The wall with the broken glass on it. Here, it smelled of something.
+
+      Go to the end. Take your time.
+
+      I’d bet that you’ve just seen something that you hadn’t thought of for ten years. *It was all still there.* Nobody’s been along there, perhaps the wall’s been gone for ages, perhaps there’s a petrol station there now. In you, it’s still standing, with the broken glass on top.
+
+      You never learned that way. There was no exam. You only walked along it, on six hundred mornings, with wide-open eyes, because you were seven, *and because everything was worth looking at*.
+
+      That’s the best teacher that there is, and she’s free. Tomorrow, we’ll try to understand her a little better. What does practice really build? What do juggling, violins and three weeks of maths leave behind? And why are ten thousand hours not enough for some, while others need only a thousand?
+plain:
+  - "Learning a whole city made one part of the taxi drivers’ brains larger, and another part smaller."
+  - "Bus drivers don’t have it. So it was the city, and not the traffic, the stress or the sitting."
+  - "The proof only came when somebody looked at the same people before and after, over years."
+  - "It took years, it was narrow, it cost something, and it goes back if you stop."
+  - "When you hear of a study, ask whether it’s the first one or the fourth."
+terms:
+  - { term: "The Knowledge", meaning: "The exam for drivers of London’s black taxis, with about 25,000 streets to learn by heart." }
+  - { term: "Place cells", meaning: "Nerve cells that fire only when you, or a rat, are at a certain spot." }
+  - { term: "Longitudinal study", meaning: "A study that follows the same people over a long time, with a before and an after." }
+  - { term: "Trade-off", meaning: "Getting better at one thing and paying for it with something else." }
+questions:
+  - { q: "What was the job of the bus drivers in the second big study?", a: "They were like the taxi drivers in everything, such as traffic, stress and sitting, except that they didn’t need to know the city. That way, one could see that it was the city." }
+  - { q: "Why was the study in 2011 stronger than the one in 2000?", a: "It looked at the same people before and after they’d learned. In 2000, one couldn’t tell whether people with that kind of brain were more likely to become taxi drivers." }
+  - { q: "What remains uncertain, even after the study in 2011?", a: "Nobody tossed a coin for who passed. Those who did perhaps already had something that made change easier for them." }
+  - { q: "Fewer taxi drivers die of Alzheimer’s. Why isn’t that proof that navigating protects you?", a: "People whose sense of direction’s failing may give up the job early. The illness begins quietly, long before anybody notices." }
+  - { q: "Why does the blue dot on your phone help you to arrive but not to learn the way?", a: "It takes away the searching and the getting lost, and that’s exactly what you’d have learned from." }
+recall:
+  - { prompt: "What were the taxi drivers worse at than other people?", answer: "At learning certain new things that have to do with pictures and how they go together, such as drawing a complicated figure from memory." }
+  - { prompt: "What happened to those who’d started to learn for the exam and hadn’t passed?", answer: "There was no visible change in the seahorse. The change was only found in those who’d passed." }

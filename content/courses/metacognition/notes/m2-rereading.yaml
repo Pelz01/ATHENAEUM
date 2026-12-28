@@ -4,8 +4,8 @@ day: 2
 title: Why the harder way works better
 question: Why does the way of studying that feels worse work better?
 why: "You're going to spend hundreds of hours reading. It would be a pity to forget most of it. Today's notes are about what makes things stay, and why our own feelings point us in the wrong direction."
-minutes: 20
-sources: [roediger-karpicke-2006, karpicke-blunt-2011, dunlosky-2013, murre-dros-2015, spacing-effect]
+minutes: 26
+sources: [roediger-karpicke-2006, karpicke-blunt-2011, dunlosky-2013, murre-dros-2015, spacing-effect, rohrer-2014, bastani-2025, edo-ai-2025]
 parts:
   - title: Two students and a page about otters
     body: |
@@ -171,6 +171,63 @@ parts:
       **A sermon, a film, a good conversation.** On the way home, ask, “What were the two best things in that?” If you never ask, most of it will be gone by tomorrow, and all you'll have left is that it was good.
 
       In every one of these cases there's a comfortable choice and a scratchy one. And in every one, the comfortable choice is the one where the information is still in front of you.
+  - title: Mix it up
+    body: |
+      There's a third way of studying that feels worse and works better, and it's especially useful for anything with *problems* in it: sums, a language, photography, repairs.
+
+      Open any school mathematics book. There's a page about one kind of problem, and then twenty problems of exactly that kind. You learn how to do it, you do it twenty times, and by the tenth it goes like a song. Then comes the next page, with another kind.
+
+      In 2014, Doug Rohrer and two colleagues reported a different way of doing it, tried with 140 pupils aged about 12. Over nine weeks, every pupil practised. For some of the material, they got the problems in the ordinary way, with one kind at a time. For the rest, the different kinds were **mixed up**, so that each problem was of another kind than the one before.
+
+      Two weeks after the end, a test came that nobody had been told about.
+
+      - On what they'd practised one kind at a time: **38%**.
+      - On what they'd practised mixed: **72%**.
+
+      That's an enormous difference for a change that costs nothing. Nobody taught them more, and nobody practised for longer. The problems were only in another order.
+
+      Why? Think about what you do on the ordinary page. By the third problem, you aren't asking, “What kind of problem is this?” You know what kind it is. It's written at the top of the page. All you practise is *carrying out* the method. But in an exam, or in life, nobody writes the method at the top. The hard part is looking at a problem and seeing **which tool it needs**. The mixed page makes you do that every single time. The ordinary page never does.
+
+      A photographer who practises portraits all Monday and landscapes all Tuesday is learning to take portraits on Mondays. If she walks through the market and has to decide each time, *person, building, food, movement*, she's practising the thing that she'll really need.
+
+      And you can guess how it feels. Slow. Clumsy. As though you were getting nowhere. The person beside you, who's doing twenty of the same, looks brilliant.
+  - title: The helper that does it for you
+    body: |
+      This brings us to something that no student had to think about ten years ago. There's now a machine that will answer any question, solve the problem and write the summary. Does it help you to learn?
+
+      There's a study that answers this better than any opinion. It was published in 2025. Nearly a thousand secondary-school students in Turkey were practising mathematics. Some had only their books. Some also had a chat assistant much like the ordinary one. And some had a *changed* assistant, which had been told to give hints and not to hand over the answer.
+
+      During practice, the helpers looked wonderful. Those with the ordinary assistant did **48% better** than those with only books. With the changed one, it was **127% better**.
+
+      Then the machines were taken away, and everybody sat an exam.
+
+      Those who'd had the ordinary assistant now did **17% worse than those who'd never had one at all**. The researchers' explanation was that they'd used it as a crutch. They'd been asking for the answer. For those with the hint-giving one, most of this harm disappeared.
+
+      You could have predicted it from this lesson. *It's the reread page again.* Everything goes smoothly, the answers are right, you feel that you're learning, and none of the pulling is being done by you.
+
+      But it would be wrong to stop there, because there's another study, and it comes from much nearer. In 2024, in Edo State, first-year senior secondary students came to an after-school programme for six weeks, where they used an AI assistant to work on their English, with a teacher in the room. Which students got a place was decided by lot. At the end, those who'd taken part did clearly better than those who hadn't, in English and overall. The researchers reckoned that the gain was worth **one and a half to two years** of ordinary schooling. That's a very large claim, so hold it a little loosely until it's been repeated. But it was a proper test, with a fair comparison.
+
+      So is it good or bad? You know by now what to do with a question like that. *They were both right about a different part.* The tool isn't the point. The point is **who's doing the thinking**.
+  - title: How to use a machine without losing your own head
+    body: |
+      From those two studies, and from everything else in this lesson, we can get some simple rules.
+    table:
+      columns: ["This makes you weaker", "This makes you stronger"]
+      rows:
+        - ["“Solve this for me”", "“Here's my attempt. Where's the first mistake?”"]
+        - ["“Summarise this chapter”", "“Ask me five questions about this chapter, one at a time”"]
+        - ["“Explain it again”", "“I'll explain it to you. Tell me what I've left out”"]
+        - ["“Write it for me”", "“What would somebody who disagrees say about this?”"]
+    after: |
+      Look at who goes first. On the left, the machine does. On the right, *you* do, and then it answers. **Try first, and ask second.** Even a bad try is enough. It makes a hole of the right shape for the answer to fall into.
+
+      There are three more things to keep in mind.
+
+      **It isn't always wrong to go left.** If you need to know the opening hours, just ask. If you'll never need to be good at something, let the machine be good at it. A crutch is an excellent thing for somebody who has to get across the road. It's only a poor way of training your legs. So the question to ask is, “Is this something that I want to be able to do *myself*?”
+
+      **It can be wrong, and it won't blush.** You remember the calculator from the last day of week 1. If you've no guess of your own, then you've nothing to notice with.
+
+      **And you won't feel the harm.** This is the worst of it, and it's the reason why it belongs in a course about knowing yourself. The students with the ordinary assistant had done well in practice, day after day. All the signs that they could see were good. It took an exam, without the machine, to show them. So hold a small one for yourself, now and then. Close everything, and see what's still there.
   - title: Why nobody told you
     body: |
       If the evidence is as clear as this, why do so many people still prepare for exams by reading the same pages until two in the morning?
@@ -214,10 +271,13 @@ plain:
   - "Most forgetting happens early, so a short return the next day is worth a lot."
   - "The same hours spread over several days beat one long sitting almost every time."
   - "Understand it first. Then look away and pull it back, and check what you missed."
+  - "Mix different kinds of problem when you practise. It feels clumsy, and it teaches you which tool to use."
+  - "With an AI helper, try first and ask second. If it does the thinking, you get the answer and lose the learning."
 terms:
   - { term: Retrieval practice, meaning: "Learning by pulling something out of your memory without looking." }
   - { term: Spacing, meaning: "Spreading the same amount of study over several days." }
   - { term: Forgetting curve, meaning: "The way we lose what we learn: quickly at first, then more and more slowly." }
+  - { term: Interleaving, meaning: "Mixing different kinds of problem while you practise, so that you have to choose the method each time." }
 questions:
   - q: In the experiment, which group did best after five minutes, and which did best after a week?
     a: "After five minutes, those who read four times did best, 83% against 71%. After a week, those who read once and recalled three times did best, 61% against 40%."
@@ -227,6 +287,10 @@ questions:
     a: "In 2011, students who recalled a science text did better a week later than those who had drawn concept maps, about 67% against 45%, and this included questions that asked for conclusions the text hadn't stated."
   - q: You come back to something after two days and find you've lost a third of it. Has the method failed?
     a: "No. Bringing something back when it has partly faded is what makes it last. If it were all still fresh, there'd be little to gain by going over it."
+  - q: "Two friends use the same AI helper for a month. One gets much better at mathematics, and the other gets worse. What might explain it?"
+    a: "Who did the thinking. One tried each problem first and asked for hints or for the first mistake. The other asked for answers. Both looked good while they had the helper, and only a test without it would show the difference."
 recall:
   - { prompt: "In Roediger and Karpicke's experiment, what happened to rereading and recalling after a week?", answer: "The order turned round. Rereading was ahead after five minutes (83% against 71%), but after a week recalling was ahead (61% against 40%)." }
   - { prompt: "Which two study methods came out best in Dunlosky's review?", answer: "Testing yourself, and spreading your study over time. Highlighting and rereading did poorly." }
+  - { prompt: "Pupils practised maths one kind at a time, or mixed. How did they do two weeks later, and why?", answer: "38% for one kind at a time, 72% for mixed. Mixed practice makes you work out which method a problem needs." }
+  - { prompt: "In the study in Turkey, what happened when the AI helper was taken away?", answer: "Students who'd used the ordinary one did 17% worse than those who'd never had it, though they'd done 48% better during practice." }

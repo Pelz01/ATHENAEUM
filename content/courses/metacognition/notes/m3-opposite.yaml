@@ -4,8 +4,8 @@ day: 3
 title: Turning the evidence round
 question: Would I accept this evidence if it pointed the other way?
 why: "We're much stricter with evidence we don't like. Today you'll see this happen to intelligent people, learn why being told to “be fair” doesn't help, and get one small move that does."
-minutes: 20
-sources: [confirmation-bias, lord-1984, survivorship]
+minutes: 24
+sources: [confirmation-bias, lord-1984, survivorship, broockman-kalla-2016]
 parts:
   - title: A survey about waking up early
     body: |
@@ -193,6 +193,36 @@ parts:
       Better still, agree on the test *before* you see the result. “What would we both accept?” Imagine two brothers who disagree about whether their mother's shop should open on Sundays. They could quarrel about it for a year. Or they could say, “Let's open for six Sundays. If it takes in more than ₦30,000 a day after costs, we carry on. If it doesn't, we stop.” Neither of them knows how it'll come out, so neither can bend the rule to suit himself. By the time that the answer arrives, the argument's over.
 
       That's really all that a fair test is. It's a promise made **before anyone knows whom it'll hurt**.
+  - title: Ten minutes on a doorstep
+    body: |
+      Can a conversation really change what somebody thinks about something that they feel strongly about? Most attempts to do it fail. You've probably tried it yourself, over dinner, and you know how it went.
+
+      So this result, from 2016, got a lot of attention. David Broockman and Joshua Kalla worked with a group in South Florida, in the United States, that sent people from door to door. The subject was how transgender people are treated. It's a question on which feelings run high. **56 people** went out and talked with **501 voters**. Some of the voters, chosen by chance, had a conversation about this subject. Others had one about something else, so that there was something to compare with.
+
+      The conversations lasted about **ten minutes**. Afterwards, those who'd had the one about the subject were noticeably less prejudiced than the others. And when the researchers asked them again **three months later**, the difference was still there.
+
+      Whatever you think about that particular question, look at the *method*, because it's the reverse of what most of us do.
+
+      The visitors didn't bring facts and figures. They didn't tell anyone that they were wrong. They asked people what they thought, and listened to the answer without judging it. And then they asked something like this: *Was there ever a time when somebody judged you, or treated you badly, for being different?* Nearly everyone has a story. People told it. And then the visitor helped them to think about whether what they'd felt might be like what the other person feels.
+
+      Nobody handed them a conclusion. They walked there on their own legs, from a place that they knew.
+  - title: Why it works better than winning
+    body: |
+      Put this beside what usually happens. You bring your three best arguments. How does the other person feel? *Attacked.* So they do what anyone does. They look for the holes in what you've said, and they're very good at it, because we're all strict with evidence that we don't like. At the end, they've practised their own side for half an hour. You've been their trainer.
+
+      What's different on the doorstep?
+
+      **They do most of the talking.** You remember that we inspect other people's reasons strictly and our own hardly at all. A thought that comes out of my own mouth is one of mine. I don't need to defend myself against it.
+
+      **It begins with something they've lived through.** It's first-hand. It's ìmọ̀. No one can say that it's only a statistic.
+
+      **There's a way out with dignity.** Nobody has to say, “I was wrong and you were right.” They can say, “I suppose I hadn't thought about it like that,” and shut the door as the same person who opened it.
+
+      I need to be honest about the size of it. This is a careful study, but it's about one subject and in one place. It isn't a magic key. Some people didn't move at all. And a result like this one becomes solid only when others have repeated it, as you saw yesterday.
+
+      And there's a trap here for us. It's possible to read this and think, “Wonderful, a technique for getting people to agree with me.” Then you've missed it. If you ask somebody for their story *in order to* turn them round, they'll smell it from the gate. It only works as listening if there's some risk that **the one who changes is you**.
+
+      So the next time you're about to begin with, “But the facts are…”, try beginning somewhere else. “How did you come to see it like that? Was there something that happened?” In the worst case, you'll have heard a good story. And very often, there *was* something that happened.
   - title: Back to your own belief
     body: |
       You've been carrying a belief since Monday, and yesterday you made the case against it. Now it's time for the move.
@@ -212,6 +242,7 @@ plain:
   - "Turn the result round, listen to your objections, and then use them on the real result."
   - "Ask who isn't in the room. The ones that failed are hard to see."
   - "Don't use it to believe nothing. Weigh both sides on the same scale."
+  - "People rarely change their minds because they've lost an argument. Listening, and asking about their own experience, does more."
 terms:
   - { term: Confirmation bias, meaning: "Looking for, noticing and trusting whatever agrees with what we already believe." }
   - { term: Consider the opposite, meaning: "Asking whether you'd accept the same evidence if it had come out the other way." }
@@ -225,6 +256,9 @@ questions:
     a: "The old buildings that fell down. We only see the survivors. You'd need to know how many were built at that time and what share of them is left."
   - q: Someone says, “No study is perfect, so I don't believe any of them.” What's wrong with this?
     a: "A weak study isn't worth nothing. The aim is to weigh all of the evidence on the same scale, not to throw everything out. Several studies with different small weaknesses that agree with each other can be strong."
+  - q: "You want to talk to your uncle about something on which you strongly disagree. What does the doorstep study suggest?"
+    a: "Don't start with facts. Ask what he thinks and how he came to think so, listen without judging, and look for an experience of his own that touches the question. And be ready to move yourself."
 recall:
   - { prompt: "What are the four steps for turning evidence round?", answer: "Say what was found. Imagine the opposite result. Listen to the objections you'd make. Then ask which of those objections also apply to the real result." }
   - { prompt: "What's survivorship bias?", answer: "Judging only from those that made it, because the rest can't be seen: planes that came back, businesses that are still open, buildings that didn't fall." }
+  - { prompt: "What did the ten-minute conversations in South Florida do differently, and how long did the effect last?", answer: "The visitors listened and asked people about a time when they'd been judged for being different, and didn't argue with facts. The effect was still there three months later." }

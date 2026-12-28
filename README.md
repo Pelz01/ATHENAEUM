@@ -1,8 +1,16 @@
 # Athenaeum
 
-A personal university that runs in the browser. It gives you one lesson a day, written as full notes: about 20 minutes of reading in plain language, with drawings, examples and sources. There's nothing to write or hand in.
+A personal university that runs in the browser. It gives you one lesson a day, written as full notes: about 25 minutes of reading in plain language, with drawings, examples and sources. There's nothing to write or hand in.
 
-**Ready now:** one complete three-week course, Metacognition, with 21 daily lessons. The other 19 subjects are planned in outline and clearly marked as outlines in the site.
+**Ready now:** the whole first group, Thinking. That's five courses of three weeks each, 105 lessons and about 42 hours of reading:
+
+- Metacognition
+- Cognitive science
+- Statistics and probability
+- Neuroplasticity
+- Linguistics
+
+The other 15 subjects are planned, and marked “Coming later” in the site.
 
 ## Run it
 

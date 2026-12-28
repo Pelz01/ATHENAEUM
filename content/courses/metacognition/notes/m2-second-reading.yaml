@@ -4,8 +4,8 @@ day: 7
 title: Am I getting better, or only lucky?
 question: How can I tell whether I've really improved?
 why: "You try something new, and the next result is better. Does that mean it worked? Today you'll learn to tell improvement from luck and from self-deception, and you'll see the whole week fit together."
-minutes: 21
-sources: [brier-score, fleming-lau-2014, regression-mean, overconfidence]
+minutes: 25
+sources: [brier-score, fleming-lau-2014, regression-mean, overconfidence, kluger-denisi-1996]
 parts:
   - title: Good news, perhaps
     body: |
@@ -131,6 +131,53 @@ parts:
       **What result would make me stop?** Decide this while you're calm. “If I'm not above ₦450,000 for two of the next four weeks, I'll go back to the old way.” Otherwise you'll do what everybody does. When the results are good, you'll stop looking, because you've won. When they're bad, you'll keep looking, because it surely needs a little more time. Stop only on the good days, and *any* change will look like a success.
 
       That last trick is so common, and so invisible from the inside, that it's worth saying it again. **If you choose when to stop looking, choose before you look.**
+  - title: When other people tell you how you're doing
+    body: |
+      So far, you've been reading your own instrument by yourself. Usually, though, the news comes from somebody else: a boss, a teacher, a customer, your mother. We take it for granted that this helps. How could you improve if nobody tells you?
+
+      In 1996, Avraham Kluger and Angelo DeNisi collected the studies on feedback that had been done since the beginning of the century. They had 607 results, from more than 23,000 observations. In each case, some people had been told how they were doing, and others hadn't.
+
+      On average, feedback helped. That's no surprise. But *averages hide things*, as you know. When they looked at the results one by one, they found that in **more than a third of them, feedback had made people worse**.
+
+      It wasn't simply that praise helped and criticism harmed. They checked that, and it didn't explain it. What seemed to matter was **where the feedback sent people's attention**.
+
+      Compare these two.
+
+      > “The second photograph is dark on the left side, because the window was behind you.”
+
+      > “You're not really a details person, are you?”
+
+      The first one points at the *photograph*. You look at it, and you think about windows. The second one points at *you*. Now you aren't thinking about photographs any more. You're thinking about whether you're a details person, what she really meant, and whether everybody thinks so.
+
+      And here's the part that surprises people. It works in the same way with praise. “You're so talented!” points at you as well. It's pleasant, and next time you've got something to lose. The researchers' conclusion was that the closer feedback gets to the *self*, and the further from the *task*, the less it helps.
+  - title: Getting something out of it
+    body: |
+      You can't control what people say to you. But you can do a lot with what you've been given. Think of it as ore that has to be washed. Here's how.
+
+      **Turn it back towards the work.** Somebody says, “This isn't very professional.” That's about you, and there's nothing in it that you can use. So ask, “Which part made you think so?” “Well, the spelling. And it came late.” Now you've got two things that you can fix by Friday. Nearly every insult has a fact somewhere inside it, and one calm question will often bring it out.
+
+      **Ask for one thing.** “What do you think?” will get you, “It's nice.” People don't want to hurt you. “If I could change only *one* thing before I send it, what should it be?” gives them permission. It says that you know there's something.
+
+      **Separate what they saw from what they concluded.** You learned this one in week 1. “I got bored in the middle” is an observation, and nobody can argue with it. “You should cut the second chapter” is a suggestion, and it may be quite wrong. Readers are nearly always right that something hurts, and often wrong about the cure.
+
+      **Look for the second person.** One person who finds you difficult to follow may be tired. Three people who don't know each other, and who all got lost *in the same place*, have found a hole.
+
+      **Give it a night.** For the first hour, you'll be defending yourself, and you'll be very good at it. Say, “Thank you, I'll think about it,” and mean it. In the morning, read it once more as though it had been written about somebody else. You'll be surprised by how much of it is about the photograph.
+  - title: Giving it
+    body: |
+      If you turn all of this round, you know how to *give* feedback as well, and most people don't.
+
+      Here's an invented example. Musa's younger brother has shown him a short film that he's made. It's far too long.
+
+      He could say, “It's too long.” It's true, and it's no use to anyone. Or he could say, “You always do too much.” Now it's about his brother, and the evening is over.
+
+      What he does is this. “I was completely with you until the scene at the bus stop. After that I started looking at the clock, and I came back when the sister walked in. What's the bus stop for?”
+
+      Look at what's in it. He says what he *saw*, including what worked, and exactly where. He tells his brother what happened inside him, and that's something his brother couldn't have known. He doesn't give orders. And he ends with a real question, because there may be an answer. (“It's so that you know he's late.” “Ah. I didn't get that.” And now they both know what's wrong with the bus stop. It isn't too long at all. It isn't doing its job.)
+
+      So there's a simple test that you can use before you open your mouth. **When I've finished, will they be looking at the work, or at themselves?**
+
+      It goes for children, too. “Clever girl!” is about her. “You tried it three different ways, and the third one worked” is about what she did, and she can do it again tomorrow.
   - title: When the number takes over
     body: |
       There's one more way to fool yourself, and it creeps up on people who care about measuring.
@@ -210,10 +257,12 @@ plain:
   - "Look inside a total. Two opposite stories can have the same number at the bottom."
   - "Being unsure costs a little. Being sure and wrong costs a lot."
   - "A good sign of progress is that you catch your own mistakes sooner."
+  - "Feedback helps on average, but in over a third of studies it made people worse. It helps when it points at the work, and harms when it points at the person."
 terms:
   - { term: Brier score, meaning: "A score for predictions. It rewards being right and being honest about how sure you were. Lower is better." }
   - { term: Sample, meaning: "The cases you happen to have looked at. Small samples jump about." }
   - { term: Metacognition, meaning: "Thinking about your own thinking." }
+  - { term: Feedback, meaning: "News about how you did. It's most useful when it's about the work, and specific enough to act on." }
 questions:
   - q: Chidi's gap fell from 20 points to 10. How could you find out whether he had only lowered all of his numbers?
     a: "Look at his surest answers and his least sure ones separately. If he's really improved, the sure ones should be right much more often. If he only turned everything down, there'll be no difference between them."
@@ -223,6 +272,9 @@ questions:
     a: "The one who said 90%. The score is the distance multiplied by itself: 0.9 × 0.9 = 0.81, against 0.5 × 0.5 = 0.25. Being sure and wrong costs more than three times as much here."
   - q: Someone says, “I'm much less sure about everything than I used to be.” Is this a sign of better judgment?
     a: "Not by itself. They might only have turned everything down. The sign to look for is that they're less sure about the right things, and still clear about what they really know."
+  - q: "Your manager says, “I expected better from you.” How could you turn that into something useful?"
+    a: "Bring it back to the work: “Which part fell short, and what would better have looked like?” As it stands, it only makes you think about yourself. A specific answer gives you something to change."
 recall:
   - { prompt: "What three stories can explain an improved result?", answer: "You really got better, you fooled yourself by some trick such as lowering every number, or it was luck. Look inside the result, and test again several times." }
   - { prompt: "In the Brier score, why does “90% sure” and wrong cost so much?", answer: "The distance from what happened is multiplied by itself, so large errors are punished far more than small ones: 0.81 for being 90% sure and wrong, 0.01 for being 90% sure and right." }
+  - { prompt: "What did the big 1996 review find about feedback?", answer: "It helped on average, but in more than a third of cases it made people worse. It works best when it points at the task, and not at the person." }

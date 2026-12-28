@@ -1,0 +1,247 @@
+id: np-sleep
+week: 3
+day: 1
+title: "The night shift"
+question: "What does the brain do with the third of your life that you sleep through?"
+why: "You learn during the day. But it’s during the night that a good deal of it gets put where it belongs. Today you’ll meet rats who run through their maze a second time in their sleep, a schoolboy who stayed awake for eleven days, and an experiment that ought to be hanging on the wall in every office. And you’ll find out which parts of the popular story about sleep are still being argued about."
+minutes: 23
+sources: [livewired-book, sleep-memory, memory-consolidation, jenkins-dallenbach, sleep-skill-2002, sleep-skill-2005, van-dongen-2003, gardner-sleep, glymphatic, xie-2013, brain-clearance-2024, tmr-2020, sleep-stages, sleep-deprivation]
+parts:
+  - title: "Rats at night"
+    body: |
+      In the early nineties, a scientist in Arizona had left a loudspeaker on. He was listening to the seahorse of a rat, some dozens of cells at the same time, by means of fine wires. During the day, the rat had been running round a track. You know how that goes: here fires the cell for the corner, there the one for the food, one after the other. *Tk. Tk. Tk-tk.*
+
+      Then the rat fell asleep in its nest. He’d forgotten to switch it off, or he’d left it on on purpose, depending on who’s telling the story.
+
+      And out of the loudspeaker came the track.
+
+      **It was running it again.** The same cells, in the same order, only ten to twenty times faster. Corner, straight, corner, food. Whoosh. And once more. And again. The animal was lying there with its eyes shut, and its feet were twitching a bit.
+
+      Later on, they noticed that it doesn’t only happen in sleep. The rat’s got it in little pauses as well, when it’s standing there and cleaning its whiskers. Sometimes, it runs the route *backwards*, from the food to where it came from. As if it were asking itself, “How did I get here?”
+
+      Since then, people have found something like it in the human seahorse, too, in patients who had wires in their heads because of their epilepsy. You’re lying there. And somebody in you is running through the day again.
+  - title: "The student and the monk"
+    body: |
+      Do you remember the student and the monk, from the third evening? The seahorse writes fast and badly, on slips of paper. The bark of the brain writes slowly and for ever. *And somebody’s got to carry the slips over.*
+
+      Why doesn’t that happen during the day? Because the office is open. All the time, somebody’s coming in, everybody wants something. You can’t tidy up a shop in which people are shopping.
+
+      At night, somebody turns the sign round. “Closed.” The noise from outside is turned off. And then it begins. In deep sleep, large, slow waves go through the whole brain, about one a second. On top of them, there are short bursts of quick ones, and right inside these, little ripples from the seahorse, in which the day’s running past in fast motion. **They fit into each other like cogs.** It looks as though somebody were dictating, and somebody else were writing it down.
+
+      The better these three fit together, the more people still know next morning. In old people, they fall apart a little. That’s perhaps one of the reasons why names slip away.
+
+      So sleeping isn’t “off”. *It’s the night shift.* The day people have gone home. Now come the ones who sort the post, who mop the floor, and who put the goods on the shelves that you’ll be looking for tomorrow.
+  - title: "The oldest experiment"
+    body: |
+      You could do this one at home. In 1924, two Americans had two students learn nonsense syllables. “BIK. TOF. ZUD.” Ten at a time, till they’d got them right. Then came either a few hours of sleep or a few hours of ordinary daytime. After that, they were asked.
+
+      After eight hours awake, they still knew about *one* of ten.
+      After eight hours asleep, **about five or six**.
+
+      It was only two people, but they did it again and again, for weeks, poor things. And it’s been repeated in many ways since then.
+
+      Why’s that? There are two answers, and to this day, people haven’t agreed on how much each counts.
+
+      The first: sleep **protects**. During the day, new stuff’s coming in all the time, and it gets in the way of the old. During the night, nothing comes. So nothing gets covered up. Then sleep would only be a lid on the pot.
+
+      The second: sleep **does** something. It strengthens, it sorts, it moves. Then sleep would be the cook.
+
+      I believe that there’s some of both. But notice how lovely that question is! *“Is something happening here, or is something only not happening?”* You can ask it about medicines, holidays and marriages.
+  - title: "The finger exercise"
+    body: |
+      In 2002, people had to type a series of numbers with their left hand, as fast as they could: 4-1-3-2-4. Over and over again. They got faster, and then not any more.
+
+      Some learned it in the morning and were tested in the evening. They’d hardly got any better. The others learned it in the evening, slept, and came back in the morning. They were **about 20 per cent faster**. Without having practised in between! The ones from the first group got it as well, only a night later.
+
+      It was in every newspaper. “Practice doesn’t make perfect. *Practice with sleep* makes perfect!”
+
+      Then others looked more closely. They noticed that at the end of a training session, you’re tired, and your fingers are slow. If you compare *that* with the next morning, then of course you’re faster. You’ve had a rest! When they took this into account, the big jump became a small one, and in some studies, it was gone. What was left was often something more modest: **sleep stopped it from getting worse.**
+
+      I’m telling you this because I don’t want you to think that sleep’s a magic pill. *You don’t learn anything in your sleep that you haven’t learned before.* But what you have learned is in better hands there than anywhere else.
+  - title: "Roses at night"
+    body: |
+      Can you influence what gets carried over?
+
+      There’s an experiment that sounds as if it were from a fairy tale. People played a memory game with pairs of cards. While they were doing it, the room smelled of roses. Then they went to bed in the laboratory. In deep sleep, somebody quietly let in the scent of roses. *They didn’t notice.*
+
+      The next morning, those with the roses knew about 97 per cent of the pairs. Without them, it was 86.
+
+      Others did it with sounds: while learning, there’s a meow with the cat and a whistle with the kettle. At night, they played *some* of the sounds, very softly. In the morning, people knew better where the cat had been. They hadn’t heard anything.
+
+      By now, there are about 90 experiments of this kind with 2,000 people. Taken together: yes, it works. **It isn’t a lot, but it’s reliable**, in deep sleep, not in the dream phase and not when awake.
+
+      It doesn’t mean, of course, that you can put on a Spanish course and wake up in Madrid. That’s been tested as well, since the 1950s. Nothing new goes in. You’re only knocking on the door of something that’s *already lying there*, and the night shift says, “Ah, that one. We’ll do that first.”
+  - title: "What it does with the slips"
+    body: |
+      The night shift doesn’t only carry things over. It makes something out of them, too.
+
+      People were given long lists. “Bed, tired, pillow, dream, blanket, night…” In the morning, they were asked. Was “bed” there? Yes. Was “table” there? No. Was “*sleep*“ there? “Yes, of course!” It wasn’t. Those who’d slept made this mistake even more often in some experiments. What had their brain done? It’d thrown away the individual words and kept **what it was about**.
+
+      In another one, people had to work through a boring number puzzle, step by step. What nobody had told them: there was a hidden trick with which you could see the answer straight away. Eight hours later, about a quarter of those who’d stayed awake had found it. *Of those who’d slept, it was more than half.*
+
+      So “sleep on it” isn’t only a way of putting things off. There’s a night in between in which somebody lays the slips next to each other and notices that three of them are saying the same thing.
+
+      You remember Otto Loewi, who got up in the night, did the experiment with the two frogs’ hearts, and won the Nobel Prize. He’d been carrying the question about with him for 17 years. *The dream answered it. But it’d been the days that had asked.*
+  - title: "The boy who didn’t go to bed"
+    body: |
+      In December 1963, a seventeen-year-old in San Diego was looking for a project for the science fair. *How long can you stay awake?* The record was 260 hours. Randy Gardner thought that he could beat that.
+
+      After two days, he had difficulty focusing his eyes. After three, he got moody and couldn’t say tongue twisters any more. On the fourth, he took a street sign for a person. After that, he thought for a while that he was a famous black football player, and was annoyed when people said that he wasn’t. He became suspicious. He’d break off in the middle of a sentence.
+
+      On the eleventh day, somebody asked him to count backwards from 100 in sevens. He got as far as 65. Then he said nothing. “Why have you stopped?” *He’d forgotten what he was doing.*
+
+      After **264 hours**, he gave a press conference, went to bed and slept for fourteen hours. After that, he seemed to be perfectly all right.
+
+      So is it harmless? In the book of records, they stopped accepting entries for it at some point because it was too dangerous. And decades later, Gardner told people that he couldn’t sleep any more. For years. He believed that it was the bill for it. You can’t prove it with one person. But I’d understand it if you didn’t want to try it.
+  - title: "Six hours are enough for me"
+    body: |
+      That was the extreme. What about you? “I get by on six hours!”
+
+      In 2003, there was an experiment that I’d really like to hang up on the wall for you. Forty-eight healthy people moved into a laboratory. One group was allowed to be in bed for 8 hours, one for 6, one for 4. *For two weeks.* A fourth group didn’t sleep at all for three nights.
+
+      Every two hours, they had to press a button when a light came on. That’s all. It’s so simple that you can hardly get it wrong, unless you’re gone for a second.
+
+      The people with eight hours stayed as they were. With six hours, it went downhill, a little every day. *It never levelled off.* After two weeks, they were as bad as somebody **who’d been awake for a whole night**. Those with four hours were like somebody after two.
+
+      And now the thing that makes me shudder. They were asked each day, “How tired are you?” At first, they said, “Pretty tired.” After a few days, the answer hardly went up any more. “I’ve got used to it.”
+
+      They *hadn’t* got used to it. **They’d only stopped noticing.** The instrument with which you measure how tired you are gets tired as well.
+
+      So when somebody says, “Six hours are enough for me!”, then there are two possibilities. They’re one of the very few people for whom that’s true. Or they’re the people in the third week.
+  - title: "How it affects you"
+    body: |
+      After about 17 to 19 hours without sleep, you react as if you’d drunk a couple of beers. You got up at five and are driving home at midnight. Nobody would take your key away. *You smell of nothing.*
+
+      And in the head, it doesn’t all go down equally. You can still do what’s routine. What goes first is what’s at the front: weighing things up, noticing mistakes, holding back. That’s what makes it so treacherous. A tired person does everything, only without anybody in charge.
+
+      And the mood! In the tube, you see that after a night without sleep, the alarm centre reacts far more strongly to nasty pictures, and that the line from the front that normally calms it down is weaker. So if everybody’s awful today, the children, your wife, the customers, then before you write to anybody, ask yourself how you slept. *It could be that it’s not a marriage crisis. It could be Wednesday.*
+
+      And learning? The seahorse’s like an inbox. If it isn’t emptied at night, then nothing new goes in the next day. In an experiment, people who’d stayed awake for a night learned about **40 per cent less** the next day. (It was a small study. The direction’s been confirmed again and again, the number hasn’t always.)
+
+      So the student who works through the night before the exam is doing two silly things at once. He isn’t putting away what he’s learned. And tomorrow morning, there’s no room.
+  - title: "The rubbish collection"
+    body: |
+      In 2013, a piece of news went round the world. At night, they said, the brain gets *washed*.
+
+      A team in America had looked at mice. They found that in sleep, the gaps between the cells got about 60 per cent wider. Clear water from the brain flowed through and took the rubbish with it, including the stuff that Alzheimer’s clumps are made of. In waking mice, hardly anything of the kind. So: sleep, or else you’ll be sitting in the dirt!
+
+      It was such a lovely picture. I’d have liked to finish here.
+
+      But in 2024, another team, in London, measured it in a different way. With them, there was *less* flowing out in sleep than when awake. **The exact opposite.** Since then, they’ve been arguing, and quite loudly. How do you measure water in a brain without disturbing it? Is a mouse on an anaesthetic asleep? Both sides have good people.
+
+      Where does that leave you? With an honest answer: *it isn’t settled*. It’s certain that the brain’s got to get rid of its rubbish. It’s certain that people who sleep badly for years get dementia more often. But that can be the other way round, too, since the illness disturbs sleep long before anybody notices.
+
+      If you read “Sleep detoxes your brain!” somewhere, then you now know that there’s one mouse on the left and one mouse on the right. And that nobody in the advertisement’s going to tell you that.
+  - title: "A night has floors"
+    body: |
+      What does a night like that look like? It isn’t one long, even thing. You go down and up again, four or five times, each time for about 90 minutes.
+
+      *First, light.* You’re startled awake because you’ve missed a step.
+      *Then deep.* If somebody wakes you now, you don’t know what your name is. The big, slow waves. That’s when the slips are carried across, and that’s when children grow. **There’s most of it in the first half of the night.**
+      *Then up into the strange room.* Your eyes are darting to and fro under the lids, your brain’s nearly as busy as when you’re awake, and your body’s paralysed so that you don’t act it all out. That’s where most dreams happen. **There’s most of it towards morning.**
+
+      You see what follows from that. If you go to bed at two instead of at eleven and get up at six, then you haven’t lost “a bit of everything”. You’ve got nearly all of the deep sleep, and *you’ve cut off the end*. If a baby wakes you every hour, then you’ve got the same number of hours, but you never get down to the cellar.
+
+      What dreams are for, nobody knows for certain. One idea’s that the day’s feelings are being worked through there, with the sharpness taken out. Another one’s that they aren’t for anything. They’re the noise of the machine.
+  - title: "Why do we do it at all?"
+    body: |
+      Think about how stupid it really is. You lie there for eight hours, blind and deaf. Every lion’s pleased about it. If it could’ve been left out, *then evolution would’ve left it out*.
+
+      It hasn’t, with anybody. Birds sleep. Fish sleep. Flies sleep: if you keep them awake for a night, they sleep in the next morning. Even jellyfish have got something like it, *and they haven’t even got a brain*.
+
+      And look at what lengths animals go to in order not to have to do without it! Dolphins have to come up to breathe. So they sleep with **one half of their brain** at a time, with one eye open. Some birds do it on long flights. Ducks that are sitting at the edge of the group sleep with half their brain, and the open eye’s looking outwards. The ones in the middle allow themselves both.
+
+      If you need something so badly that you’d rather saw your brain in half than give it up, then it isn’t laziness.
+
+      And there’s one species that voluntarily does without it. It invented the light bulb, then the television, then the thing in your hand. It’s proud of it. “I’ll sleep when I’m dead!” *In no other field would we be proud of having damaged a machine by running it without a break.*
+  - title: "The nap"
+    body: |
+      In many places, they knew that long ago. In the afternoon, there’s a dip. It’s not from lunch, or not only from it. It’s in the clock. In Spain, they close the shops. In a village, somebody’s lying under the mango tree with a hat over his face. And then came the office.
+
+      What does a nap do? Quite a lot. In studies, 10 to 20 minutes made people more awake for two or three hours. If it’s an hour or longer, with deep sleep in it, then some of the *learning* effects of the night turn up as well. But afterwards, you’ve got a head like cotton wool for half an hour.
+
+      So, for everyday use: **either short, or a whole round of 90 minutes.** Nothing in between. Not after three in the afternoon, or you’ll be lying awake at night.
+
+      And the trick with coffee: drink it, and lie down *straight away*. It takes about 20 minutes to arrive. When you wake up, it’s just opening the door.
+
+      You know what coffee does? During the day, a substance piles up in your brain, a kind of sand in an hourglass, and it tells it how long you’ve been awake. Coffee doesn’t take the sand away. **It puts its hand over the glass.** The sand goes on trickling. And at some point, it takes its hand away again. It takes about five to six hours until half of it’s gone. The cup at five in the afternoon’s still sitting on the edge of your bed at eleven at night.
+  - title: "Larks and owls"
+    body: |
+      “The early bird catches the worm.” Whoever thought that up was an early bird.
+
+      People really are built differently. One’s awake at five and dead at nine in the evening. The other only gets going at eleven, and at midnight she’s brilliant. To a good extent, it’s inherited, and it changes in the course of life: small children are larks, teenagers become owls, and from fifty on, it goes back in the other direction. That’s why Grandpa and the toddler meet in the kitchen at half past five.
+
+      It isn’t a question of character. *But our world’s been built by larks for larks.* School at seven, office at eight, and whoever comes in at ten is lazy, even if he’s still sitting there at midnight.
+
+      An owl who’s got to get up at five every day is living like somebody with a permanent time difference. It sleeps too little from Monday to Friday, and on Saturday until noon. Researchers call that “social jet lag”.
+
+      What can you do? A bit of it can be moved, by an hour or so, with light in the morning and darkness in the evening. The rest, you’ve got to accept. **Find out when you’re at your best, and put the most difficult thing there.** Don’t waste your one good hour on e-mails. And if you’ve got people working for you, ask them. It’s a question that costs nothing, and hardly any boss has ever asked it. At home, too: perhaps you two aren’t quarrelling because you no longer love each other, but because one of you wants to talk about something serious at eleven at night, and the other one’s been asleep for two hours with his eyes open.
+  - title: "What really helps"
+    body: |
+      There’s a whole industry for this. Mattresses, pillows, drops, apps that tell you that you slept badly. (There’s even a name for people who can’t sleep for worrying about their sleep app!) What do the people who treat it for a living say?
+
+      **Get up at the same time every day.** Including Sunday. That’s more important than when you go to bed.
+      **Light in the morning, dark in the evening.** Go outside in the first hour. That’s what sets the clock.
+      **Cool, dark, quiet.** With the generator next door, that’s easy to say. Earplugs cost 200 naira.
+      **The bed’s for sleeping.** Don’t work there, don’t argue there, don’t scroll there. Fire together, wire together! If you lie awake there every night and brood, *then you’re teaching your bed to keep you awake*.
+      **If you’re still awake after 20 minutes or so, get up.** Sit in the other room, with a small light, something boring. Go back when your eyes are falling shut.
+      **Alcohol** makes you fall asleep and then takes the second half of the night away from you.
+
+      If it’s been going on for months, then that programme together with somebody who can guide you works *better than tablets*, and for longer. It’s been tested many times.
+
+      And if somebody snores like a tractor, stops breathing in between and is dead tired in the day, then it’s an illness, and it can be treated. **It’s one of the most frequently overlooked ones there are.** The neighbour in bed notices it first.
+  - title: "People who can’t"
+    body: |
+      I know who’s reading this. The mother with the baby. The guard who works nights. The doctor on 24-hour duty. The man who leaves the house in Ikorodu at four so as to be on the Island at eight. *“Sleep for eight hours!” Thank you very much.*
+
+      I haven’t got a miracle for you. But a few things are true.
+
+      **It doesn’t break for ever.** Nearly all of the damage in these studies went away again after some nights of proper sleep. With a baby, it’s hell, and it passes.
+      **Not everything needs catching up.** After a bad night, the body goes for the deep sleep first of all. You don’t need all eight hours back.
+      **Every half hour counts.** From five to five and a half isn’t nothing.
+      **A nap’s allowed.** On the bus, in the car (parked!), at the desk.
+      **Don’t make big decisions on day four.** Don’t resign, don’t split up, don’t sign anything.
+
+      And something for all the others. If somebody works for you, or lives with you, then *you’re helping to decide how they sleep*. The message at eleven at night. The meeting at seven. The young doctor in her thirtieth hour, who’s holding the needle. In studies, doctors on very long shifts made clearly more serious mistakes. That isn’t a question of attitude. It’s the button that the people in the third week pressed too late.
+  - title: "What it means for learning"
+    body: |
+      So now for the recipe. What can you do with this from tonight?
+
+      **What’s important in the evening.** Not at midnight, half dead. But a short look at it before you go to bed, ten minutes, *asked and not reread*: “What did I learn today? What were the three stories?” It’s lying on top then.
+      **Then nothing else.** No film, no arguing on the internet. Otherwise, the night shift will be dealing with *that*.
+      **Spread out instead of in one go.** Three times twenty minutes on three days gives you something that an hour can’t: **three nights**.
+      **If you’re stuck, go to bed.** Not as an excuse. Formulate the question clearly first. What don’t I know? And then put out the light.
+      **In the morning, ask again.** Not the phone. Yourself. What’s left?
+
+      That’s why there’s exactly one lesson a day here. It’s not to annoy you. You asked at some point whether you could read faster. Of course you can! You could go through three weeks in two days. You’d have read everything, and enjoyed it. *And the night shift would’ve had two nights for it instead of twenty-one.*
+  - title: "Good night"
+    body: |
+      There’s something comforting in it, I think.
+
+      We live as if everything depended on what we *do*. Every minute counts, everybody’s supposed to be getting better. And then it turns out that a third of your life, you’re lying there with your mouth open and are doing nothing at all, *and that’s when it happens*. You can’t force it. You can’t speed it up. You can only prepare it well and then let go.
+
+      There’s a trust in it that’s gone out of fashion. The farmer has it. He puts the seed into the ground, he waters it, *and then he goes to bed*. He doesn’t stand on the field at night and pull at the shoots.
+
+      In the dark, somebody’s now running through your day. The rat’s running its corners. The girl who learned the bicycle today is wobbling round the yard again. In your head, tonight, there’ll perhaps be a boy who’s counting backwards in sevens. **You’ll have to leave it to them.**
+
+      And tomorrow, we’ll do the opposite. We’ll run. There’s a study in which people did nothing but walk, three times a week, and after a year, their seahorse had got *bigger* instead of smaller. That’s what it says, at least. We’ll take a look at it. And before that, we’ll get on a red bus in London and look at who drops dead.
+plain:
+  - "In sleep, the brain runs through things from the day again and moves some of them to where they stay for longer."
+  - "You don’t learn anything new in your sleep. But what you’ve learned is better kept there than during the day."
+  - "With six hours a night for two weeks, people got as bad as after a night with none, and they no longer noticed."
+  - "Whether the brain’s washed at night is being argued about at the moment. Two good laboratories have found the opposite of each other."
+  - "Get up at the same time, light in the morning, short naps, and leave the bed if you’re lying awake."
+terms:
+  - { term: "Consolidation", meaning: "The strengthening and moving of new memories, a good part of it in sleep." }
+  - { term: "Replay", meaning: "When cells in the seahorse go through a route or an experience again, fast, often in deep sleep." }
+  - { term: "Deep sleep", meaning: "The part of the night with big, slow brain waves, mostly in the first half." }
+  - { term: "REM sleep", meaning: "The part with quick eye movements and most of the dreams, mostly towards morning." }
+questions:
+  - { q: "“I’ve got used to six hours.” What does the experiment from 2003 say about that?", a: "The people in it thought so, too. Their performance went on getting worse all the same. They’d only stopped noticing." }
+  - { q: "Why’s it silly to learn right through the night before an exam?", a: "What’s been learned doesn’t get put away, and the next day, the brain takes in and thinks less well." }
+  - { q: "Why did the jump in the finger exercise get smaller when others looked more closely?", a: "Part of it was only rest. At the end of training, people are tired and slow, and in the morning, they aren’t." }
+  - { q: "What do you make of an advertisement which says “Sleep washes the poison out of your brain”?", a: "That it’s not settled. One team found more washing in sleeping mice, and another found less." }
+  - { q: "You’ve been lying awake for half an hour. Why ought you to get up?", a: "Otherwise, your brain connects the bed with being awake and brooding. Go back when you’re really sleepy." }
+recall:
+  - { prompt: "How much did people still know out of ten syllables after eight hours awake, and how much after eight hours asleep?", answer: "About one, and about five or six." }
+  - { prompt: "In which half of the night is there most deep sleep, and in which most dreaming?", answer: "Deep sleep in the first half, dreaming in the second." }

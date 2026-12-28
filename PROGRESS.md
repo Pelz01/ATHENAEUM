@@ -1,11 +1,13 @@
 # Progress
 
-Read this first when picking the work up again. Last updated 27 December 2026.
+Read this first when picking the work up again. Last updated 28 December 2026.
 
 ## Done
 
-- The site: Today, Lessons, Library, Search, Settings, offline use, backup and restore
-- Metacognition: 21 lessons over three weeks, rewritten as notes. Day 1 takes about 9 minutes and the others 20 to 24. 15 drawings, a word list, and questions that come back on later days
+- The site: Today, Courses, Library, Search, Settings, offline use, backup and restore
+- The first group, Thinking: five courses of 21 lessons each (Metacognition, Cognitive science, Statistics and probability, Neuroplasticity, Linguistics). Every lesson has more than 4,600 words, except day 1 of Metacognition, which is short on purpose. A word list, and questions that come back on later days
+- Courses are grouped: group, subject, week, lesson. A subject shows up as soon as its folder exists in `content/courses/`
+- Each lesson is its own small file, fetched when it's opened. The first visit downloads about 210 kB of program instead of 1.2 MB, and the rest is saved in the background for reading offline
 - 10 short pieces, a book chosen for each of the 20 subjects, and a list of every source used
 - Work saved in the first version (answers, notes, recordings) can still be opened from Settings
 - Hosting: live at https://athenaeum.pelz.fyi, see [docs/DEPLOY.md](docs/DEPLOY.md)
@@ -13,16 +15,15 @@ Read this first when picking the work up again. Last updated 27 December 2026.
 
 ## Not done
 
-- Lessons for the other 19 subjects. They are outlines only
+- Lessons for the other 15 subjects. The site says “Coming later” next to them
 - Trying it on a real phone, and in Safari or Firefox
 
 ## Next task
 
-Build the second course, **Cognitive science**.
+Write the first course of the group People and money, **Behavioral economics**.
 
-1. Make `src/lib/curriculum.ts` load more than one course, and let Lessons and Today choose the current one. Keep every existing lesson id as it is.
-2. Write `content/courses/cognitive-science/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it.
-3. Extend `tests/content.test.ts` and `scripts/e2e.mjs` to cover the new course.
-4. Run `npm run check`, look at the pages at phone and laptop size, and update this file.
+1. Write `content/courses/behavioral-economics/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it. Read the last lesson of Linguistics first, because it says what comes next.
+2. Run `npm run check`. The tests find the new course by themselves.
+3. Look at the pages at phone and laptop size, and update this file.
 
 After that, take the subjects in the order in `content/programme.yaml`.

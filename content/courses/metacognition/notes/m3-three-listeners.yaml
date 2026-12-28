@@ -4,7 +4,7 @@ day: 5
 title: One idea, three listeners
 question: Can I change the words without changing the idea?
 why: "Explaining something to different people is one of the best ways to find out what it really is. Today you'll watch one idea being told to a child, a shopkeeper and an expert, and see what has to stay the same."
-minutes: 21
+minutes: 26
 sources: [curse-of-knowledge, transfer-learning]
 parts:
   - title: The same story, three times
@@ -166,6 +166,45 @@ parts:
       **Watch for the word that isn't there.** In your own field, there are words that you've stopped noticing. A photographer says “stop down”, a programmer says “push it”, a tailor says “ease it in”. Each of them would be amazed to be told that this is jargon. Ask your listener to put up a hand at any word that they don't know. The first few will surprise you.
 
       **Begin with a case, and not with the rule.** “Compounding is growth on previous growth” is a tap. “You've got one mango” is a song.
+  - title: Building a comparison
+    body: |
+      The mango, the staircase, the slow shower. You'll have noticed that the best tool for changing the words without changing the idea is a **comparison**. How do you make a good one? Let's build one from nothing, so that you can see the steps.
+
+      Suppose that somebody asks you what *interest on a loan* is, and why it has to be paid. They're a farmer.
+
+      **First, say the idea with nothing on it.** Somebody has a useful thing. If they let you use it, they can't use it themselves in the meantime, and it might not come back. So they want something for that.
+
+      **Then find the same shape in the listener's world.** What does a farmer have that's useful, that can be lent, and that might not come back? *A goat.* If you borrow my goat for a year, then I don't have its milk, or its kid if it has one. And it could die while it's with you. So when you bring the goat back, you bring a little more than the goat.
+
+      **Then match the parts, one by one.** You've done this since the first week. The goat is the money. The kid that I'd have had is what I could have earned with it. The danger that it dies is the danger that you never pay. The little extra is the interest. Nothing important is left standing on its own.
+
+      **Then use it to get to something new.** This is the real test of a comparison. Why does a stranger pay more interest than a brother? Because I know my brother looks after goats. Why is a loan for one month cheaper than a loan for a year? There's no time for a kid. The farmer will work these out *without you*. When that happens, you can stop explaining. It's theirs now.
+  - title: Every comparison breaks somewhere
+    body: |
+      A comparison is a loan as well. You're borrowing something that they know, and at some point it has to be given back.
+
+      A goat gets older. Money doesn't, though it can buy less every year. If I lend you a goat, I want *that* goat, but with money, any note will do. And nobody can lend out the same goat to ten people, while a bank can do something surprisingly like that. If the farmer goes on reasoning about banks with goats in mind, then sooner or later the goat will lead him into a ditch.
+
+      So a careful explainer does one thing more. **They say where it breaks.** “It's like a goat in this way, and it isn't like a goat in that way.” It takes one sentence, and it's the difference between leaving something out and putting in something false.
+
+      It helps to have a second comparison ready, from a different place. If interest is like the goat, it's also like the rent on a house. The goat shows the risk and the lost kid. The house shows that you pay for the *time*. Neither is right by itself. Where they overlap is the idea. (That was the lesson of the general and the firefighters. Two examples show what one can't.)
+
+      Also, watch out for comparisons in other people's mouths, because they're the most comfortable way there is to be led astray. “A country is like a family. It can't spend more than it earns.” It sounds like wisdom. Ask your questions. Which parts match? A family can't print its own money, and it isn't paid back by its own children's taxes. The comparison might still be *partly* useful. But the person who chose the family has chosen it because of where it leads. **Whoever picks the comparison has already done half of the arguing.**
+  - title: Did it arrive?
+    body: |
+      You've explained it beautifully. How do you know that anything has reached the other side?
+
+      “Do you understand?” is the worst question that you can ask. What can they say? “Yes” is polite and quick. “No” makes them look slow, and you look bad. So they'll say yes, and they may even believe it. They have a feeling of understanding, and you know what that's worth.
+
+      We've already met one good answer, which is to ask them to say it back. Blame yourself when you do it: “I'm not sure that I explained that well. How would you put it to your wife?” Then it isn't a test of *them* any more. Here are two more.
+
+      **Give them a new case.** “So if you lent the goat to somebody who'd lost two goats already, what would you want?” If they can use it on something that you haven't mentioned, it's in there.
+
+      **Ask what's still strange.** Not “Any questions?”, which gets silence. “What's the oddest part of that?” *assumes* that there's something odd. It makes it normal to have one.
+
+      Then do the difficult thing, and **wait**. Count slowly to five in your head. It feels endless. Most people who explain things fill the silence after a second, because it's uncomfortable. That was the second in which the other person was thinking.
+
+      It's worth noticing who gains the most from all this. When they tell it back to you and it comes out crooked, your first thought will be, “They haven't got it.” Quite often, if you're honest, they've told you *exactly what you said*. It was crooked when it left.
   - title: When it doesn't survive
     body: |
       Sometimes you'll try this with an idea that you're fond of, and it won't go. You try to tell a child, and it comes out as nonsense. You try to tell a shopkeeper, and he says, “So what?” What does it mean?
@@ -222,10 +261,13 @@ plain:
   - "Leaving things out is fine. Putting in something false isn't. Ask whether they'd have to add to it later, or unlearn it."
   - "First find out where your listener is standing, and what they already know well."
   - "Ask people to say it back. What you hear is what you actually said."
+  - "To build a comparison, find the same shape in the listener's world, match the parts, and then say where it breaks."
+  - "Don't ask “Do you understand?” Ask them to tell it back, or to use it on a new case."
 terms:
   - { term: Compounding, meaning: "Growth that's put back in, so that it grows too." }
   - { term: Simplifying, meaning: "Leaving things out so that the main point can be seen." }
   - { term: Distorting, meaning: "Making something easier by saying something that isn't true." }
+  - { term: Analogy, meaning: "A comparison between two things that share a structure. It helps until you reach the place where they differ." }
 questions:
   - q: ₦100,000 grows by 10% a year. Why is the gain in the second year more than ₦10,000?
     a: "Because the first year's gain of ₦10,000 is still in there and grows as well. 10% of ₦110,000 is ₦11,000."
@@ -235,6 +277,9 @@ questions:
     a: "Distorting. Someone who learns more about the brain would have to throw it away. A good simplification can be added to later without being taken back."
   - q: You've explained something and your friend says, “Yes, I understand.” What could you ask to find out?
     a: "“How would you explain it to your brother?” You'll hear what really got across. It also shows you what you actually said, which may not be what you meant."
+  - q: "Someone explains that the brain is like a computer. How would you test the comparison?"
+    a: "Match the parts, and look for the place where it breaks. Both take something in and give something out. But a computer's memory doesn't change each time it's read, and yours does. So the comparison is good for some things and misleading about memory."
 recall:
   - { prompt: "How do you tell simplifying from distorting?", answer: "Ask whether the listener, on learning more, would only have to add to what you said, or would have to unlearn it. Adding is fine. Unlearning means that you put in something false." }
   - { prompt: "What is the heart of compounding?", answer: "What comes out goes back in, and produces more." }
+  - { prompt: "What are the steps in building a good comparison?", answer: "Say the idea plainly. Find the same shape in something the listener knows. Match the parts one by one. Use it to reach something new. Then say where it breaks." }

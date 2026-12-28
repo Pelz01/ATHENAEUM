@@ -1,0 +1,242 @@
+id: cs-culture
+week: 3
+day: 5
+title: "Whose mind was it?"
+question: "When a book says “people think like this”, which people were asked?"
+why: "Most of what’s been said about the human mind comes from a small and rather unusual part of humanity. When researchers began to look elsewhere, they found both more that’s shared and more that’s different than they’d expected. One of the best of those studies was made in Liberia, over a bowl of rice."
+minutes: 24
+sources: [gay-cole-1967, henrich-2010, luria-ch4, muller-lyer, street-maths, polynesian-navigation, mau-piailug, cole-1971]
+parts:
+  - title: "A bowl of rice"
+    body: |
+      A bowl of uncooked rice goes round the room. “How many measuring cups of rice do you think there are in it?”
+
+      It was the 1960s, and the question was put to sixty young Americans, volunteers who were getting ready to teach in Liberia. Their guesses ran from 6 to 20 cups. On average, it was a little over 12. **There were 9.** They were out by about a third.
+
+      Then the same bowl was given to twenty adults of the Kpelle people in Liberia, rice farmers who’d never been to school. On average, they said a little under 9. They were out by 8 per cent.
+
+      Then came a second task. There were eight cards on the table, with red or green shapes on them, squares or triangles, two of them or five. “Please sort them into two piles.” The Americans did it at once. “And now in another way.” No problem. “And in a third way.” There you are: by colour, by shape, by number.
+
+      The Kpelle farmers found it very hard. One of them couldn’t do it at all. The rest needed more than a minute, on average, for the first sorting. Ten out of thirty couldn’t find a second way, and twenty-one couldn’t find a third.
+
+      The two authors, John Gay and Michael Cole, put both results on the *first page* of their book. And then they asked a question that I’ve never forgotten. We look at the cards and say, “They can’t think properly!” **What would a Kpelle farmer say about these Americans, if he’d seen what they made of the rice?**
+  - title: "Who’s clever here?"
+    body: |
+      Gay taught mathematics in Liberia. He’d noticed that his pupils had tremendous difficulty with it. The usual explanations were ready to hand, and none of them was friendly. “They think like children.” “Primitive minds.”
+
+      He and Cole did something that was unusual at the time. They didn’t ask, “What can’t they do?” They asked, “**What do they do all day long, and what are they good at there?**“
+
+      They grow rice. They measure it, sell it, store it and lend it. Every adult knows how many cups there are in a bag, a bucket, a boot. It’s the most important amount in their lives. So they’ve got a *measuring cup in their heads*, and the young Americans haven’t.
+
+      And the cards? What’s *that* supposed to be good for? Squares and triangles, on little bits of cardboard. Who’d want them in piles? In school, you learn quite early on that adults ask things like that, and that you’d better not ask why. You learn that colour, shape and number are three things that one can *pull apart*. You’ve been doing it since you were five. You just never noticed that it had to be **learned**.
+
+      So the two groups hadn’t got different *brains*. They’d had different *practice*. And the one who was making up the test had, without noticing, tested for his own.
+  - title: "How a fool would do it"
+    body: |
+      There’s a story from those years in Liberia, and it’s been retold in many books since. It goes back to Joseph Glick, one of Cole’s colleagues.
+
+      People were given twenty things to sort: food, tools, clothes, cooking pots. The researchers were expecting that they’d put the food with the food and the tools with the tools. But the Kpelle put the *knife with the orange*, and the *hoe with the potato*. “The knife cuts the orange.” It makes excellent sense. It’s how you’d need them.
+
+      The researchers tried again and again, with more and more help. It was no use. A sensible man, they were told, would do it like this and in no other way.
+
+      At last, one of them asked, half in despair, **“And how would a fool do it?”**
+
+      Out came four tidy piles. Food here, tools there, clothes, pots. Exactly as in the textbook.
+
+      I haven’t been able to look at the original report of this scene, only at retellings, so take it as a good story from a reliable house. But think over what’s in it. They *could* have done it the whole time. They’d thought it was silly. **What the test had taken for a sign of high intelligence, they’d taken for a sign of having none.**
+
+      You remember the teddy bear, and the children who said the wrong thing because the grown-up had asked twice. “Can’t” isn’t the same as “doesn’t see what you want”.
+  - title: "The bears in the north"
+    body: |
+      Thirty years earlier, there’d been a similar scene in another part of the world.
+
+      In 1931, the Russian psychologist Alexander Luria travelled to Uzbekistan, in Central Asia. It was a time of upheaval. Some villages had schools and collective farms, and others were living as they had for centuries. Luria wanted to know if *thinking* was changing, too.
+
+      He gave people small puzzles of logic. “In the far north, where there is snow, all bears are white. Novaya Zemlya is in the far north. What colour are the bears there?”
+
+      You say, “White.” A farmer who’d never been to school said, more or less, that he didn’t know. He’d once seen a black bear. Each place had its own animals. Luria pressed him: “But what do my *words* suggest?” The man answered:
+
+      > We always speak only of what we see. We don’t talk about what we haven’t seen.
+
+      And another one said that a question like that could only be answered by somebody who’d *been* there.
+
+      Luria concluded that logical thinking comes with school and with a changed way of life. Somebody who’s lived for only a year or two on a collective farm, and learned to read, answers “white”.
+
+      What do you think? You can see it as a lack: he can’t draw a conclusion. But listen again. A stranger comes from the capital, *at a rather dangerous time*, and says, “All bears are white.” The farmer says: I don’t know you, I haven’t been there, and I don’t give my word for things that I haven’t checked. In the first course, we spent three weeks on learning that.
+  - title: "Two sorts of game"
+    body: |
+      Who’s right, then? I think that the point’s a different one. There are **two games**, and they’ve got different rules.
+
+      In the *first* game, you ask, “Is it so?” There, everything you know counts. Who’s saying it? How do they know? What have I seen myself?
+
+      In the *second* game, you ask, “Suppose that it *were* so. What would follow?” In that one, you’ve got to leave everything that you know at the door. It doesn’t matter what bears are really like. All that counts is what’s in the sentence.
+
+      The second one’s very odd. In ordinary life, hardly anybody plays it. But without it, there’d be no mathematics, no law, no computer program, and no “what if”. You’ve got to *learn* it, and it’s learned mostly in one place, **school**. That’s something real. People who’ve been there can do something that others can’t.
+
+      But it comes at a price that nobody tells you about. If you’ve been playing the second game for sixteen years, you’ll sometimes play it when it’s the wrong one. You’re given a premise, you draw a clean conclusion, and you don’t notice that the *premise* was rubbish. “All of our customers want it cheaper. So…” The farmer would’ve asked, “Who says so? Have you been there?”
+
+      The clever thing isn’t to be good at the one or at the other. It’s to notice **which game’s being played**. If somebody lays a sentence before you, ask first: do they want to know whether I agree with it, or what follows from it?
+  - title: "Ninety-six per cent"
+    body: |
+      You may think that this was all a long time ago. Then take a look at this.
+
+      In 2010, three researchers in Canada, Joseph Henrich, Steven Heine and Ara Norenzayan, published an article with a title that contained a joke. They’d been looking at who’s really taken part in psychological studies. **Ninety-six per cent of the people came from countries with only twelve per cent of the world’s population.** Mostly, they were students at American universities, who get points for taking part.
+
+      They’re Western, Educated, Industrialised, Rich and Democratic. Take the first letters. *WEIRD.* In English, it means “strange”.
+
+      There’d be nothing wrong with it if all people were the same in this respect. If you want to know how a kidney works, you can start with nearly anyone. And for a long time, researchers had simply *assumed* that it’s the same with the mind. There it stood in the books, “People do this,” “Human beings see it that way.”
+
+      The three of them put together whatever had been compared across cultures. In some things, people are very much alike. But often there were differences. And where there were differences, **these students were frequently right at the edge**. They were the ones who’d fallen for the two lines most. They thought more in terms of “I”, and less in terms of “we”. They gave different answers about fairness, and even about right and wrong.
+
+      If you wanted to find out about mankind and could choose only one group, they said, then you could hardly have picked a *worse* one.
+  - title: "Do two lines deceive everyone?"
+    body: |
+      Do you remember the two lines from the second day, one with its arms pointing outwards and the other with them folded in? They’re the same length, and you can’t help seeing one as longer.
+
+      You’d think that if anything was the same for all human beings, then it’d be that. It’s in the *eyes*! In the 1960s, researchers led by Marshall Segall took these lines along with them to some fifteen different societies, many of them in Africa. They showed people a series of pairs and found out how much longer the one line had to be made before the two looked equal.
+
+      For Americans from a university town, it had to be about a fifth longer. For some of the other groups, much less was enough. And for the San, who live as hunters and gatherers in the Kalahari, the illusion was **practically not there**.
+
+      Why? The researchers guessed that it had to do with corners. Anybody who grows up in rooms with straight walls learns, long before they can talk, that lines like that mean near and far. If you grow up among round huts and open land, there’s no reason to learn it. That explanation has been argued over ever since. Others think that it might have something to do with the eye itself, or with being used to pictures.
+
+      But whatever the reason is, the finding stands there like a stone in the road. *Even what you see when you look at two lines isn’t simply “what human beings see”.* It’s what somebody sees who grew up where you did.
+  - title: "What it means for this course"
+    body: |
+      An honest teacher has to stop for a moment here. *What about everything that you’ve read in the last two and a half weeks?*
+
+      The number that pulled at people’s estimates: Americans. The gorilla: Americans. Linda: Americans and Canadians. The candle: Germans and Americans. Most of them were about twenty years old, and it was a Thursday afternoon.
+
+      Must you throw it all away? No. But you’ve got to sort it.
+
+      **Some things have been checked in many places**, and they hold more or less everywhere. The small table. The eye for one, two, three. The rough feeling for amounts. That babies are surprised. That there’s a good example and a poor example of a bird. Getting stuck with the full box, as we saw with the Shuar in Ecuador.
+
+      **Some change with the place.** How strongly the two lines deceive you. What you put with what. How you explain why somebody did something: by their character, or by the situation. How much it bothers you to disagree with the group.
+
+      **And with a great many, nobody’s ever looked.** That’s the longest list.
+
+      So whenever you read “Study shows that people…”, from today on, put a small question behind it: *which ones?* It doesn’t mean that it’s wrong. It means that a sentence about people is still waiting to be finished.
+
+      And it goes for this course as well. I’ve been writing “we” and “you” all the time. I don’t know if it’s you.
+  - title: "The fish and the pond"
+    body: |
+      Here’s an example of the second kind that’s become well known.
+
+      The psychologist Richard Nisbett and his Japanese colleague Takahiko Masuda showed students short films of an underwater scene. There were some large, bright fish, and also plants, bubbles, stones, a snail. Afterwards, they were asked, “What did you see?”
+
+      **Americans usually began with the big fish.** “There was a large blue one, swimming to the left.” **Japanese students more often began with the surroundings.** “It looked like a pond, the water was green…” They mentioned the background, and the way that things were connected, a good deal more often. And if they were later shown the same fish in front of a *different* background, they had more trouble in recognising it.
+
+      Nisbett’s conclusion is that in East Asia, people see more in terms of the *whole*, and in the West, they see more of the *single thing*. You can find something like it in other places: in paintings, in the way people address envelopes (first the country or first the name?), and in how newspapers explain a crime.
+
+      It’s an interesting idea, and a dangerous one. You’ll already have felt it. How quickly it turns into “*The* Asian thinks…”! And so three warnings. It’s about averages. There’s more difference *within* Tokyo than there is between Tokyo and Chicago. It isn’t in the blood: people who move adapt within a few years. And some of these studies have held up better than others.
+
+      Africa, by the way, hardly appears in the whole discussion. “East and West”, as if the earth had only two sides.
+  - title: "Finding an island in the dark"
+    body: |
+      Let’s finish our travels with somebody who can do something that you’ll hardly believe.
+
+      The Pacific Ocean covers about a third of the earth. In it, there are islands, often so small that you’d sail past them if you were twenty kilometres off. People were living on nearly all of them *before* the Europeans came. How did they get there? With canoes. Without a compass, without a chart, without a clock.
+
+      For a long time, European scholars didn’t want to believe that it had been done on purpose. They must’ve been blown there by accident! So in 1976, some people in Hawaii built a canoe on the old pattern, the *Hōkūleʻa*, and wanted to sail it to Tahiti, about four thousand kilometres away. But there was nobody left in Hawaii who could navigate in that way. They found a man on a tiny island in Micronesia: Mau Piailug. He’d been learning from his grandfather since he was small.
+
+      He’d never been to Tahiti. He had no instruments on board. **After about a month, they were there.**
+
+      How? He knew where each of dozens of stars comes up out of the sea and goes down into it. He held on to that the whole night. By day, he used the *swell*, the long, slow waves that come from storms far away and that keep the same direction for days. If the sky was covered, he’s said to have lain down in the hull and *felt* them. He knew which birds fly home in the evening. He knew that a lagoon lends a greenish tinge to the clouds above it.
+  - title: "Who’s moving?"
+    body: |
+      Edwin Hutchins, the man with the cockpit, also thought about this kind of navigation. And he found something in it that turns everything upside down for a Western sailor.
+
+      When *we* navigate, we look down at a map from above. The islands stay where they are. A small point’s moving, and that’s us.
+
+      Navigators in Micronesia seem to do it the other way round. **The canoe stands still.** The stars go by above it on their paths. The islands go by on both sides, *coming towards you and then falling behind*, like the trees when you’re looking out of a train. In order to know how far you’ve come, you think of a certain island, which you can’t even see, somewhere off to the side. You imagine under which star it must be lying at the moment. If it’s moved along under the next one, then you’ve done one stretch of the way.
+
+      At first, European researchers thought that this was a sort of superstition, or else a mistake. “But the islands *don’t* move!” The navigators must’ve been very patient with them.
+
+      And really, which of the two is right? Neither the bird’s eye view nor the canoe that’s standing still is how it *is*. You’re not a bird. They’re two models. You remember: it isn’t a matter of whether it’s true. *What is it for, and where does it stop?* Both of them get you there. One needs paper, instruments and three people who are on the phone to each other. The other needs one person, and about twenty years of learning.
+  - title: "What school does to you"
+    body: |
+      We should be fair, and not make a fairy tale out of it. There’s a temptation to say: how wise they all were, and how spoiled we are! That’s only the old pride, put on back to front.
+
+      School does things to you, and most of them are good. You’ve got to sit still, that’s true. But you learn to remember things that have *nothing to do with you*. You learn to use a word about a word. You learn that there’s a question behind a question. You learn the second game.
+
+      Cole and others found later on that people who’d been to school were better at learning unconnected lists, for example. Those who hadn’t been there did badly at that, but they did very well as soon as the same things were part of a *story*, or as soon as each of them was lying at a particular *spot*. It wasn’t the memory that was missing. It was the odd habit of remembering something for no reason.
+
+      And one thing that school does to you is easy to miss. **It makes you believe that it’s what thinking is.** Whoever’s good at tests like that is “intelligent”. Whoever isn’t, is “not so bright”. The young Americans with their 12 cups of rice went home with excellent marks.
+
+      What would a test look like that had been made up by a rice farmer, by Mau Piailug, by your grandmother, or by the woman who runs a market stall with eighty kinds of goods and no written list? And how would *you* do in it?
+  - title: "The market and the classroom"
+    body: |
+      Here’s a study from Brazil that belongs in the same drawer as the rice.
+
+      In the 1980s, three researchers in Recife watched children who were selling things in the street: coconuts, corn, sweets. They went up to them like ordinary customers. “How much is one coconut?” “Thirty-five.” “I’d like ten. How much is that?” The children worked it out in their heads, quickly, in their own way. “Three’s a hundred and five. Three more, that’s two hundred and ten…” **They were right almost every time.**
+
+      Later, the same children were given the *same* sums, with paper and pencil, as at school. “35 times 10.” Now they got a good many of them wrong, and some of the answers were absurd. The same child who’d just been counting out your change couldn’t do it any more.
+
+      Which of these is the child’s “real” ability in mathematics?
+
+      If you’d only been to the school, you’d have written in the report, “Weak in arithmetic.” If you’d only been to the market, you’d have said, “A little genius!” What had been missing at school wasn’t the ability. *The connection was missing.* Nobody had told the child that those funny signs on paper were the same thing as the coconuts.
+
+      If you’ve got to teach somebody something, then take it from there. Don’t begin with what they can’t do. Ask them where they’ve been doing it all along without knowing it.
+  - title: "The word “intelligent”"
+    body: |
+      Is there a word in your mother tongue for “intelligent”? What does it cover?
+
+      Researchers have asked about it in various places. In a number of African languages, the word that people would use for a clever child includes something that isn’t in the English one: that the child *notices what’s needed*, does what they’ve been asked to do, can be sent on an errand, and gets on with people. In some studies, people even made a distinction. There’s the cleverness that you use for school. And there’s the kind that you need in order to live with others. If somebody has got only the first, then they don’t really count as clever.
+
+      In Yoruba, there’s *ọgbọ́n*, which can mean wisdom, sense, skill, and sometimes cunning. And *ọmọlúàbí*, which is something like “a well brought-up person”: respectful, truthful, brave, somebody who works and who thinks of others. Nobody would call it a kind of intelligence. But if a family’s considering whom to ask in a crisis, then that’s what they’re going by.
+
+      You can say, “Those are just *two different things*, cleverness and character.” Perhaps so. But where did you get the drawer from that keeps them apart? You know from the first week that drawers are made. It might be worth asking what we’ve lost by building this one, and what we’ve gained.
+  - title: "Not everybody’s the same, not everybody’s different"
+    body: |
+      There are two easy ways to go wrong here, and they stand opposite each other like two ditches beside a road.
+
+      **The first**: “Deep down, we’re all the same.” It sounds friendly. But usually it means, “Deep down, they’re all like *me*.” You then take each difference for a mistake that’ll come right with a bit of schooling.
+
+      **The second**: “They think *completely* differently. We’ll never be able to understand them.” It sounds respectful. But then you needn’t make any effort, either. And it’s been used to justify very ugly things.
+
+      What did we find? The same small table. The same surprise in babies. The same love of stories, the same grief, the same trick of counting on fingers. **And** other measuring cups, other piles, a canoe that stands still.
+
+      I imagine it like this. You buy the same phone in Lagos, in Lima and in Osaka. After ten years, there’s something quite different on each of them. If you looked only at the box, you’d say, “They’re all the same.” If you looked only at the screen, you’d say, “They’ve got nothing in common.” You need both, or you’ll understand neither.
+  - title: "How to be a guest in somebody’s mind"
+    body: |
+      What does it give you in everyday life? You live in a country with several hundred languages. You do business with people from everywhere. You may be married into another family. That’s quite enough of a foreign country.
+
+      **If someone does something that seems silly to you, assume first that there’s a reason.** Then go and look for it. “What would have to be true for this to be clever?” You’ll find something in most cases.
+
+      **Ask, “How would you do it?”**, and mean it. And then, “And how would a fool do it?” That second question’s worth its weight in gold. It brings out the rules that nobody’s told you about.
+
+      **Watch out for your own cards.** When you’re testing somebody, in an interview, at school, or with a new employee, you’re always testing for something that *you* can do. What are they good at that you haven’t asked about?
+
+      **Notice when you’re the odd one.** “That’s not normal!” In what company? Perhaps you’re the student who guesses 12 cups.
+
+      And when you’re reading, listening to a podcast, or taking a course like this one, ask: **who’s being talked about, and who was asked?** For a long time, one part of mankind described the other part. It’s changing. It’ll change faster if more people from where you live don’t only read the studies. They’ll *make* them.
+  - title: "The measuring cup in your head"
+    body: |
+      Back to the bowl of rice.
+
+      I like the experiment so much because it’s so fair. It didn’t say, “Everybody’s equally clever at everything.” One group was clearly better with the rice, and the other was clearly better with the cards. It only took away something that we hadn’t known we were holding: *the belief that our own cards are the real ones.*
+
+      You’ve got a measuring cup in your head as well. Something that you can judge at a glance, and which would make others shake their heads in wonder. Perhaps it’s whether a customer’s going to pay. Perhaps it’s how long the light will last. Perhaps it’s the mood in a room. You probably don’t count it among your abilities. Nobody’s ever given you a mark for it.
+
+      And what you can do, *who does it belong to*? The Kpelle had learned it from the rice, and from everybody who’d ever measured it out in front of them. You’ve got yours from somewhere, too. We’ve been outside for five days now, and we’ve been finding bits of your mind lying around everywhere: in notebooks, in other people, in your hands, and now in the place where you grew up.
+
+      Tomorrow, we’ll turn round and go in the other direction. We’ll go right into the middle, to where there’s really nobody but you.
+plain:
+  - "In 1967, researchers showed that Liberian rice farmers judged amounts of rice far better than American volunteers, who in turn sorted cards far better."
+  - "People who fail a test may simply not see the point of it, or may be playing a different game."
+  - "Drawing conclusions from a sentence without asking whether it’s true is a special skill, learned mostly at school."
+  - "Most psychological studies have been done with a small and unusual part of mankind, so ask which people were studied."
+  - "There’s a good deal that all people share, and a good deal that depends on what they’ve practised."
+terms:
+  - { term: "WEIRD", meaning: "Western, Educated, Industrialised, Rich and Democratic. It describes the people who’ve taken part in most psychological studies." }
+  - { term: "Syllogism", meaning: "A small puzzle of logic in which a conclusion follows from two statements, whether or not those statements are true." }
+  - { term: "Cross-cultural psychology", meaning: "The study of what’s shared and what’s different in people’s thinking across cultures." }
+  - { term: "Wayfinding", meaning: "Finding one’s way across the open sea without instruments, by the stars, the swell, the birds and the clouds." }
+questions:
+  - { q: "Why did Gay and Cole put both the rice and the cards on the first page?", a: "To show that each group looked foolish in the other’s test. If you’d seen only the cards, you’d have drawn a false conclusion about how clever people are." }
+  - { q: "Was the Uzbek farmer who wouldn’t say what colour the bears are bad at logic?", a: "Not necessarily. He was answering the question of whether something is so, and he wouldn’t vouch for something he hadn’t seen. The researcher wanted to know what follows from the sentence. That’s another game." }
+  - { q: "You read, “Study shows that people prefer X.” What should you ask first?", a: "Which people? If they were students in a single country, the sentence may not hold for anyone else, and nobody may have looked." }
+  - { q: "What’s wrong with “They think completely differently from us”?", a: "It overlooks how much is shared, such as the limits of attention and memory. It also saves you the effort of understanding, and has often been used to look down on people." }
+  - { q: "What can an employer learn from today’s lesson?", a: "That a test always measures what its maker has practised. A person who does badly may have abilities that nobody asked about, so ask how they’d do it and what they’re good at." }
+recall:
+  - { prompt: "What did the Kpelle and the Americans each do well?", answer: "The Kpelle farmers estimated the rice to within about 8 per cent, where the Americans were out by about 35 per cent. The Americans sorted the cards in three ways without trouble, which most of the Kpelle adults couldn’t." }
+  - { prompt: "What does the figure of 96 per cent refer to?", answer: "To the share of people in psychological studies who came from Western industrial countries with only about 12 per cent of the world’s population." }

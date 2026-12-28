@@ -1,0 +1,221 @@
+id: cs-machines
+week: 1
+day: 7
+title: "Can a machine think?"
+question: "If a machine talks like a person, is anybody there?"
+why: "For seventy years, this was a question for philosophers and films. Now you can type a sentence into a phone and get an answer that seems to come from somebody. You need a clear head about it, and the tools for that were made long before the machines arrived."
+minutes: 24
+sources: [turing-1950, eliza-program, chinese-room, neural-networks-history, moravec-paradox]
+parts:
+  - title: "A party game with a typewriter"
+    body: |
+      In 1950, the British mathematician Alan Turing published an article that begins with a very short sentence. He proposed to consider the question, “Can machines think?”
+
+      And then he did something clever. He refused to answer it.
+
+      He’d seen what would happen. People would begin to argue about what “thinking” *means*, and they’d still be arguing when the machines came. You know from yesterday how such arguments go. The word has a bright centre (you, now) and misty edges, and no committee will ever draw the line.
+
+      So he suggested that we change the question for one that can be tested. He described a game. A person sits in one room. In two other rooms there are a human being and a machine. The person can send messages to both of them, typed, so that they can’t hear a voice or see a face. They can ask whatever they like. Tell me a story. What did you have for breakfast? Add these two numbers. What do you think of my poem? Then they have to say which is which.
+
+      If they can’t do better than guessing, said Turing, then what more do you want? What reason would you have for saying that the human thinks and the machine doesn’t?
+
+      It’s become known as the **Turing test**. Turing himself called it the imitation game.
+  - title: "What the test gets right"
+    body: |
+      Before we look for holes, notice how much good sense there is in it.
+
+      How do you know that *I* think? How do you know that your sister does? You’ve never been inside her head. You’ve got nothing but what she says and does. You’ve drawn a conclusion from it, so quickly and so long ago that it doesn’t feel like one. Turing only asks us to be **fair**. If that’s good enough for your sister, then why isn’t it good enough for a machine? If you say, “But it’s made of metal,” then you’re judging it by the stuff, and not by the job. After day 1, you’ll want a reason for that.
+
+      He also went through the objections, one after another, in a cheerful way. “A machine can never do anything new. It only does what we tell it to.” Turing replied that machines surprised him very often. “A machine can’t fall in love, or enjoy strawberries and cream.” Perhaps not, he said, but why should that stop it from thinking?
+
+      He was careful with his prophecy, too. He thought that by about the end of the century, an average questioner would have no more than a 70 per cent chance of picking the right one after five minutes. He was some years too early, but it wasn’t a bad guess for a man whose computer filled a room and had less memory than a greetings card that plays a tune.
+
+      He didn’t live to see it. In 1952, he was convicted under the laws against homosexuality of that time, and he was made to undergo a cruel treatment. He died in 1954, at forty-one. The country that he’d helped to save in the war apologised to him fifty-five years later.
+  - title: "The secretary who asked for privacy"
+    body: |
+      The first shock came much sooner than anyone had expected, and it didn’t come from a clever machine. It came from a stupid one.
+
+      In 1966, Joseph Weizenbaum, at the Massachusetts Institute of Technology, published a small program called **ELIZA**. It played a kind of therapist who mostly turns your sentences round and gives them back to you. You’d type:
+
+      > I’m unhappy.
+
+      And it would type something like:
+
+      > How long have you been unhappy?
+
+      If it found the word *mother*, it said, “Tell me more about your family.” If it found nothing that it could use, it said, “Please go on.”
+
+      That was all. It understood nothing. It had a list of words and a few rules for turning “I” into “you”. He’d made it partly to show how *shallow* such a conversation with a machine is.
+
+      And then he watched what people did. They poured out their hearts to it. His own secretary, who’d seen him working on it for months and who knew perfectly well that it was only a program, began to talk to it. After a few lines, she asked him if he’d mind leaving the room.
+
+      Weizenbaum was deeply disturbed. He hadn’t known, as he later said, that a short time with a simple program could bring about such powerful delusions in quite normal people. He spent a good part of the rest of his life warning against them.
+
+      It’s called the **ELIZA effect**. And you see what it does to Turing’s test. *It was supposed to be a test of the machine. But half of the work is done by the person.*
+  - title: "We put people everywhere"
+    body: |
+      Why did she do it? After this week, you could almost have predicted it.
+
+      Think of the socket with the face. When there’s a chance that somebody might be there, the brain doesn’t wait for proof. It costs little to be wrong in one direction, and it can cost a lot to be wrong in the other. So we lean towards *somebody*.
+
+      You do it every day. “The car doesn’t want to start.” “The computer’s thinking.” “This door hates me.” In one old experiment from the 1940s, people were shown a short film in which two triangles and a circle move about round a rectangle. That’s all there is to see. When they’re asked what happened, nearly everybody tells a *story*: the big triangle’s a bully, the little one’s brave, and the circle’s frightened and hides in the house.
+
+      And language is the strongest sign of all. In the whole history of the world, up to a few years ago, **whenever somebody was talking to you in sentences, there was somebody there**. There was never an exception. A mind that had learned from that would be right every time. So when words appear, your brain does what it’s always done. It fills in a person behind them, and it doesn’t tell you that it was filled in.
+
+      I’m not laughing at the secretary. You’d have done the same, and so would I. She knew that nobody was there, just as you know that the two squares are the same grey. Knowing doesn’t switch it off.
+  - title: "The man in the room with the rulebook"
+    body: |
+      In 1980, the American philosopher John Searle came up with a story that people have been fighting over ever since. Here it is.
+
+      I’m locked in a room. I don’t know a single word of Chinese. To me, it’s just scratches. In the room, there are baskets full of Chinese signs, and a very thick book of rules in English. Through a hole in the door, somebody pushes in a sheet with signs on it. I look them up by their shape. The book says, “If you see *this* squiggle followed by *that* one, then take these three from basket number nine and push them out.”
+
+      I don’t know it, but the people outside call what they push in “questions”, and what comes out “answers”. The rulebook is so good that my answers are as good as those of someone who was born in China. The people outside are delighted. “Whoever’s in there speaks wonderful Chinese!”
+
+      **But I don’t understand a word.** I’m only moving shapes about. And that, said Searle, is all that a computer ever does. It pushes signs around according to their shape. It never knows what they *mean*. So a machine could pass Turing’s test perfectly, and there’d still be nobody at home.
+
+      It’s a very strong story. Most people who hear it for the first time say, “Of course. That’s exactly it.”
+  - title: "What people answered him"
+    body: |
+      Now do what you learned in the first course. Before you agree, look for the best that can be said on the other side.
+
+      **“The man doesn’t understand, but the whole room does.”** You’re looking in the wrong place, said some. Nobody claimed that the *man* speaks Chinese. He’s only one part. No single cell in your head understands English, either. Ask cell number 40 million what *mango* means, and it’ll go on doing whatever its neighbours make it do. And yet *you* understand. So why couldn’t the understanding belong to the whole system: man, book and baskets? Searle answered: then I’ll learn the book by heart, throw away the baskets and work outside in a field. Now I *am* the whole system, and I still don’t understand a word.
+
+      **“Give it eyes and hands.”** A word that has never touched anything has no meaning. But put the computer in a robot that walks about, sees mangoes, picks them, and drops some. Then the sign for mango would be tied to something. Searle answered: that’s only more signs coming in through another hole.
+
+      **“Look at the size of it.”** The story leads us by the nose, because we imagine a man, a book and a few baskets. A rulebook that could really answer *every* question would have to be larger than a city, and the man would need centuries for each reply. Do you still have a clear feeling about what a thing like *that* does or doesn’t understand? Your feeling was formed by small rooms.
+
+      No one’s won. And I’d say that it’s a good thing to have a question in your head on which you can hear both sides, and still not be sure.
+  - title: "Two ways to build a mind"
+    body: |
+      Let’s leave the philosophers for a while and look at what the engineers were doing. There’ve been two great ideas about how to make a machine clever.
+
+      **The first: write down the rules.** If you know how a doctor decides, then put it into a program. *If the patient has a fever, and if…* It worked for some things: chess, algebra, timetables. But it got stuck on whatever nobody can put into rules. Try to give a machine the rule for “chair”.
+
+      You’ve been there. We spent all of yesterday on it. And from the day before, you know about the grandmother and her salt. **Most of what we know, we know in a form that isn’t a rule.** A machine that has to be *told* everything can never learn what nobody can say.
+
+      **The second: let it learn from examples.** Don’t tell it what a chair is. Show it a hundred thousand chairs, and a hundred thousand things that aren’t. Let it guess, and tell it each time if it was wrong, and let it change itself a little.
+
+      That’s how *you* learned it. Nobody ever gave you a definition of “chair”. They pointed, and you guessed. You said “dog” to a goat, and somebody laughed and said, “No, that’s a goat.”
+  - title: "A net of small deciders"
+    body: |
+      The machine for this is called an **artificial neural network**. The name makes it sound grander than it is. Let’s build a tiny one.
+
+      Imagine a man at the door of a club. He has to decide who gets in, and he’s got three helpers. One tells him, “Good shoes.” One says, “He’s on the list.” One says, “He’s drunk.” He doesn’t treat them all alike. He gives *a lot* of weight to the list, a little to the shoes, and a heavy weight *against* to the drink. He adds it all up. If it comes to more than a certain amount, he opens the door.
+
+      That’s one artificial nerve cell. **It takes in some signals, gives each a weight, adds them up, and passes something on, or doesn’t.** It really was inspired by nerve cells, though a living one is a great deal more complicated.
+
+      One of them can do very little. In 1958, Frank Rosenblatt built a machine with one layer of such deciders, the *perceptron*, and the newspapers wrote that it would soon walk, talk and know that it existed. It could hardly do more than tell simple shapes apart. In 1969, two researchers showed in a book what it could never do, and the money dried up for years.
+
+      But put one layer behind another. The first looks only for edges. The second takes what the first one’s found, and looks for corners and curves. The next looks for an eye or a wheel. The last says “dog”. No single one of them knows anything about dogs.
+
+      Where do the right weights come from? From mistakes. At the start, they’re random, and it says “teapot”. It’s told, “Dog.” Now each weight is moved a hair’s breadth in the direction that would have made the answer *slightly less wrong*. Then comes the next picture. After a few million of these, nobody’s written any rule into it, and it can tell a dog from a wolf. If you ask its builders *how* it does that, they can’t tell you exactly. They can show you the weights: a few million numbers. It’s the grandmother and the salt once more.
+  - title: "A machine that guesses the next word"
+    body: |
+      And the ones that talk? In their basic idea, they’re surprisingly simple.
+
+      Take this: “She put the kettle on, and made a cup of…” You had the word before I’d finished. You couldn’t help it. Now take a neural network, a very big one, and give it a great part of everything that’s ever been put on the internet, and thousands upon thousands of books. Always cover up the next word. Let it guess. Tell it the answer. Move the weights by a hair. Do it again, some trillions of times.
+
+      That’s the heart of it. *It learns to predict what comes next.*
+
+      “So it’s only a very good autocomplete!” That’s right, and it’s also a bit too quick. Think about what you’d need to guess the next word **really** well. “The capital of Kenya is…” You need to know some geography. “If I have seven oranges and give away three, I have…” You need to be able to subtract. “The detective turned to them all and said, ‘The murderer is…’” You need to have understood the book. In order to become better and better at the guessing, the network is forced to build something inside that behaves as though it knew those things.
+
+      *How* much it builds, and whether it deserves to be called knowing, is being fought over at this very moment by people who know far more about it than I do. You’ll find serious researchers who say that it only stirs together what it’s read, and serious ones who say that it’s got a kind of model of the world. Anyone who tells you that the matter’s settled, in either direction, is selling something.
+
+      I should add that these machines change from year to year, and that this lesson doesn’t. Whatever I say that they can’t do may be out of date by the time you read it. That’s why I’d like to give you questions and not a list of failures.
+  - title: "The horse again"
+    body: |
+      You remember Clever Hans, from the first course: the horse who seemed to be able to do sums, and who was really watching the face of the person who asked. He had learned *something*. It just wasn’t arithmetic.
+
+      Machines that learn from examples do this all the time, and nobody can blame them. You show the network thousands of pictures and say, “Find what the wolves have in common.” You mean the ears and the snout. But the machine doesn’t know what you mean. It only knows what works. And if most of your wolves were photographed in the snow, then *snow* works beautifully. In one study, researchers built such a system on purpose, and it was calling any husky on a white background a wolf.
+
+      It’s happened in earnest. Programs that were meant to find illness on X-rays turned out to have learned which *hospital* a picture came from, as some hospitals had sicker patients. On the test, they were excellent. In another hospital, they were lost.
+
+      So when you hear that a machine is “95 per cent accurate”, there’s a question to ask, and it’s the one that finally caught Hans. **What else could it be using?** You find out just as they did with the horse. Take away the thing that you suspect. Put the wolf on a lawn.
+
+      It’s worth asking about people, too. The student who gets full marks by spotting how the teacher sets her questions has learned something real. It just isn’t history.
+  - title: "Easy for you, hard for it"
+    body: |
+      There’s one thing that has puzzled everyone, and it takes us back to Mama Ronke’s canteen.
+
+      The machine passes a law exam. It beats the world’s best at chess, and has done since 1997. It writes a poem in the style of anyone you like. But a robot that could go into a *strange* kitchen, find the cups, wash them without breaking any and put them away is still something that people are working hard on.
+
+      In the 1980s, the robot-builder Hans Moravec put it like this, more or less. It’s fairly easy to get computers to do what adults do on an intelligence test, and hard or impossible to give them the skills of a one-year-old when it comes to seeing and moving. It’s called **Moravec’s paradox**.
+
+      Why’s that? Perhaps because we’ve misjudged what’s difficult. Chess is about a thousand years old. Your ancestors have been *seeing and grasping* for hundreds of millions of years, and every one who did it badly was eaten. That machinery’s been polished so long that it runs without a sound. So we don’t notice it. *We call something “intelligent” when it’s hard for **us**.*
+
+      It turns some of our habits upside down. We look up to the person who can do sums in their head, and hardly look at the one who carries a full tray through a crowded room, talking. If you wanted to replace both of them with machines, you’d find that you could buy the first one for the price of a snack.
+  - title: "Learning from the world and learning from words"
+    body: |
+      There’s one more difference between you and a talking machine, and I think it’s one of the most interesting.
+
+      A child learns *hot* by touching something. Then somebody says the word. After that, whenever you hear “hot”, there’s a trace of a finger being pulled away. Your words are tied, at the bottom, to things that aren’t words. Philosophers call it **grounding**.
+
+      A machine that’s learned only from text has never touched anything. It knows that *hot* stands near *stove*, *summer* and *careful*. It knows what people *say* about burning. If you wanted to be unkind, you’d say that it’s like someone who’s read every book about swimming, and lives in the desert.
+
+      But don’t decide too quickly. You know a good many things in that same way. You’ve never been to the moon. You’ve never met Napoleon, seen an atom, or felt what it’s like to be ninety. All that you know about them came through words and pictures. People who’ve been blind from birth can tell you that *scarlet* is nearer to *orange* than to *blue*, and that it’s a hot and lively colour. They learned it from how the rest of us talk. That’s knowledge, isn’t it? It just isn’t *all* of it.
+
+      And the machines are being given eyes and ears. Many of them now learn from pictures and sounds as well, and some from moving about. Whether that’s enough to tie the words down is one of those questions on which it’s wise to have an opinion in pencil.
+  - title: "Is anybody home?"
+    body: |
+      So back to the question at the top. If it talks like a person, is anybody there?
+
+      I think that it helps to take the question apart, because there are at least four of them, and people jump from one to another without noticing.
+
+      1. **Does it do the job?** Does it give good answers? This can be tested. Test it.
+      2. **How does it do it?** By the same steps as we do, or by others? This can be studied. In many cases, the steps are clearly different. It read more in its training than a human being could read in thousands of lives, and a child needs only a tiny part of that.
+      3. **Does it understand?** That’s the misty one. It depends on what’s at the centre of your drawer. If to understand means *being able to use an idea properly in new cases*, then it’s a matter of degree, and it can be tested. If it means *knowing what it’s like*, then we’ve already moved on to the next question.
+      4. **Is there anything that it’s like to be it?** Does it feel anything? When you read the word *strawberry*, something happens in you, a small red sweetness. Does anything like it happen in there? No one knows how to test that. We can’t even say how it comes about in ourselves. We’ll meet that question again in the third week, and I can tell you now that we won’t solve it.
+
+      A good deal of excitement, and a good deal of fear, comes from people who have shown (1) and speak as if they’d shown (4). And a good deal of false comfort comes from those who say, “It hasn’t got (4), so I needn’t worry about (1).” A machine that feels nothing at all could still do your job. It could still talk somebody into something.
+  - title: "Why people get so cross about it"
+    body: |
+      You’ll have noticed that this isn’t a topic on which people keep calm. Say at dinner that machines might think, and one of the guests will be offended. Why should it matter so much?
+
+      Partly because it’s happened to us before. We once believed that the earth stood in the middle of everything. Then we believed that we, at least, had been made quite apart from the animals. Each time, we were asked to move down a step, and each time, it hurt. “But we can *think*“ was the last private room in the house. Now somebody’s knocking on that door.
+
+      There’s a pattern in it that’s worth noticing, since you’ll see it in other quarrels. Before a machine could play chess, chess was the very mark of intelligence. As soon as it could, people said, “Well, that’s only calculating.” The same thing happened with recognising faces, with translating, and with essays. **Whatever the machine can do stops counting.** You can call it moving the goalposts. But you can also look at it more kindly. Each time, we found out that we could do the thing *without* what we’d meant by thinking. We hadn’t known what we meant. We were finding out as we went along.
+
+      Watch for the opposite mistake as well. There are people who *want* there to be somebody inside: because it’d be exciting, because they’re lonely, or because they’re selling it. When a person badly wants an answer to be yes, or badly wants it to be no, you know from the first course what to do with their reasons. Listen to them, and then go and look at the evidence for yourself.
+  - title: "How to deal with a talker"
+    body: |
+      What should you do, as somebody who’s going to live with such machines?
+
+      **Remember who’s filling in the person.** You will feel that somebody’s there. It’s the socket with the face. Be friendly if you like. It costs nothing, and it’s a good habit. But don’t tell yourself that the feeling is evidence.
+
+      **Don’t take fluency for knowledge.** That was one of the first lessons of the first course. *Smooth isn’t the same as true.* With people, a smooth, well-ordered answer is at least a small sign that they know their subject, because it’s hard to talk well about something that you don’t understand. With these machines, that sign is worth nothing. They’re smooth when they’re right, and they’re just as smooth when they’ve made it up.
+
+      **Ask for something that you can check.** Where does that come from? Then go and look. If it’s about medicine, money, the law, or another person’s good name, then always.
+
+      **Use it to think, and not in order to avoid thinking.** Ask it for the best argument *against* your view. Ask it to put questions to you. But if you hand over the part where it gets difficult, you’ve handed over the part where you’d have learned something. You remember the student who only copied down solutions. The table was free, and nothing was put on it.
+  - title: "The end of the first week"
+    body: |
+      We’ve been round the whole house now, so let’s look back from the door.
+
+      You began by learning to ask three questions: what’s the job, what are the steps, and what’s it made of? You found that your **eyes** guess, and guess well. You found that your **attention** is a narrow door, and that you don’t see what it leaves out. Behind it stands a **small table** with room for about four things. Behind that, there’s a **store**, or really several, which don’t tell each other everything. In the store there are **drawers** that you’ve built yourself.
+
+      And today, you’ve seen what happens when somebody tries to build one. It’s the best way of finding out what you hadn’t understood. Seventy years of clever machines have taught us that sums are cheap, that seeing is dear, that most of what we know can’t be put into rules, and that we’re ready to find a person in anything that says “How long have you been unhappy?”
+
+      Perhaps you noticed something running through all seven days. **Again and again, something gets filled in, and you aren’t told.** It happens at the blind spot. It happens in the gap in a memory. It happens behind a label, and it happens behind a sentence on a screen. That may be the shortest description of a mind that I can give you. *It’s a thing that makes a whole out of pieces, and forgets to mention it.*
+
+      Next week, we’ll watch it at work.
+plain:
+  - "Turing swapped “Can machines think?” for a question that can be tested: can you tell which one is the machine?"
+  - "We put a person behind anything that talks, even when we know that nobody’s there."
+  - "Searle’s room says that moving signs about isn’t understanding. Others answer that the whole system might understand, though the man doesn’t."
+  - "Neural networks learn from examples and mistakes, so they can pick up things that nobody could put into a rule."
+  - "Doing the job, doing it as we do, understanding, and feeling are four different questions."
+terms:
+  - { term: "Turing test", meaning: "A game in which someone exchanges typed messages with a person and a machine and must say which is which." }
+  - { term: "ELIZA effect", meaning: "Our habit of believing that there’s a mind behind simple replies from a machine." }
+  - { term: "Chinese room", meaning: "John Searle’s story of a man who answers questions in Chinese by following rules for shapes, without understanding any of it." }
+  - { term: "Artificial neural network", meaning: "A machine made of many simple deciders that weigh up signals, and that learns by changing the weights a little after each mistake." }
+  - { term: "Moravec’s paradox", meaning: "What’s hard for people, such as chess, is often easy for machines, and what’s easy for people, such as seeing and moving, is hard for machines." }
+questions:
+  - { q: "Why did Turing change the question?", a: "“Think” has no sharp definition, so people could argue for ever. Whether somebody can tell the machine from the person is something you can test." }
+  - { q: "Why’s ELIZA a problem for the Turing test?", a: "It understood nothing, and still people felt understood. So the test measures partly the machine and partly how ready we are to see a mind." }
+  - { q: "What is the strongest answer to Searle’s story, in your view, and what would he say to it?", a: "Many point to the whole system: no single part of your brain understands either. Searle replied that he could learn the whole book by heart and still not understand Chinese. You may find either side stronger, and nobody has settled it." }
+  - { q: "Why couldn’t a machine that works only by rules learn to recognise a chair?", a: "Nobody can give a complete rule for what a chair is. We learned it from examples, so the machine has to learn it from examples too." }
+  - { q: "A machine gives you a smooth and confident answer. What does that tell you about whether it’s true?", a: "Almost nothing. With people, fluency is a weak sign of knowledge. These machines are equally fluent when they’re wrong, so check the source." }
+recall:
+  - { prompt: "What are the four questions hidden in “Is anybody there?”", answer: "Does it do the job? Does it do it in the way that we do? Does it understand? Is there anything that it feels like to be it?" }
+  - { prompt: "How does a neural network learn?", answer: "It guesses, is told the right answer, and changes the weights of its connections by a small amount so that it would have been less wrong. This is repeated a great many times." }

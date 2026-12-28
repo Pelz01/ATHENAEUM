@@ -1,0 +1,286 @@
+id: st-counting
+week: 1
+day: 1
+title: "Somebody had to count it"
+question: "Where does a number come from?"
+why: "Numbers look as though they’d been found lying about, like stones. In fact, every one of them has been made by somebody, who had to decide what counts. If you know how it was made, then you’ll be able to tell what it can carry."
+minutes: 24
+sources: [art-of-statistics-book, census-nigeria, census-2026, nigeria-gdp-2014, nigeria-cpi-2025, cpi, gdp, damned-lies]
+parts:
+  - title: "How many people live in Nigeria?"
+    body: |
+      It sounds like the simplest question that there is. *How many of us are there?*
+
+      Look it up, and you’ll find a number. It’ll be somewhere over two hundred million. Perhaps the page gives it to the last digit. It’ll look as though somebody had just finished counting.
+
+      Nobody has. The last time that people in Nigeria were counted was in 2006. It was planned again for 2016, then for 2018, then 2022, then 2023, and then it was put off without a new date. As I write this, at the end of 2026, it still hasn’t been done. In June, the newspapers noted the twentieth anniversary.
+
+      So what’s that number, then? It’s a **calculation**. Somebody has taken the figure from 2006, and assumed how many children women have, how many people die and how many leave. Then they’ve worked it forward, year after year. Even the starting point was argued about at the time. The governor of Lagos didn’t accept it. His state had counted for itself, and had come to a quite different result.
+
+      It could be a good calculation. I’m not saying that the number’s wrong. I’m saying that it’s **a different kind of thing** from what it looks like.
+
+      And that’s how this course begins. Behind every number, there’s a person who had to do something. *Who was it, and what exactly did they do?* If you never learn anything else about statistics, learn to ask that.
+  - title: "What this course is, and what it isn’t"
+    body: |
+      You may have a bad memory of this subject. Rows of formulas. Marbles in a bag. An examination.
+
+      There won’t be much of that here. You’ll need to add, multiply and work out a percentage, and nothing harder. Where there’s something to be calculated, I’ll do it in front of you, step by step.
+
+      It’s about something else: **when does a number mislead?** For you live among numbers. “Inflation has fallen.” “Three out of four doctors recommend it.” “The risk doubles.” “Our customers save 40 per cent.” “The average income is…” They come at you every day, and each of them wants something from you.
+
+      A lot of people deal with it in one of two ways. Some believe them: *it’s got a decimal point, so it must be right.* Others wave them all away: “You can prove anything with statistics!” The second sort feel cleverer. But they’ve made the same mistake as the first. **Neither has looked.**
+
+      There’s a third way. You can learn to take a number in your hand, turn it round, and see what it’s made of. It isn’t difficult. It’s a matter of about twenty questions, and by the end of the three weeks, you’ll have them all.
+
+      The book that goes with it is *The Art of Statistics* by David Spiegelhalter. He’s a British statistician with a gift for explaining things to people who’ve been frightened off.
+  - title: "Before you count, you’ve got to say what counts"
+    body: |
+      Let’s do an exercise together. Please count the *chairs* in your home.
+
+      Easy? Is the stool in the kitchen a chair? The armchair? The bench outside? The broken one behind the door? The plastic one that belongs to your neighbour? The child’s little one?
+
+      You see what happens. It isn’t the counting that’s difficult. One, two, three: anybody can do that. What’s difficult comes before it. **You’ve got to decide what’s a chair.** Two honest, careful people can go through the same home and come out with six and eleven, and neither has made a mistake.
+
+      It’s the same with everything that’s important. How many *unemployed* people are there? Is it somebody who isn’t working? Then your grandmother and the baby are unemployed. Is it somebody who’s looking for work? For how long? What about somebody who’s worked for an hour this week, selling recharge cards?
+
+      In 2023, Nigeria’s statistics office changed over to the definition that’s used in most countries. Anyone who’s worked for even one hour in the week counts as employed. The last figure under the old rule, from the end of 2020, had been 33 per cent. The first under the new one was about 5. *Millions of people hadn’t suddenly found jobs.* The statistics office said itself that you can’t compare the two. The new rule’s better for comparing countries. But anybody who saw only the two numbers, side by side in a headline, must have thought that there’d been a miracle.
+
+      So when you hear a number about people, ask first: **who’s in, and who’s out?**
+  - title: "The economy that nearly doubled overnight"
+    body: |
+      On a Sunday in April 2014, Nigeria became the biggest economy in Africa. On the Saturday, it had still been South Africa.
+
+      Overnight, the country’s economic output was no longer about 270 billion dollars. It was about 510 billion. It had grown by 89 per cent in one day.
+
+      You’d have noticed something, wouldn’t you? Roads, light, a full wallet? Nobody noticed anything at all, for nothing had changed except **the way of adding it up**.
+
+      What had happened? To work out what a country produces, you need a list of what’s made there, and how much each thing weighs in the total. Nigeria’s list was from *1990*. In 1990, there weren’t any mobile phones. There wasn’t any Nollywood to speak of. There was a lot of oil and farming. So for more than twenty years, they’d been measuring a country by a photograph from its childhood. Each year, a bit more of what people really lived on was missing. In 2014, the list was renewed. All at once, there were the phone companies, the films, the music and the small shops.
+
+      Was it a trick? No. The new figure was a good deal *better* than the old one. It was the old one that had been wrong, all of those years, and hardly anybody had said a word.
+
+      **The scales had been changed, and not the weight.** Please keep that picture. You’ll need it again and again.
+  - title: "What it can’t see"
+    body: |
+      And what is it, this number that everybody’s always talking about, the *gross domestic product*?
+
+      It adds up what’s been produced and sold in a country in a year, at its price. That’s useful. If it goes up for a long time, then people mostly get richer, live longer and learn more.
+
+      But look at what’s inside and what isn’t.
+
+      If you pay a woman to look after your child, that counts. If your mother does it, it doesn’t. If two mothers paid each other for looking after each other’s children, then the economy would grow, and not a thing in the world would be different. If you grow your own yam and eat it, it’s supposed to be estimated. How? By guessing. If a pipeline bursts and cleaning it up costs a billion, then that’s *growth*. If there’s a peaceful evening, with everyone at home and healthy, that isn’t in it.
+
+      The man who helped to develop it, Simon Kuznets, warned about that as early as 1934. You can hardly conclude from it, he said, how well a nation’s doing.
+
+      It isn’t a bad number. It’s a number that answers *one* question. **It only goes wrong when somebody uses the answer to one question for another.** You’ve met that already, in the last course: the gut does exactly the same. “How rich are they?” slips in for “How are they?”
+  - title: "What does life cost?"
+    body: |
+      In December 2024, inflation in Nigeria was given as 34.8 per cent. A month later, it was 24.48. *Ten points down, in four weeks!*
+
+      Did you notice anything in the market?
+
+      You know the pattern by now. It wasn’t the prices. It was the **basket**.
+
+      How do you measure “prices” at all? There isn’t one price. There’s rice, rent, petrol, school fees and a haircut. So people at the statistics office put together a basket: whatever a normal family spends its money on, with a weight for each thing. Then they go out every month, see what’s in the basket and what it costs, and compare.
+
+      The old basket was from 2009. Food and drinks made up just under *52 per cent* of it. In the new one, they make up about 40, since the figures on what families spend are newer. Food had been getting more expensive faster than anything else. If it weighs less in the basket, then the whole thing rises more slowly. In addition, everything was now being compared with prices in 2024, and not in 2009.
+
+      Again, there’s no lie in it. The basket had to be renewed. But now think of a family with very little. Do *they* spend 40 per cent on food? Perhaps it’s 70. For them, neither the old basket nor the new one was ever right. **There’s an inflation rate for the country. There’s also one for your kitchen, and nobody measures that one but you.**
+  - title: "The invisible part"
+    body: |
+      What is it that a number like that leaves out? I’d like to show you with something that sounds quite harmless.
+
+      “There were 412 robberies in the city last year. The year before, there were 290. **Crime’s up by 42 per cent!**“
+
+      What’s really been counted there? *Robberies* haven’t. What’s been counted is *pieces of paper*. Somebody was robbed, went to a police station, met an officer who had the time and felt like it, and got it put down. At each of these steps, a few drop out.
+
+      Now suppose that a new commander’s come, one whom people trust. The queue moves. Nobody has to pay to report something. All of a sudden, people come who’d have stayed at home before. *The number rises, because it’s got better.* And in the district where the number’s zero, perhaps it’s so bad that nobody goes to the police any more.
+
+      It holds for corruption, for violence in the home, for illnesses, for complaints about a hospital. **Whoever counts carefully looks worse than somebody who doesn’t look.** If you punish them for it, you’ll soon have wonderful numbers.
+
+      So with every figure of that sort, please ask: is this about the *thing itself*, or about how often somebody has *told* somebody about it?
+  - title: "The last digit"
+    body: |
+      Here’s another small trick that’s played on all of us, mostly without anyone meaning it.
+
+      “The population of the town is 1,284,317.”
+
+      Doesn’t that sound convincing? Somebody must have looked very closely! And now: “The population of the town is something over a million.” It sounds like somebody who hasn’t done their homework.
+
+      But no one on this earth can know the number of people in a big town down to the last digit. While it was being counted, forty babies were born and somebody died. Whoever says “317” is claiming a precision that they can’t possibly have. **The second one’s more honest.**
+
+      There’s an old story about it. A visitor asks the attendant in a museum how old that skeleton of a dinosaur is. “Seventy million and nine years.” “How can you know that so exactly?” “Well, when I started here, it was seventy million. And I’ve been here for nine years.”
+
+      Learn to see how rough something is that’s been turned into something so smooth. How do they know? *To how many digits could anybody know it?* If you weigh yourself on an old bathroom scale, and it says 71.4, then that “.4” doesn’t mean anything. You’d get another one if you put your foot a little to the left.
+
+      It’s a good habit in your own speech, too. If you say, “About three weeks”, then people will know that you’ve understood your own figure.
+  - title: "Compared with what?"
+    body: |
+      Take a naked number. “**Forty thousand** people were killed on the roads.”
+
+      Is that a lot? You feel something, since it’s people. But you can’t *do* anything with it. A number standing on its own is like a word in a language that you don’t know.
+
+      It needs something beside it. So let’s ask, compared with what?
+
+      *With last year?* Then you’ll see if it’s getting better.
+
+      *With how many people there are?* A thousand deaths in a country of two hundred million is something else from a thousand in one of two million. You’ve got to divide it: how many for every hundred thousand people? Without that, big countries always have the most of everything, the most murders and the most Nobel Prizes.
+
+      *With how much they drive?* A country with hardly any cars has few accidents. It doesn’t mean that people drive well.
+
+      *With what might have been expected?*
+
+      I’m sure you’ve met somebody who chooses the comparison that suits them. “We’ve built three hundred kilometres of road!” (Compared with the one before, who built nothing.) “Only three hundred!” (Compared with what was promised, nine hundred.) Both are using the same number, and both of them are telling the truth.
+
+      So whenever a number comes along by itself, say in your head: **“… compared with what?”** Very often, it goes quite quiet after that.
+  - title: "Big numbers"
+    body: |
+      There’s a sort of number that our heads simply can’t do. You remember from the last course that everything past four goes misty. By the time that we get to millions and billions, there’s only fog.
+
+      “The project costs 4 million.” “The project costs 4 billion.” It sounds nearly the same. It’s *a thousand times* as much.
+
+      A picture helped us there. A million seconds is about eleven and a half days. A billion seconds is nearly thirty-two years. A trillion seconds is almost thirty-two *thousand* years.
+
+      There’s one thing that always helps: **share it out.** Divide it by how many people it’s meant for. “The government’s giving 22 billion naira for new textbooks!” That sounds enormous. But there are, let’s say, 40 million pupils. That’s 550 naira for each child. It isn’t enough for one book.
+
+      And the other way about: “Every year, we throw away 5 billion naira on this nonsense!” With 220 million people, that’s 23 naira for each of us. You may still find it wrong. But it isn’t why there’s no light.
+
+      Do it yourself with the next big number that comes along. It takes ten seconds. You take away three zeros here and three zeros there, and what’s left is something that you can hold in your hand. The journalists who do it before they write are rarer than you’d hope.
+  - title: "A sentence with a hole in it"
+    body: |
+      “**Nine out of ten dentists recommend our toothpaste.**“
+
+      Let’s take that apart, since you now have what you need.
+
+      *Who was asked?* Ten dentists? Ten dentists who’d just been given a free box of it?
+
+      *What were they asked?* Perhaps it said, “Which toothpastes would you recommend? You may tick as many as you like.” Nine ticked this one. And nine ticked the one next to it as well. An advertisement of that very kind was banned in Britain in 2007 for precisely that reason.
+
+      *What does “recommend” mean?* Better than another one? Or better than no toothpaste at all?
+
+      *Compared with what?* If ten out of ten recommend another one, then nine isn’t so good.
+
+      *And who’s telling me this?* It’s the one who sells it.
+
+      You see that there wasn’t a false word in it. That’s what’s so annoying. **The most effective way to mislead with numbers isn’t to lie. It’s to tell the truth and leave a hole in it**, and to rely on you to fill it in with something nice.
+
+      You do it yourself, you know. “I’ve lost three kilos!” (Since Sunday, and mostly water.)
+  - title: "When a number begins to be paid"
+    body: |
+      And here’s another thing that happens to numbers after they’ve been born. *Somebody hangs money on them.*
+
+      An invented example. In a hospital, patients have to wait too long in casualty. The ministry says that every patient has to be seen within four hours. Whoever manages that gets more money. After half a year, the figures are excellent!
+
+      Then somebody goes and looks. The ambulances are standing outside, in a row, with the patients in them. As long as they’re in the vehicle, *the clock isn’t running*. A nurse walks up and down with a clipboard, says “Hello, how are you?” to everybody, and that counts as “seen”.
+
+      Nobody there’s a bad person. They’re overworked, and somebody’s asked them for a number, so they’ve made one.
+
+      There’s a sentence that sums it up, named after the economist Charles Goodhart. **When a measure becomes a target, it stops being a good measure.** It happens with marks at school, with sales figures, with police statistics, and with likes. We’ll come back to it in the third week.
+
+      For today, there’s only this question to add to your list: *does anybody get something if this number looks good?* If so, then it may still be right. But it was made under pressure.
+  - title: "The people who go from door to door"
+    body: |
+      So far, it’s sounded as though we ought to be suspicious of everyone who counts. I’d like to do them justice.
+
+      Imagine a woman with a bag over her shoulder. She’s got a list with sixty houses, on a hot day, in a part of town that isn’t hers. A dog barks. At the third door, nobody opens. At the fourth, somebody says, “The government? Get out!” At the fifth, an old man asks her in, gives her some water, and talks for forty minutes about his wife, who’s dead. He says that there are four people living there. She sees seven pairs of shoes. What should she put down?
+
+      Behind every sober table, there are thousands of moments like that. Good statistics offices have thought hard about it. They send somebody again. They ask about the same thing in two different ways. They take a small part and do it over, extra carefully, so as to find out *how wrong* the big one was. In 2006, there was such a check in Nigeria, and it wasn’t done well enough.
+
+      It isn’t glamorous work. Nobody’s ever made a film about it. But without it, nobody would know how many schools are needed, or if a vaccine’s arriving, or if children in one part of the country are dying twice as often as in another.
+
+      **A bad number does harm. But no number at all does more**, because the people who aren’t counted don’t exist when the money’s shared out.
+  - title: "What a census is really about"
+    body: |
+      You can now understand better why it’s so hard to do in Nigeria. It isn’t mainly a matter of technology.
+
+      The number of people decides how many seats a state gets, and how much of the money. So everybody has a good reason to wish for a *big* number in their own place, and to suspect the others. The first census after independence, in 1962, was thrown out. So was the one in 1973. The one in 1991 brought more than a hundred court cases. The one in 2006 left out two questions on purpose, because they’d have been explosive: *Which people do you belong to? What’s your religion?*
+
+      A number can be that dangerous. And here you see something that isn’t in most textbooks. **To count something, you need more than pencils. You need trust**: that the other side’s counting honestly as well, and that nobody will be made to pay for what they’ve said.
+
+      It’s true on a small scale, too. When a boss asks her people, “How many mistakes did you make this week?”, she’ll get a number. What it measures is chiefly *how much they’re afraid of her*.
+  - title: "Lies, damned lies"
+    body: |
+      “There are three kinds of lies: lies, damned lies and statistics.”
+
+      People say it with a wink when somebody turns up with figures. Mark Twain made it famous, and he said that it came from the British statesman Disraeli. Nobody’s ever found it in Disraeli. *So even the sentence about unreliable information is unreliable information.*
+
+      I don’t like it very much. It’s an invitation to laziness. If all figures are lies anyway, then I needn’t bother. Then I may as well believe whatever I was going to believe.
+
+      Let me set another one against it. It’s often said that it’s easy to lie with statistics. That’s true. **But it’s a lot easier to lie without them.**
+
+      “Everybody’s saying it.” “It’s always been like that.” “They’re all criminals.” “Things used to be better.” You can’t even get hold of sentences like these. There’s nothing there to check. If somebody gives you a number, on the other hand, then they’ve given you a *handle*. You can ask who counted it, when, how, and compared with what. They’ve made themselves open to attack, and that’s a form of honesty.
+
+      So the right answer to a bad number isn’t, “Oh, numbers!” It’s a **better** number.
+  - title: "What the woman at the bank does"
+    body: |
+      I’d like to show you all of this at work once, in an invented case.
+
+      Amaka works in a bank and decides on loans. A man wants to open a second pharmacy. He’s got a nice folder. “In the past year, *our turnover has risen by 60 per cent*.”
+
+      She doesn’t say, “Wonderful.” She doesn’t say, “I don’t believe you.” She says, “That’s a lot. Do you mind if I ask a few things?”
+
+      *What are you counting as turnover?* It’s what customers paid. *Is there anything new in it?* Well, since March, they’ve been selling phone credit as well. So a large part of the growth isn’t medicine at all, and there’s hardly anything to be earned on phone credit.
+
+      *In what money?* In naira. Prices have risen by about a third. So for that part, he’d have sold just as many packets.
+
+      *Since when?* Since last January. “And what was it like then?” There’d been a flood, and he’d been closed for three weeks.
+
+      When they’ve finished, his shop *has* grown, by perhaps 5 or 10 per cent. She likes that. And what she likes even better is that he’s gone red, laughed, and said, “I’d never looked at it like that.” He hadn’t been trying to cheat her. **He’d fallen for his own number.** That’s far more common than fraud.
+
+      She gives him the loan. It’s a smaller one than he’d asked for.
+  - title: "Two kinds of not knowing"
+    body: |
+      There’s one more distinction that’ll be useful to you for the whole of the course.
+
+      Sometimes, we don’t know a number because **nobody’s looked**. How many people are living in this street? You could go and count them tomorrow. It’d take an afternoon.
+
+      And sometimes, we don’t know because **it can’t be known yet, or not exactly.** How many people will live here in ten years? How many would have fallen ill if there hadn’t been a vaccine? There isn’t any door that you could knock at. For that, you need a model, a way of calculating what’s never been seen. It might be a good one. But somebody has to have *assumed* something.
+
+      In the newspaper, the two look exactly alike. “8,412 people were vaccinated.” “The vaccine saved 1,130 lives.” The first was counted, with a tick on a list. The second one is the difference between what happened and something that *didn’t* happen. It may be a very sensible figure. But it stands on different legs.
+
+      If you see a number, then try to say which of the two it is. **Has somebody seen it, or has somebody worked it out?** In the second case, it isn’t an insult to ask, “What did you assume?” People who’ve done it well are pleased when you do.
+  - title: "Seven questions for a number"
+    body: |
+      Let’s pick up what’s lying around. You needn’t learn it by heart. It’ll keep coming back.
+
+      1. **Who made it, and how?** Was it counted, estimated, or calculated forward?
+      2. **What counts?** Who’s in, and who’s out?
+      3. **Has the way of counting changed?** New scales, or a new weight?
+      4. **What doesn’t show up in it?** What didn’t anybody report?
+      5. **Compared with what?** For how many people? Since when?
+      6. **How exactly can anyone know that?** Is the last digit real?
+      7. **Who’s glad if it’s high?** Or low?
+
+      You won’t be able to answer all seven every time. That doesn’t matter. Even *one* of them will put you ahead of most of the people who’ve passed the number on.
+
+      Try it straight away with the next one that you run across today, on the radio, on a packet, in a message from your uncle. You don’t have to refute it! Just turn it round once and look at it from behind.
+  - title: "The number about you"
+    body: |
+      In the end, everything that we’ve talked about has something to do with you quite personally.
+
+      You’re also a number. You’re several. You’re a mark in mathematics from when you were fifteen. You’re a balance. You’re so-and-so many kilos. You’re a score that some company has worked out without telling you. You’re one of “the 62 per cent who…”.
+
+      Everything that you now know holds for these as well. *Someone made it. They decided what counts. Something was left out.* The mark says how it went on that Tuesday in that room. It doesn’t say how it went with your father that week. It isn’t wrong. It’s the answer to a small question. **Don’t let it answer a big one.**
+
+      And the other way round: if you ever have to put a number on somebody yourself, a mark, a rating, “3 out of 5”, then remember the woman with the bag and the seven pairs of shoes.
+
+      Tomorrow, we’ll take the number that’s probably used more than any other and that’s misunderstood more than any other: the *average*. There’s a man in it who has drowned in a river that was, on average, one metre deep.
+plain:
+  - "Every number was made by somebody who had to decide what counts."
+  - "If a figure jumps suddenly, first ask if the way of measuring has changed."
+  - "Things that aren’t reported don’t show up, so careful counting can make a place look worse."
+  - "A number on its own says very little. Ask, compared with what, and for how many people?"
+  - "It’s easy to mislead with numbers, but even easier without them. A number can at least be checked."
+terms:
+  - { term: "Census", meaning: "A count of all the people in a country at one time. The last one in Nigeria was in 2006." }
+  - { term: "Gross domestic product (GDP)", meaning: "The value of what’s produced and sold in a country in a year." }
+  - { term: "Rebasing", meaning: "Bringing the list or the basket behind a figure up to date, which can make the figure jump although nothing else has changed." }
+  - { term: "Consumer price index", meaning: "A measure of prices, based on a basket of goods weighted by how much families spend on each." }
+questions:
+  - { q: "Nigeria’s economy “grew” by 89 per cent in one weekend in 2014. What had happened?", a: "The list used to measure it had been from 1990. When it was brought up to date, phones, films and many services were counted for the first time. The measuring had changed, and not the economy." }
+  - { q: "A district reports no cases of violence in the home at all. Is that good news?", a: "Not necessarily. It may mean that nobody dares to report it, or that nobody writes it down. The figure counts reports and not the thing itself." }
+  - { q: "“The government’s spending 30 billion on it!” What would you do with that number first?", a: "Divide it by the number of people it’s meant for, so that it becomes something you can picture, and then compare it with what’s needed or what’s spent on something else." }
+  - { q: "What’s wrong with a city population given as 1,284,317?", a: "Nobody can know it that exactly. The last digits pretend to a precision that doesn’t exist, and “about 1.3 million” would be more honest." }
+  - { q: "Why is “You can prove anything with statistics” a lazy sentence?", a: "It saves you the trouble of looking. A number can be checked: who counted it, how, and compared with what. A claim without any numbers often can’t be." }
+recall:
+  - { prompt: "Name three questions that you’d ask about any number.", answer: "Who made it and how? What counts and what doesn’t? Compared with what?" }
+  - { prompt: "Why did inflation in Nigeria seem to fall by ten points in January 2025?", answer: "The basket and the base year had been changed. Food now had a smaller weight, and prices were compared with 2024." }

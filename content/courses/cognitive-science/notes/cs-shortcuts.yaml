@@ -1,0 +1,250 @@
+id: cs-shortcuts
+week: 2
+day: 3
+title: "Quick guesses"
+question: "How do I decide so fast, and when does it go wrong?"
+why: "Most of your judgements take less than a second, and you don’t notice that you’ve made them. The mind uses a handful of shortcuts, and they’re very good value. But each of them has a place where it always goes wrong, and once you know the place, you can put up a small sign."
+minutes: 24
+sources: [anchoring, availability-heuristic, representativeness, conjunction-fallacy, tversky-kahneman-1974, affect-heuristic, gigerenzer-heuristics]
+parts:
+  - title: "The wheel of fortune"
+    body: |
+      In the early 1970s, two Israeli psychologists, Amos Tversky and Daniel Kahneman, had a wheel with numbers on it, the kind that you see at a fair. They’d fixed it, so that it would only ever stop at 10 or at 65. They spun it in front of people, and then they asked:
+
+      > Is the share of African countries in the United Nations higher or lower than that number? And what do you think it is, exactly?
+
+      Now, a wheel knows nothing about the United Nations. Everybody could see that it was only a wheel. And yet those who’d seen it stop at 10 guessed 25 per cent on average. **Those who’d seen it stop at 65 guessed 45 per cent.**
+
+      They’d have told you that they weren’t influenced. I’m sure that they believed it.
+
+      It’s called **anchoring**. If you’ve got a number in your head, whatever it is and wherever it’s come from, you begin there and move away from it, and you don’t move far enough. A ship can swing about on its anchor. It can’t get very far.
+
+      Between them, Tversky and Kahneman spent some twenty-five years finding things like this. They used to work in one room, laughing a great deal, and tried their questions on themselves first. Tversky died in 1996. Kahneman got the Nobel Prize for it in 2002. He was a psychologist, and the prize was for economics.
+  - title: "Where the anchor’s waiting for you"
+    body: |
+      Once you’ve understood it, you’ll see anchors lying about everywhere.
+
+      **“Before: ₦45,000. Now: ₦18,000!”** You know that nobody ever paid 45. It doesn’t matter. The 18 looks small beside it.
+
+      **The first price in a bargain.** In the market, the seller says, “Fifty thousand.” You know that it’s a joke. You offer twenty. You end up at thirty, and you’re proud of yourself. If she’d begun with twenty-five, you’d have offered ten.
+
+      **The most expensive wine on the list.** It isn’t there to be bought. It’s there so that the second most expensive looks sensible.
+
+      **“Most people give ₦5,000.”** It says so on the envelope. You’d been thinking of one.
+
+      It isn’t only for beginners. Estate agents have been shown a house together with a list of false prices, and their own valuation followed the false price, though they said that they hadn’t paid attention to it. Something of this kind has been found with experienced judges, too, who were thinking about sentences.
+
+      What can you do? “I’ll just ignore it” is useless. You can’t. What helps is to **have your own number before you hear theirs.** Decide at home what it’s worth to you, and put it on a piece of paper. Then *you’ve* dropped the anchor. And if a wild number has already been said, don’t argue with it, for that keeps it on the table. Say, “That’s not a number that we can talk about,” and start afresh with yours.
+  - title: "Whatever comes easily must be common"
+    body: |
+      Here’s a question. Think of English words. Are there more that *begin* with K, or more that have K as their *third* letter?
+
+      Most people say, “More that begin with K.” *King, kitchen, key, kind…* they come tumbling out. For the other sort, you’ve got to scratch your head. *Ask… make… bike…* In ordinary English text, though, there are about twice as many of the second sort.
+
+      What did you do? You couldn’t count all the words. So you did something clever. You tried to *think of some*, and noticed how easy it was. And then you took “easy to think of” to mean “there are many of them”.
+
+      Tversky and Kahneman called it the **availability heuristic**. A *heuristic* is a rule of thumb, a cheap way to a good enough answer. And it’s a good rule! Things that happen often do usually come to mind more easily. Is there a lot of traffic on this road in the mornings? You think back, and you’ve got the answer.
+
+      But a thing can come to mind easily for other reasons. *Because it’s recent. Because it’s frightening. Because it was on television. Because it happened to you.* And then the rule leads you astray, and it doesn’t tell you.
+
+      You ask couples who live together, “What share of the housework do you do?” Both answer honestly. If you add the two figures up, it’s more than 100 per cent. Are they lying? No. I remember every single time that I took out the rubbish. I *was* there. When you did it, I was asleep.
+  - title: "What frightens us and what kills us"
+    body: |
+      The most important place where this goes wrong is with danger.
+
+      What do you worry about? A plane crash, a robbery, a shark, a new disease with a strange name. How many people in your country die on the roads in a normal week? You probably don’t know. It isn’t news. It happens one by one, on ordinary afternoons, on page eleven.
+
+      After the attacks on the United States in September 2001, many Americans didn’t want to fly any more, and went by car. But for each kilometre, driving is far more dangerous than flying. Researchers who studied the accident figures of the following months concluded that several hundred people, and perhaps many more, died on the roads who’d otherwise have been sitting safely in a plane. No newspaper ever printed their names together.
+
+      A thing gets into the news *because* it’s rare. “Man bitten by dog” isn’t a story. So if you form your picture of the world from what you’ve heard about, you’ll get a world that’s upside down: full of the rare and empty of the usual.
+
+      I’m not saying that you shouldn’t be afraid of robbers. But when you catch yourself thinking, “It’s happening all the time now!”, ask, **“Is it happening more, or am I hearing about it more?”** It might be either. They feel exactly the same from the inside. To find out, you’ll need somebody who’s counted. We’ve got a whole course on that, straight after this one.
+  - title: "Linda"
+    body: |
+      Now for the most famous person in psychology who never existed.
+
+      > Linda is thirty-one, single, outspoken and very bright. She studied philosophy. As a student, she was deeply concerned with discrimination and social justice, and she took part in demonstrations.
+
+      Which is more likely?
+
+      > A. Linda works in a bank.
+      > B. Linda works in a bank and is active in the women’s movement.
+
+      Around 85 per cent of the people who were asked said B. Perhaps you did, too.
+
+      But think it over. Every woman who’s in group B is also in group A. She works in a bank! There can’t be more people who work in a bank *and* do something else than there are people who work in a bank. **A detail can only ever make a story less likely.** It can’t make it more likely.
+
+      And still it’s hard to let go. The biologist Stephen Jay Gould said that he knew the right answer, and that a little man in his head went on jumping up and down and shouting that she can’t just be a bank teller, read the description!
+
+      What the little man’s doing is comparing. How well does this picture fit the one in my head? That’s called **representativeness**. You’re asked “How *likely* is it?”, which is hard. You answer “How well does it *match*?”, which is easy. And you don’t notice that you’ve changed the question.
+  - title: "A better story, a worse bet"
+    body: |
+      It matters far beyond Linda. It’s how we’re taken in by *stories*.
+
+      Which of these is more likely in the coming year?
+
+      > There’ll be a serious flood somewhere in the country, and a thousand people will lose their homes.
+
+      > The dam in the north will crack because of an earth tremor. The army will be too slow, and in the flood a thousand people will lose their homes.
+
+      The second one *feels* more likely. You can see it. There’s a cause, there’s somebody to blame, and one thing leads to another. But it’s only one of the many ways in which the first could come true.
+
+      It’s worth remembering when somebody shows you a plan. “First, we open in Ibadan. Then the bank gives us the loan. Then the minister cuts the ribbon. By then, the other supplier will have dropped out.” Each step’s quite likely, let’s say 80 per cent. It makes a splendid story. But all four of them have to happen: 0.8 × 0.8 × 0.8 × 0.8. That’s about 41 per cent. **It’s more likely than not to fail, and each part of it sounded good.**
+
+      A good liar knows it by instinct. Details make a thing *believable*, and they make it *improbable*. When a story gets better and better with each detail, that’s a reason to lean back.
+  - title: "The engineer and the lawyer"
+    body: |
+      The same shortcut makes us overlook something else, and it’s perhaps the most costly thing on the list.
+
+      Tversky and Kahneman told people, “In this group, there are 30 engineers and 70 lawyers. We’ve picked one of them out. Jack is forty-five. He’s careful and practical, he isn’t interested in politics, and he likes sailing, doing woodwork and solving mathematical puzzles. What’s the chance that he’s an engineer?”
+
+      People said that it was high. That’s not silly, because it does sound like one. Then they gave the same description to others and told them, “There are *70* engineers and 30 lawyers.” The answers were practically the same.
+
+      But it ought to make a big difference! If there were *one* engineer among a thousand lawyers, you’d have to say, “It’s probably still a lawyer, one who likes puzzles.” How many there are to begin with is called the **base rate**. As soon as there’s a nice description, we forget about it completely.
+
+      You’ll find it everywhere. The young man in the café has a violin case and long fingers. Is he more likely to be a violinist in a great orchestra, or a student? There are perhaps a hundred of the first in the whole country, and two million of the second. Your chest pain matches the rare disease that you’ve read about *perfectly*. How many people have that disease, and how many have eaten too much pepper?
+
+      Before you ask, “How well does it fit?”, ask, **“How many of them are there?”** In the next course, we’ll do this properly, with numbers, and it’ll help you to understand what a medical test is really telling you.
+  - title: "I like it, so it’s safe"
+    body: |
+      There’s one more shortcut, and you’ll recognise it with a slight blush. When we’re asked what we *think* of something, we often look up how we *feel* about it.
+
+      In studies, people were asked about all sorts of things: nuclear power, food colouring, bicycles, alcohol. How useful is it? And how risky? In the real world, very useful things are often quite dangerous, too. But in people’s heads it was the other way round. **If they liked it, they thought that it was useful *and* safe. If they didn’t, then it was useless *and* dangerous.** And if they were told only something good about the *use*, their opinion about the *danger* went down as well, although nobody had said a word about that.
+
+      It’s called the *affect heuristic*. One feeling colours everything.
+
+      You see it when somebody you admire has done something wrong. “I can’t believe it. He’s always been so generous!” What’s the one got to do with the other? You see it with enemies, too: everything that they do must have a bad reason. And you see it in a very practical way when you’re falling in love, whether with a person, a house or a business idea. Ask yourself, “What are the disadvantages?” If you can’t think of *any*, then you haven’t found something perfect. You’ve stopped looking.
+  - title: "What you’ve already paid"
+    body: |
+      Here’s one more that isn’t usually put on the same list, but it belongs here, because it costs ordinary people so much.
+
+      You’ve bought a ticket for a concert, for ₦20,000. On the evening itself, you’ve got a headache, it’s raining, and you’d much rather stay in bed. “But I’ve *paid* for it!” So you go, and you sit there, wet, with a headache.
+
+      The money’s gone in either case. If you stay at home, it’s gone. If you go, it’s gone. The only thing that you’re still deciding is whether you’ll have a nice evening or a miserable one. It’s called a **sunk cost**: what’s at the bottom of the sea, and isn’t coming up, whatever you do.
+
+      With a concert, it’s one evening. But it’s the same thought with the course of study that you’ve hated for three years. (“I can’t stop now.”) It’s the same with the car that’s been repaired five times, with the business that’s been losing money since it opened, and with the war that goes on because of those who have already died in it.
+
+      What’s the easy question that’s been slipped in here? The hard one is, “From where I’m standing *today*, which way is better?” The easy one is, “Am I somebody who wastes things?” And we’ve been taught since we were small that we mustn’t waste.
+
+      There’s a good way of testing yourself. **If I didn’t have this yet, and somebody offered it to me today for nothing, would I take it?** The course, the car, the shop. If the answer’s no, then what’s holding you isn’t the thing. It’s the receipt.
+  - title: "What you’ve got is worth more"
+    body: |
+      It has a cousin. In a well-known experiment, some of the students in a room were given a mug, just like that, and a little later they were asked what they’d sell it for. The others, who had no mug, were asked what they’d pay for one. It was the same mug, and it had been theirs for only a few minutes. **The owners wanted about twice as much as the others were willing to give.**
+
+      As soon as something’s *mine*, giving it up feels like a loss. And a loss seems to hurt more than a gain of the same size pleases us. (How much more, and whether it’s always so, has been disputed in recent years. That it often happens, hardly anybody denies.)
+
+      That’s why shops say, “Take it home and try it for thirty days!” It costs them very little. By the third day, it’s yours. It’s why the free month of that service is free. And it’s why a seller is always insulted by the offer, and the buyer by the price. Neither of them is greedy. They’re standing on different sides of the same mug.
+
+      If you’re the one who’s selling something that you’ve loved, such as a house, a camera or your grandmother’s cupboard, then ask someone who’s never seen it before. They’re wrong about what it means to you. They’re probably right about what it’ll fetch.
+  - title: "You’re the exception"
+    body: |
+      And here’s one that makes all the others harder to fight.
+
+      Ask a room full of drivers whether they drive better than the average. Far more than half of the hands go up. Ask people how long a job will take them, and they’ll give a number that’s too small. Ask how long it took them the last *five* times, and they can tell you that, too, and it was longer every time. “But this time it’s different.”
+
+      The most curious thing is what happens when you tell people about all the traps in today’s lesson, and then ask, “Do you fall into them?” They say: “Yes, probably. But less than most people.”
+
+      That’s got a name as well: the **bias blind spot**. We see it quite clearly in others. When my neighbour buys something because of the false price, I can watch it working. When *I* buy something, all that I can see is my reasons. And they look excellent.
+
+      So if you’ve been reading this lesson and thinking about your brother-in-law, that’s quite normal. But go back for a moment to one of the parts, and look for the last time that it was *you*. If nothing comes to mind, you know by now what that’s worth. Not finding an example isn’t the same as there not being one.
+  - title: "Why we don’t notice the swap"
+    body: |
+      Look back over what we’ve had. There’s a pattern in it, and Kahneman himself came to think that it was the heart of the matter.
+    table:
+      columns: ["The question that you were asked", "The one that you answered"]
+      rows:
+        - ["What is this worth?", "How far is it from the number I’ve just heard?"]
+        - ["How often does this happen?", "How easily does an example come to mind?"]
+        - ["How likely is this?", "How well does it match my picture?"]
+        - ["Is this a good thing?", "How do I feel about it?"]
+    after: |
+      Each time, there’s a hard question on the left. You’d need figures, time and a bit of arithmetic. And on the right, there’s an easy one, whose answer is there already. **The mind quietly answers the easy one, and hands you the result as if it were the answer to the hard one.**
+
+      “How happy are you with your life these days?” That’s a huge question. In one well-known study, students answered it after they’d first been asked how many dates they’d had last month. Suddenly the two answers went closely together. They’d been handed something that they could look up. (It’s an old and rather small study, and similar ones haven’t always come out the same way, so don’t lean on it with your whole weight.)
+
+      Nobody feels the swap. You know why by now. You’re standing at the counter, and the dish comes out of the kitchen. It doesn’t say on the plate that it isn’t what you’d ordered.
+  - title: "The other side of the story"
+    body: |
+      If you’ve read this far, you might be thinking, “How stupid we are!” A lot of books say so. I think that it’s time to hear the other side.
+
+      The German psychologist Gerd Gigerenzer has been arguing against that picture for decades, and he makes three good points.
+
+      **First, the questions are a bit unfair.** When somebody tells you Linda’s whole life and then asks whether she works in a bank, you assume that they told you for a *reason*. That’s how people talk. You’re not breaking the laws of logic. You’re being polite. And if you ask the question differently (“There are 100 women like Linda. *How many* of them work in a bank? How many work in a bank and are active in the movement?”), then most of the mistakes disappear.
+
+      **Second, shortcuts aren’t just a poor man’s calculation.** Sometimes they’re *better*. Think of the ball, on the first day. If you tried to work out where it’s going to land, you’d still be standing there. “Run so that it looks steady” gets you there. When the world’s messy and you don’t know enough, a simple rule can beat a complicated one, because it doesn’t get excited about chance details.
+
+      **Third, compared to what?** A shortcut is only stupid if there’d been something better that you could have done *in that moment*, with that head, in those three seconds.
+
+      I find that the two sides are closer than they sound. One of them’s looking at where the shortcuts go wrong, and the other at why we’ve got them. You’ll want both. Kahneman never said that we’re fools. He said that we’re splendid, and that we make the same mistakes again and again, *in places that you can mark on a map.*
+  - title: "The recognised city"
+    body: |
+      Let me show you one of Gigerenzer’s shortcuts, because it’s so pretty.
+
+      Which city has more inhabitants: San Diego or San Antonio? He and a colleague asked students in America, and students in Germany. The Americans knew a good deal about both. About two-thirds of them got it right (at that time, it was San Diego). The Germans knew next to nothing. Many of them had never heard of San Antonio.
+
+      **All of the Germans got it right.** Why? “I’ve heard of this one, and I’ve never heard of that one. So it’s probably larger.” You hear more about large cities. The Americans couldn’t use the rule, since they’d heard of both. *They knew too much.*
+
+      It’s a lovely example, and it shouldn’t be stretched too far. It works only when there’s a real connection between “I’ve heard of it” and what you want to know. It works for cities, rivers and football teams. It doesn’t work for medicines or politicians. There, somebody has *paid* for you to have heard of it. Advertisers know this rule better than anybody. They don’t need you to like the thing. When you’re standing in front of the shelf, tired, they only need you to think, “Oh yes, *that* one.”
+  - title: "Which of these has caught you this week?"
+    body: |
+      Stop here for a breath and look back over the list. A number that was said first. Something that came to mind easily. A picture that matched too well. A story with one detail too many. A thing that you liked. Something that you’d already paid for. Something that was simply yours.
+
+      You needn’t find all seven. One is enough. Think of something that you decided in the last few days, however small, and try to say which easy question you’d really been answering. If you can do it for a packet of biscuits, then some day you’ll be able to do it for a house.
+  - title: "Two sides of one choice"
+    body: |
+      One last thing before the signs, and it’s about words. A doctor tells you, “Of a hundred people who have this operation, ninety are alive after five years.” Another tells you, “Of a hundred people who have this operation, ten are dead after five years.”
+
+      It’s the same operation, and it’s the same number. But in experiments, more people choose it when they’ve heard the first sentence, and so do more *doctors*.
+
+      Yoghurt is “95 per cent fat-free”. Nobody’s ever sold a yoghurt with “contains 5 per cent fat” on the lid in large letters. A shop takes “₦200 off if you pay in cash”, and never “₦200 extra if you pay by card”, though you’d leave with the same money in either case.
+
+      So when a figure pushes you in one direction, **turn it over**. If ninety live, how many don’t? If “only one in five complained”, how many of them were content, and how many just didn’t say anything? It takes three seconds. If you feel the same about both sides, then it’s a real preference. If you don’t, it was the wrapping.
+  - title: "Putting up signs"
+    body: |
+      What should you do, then? You can’t check every judgement. You’d never get out of bed. And simply knowing about these things won’t protect you, at least not much. Kahneman himself said that after forty years, his own intuition was hardly any better than before.
+
+      But you can **put up signs in the few places where it’s worth it.** They’d look something like this.
+
+      **There’s a number in the air → whose is it?** Did it come from somebody who wants something from me? What had I thought before I heard it?
+
+      **“It’s always happening!” → who’s counted?** Am I seeing more of it, or hearing more about it?
+
+      **“It fits so well!” → how many are there?** How common is it to begin with? And would a duller explanation fit as well?
+
+      **It’s a wonderful story with many steps → multiply.** Everything has to work out. What if one of the steps doesn’t?
+
+      **I can’t find anything wrong with it → I’m in love.** Let somebody look at it who isn’t.
+
+      And there’s one sign that covers them all: **“That was quick.”** It isn’t bad to be quick. With small things, be as quick as you like. With a house, a partner, an accusation, or a diagnosis, an answer that comes in half a second is a reason to ask which question it was the answer to.
+  - title: "Kind to the quick one"
+    body: |
+      Imagine that you had to live without shortcuts, just for one morning.
+
+      You wake up. Is it safe to put your foot on the floor? Has anybody checked it since last night? You look for a shirt, and compare all fourteen on seven points. On the stairs, you meet a neighbour. You don’t know who it is until you’ve gone through every face that you’ve ever seen. “Good morning!” she says. What might she mean by that? By ten o’clock, you’d be sitting on the bottom step, crying.
+
+      The quick one inside you does all this for nothing. It’s kept your family alive for longer than there’ve been numbers. It knows your street, your friends, your work and your language. It can tell from the way that the door shuts what sort of day your daughter’s had. In the things that you’ve lived with for years, *trust it*. In those, it’s been told a thousand times whether it was right.
+
+      And there are places where it’s never been. Nobody told it whether it was right, or they told it ten years later. Shares. Elections. Rare diseases. People you’ve met once. The far future. **It’ll go on talking there in just the same confident voice.** It doesn’t know where its own country ends.
+
+      You do now. So when you cross that border, don’t throw it out of the car. Let it say what it thinks. And then, for once, look at the map.
+plain:
+  - "We often answer an easier question in place of a hard one, and don’t notice that we’ve changed it."
+  - "Any number you’ve just heard pulls your own estimate towards it, so decide on yours beforehand."
+  - "What’s easy to remember isn’t always common. It may only be recent, frightening or in the news."
+  - "Every detail makes a story easier to believe and less likely to be true."
+  - "Shortcuts are mostly good value. They can be trusted where you’ve had a lot of practice and quick, honest feedback."
+terms:
+  - { term: "Heuristic", meaning: "A rule of thumb that gives a good enough answer quickly and cheaply." }
+  - { term: "Anchoring", meaning: "Being pulled towards a number that you’ve just seen, even one that has nothing to do with the matter." }
+  - { term: "Availability", meaning: "Judging how common something is by how easily examples come to mind." }
+  - { term: "Representativeness", meaning: "Judging how likely something is by how well it matches a typical picture." }
+  - { term: "Base rate", meaning: "How common something is to begin with, before you’ve heard anything about the particular case." }
+questions:
+  - { q: "You’re going to sell your car. How could you use what you know about anchoring?", a: "Work out your own figure before talking to anybody, and name it first. If the buyer opens with a silly number, don’t argue about it. Put your own number on the table." }
+  - { q: "Why can’t “Linda works in a bank and is active in the women’s movement” be more likely than “Linda works in a bank”?", a: "Everyone in the first group is also in the second. Adding a condition can only make the group smaller." }
+  - { q: "A plan has four steps, and each is 80 per cent likely to work. How likely is the whole plan?", a: "0.8 multiplied by itself four times is about 0.41. So it’s more likely than not that something will go wrong." }
+  - { q: "What does Gigerenzer say in defence of shortcuts?", a: "The questions in the experiments are sometimes misleading, simple rules can do better than complicated ones in a messy world, and a shortcut should be compared with what you could really have done in the time." }
+  - { q: "When can you trust your first impression?", a: "When you’ve had long practice with that kind of case and have been told quickly and honestly whether you were right. It’s a poor guide where feedback is rare or late." }
+recall:
+  - { prompt: "What did the wheel of fortune experiment show?", answer: "People who’d seen the wheel stop at 65 guessed 45 per cent on average, and those who’d seen 10 guessed 25 per cent. A number that means nothing had pulled their estimates." }
+  - { prompt: "Name three questions that get quietly swapped, and what they’re swapped for.", answer: "“How often does it happen?” becomes “How easily can I think of one?” “How likely is it?” becomes “How well does it match?” “Is it good?” becomes “How do I feel about it?”" }

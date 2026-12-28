@@ -1,0 +1,276 @@
+id: np-orphans
+week: 2
+day: 4
+title: "The silent ward"
+question: "What does a child need so that its brain can grow?"
+why: "In 1989, the world saw pictures from Romania that nobody who saw them has forgotten. Out of this came one of the most careful studies ever done on children, with a question that seems cruel and that could save thousands. Today’s a hard lesson. It’s about what’s missing when nobody comes, about how much can be made good, and about a pinch of salt."
+minutes: 24
+sources: [livewired-book, romanian-orphans, decree-770, nelson-2007, beip-stress-2015, mackes-2020, harlow, iodine-deficiency, iodised-salt, zamfara-lead, zamfara-lead-study]
+parts:
+  - title: "No crying"
+    body: |
+      When the doctors and journalists came into the building, there was something that they noticed before anything else. It was a children’s home. In one room, there were forty beds, in some rooms more, with bars, one next to the other. In each one, there was a child, or two.
+
+      *It was completely quiet.*
+
+      You know what it sounds like when twenty small children are together. There, nobody was crying. They were lying there and looking at the ceiling. Some were rocking backwards and forwards. Some were hitting their heads against the bars, in time. When a stranger came in, they stretched out their arms to him, *to every stranger*, and wanted to be picked up.
+
+      One of the researchers asked why nobody was crying. **They’d learned that nobody came.**
+
+      You already know from last week how that works. If you cry, and somebody comes, then crying’s worth it. That’s wired in. If you cry, and nobody comes, a hundred times, a thousand times, then the path’s cleared away. A baby doesn’t stop because it’s feeling better. *It stops because it’s learned something.*
+
+      Hold on to that picture. If somebody ever tells you about a home in which the babies are “so well behaved”, then ask how many people work there.
+  - title: "How a country came to that"
+    body: |
+      How do you get to 100,000 children in homes, in the middle of Europe, in peacetime?
+
+      In 1966, the dictator Nicolae Ceaușescu decided that Romania needed more people. More people, more workers, more power. So he banned abortion for nearly all women, and there was practically no contraception. “The foetus is the property of the entire society.” Women under a certain age were examined at work to see whether they were pregnant. Whoever was childless paid a tax.
+
+      There were more children. *There wasn’t more bread.* In the eighties, he sold the food abroad in order to pay off debts. Families stood there with their fifth child, without heating. And the state said, “Bring it to us. **The state can do it better than you.**“
+
+      Many believed it. Some meant to fetch the child back later on.
+
+      When he was shot at Christmas in 1989, there were more than a hundred thousand children in the homes. Most of them *weren’t orphans at all*. They had parents.
+
+      In the homes, one carer had 12, 15, 20 children to look after. She wasn’t a monster. She fed them, one after the other, with a bottle that she stuck between the bars. She changed them at fixed times. At the end of the shift, another one came. In a child’s first two years, there might be seventeen different ones. **There was food. There was a roof. There was nobody.**
+  - title: "The monkeys with the towel"
+    body: |
+      Did people not know that that wasn’t enough? They could have known.
+
+      In the 1950s, many experts, too, believed that a baby loves its mother because she’s got the milk. Closeness was a kind of by-product. Doctors warned parents not to pick up babies too often, since it’d spoil them.
+
+      Harry Harlow in Wisconsin had young monkeys whom he’d taken away from their mothers. They clung to the cloths in the cage. That gave him an idea. He built two “mothers”. The one was made of wire, with a bottle in it. The other was made of wire, too, but *wrapped in a soft towel*, without a bottle.
+
+      Where did the little ones go? They went to the wire to drink, quickly, and straight back to the towel. They sat there for **up to eighteen hours a day**. If something frightened them, they shot over to the towel, buried their faces in it, and then they’d turn round and look at the monster. *Now they dared to.*
+
+      After that, he did even worse things. He put little monkeys alone in a steel box, for months, some for a year. When they came out, they sat in the corner, hugged themselves and bit their own arms. If females later had young ones, they didn’t know what to do with them.
+
+      It made him famous, and he was a hard and unhappy man. People still argue today over whether one should ever have been allowed to do it. But since then, nobody can say any more that **closeness is a luxury**.
+  - title: "The question that hurt"
+    body: |
+      Three American researchers, Charles Nelson, Nathan Fox and Charles Zeanah, came to Bucharest around the year 2000. There were still thousands of children in the homes. The minister had a question, and it was a genuine one. “There are people who say that foster families are better. Others say that our homes are safer and cheaper. *What’s right?*“
+
+      You’d say, “You can see that!” But the country hadn’t got any foster families. People didn’t trust them. They had heard that foster parents took children for the money. In order to change it, somebody would’ve had to **show** it.
+
+      And how do you show it? You know that from statistics. If you simply compare children in families with children in homes, then somebody will say, “Of course they took the healthiest ones into the families!” And they’d be right.
+
+      So you’ve got to draw lots.
+
+      *Draw lots, over children?* One gets a mother, and the other stays in the bed?
+
+      They argued about it for a long time. In the end, these were the rules. **Nobody would be worse off than without the study.** No child would be kept in a home because of it: if the authorities found a family for one, then off it went, group or no group. The foster families were built up from nothing and paid for. And whatever came out would be told to the government straight away.
+
+      There were 136 children. Between six months and two and a half years old. *Their names were put into a hat.*
+  - title: "What came out"
+    body: |
+      Sixty-eight were given a foster family. Sixty-eight stayed behind for the time being. In addition, they looked at children from the neighbourhood who’d always lived with their parents.
+
+      When the children were four and a half, the average IQ was this.
+    table:
+      columns: ["Group", "Average IQ at four and a half"]
+      rows:
+        - ["Stayed in the home", "73"]
+        - ["Went to a foster family", "81"]
+        - ["Always with their own family", "109"]
+    after: |
+      There are three things in that table, and you ought to take a moment for each.
+
+      **First: 73.** That’s the border at which one speaks of a mental disability. *These were healthy babies.* Nothing had been wrong with them.
+
+      **Secondly: 81 is more than 73.** And since it had been decided by lot, there’s no way out. It wasn’t the nicer children, it wasn’t the healthier ones. It was the family. The answer to the minister’s question was clear.
+
+      **Thirdly: 81 isn’t 109.** They hadn’t caught up.
+
+      And then the researchers looked more closely at *when* somebody had come out of there. The earlier, the better. For those who’d got to a family before they were about **two**, it went clearly further up. Those who only came out afterwards gained much less.
+
+      Two years. In many countries, an application takes longer than that.
+  - title: "What you could see in the head"
+    body: |
+      They’d also put a cap with electrodes on the children in order to listen to the currents.
+
+      A baby’s brain hums slowly. The older it becomes, the more fast waves come into it. In the children in the homes, it was *too slow for their age*, as if somebody had turned the light down. One of the researchers said that it had looked like a light bulb with the wrong wattage.
+
+      At eight, they listened again. In those who’d been in a foster family before about two, **you couldn’t tell the difference from the neighbours’ children any more**. In those who’d come later, the light was still low.
+
+      In the tube, you could see that children from the homes had a smaller brain, less of the grey, and less of the white. In those with foster parents, the white had partly caught up. *The grey hadn’t.*
+
+      Another team followed Romanian children who’d been adopted by English families, good ones, with a garden and bedtime stories. As young adults, twenty years later, their brains were still on average **8.6 per cent smaller**. And it depended on how long they’d been in the home, *month by month*.
+
+      Twenty years of love, and you can still measure those first months. I’m telling you that because it’s true. But you mustn’t stop reading here.
+  - title: "And the ones who came through"
+    body: |
+      For there’s another side to the English study, and it’s hardly ever quoted.
+
+      Those who’d been there for *less than six months* had, as grown-ups, on average no more problems than other adopted children. Six months in hell, and it healed.
+
+      Of those who’d been there for longer, many still had trouble at 25: with attention, with closeness, with being too trusting with strangers. **But about one in five had never had anything worth mentioning.** At no point in time. They’d lain in the same beds, for the same length of time.
+
+      Nobody knows why. It may be genes, it may be luck. Perhaps there’d been *one* carer who picked just this child up when she had a minute, since it laughed so nicely.
+
+      And in most of them, the IQ had caught up by the time that they were grown up! At six, those who’d been there for a long time were far behind. At 25, they were in the normal range. It had taken *twenty years*.
+
+      You see how important it is to go on looking. If the study had stopped at six years of age, it would’ve said, “Permanently damaged.” Things that look like an ending at six are sometimes only slow. *And whoever writes “permanently” on a child’s file ought to be asked how long they’ve waited.*
+  - title: "What is it that’s missing?"
+    body: |
+      It wasn’t food. (In many homes, there was enough, more or less.) It wasn’t warmth. So what was it?
+
+      The researchers have got an expression that’s really nice for once: **serve and return**. Like in tennis.
+
+      The baby makes a noise. “Ba.” You look at it. “*Ba?* Really? You don’t say!” It beams. It kicks its legs. “Ba-ba!” You: “And what did *he* say then?”
+
+      That’s the whole thing. It’s silly, it takes ten seconds, and it happens hundreds of times a day, while somebody’s peeling onions. Out of it, a brain’s built. For the child’s learning in it: *I do something, and something happens.* I’m real. There’s somebody there who means me. If I’m afraid, it stops again.
+
+      In the home, the ball came back about twice a day. Mostly at the wrong time.
+
+      It hasn’t got to be the mother. It can be the grandfather, the big sister, the aunt, or all of them together. In a compound in which everybody picks the child up, it’s sitting in the middle of Wimbledon. **It’s got to be somebody, it’s got to be the same ones over and over again, and they’ve got to return the ball.** Not every one! Researchers found that even good mothers miss the ball more than half the time. What matters is that they notice and try again. *It’s enough to be good enough.*
+  - title: "Alarm without an end"
+    body: |
+      And something else happens when nobody comes. It’s got to do with the alarm.
+
+      If you get a fright, then your heart races, your blood’s full of sugar, your hands are cold. That’s good. It’s saved your life before. Then it’s over, and somebody takes you in their arms, and the body switches it off again.
+
+      You can sort stress in children into three kinds.
+      **Good stress.** The first day at school. A vaccination. Losing at Ludo. The heart beats faster, then it’s over. You grow from it.
+      **Bad stress that can be borne.** Grandma dies. Somebody’s seriously ill. *But there’s a person there who holds you.* It hurts, and it heals.
+      **Poison.** Hunger, blows, fear, for months, and *nobody who holds you*. The alarm never gets switched off.
+
+      You’d think that the children in the homes had an alarm that was constantly on red. It was stranger than that. When they were tested at twelve, under a bit of pressure, there was **hardly any reaction at all**. The heart hardly went any faster. The stress hormone stayed flat. The system had given up, like a smoke alarm that somebody’s taken the battery out of. In those who’d gone into families *before about two*, it reacted normally.
+
+      So look at the middle one once more. The difference between “bad, but bearable” and “poison” isn’t what happened. **It’s whether someone was there.** You can’t keep every misfortune away from a child. You can be the second half of the sentence.
+  - title: "What it isn’t"
+    body: |
+      At this point, many parents who are reading this get a stomach ache. “I went back to work after three months! I was depressed after the birth! I let him cry! Have I…”
+
+      *No.*
+
+      We’re talking here about children whom nobody spoke to for months, with twenty beds to one woman. Between that and a home in which somebody’s tired sometimes, there’s an ocean. **Within the ordinary range, there’s an enormous amount of room.** Children in a crèche with good carers: fine. Children with a grandmother instead of a mother: fine. Children with a father who’s got two left hands: fine. Children who cried in the car for an hour because there was a jam on the Third Mainland Bridge: they’ll have forgotten it by supper.
+
+      The human child isn’t an orchid. It’s lived through ice ages.
+
+      The shops would like to sell you the opposite. “Every second counts for the brain!” So you buy the cards with the vocabulary, the film for babies, the mobile with the black and white pattern. In studies, *films for babies did nothing for their language*, and with some, children who watched a lot even knew fewer words. Not because films are poison. It’s because nobody returns the ball.
+
+      If you’ve got a guilty conscience and ten minutes: put the phone away, lie down on the floor, and wait until something says “ba”.
+  - title: "The aunt with the bucket"
+    body: |
+      Let me tell you about a woman who doesn’t exist, although you know her.
+
+      She’s got a stall for fried yam at the corner of a street in Ibadan. Behind her, there’s a plastic tub, and in it, her sister’s youngest is sitting, fourteen months old. She’s got no time. She’s got customers, hot oil, change to give. *And the whole day long, she’s talking.* “Look who’s coming! That’s Brother Tunde, he always wants extra pepper. Isn’t that so? — Give Auntie the spoon. Thank you! And now you. Whoops. Where’s the spoon?” The customers bend down. One pulls a face. The child squeals. A motorbike goes past. “Vroom!” says the child. “**Vroom!**“ says the whole queue.
+
+      She hasn’t read a book about it. If you asked her whether she was “stimulating” the child, then she’d laugh at you.
+
+      Compare it with a clean, white room, with a mobile, with a bottle that comes on time and a carer who isn’t allowed to have any favourites. Every inspector would’ve given the second one better marks.
+
+      I’d like you to notice what our eyes look for. *Clean, quiet, new, expensive.* The brain of a small child looks for something quite different, and there’s plenty of it in places of which we’re sometimes ashamed. **In the tub behind the yam stall, there’s everything.** Apart from the hot oil. Do put the tub a bit further away.
+  - title: "The boat ride"
+    body: |
+      “That’s all very well for people with time. What about us? With four children and two jobs?”
+
+      Someone once asked that quite seriously, in Jamaica in 1986. In the poorest parts of Kingston, there were toddlers who were too small for their age, since there wasn’t enough to eat. 129 children. The researchers drew lots. Some of them were visited by a health worker, **one hour a week for two years**. She didn’t bring any expensive things. She brought toys made of plastic bottles and scraps of wood, and she showed the *mothers* how to play with the child. “Look, he’s giving you the lid. Take it. Say thank you. Give it back.”
+
+      That was it. One hour a week.
+
+      Then they waited. Twenty years later, somebody went and looked for them. Those who’d been visited had stayed in school for longer. They’d been in trouble less often. **And they earned about a quarter more.** They’d caught up with others who’d never been too small at all.
+
+      It was a small study. (You know what that means.) In other countries, when it was done with thousands instead of with a hundred, the effects were smaller. They were still there, though.
+
+      But think about what was taught there. *Not* “how to make a clever child”. “He’s giving you the lid. **Take it.**“ Many people have never had it shown to them. Nobody ever took their own lid.
+  - title: "A pinch of salt"
+    body: |
+      And now for something quite different. For you can love a child with all your heart, return every ball, and something will still go wrong *because there’s something missing in the soil*.
+
+      It’s called **iodine**. You need a tiny quantity, for a whole life about a teaspoonful. The thyroid gland in your neck uses it to make a hormone, and without this hormone, a baby’s brain can’t be built properly in the womb. If there’s far too little, the child’s born deaf, very small and severely disabled. If there’s only somewhat too little, *you don’t see anything*. The child’s merely a bit slower at school.
+
+      Iodine comes from the sea. In places where people live far away from it, in mountains and on soil that the rain’s washed out, it’s missing. In some Alpine valleys, people used to think that having a swollen neck was simply part of being from there.
+
+      The solution’s almost ridiculous. **You put it in the salt.** Everybody eats salt. It costs about five US cents per person per year. When America introduced it in 1924, the intelligence test results went up in the regions that had been short of it, so clearly that you can still see it in the army’s old lists.
+
+      In Nigeria, the salt has to have iodine in it. It says so on the packet. Go and look! It’s probably one of the most successful things that this country’s ever done for children’s brains, and *there isn’t a monument to it anywhere*.
+  - title: "The gold in the courtyard"
+    body: |
+      The opposite exists as well: something that’s there and oughtn’t to be.
+
+      In spring 2010, children were dying in some villages in *Zamfara*, in the north of Nigeria. They had fits, fell into a coma and were dead. People thought that it was malaria. In two of the villages, out of 463 children under five, **118 had died within a year.** One in four.
+
+      A team from Médecins Sans Frontières was in the area because of something else, and took blood samples. *It was lead.*
+
+      The price of gold had gone up. The men brought ore home from the hills, and the women ground it in the courtyard, in the same mills as the millet. There was gold in it, and a great deal of lead. The dust was everywhere: on the floor, on the hands, on the mango. Small children crawl, and they put everything in their mouths. And a body that’s growing takes lead for calcium and *builds it into the brain*.
+
+      All the children who were tested had too much. Nearly all of them had so much that they needed treatment at once.
+
+      Aid workers carried away the soil, courtyard by courtyard. Thousands of children were treated, and after that, hardly any more died.
+
+      Lead doesn’t only kill. In small quantities, it makes children slower and more restless, everywhere in the world, without anybody noticing: from old paint, from old pipes, from cheap pots, from battery recycling yards. **It’s the reverse of iodine.** You see neither of them. And with neither does it help in the least to tell the child, “Make an effort!”
+  - title: "Whose fault is it?"
+    body: |
+      Take a boy of ten who isn’t getting on at school. He can’t sit still. He forgets everything. He lashes out.
+
+      What do people say? “He’s lazy.” “He’s stupid.” “It’s how he’s been brought up.” “He’s got an evil spirit.”
+
+      After today, you’ve got a longer list. *Was there enough iodine? Is there lead in the pots? Did he sleep? Can he hear? Can he see the board? Did he eat this morning? Was there somebody there, in the first two years? Is there somebody there now?*
+
+      I’m not saying that nobody’s responsible for anything. But look at how many of these questions **have nothing to do with the boy’s will**. And how many of them can be answered cheaply. A hearing test. A pair of glasses. Salt. An aunt.
+
+      The brain’s like a plant in one respect: nobody shouts at a yellow leaf. You look at the roots.
+
+      And look at the grown-ups with the same question. The man who can’t trust anyone. The colleague who always has to please everybody. The woman who laughs when she’s being shouted at. Something taught them that, and it was probably *sensible* back then. The child who no longer cries in a home isn’t broken. It’s adjusted, excellently, to a place in which nobody comes. **The trouble only starts when it comes out of there and goes on living as if it were still inside.**
+  - title: "What became of it"
+    body: |
+      In Bucharest, they kept their promise. As early as 2002, before anything had been published, they told the government what they were seeing. Two years later, there was a law: **no child under two may be put in a home any more**, unless it’s severely disabled. The country built up foster care. From over a hundred thousand children in homes, there are now a few thousand, mostly in small houses.
+
+      And the children from the hat are grown up. They were looked at again and again, at 8, at 12, at 16, at 18. Those who’d been given families are still ahead in many things. In others, it’s evened out.
+
+      There are still *millions* of children in homes, worldwide. Most of them have a living parent. They’re there because of poverty. And, which is hard to hear, **because there’s money for homes**. Kind people from rich countries pay for them, visit them for two weeks, let the little ones who hug every stranger climb onto their laps, cry on the plane home, and are proud of it.
+
+      You now know what that hugging is.
+
+      If you want to give something for children in need, then ask one question before you transfer any money. “*Does this help the child to be in a family, or in a bed?*“ With the same money, you could very often pay the aunt.
+  - title: "Why nobody saw it coming"
+    body: |
+      What stays in my mind the most about this whole business isn’t the dictator. There’ve always been people like that. It’s the thousands of others.
+
+      The doctors who went round once a week. The clerks who counted beds. The carers. The neighbours who saw the building every day. They weren’t blind. Many of them had children of their own at home whom they carried about in the evening.
+
+      How do you manage that? You know something about it by now. *You get used to things.* What’s the same every day stops being reported by the brain. And there was a word for it that sounded sensible: “defect”. Behind the names of many of the children, it said “irrecoverable”. They’d been sorted out at the age of three. **If it says that on the paper, then you see it, too.** And the children did behave like that! They rocked. They didn’t speak. Whoever looked at them saw the proof with their own eyes.
+
+      The home had made them like that, and then it pointed at it: “You see? That’s why they’re here.”
+
+      That circle’s worth more than all of the numbers today. You’ll find it in prisons, in schools for the “slow” ones, in camps, and in some families with one particular child. *Somebody gets put somewhere where nothing can become of them. Nothing becomes of them. “We’ve always known that.”*
+
+      Whenever somebody tells you what a group of people is like “by nature”, then ask first of all where they’ve been kept.
+  - title: "What’s in a hug"
+    body: |
+      What have we learned? I’ll try to say it without making it nicer than it is.
+
+      **A child’s brain expects somebody.** Not a certain mother, not a perfect one. *Somebody, and the same ones again and again.* If nobody comes for months, then it isn’t built properly, and that can be measured decades later.
+
+      **The earlier somebody comes, the better.** Before the age of two, a great deal’s possible.
+
+      **Later isn’t never.** After twenty years, most of them were in the normal range. A person who’s there for you is worth something at 5, at 15 and at 35.
+
+      **And there are things that love can’t replace.** Iodine. Clean soil. Sleep. For that, you need people who are interested in salt.
+
+      I said on Monday that the danger isn’t that you offer too little that’s special. It’s that something quite ordinary is missing. You’ve seen today what that means. *The ordinary’s the special thing.* Somebody who looks up when you say “ba”.
+
+      If you had that, then you had something that you could never have earned. If you didn’t have it, then you can be angry about it. And after that, you can give it to somebody. **That’s the strange thing about it: it can be given by people who never got it.**
+
+      Tomorrow, it’ll be lighter again. We’ll meet a man who hasn’t got any eyes and who rides a mountain bike.
+plain:
+  - "Babies need the same few people who react to them, again and again. Food and a roof aren’t enough."
+  - "When it was decided by lot, children in foster families did better than those in homes, above all if they got there before they were about two."
+  - "Later isn’t never. Many caught up over twenty years, and some never had any trouble at all."
+  - "What makes bad stress bearable for a child is somebody who’s there."
+  - "Some of what looks like laziness is missing iodine, lead, bad ears, or too little sleep."
+terms:
+  - { term: "Serve and return", meaning: "The to and fro between a child and a grown-up: the child does something, and somebody answers." }
+  - { term: "Foster family", meaning: "A family that takes in somebody else’s child, for a while or for good." }
+  - { term: "Toxic stress", meaning: "Strong, lasting stress in a child without anybody who’s there to protect and comfort it." }
+  - { term: "Iodised salt", meaning: "Salt with a tiny amount of iodine added to it, so that children’s brains can develop normally." }
+questions:
+  - { q: "Why was it quiet in the room with forty babies?", a: "They’d learned that nobody comes when they cry. So they’d stopped." }
+  - { q: "Why did the researchers draw lots, and how did they try to make that fair?", a: "Otherwise, somebody could’ve said that the healthier children had gone to families. No child was worse off than without the study, and any child for whom a family was found could go." }
+  - { q: "A mother has a guilty conscience because she went back to work early. What does this study tell her?", a: "Nothing bad. It was about children who had practically nobody. In the ordinary range, there’s a lot of room." }
+  - { q: "Why’s it dangerous to stop a study when the children are six?", a: "Some of them only caught up later. At six, it looked permanent, and at 25, most were in the normal range." }
+  - { q: "What would you ask before you gave money to a children’s home?", a: "If it helps children to get back into families, or whether it keeps them in the home." }
+recall:
+  - { prompt: "What were the average IQs at four and a half in the home, in the foster family, and with their own families?", answer: "73, 81 and 109." }
+  - { prompt: "What was the matter with the children in Zamfara in 2010?", answer: "Lead poisoning, from gold ore that had been ground at home." }

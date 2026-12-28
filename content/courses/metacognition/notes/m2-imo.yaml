@@ -4,8 +4,8 @@ day: 3
 title: "Ìmọ̀ and ìgbàgbọ́: seen, or heard?"
 question: How much of what I “know” did I see for myself?
 why: "English uses one word, “know”, for things you've seen and things you've been told. Yoruba keeps them apart. Today you'll borrow that distinction and see what it does to your own beliefs."
-minutes: 22
-sources: [hallen-yoruba, hallen-sodipo, african-sage, eyewitness, testimony-sep, knowledge-analysis-sep, loftus-palmer]
+minutes: 27
+sources: [hallen-yoruba, hallen-sodipo, african-sage, eyewitness, testimony-sep, knowledge-analysis-sep, loftus-palmer, wineburg-mcgrew-2017]
 parts:
   - title: A question about a car
     body: |
@@ -180,6 +180,55 @@ parts:
       So what can you honestly say? Not “I know that eating late makes you fat.” Perhaps this: “I've heard it from several people. I think they all got it from the same place. I haven't tested it. I'd avoid eating late if it cost me nothing, and I wouldn't lecture anybody about it.”
 
       It's longer than “I know”. It's also *true*, in every word.
+  - title: How the professionals check a website
+    body: |
+      You're holding a phone, and there's a page on it that you've never seen before. How do you find out whether to believe it? It turns out that somebody has studied exactly this, and the answer isn't what most of us were taught.
+
+      Sam Wineburg and Sarah McGrew, at Stanford University in America, brought together three groups of people who ought to be good at it. There were **10 historians** with doctorates, who spend their lives weighing documents. There were **25 students** at Stanford, one of the hardest universities in the world to get into. And there were **10 professional fact checkers**, whose job is to find out for newspapers whether things are true.
+
+      Each of them was shown some websites and asked to think aloud.
+
+      In one task, they had to compare two pages about bullying in schools. One was from the largest organisation of children's doctors in the world, with 64,000 members. The other was from a much smaller group with a very similar name, which had broken away from the first over a political question. It's thought to have between 200 and 500 members. Both sites looked smart. Both had a logo.
+
+      The fact checkers all saw which was which. The historians were often unsure, and many of them thought that both were reliable. And most of the students picked **the small breakaway group** as the more reliable one.
+
+      One student explained why. The name sounded official, and so did the look of the logo and even the letters.
+  - title: Leave the page
+    body: |
+      What were the fact checkers doing that the others weren't? You'd expect them to read more carefully. They did the opposite. **They read less.**
+
+      The historians and the students did what we were all taught to do. They read the page from top to bottom. They looked at how it was written, whether it had references, whether it looked professional, and what it said about itself under “About us”.
+
+      The fact checkers looked at it for a few seconds, and *left*. On average, they were gone in about half a minute. One of them stayed for eight seconds. They opened a new window and typed in the name of the organisation, to find out what *other people* said about it. Only when they knew who was speaking did they come back and read.
+
+      Wineburg and McGrew call this **reading sideways**. Think about it for a moment, and it's obvious. If you want to know whether somebody's honest, would you ask *them*? “Are you honest?” “Oh yes, very.” Yet that's what we're doing when we study a website in order to find out whether to trust the website. Everything on it was put there by the person whose honesty is in question.
+
+      You already do it properly in ordinary life. When a stranger offers you a business deal, you don't sit there and study his shoes. You phone your cousin, who used to work in that town, and say, “Do you know this man?”
+
+      So here's the whole method, and it takes a minute.
+
+      1. **Before you read, ask who's speaking.** If you don't know, stop.
+      2. **Leave.** Search for the name of the person or the group, not for the claim.
+      3. **See what others say about them,** and particularly others who gain nothing by it.
+      4. **Look at the list of results before you tap.** The checkers often read down the whole list first. The one at the top is only at the top.
+      5. **Then come back,** or don't.
+
+      It works for a video, for a voice note with a doctor's name on it, and for a person with two hundred thousand followers.
+  - title: And when a machine tells you?
+    body: |
+      There's one more kind of witness that nobody in the old days had to deal with. You ask a question, and an answer appears in clear, polite sentences. Is that ìmọ̀, or ìgbàgbọ́?
+
+      It's plainly ìgbàgbọ́. You received it. And it's a rather odd kind, too. When your aunt tells you something, you can ask, “How do you know?” and she'll say, “I read it,” or “It happened to me.” These machines have learned from a huge amount of writing by all sorts of people, some careful and some not. The answer is a kind of mixture of what's been said. *Nobody in particular saw it.* It's as though the whole market were speaking to you with one calm voice.
+
+      Three habits will protect you.
+
+      **Ask for the witness, and then go and see.** “Where does this come from?” is a good question. But don't stop when it gives you a name. These tools have been known to name books and articles that don't exist. Open the thing. If you can't find it, you've got nothing.
+
+      **Watch for the calm voice.** People give away how sure they are. They hesitate, they look at the ceiling, they say “I think”. A machine may sound exactly the same when it's right and when it isn't. All of the small signs that you've learned to read since you were a baby are missing.
+
+      **Match your care to the cost.** For the capital of Peru, just take it. For the right amount of a medicine, for the law about your land, or for something that you're going to say about another person, it's hearsay until somebody who can be asked has stood behind it.
+
+      It isn't an argument for not using it. It's one of the most useful things that anybody has ever put in your pocket. But the *oníṣègùn* would have known at once what to call it. It's a neighbour who has heard everything and seen nothing.
   - title: Saying where you got it
     body: |
       There's something here that goes beyond how you think, and it's about how you talk.
@@ -210,11 +259,14 @@ plain:
   - "Seven people who heard it from one source are one witness. Ask how many people found it out."
   - "Seeing for yourself isn't perfect either. Memory changes, and you can see without understanding."
   - "Say “I saw” or “I heard”. It tells people how much weight to put on your words."
+  - "To judge a website, leave it. Find out what others say about who's behind it, and only then read."
+  - "An answer from a machine is something you've received. Ask where it comes from, and open the source."
 terms:
   - { term: Ìmọ̀, meaning: "In Hallen's account, what you've witnessed for yourself and understood." }
   - { term: Ìgbàgbọ́, meaning: "What you've heard or been taught, and have accepted. It covers most of what we learn at school and from books." }
   - { term: Dánwò, meaning: "To try or test something, which can turn what you've heard into what you've seen." }
   - { term: Testimony, meaning: "The philosophers' word for anything we learn because someone told us." }
+  - { term: Reading sideways, meaning: "Leaving a page to find out what others say about its author, before you read what it says." }
 questions:
   - q: You phone Tunde and he tells you what car he drives. In Hallen's account, is this ìmọ̀?
     a: "No. It's better evidence than you had before, because Tunde is an excellent witness about his own car, but you still haven't seen it. It becomes ìmọ̀ when you go and look."
@@ -224,6 +276,9 @@ questions:
     a: "Being right isn't the same as knowing. If you got there by luck, the same method will let you down next time. That's why it matters how you came to believe something."
   - q: What was Reid's answer to Hume's advice to believe people only after you've checked them?
     a: "That we couldn't live that way. We're right to believe people unless there's a reason not to. A child has to trust its parents before it can even learn the words to question them."
+  - q: "You find a health page with a doctor's photo, references at the bottom and an official logo. What should you do first?"
+    a: "Leave the page, and search for the name of the doctor or the organisation, to see what others say about them. The photo, the logo and the references were all put there by the people whose honesty you're trying to judge."
 recall:
   - { prompt: "In Hallen's account, what are ìmọ̀ and ìgbàgbọ́?", answer: "Ìmọ̀ is what you've witnessed yourself and understood. Ìgbàgbọ́ is what you've heard or been taught and accepted, which includes most of what we learn from school and books." }
   - { prompt: "Many people tell you the same thing. What should you ask?", answer: "“How many people found it out?” If they all got it from one source, that's one witness, repeated." }
+  - { prompt: "What did fact checkers do differently from historians and students?", answer: "They left the page after about half a minute and looked up who was behind it. The others stayed and studied the page itself." }

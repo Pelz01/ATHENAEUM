@@ -3,13 +3,16 @@ import react from '@vitejs/plugin-react'
 import { parse } from 'yaml'
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync } from 'node:fs'
+import { HEAD } from './src/lib/content'
 
-/** Lets curriculum live in editable YAML files. */
+/** Lets curriculum live in editable YAML files. With ?head, only the top of a lesson is taken. */
 const yamlContent = (): Plugin => ({
   name: 'yaml-content',
   transform(src, id) {
     // Straight apostrophes inside words become typographic ones, so authors can type normally.
-    if (/\.ya?ml$/.test(id)) return { code: `export default ${JSON.stringify(parse(src.replace(/(\p{L})'(?=\p{L})/gu, '$1’').replace(/(\p{L}s)'(?= )/gu, '$1’')))}`, map: null }
+    if (!/\.ya?ml(\?head)?$/.test(id)) return
+    const all = parse(src.replace(/(\p{L})'(?=\p{L})/gu, '$1’').replace(/(\p{L}s)'(?= )/gu, '$1’'))
+    return { code: `export default ${JSON.stringify(id.endsWith('?head') ? Object.fromEntries(HEAD.map((k) => [k, all[k]])) : all)}`, map: null }
   },
 })
 

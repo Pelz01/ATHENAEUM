@@ -1,0 +1,278 @@
+id: st-forecast
+week: 3
+day: 5
+title: "Thursday’s weather, next year’s prices"
+question: "What can be predicted, and what happens to a number when you aim at it?"
+why: "Some people can tell you quite exactly what the sky will be like in three days. Nobody can tell you what a dollar will cost in three years. Today’s about why that is, what a model’s good for, who the people are who are really good at looking ahead, and why a number stops telling the truth as soon as you reward somebody for it."
+minutes: 23
+sources: [art-of-statistics-book, weather-forecasting, richardson-forecast, butterfly-effect, tetlock, superforecaster, all-models-wrong, overfitting, goodharts-law, hanoi-rats, perverse-incentive, wells-fargo]
+parts:
+  - title: "The man who calculated the weather"
+    body: |
+      In the First World War, an Englishman called Lewis Fry Richardson drove an ambulance in France. He was a Quaker, and he didn’t want to fight. In the breaks, on a heap of hay, he did sums. *He wanted to calculate the weather.*
+
+      Until then, weather was something for old sailors and painful knees. Richardson said that air’s a thing, it’s got a pressure and a temperature, and it obeys the laws of physics. So you ought to be able to work out how it goes on.
+
+      He took one single morning in the past, 20 May 1910, and wanted to calculate six hours ahead. It took him weeks. The result was that the pressure would rise by 145 units. *That was absurd.* In reality, it had hardly changed at all.
+
+      He printed it all the same, with the mistake in it. And he described a dream that he had. A gigantic hall, like a theatre, painted like a globe on the inside, with **64,000 people** sitting in it and calculating, each of them for their own little patch of the earth. In the middle, on a tall pillar, there’s somebody with a lamp, who sees to it that nobody gets ahead of the others.
+
+      Everybody thought he was a crank. *Today, that hall’s sitting in your pocket.* It says that it’ll begin to rain at 16:40.
+  - title: "A quiet miracle"
+    body: |
+      We complain about the weather forecast. “They never get it right!” Let’s do something unusual, and check.
+
+      In the 1980s, a forecast for three days ahead was about as good as a forecast for *six days* ahead is today. People who study it say that it’s got better by about **one day every ten years**. A forecast for five days ahead today is as good as one for three days was, not all that long ago.
+
+      There’s hardly any other field in the world where people have got better at looking ahead so steadily. Why there, of all places?
+
+      I think that there are three reasons, and you can use all three of them.
+
+      *They know why.* Behind it are laws of physics, and not only patterns from the past.
+
+      *They write it down with a number.* “70 per cent chance of rain.” You can check it.
+
+      **And they find out every day whether they were right.** Every single morning, they get a slap or a pat on the back. After ten years, a forecaster’s had thousands of them. If she says “70 per cent”, then in the long run, it really does rain in about seven out of ten cases. (You practised that in the first course, on a small scale.)
+
+      An economist who forecasts the next ten years gets *one* answer in ten years. By then, he’s in another job, and nobody remembers.
+  - title: "The butterfly"
+    body: |
+      And why don’t they simply go on, then? Ten days, thirty, a hundred?
+
+      In the winter of 1961, the weather researcher Edward Lorenz had a computer that was calculating a little make-believe weather. He wanted to see one bit again. In order to save time, he typed in the number from the middle of the printout: 0.506. Then he went off for a coffee. When he came back, his weather was *a completely different one*.
+
+      He thought that something was broken. Then he saw it. In the machine, it had been 0.506**127**. On the paper, they’d left off the last three digits. A difference of about one part in five thousand, as if somebody had breathed out. At the beginning, you couldn’t see it at all. After a while, there was sunshine in the one and storm in the other.
+
+      He later asked in a talk whether the flap of a butterfly’s wings in Brazil could set off a tornado in Texas. That’s how it got its name.
+
+      In some things, **small mistakes grow**. They double, and double again. You know doubling from last Tuesday. It means that it doesn’t help you much to measure ten times more exactly. It only buys you a few more days. For the weather, the end’s at around *two weeks*. It isn’t that we’re too stupid. It’s how the thing’s made.
+
+      (It doesn’t mean that the butterfly *causes* the storm. It means that you can never know which butterfly you’ve overlooked.)
+  - title: "Weather and climate"
+    body: |
+      “You can’t even tell me what the weather’ll be like in three weeks, *and you want to tell me what the climate will be like in fifty years!*“
+
+      It sounds convincing. By now, you’ve got the tool to answer it.
+
+      I throw a dice. What’ll come next? I don’t know. I throw it *six thousand times*. How many sixes will there be? About a thousand. I’m quite sure of it. **The single one’s impossible, and the many are easy.**
+
+      I can’t tell you if it’ll rain in Kano on 14 August in ten years’ time. But I can tell you that it’ll rain more there in August than in January. Nobody has to know a single day for that.
+
+      Weather’s the throw. Climate’s the dice. If somebody files a corner off it, then I still can’t tell you the next number. *But I can tell you that there’ll be more sixes.* And if I know how much has been filed off, then I can even say how many.
+
+      So the question, “Can it be predicted?”, is too coarse. You’ve got to ask, “**What** about it?” What a certain customer’s going to do tomorrow: no. How many customers there’ll be on a normal Saturday: quite well. When exactly your generator will break down: no. That it’ll break down at some point in the next three years, and what that’ll cost: yes, *so put the money aside.*
+  - title: "The experts and the darts"
+    body: |
+      Now for people who predict things about *people*. How good are they?
+
+      A psychologist, Philip Tetlock, wanted to know for certain. He took 284 people whose job it was to comment on politics and the economy, professors, advisers, journalists, and had them make forecasts. With numbers. “How likely is it that this country will still exist in five years?” And then he waited. **For nearly twenty years.** In the end, he had tens of thousands of forecasts.
+
+      On average, they were hardly any better than somebody who’d simply always said, “It’ll go on as it has been.” He joked that a monkey throwing darts would’ve kept up with a good many of them.
+
+      But that was only the average! There were better ones and worse ones among them, and it was *how they thought* that made the difference.
+
+      The bad ones had **one big idea**, and they fitted everything into it. They were sure of themselves. They said “impossible” and “certain”. The better ones had **many small ones**. They said “on the other hand”. They changed their minds. (He called them hedgehogs and foxes, after an old Greek line: the fox knows many things, but the hedgehog knows one big thing.)
+
+      And now for the nastiest thing in the whole study. *The better known somebody was, the worse their forecasts were.* You can imagine why. Who gets invited on television? It isn’t the one with “on the other hand”.
+  - title: "People like you and me"
+    body: |
+      A few years later, Tetlock did something larger. An American secret service organised a competition. Who’s best at foretelling what’ll happen in the world? Thousands of volunteers took part, a retired pipe fitter, a filmmaker, a housewife. They got no secret information. They had the internet, like everyone else.
+
+      A small group of them was *consistently* good. It wasn’t luck, for they were still good in the second year. He called them **superforecasters**. According to one report, they were about 30 per cent better than professional analysts with access to secret papers.
+
+      What did they do differently? Nothing that you couldn’t do as well.
+
+      They **began with the base rate**. “How often does something like this happen in general?” Only then did they look at the special case.
+      They **broke it down** into smaller questions.
+      They used **real numbers**. Not “likely”, but 63. And they’d ask themselves if it wasn’t more like 65.
+      They **changed their minds often, and a little**. 63, 66, 61. Not from 20 to 90 because of one article.
+      They **looked for whoever thought differently**, and asked them why.
+      And they **kept the score**. They went back afterwards and wanted to know why they’d been wrong.
+
+      You’ve already learned every single one of these in this university. *What they had wasn’t a gift. It was a habit.*
+  - title: "All models are wrong"
+    body: |
+      “The model predicts…” What is a model, anyway?
+
+      It’s a small world that you build so that you can understand the big one. A map’s a model. “If I drive at 60, then I need two hours for 120 kilometres” is a model as well. It leaves out nearly everything: the traffic lights, the goat on the road, your bladder.
+
+      A statistician, George Box, said it in one sentence: **“All models are wrong, but some are useful.”**
+
+      It isn’t an excuse. A map that showed everything would be as big as the country, and you couldn’t unfold it. Leaving things out *is* the point of it. The question’s only if it’s left out the right things. For your way through the city, a map without any mountains is fine. For a pilot, it’s deadly.
+
+      So when somebody tells you, “The model says”, ask three things. *What’s been left out? What would have to be true for it to work? And has it been wrong before, and by how much?*
+
+      It’s never the model that’s making the decision. It’s a person who’s built it and one who believes it. The bankers in 2007 had wonderful models. In them, house prices had never fallen in the whole country at the same time. **It was in there as an assumption, quite small, on page forty.**
+  - title: "The recipe for a guess"
+    body: |
+      Let’s make a forecast together, as the good ones do it. An invented case. Your friend’s opening a small restaurant. She asks you, “Be honest. Will it still be there in three years?”
+
+      *Step one: what happens in general?* Don’t think about her yet. Out of ten new restaurants, how many are still open after three years? Let’s say that you’ve looked it up or asked around, and it’s about 4. So you begin at **40 per cent**, before you’ve tasted a single dish.
+
+      *Step two: what makes her different?* She’s worked in a kitchen for nine years. Up a little: 48. She’s got no debts. Up: 55. The place is on a side street that nobody walks down. Down: 45. She’s got a contract with a company that wants forty lunches a day. That’s rare. Up: 60.
+
+      *Step three: look for whoever thinks differently.* You ask the man who had a restaurant in that street before. “The landlord doubled the rent after a year.” Oh. Down: 50.
+
+      *Step four: say it.* “I’d say fifty-fifty. And if you can get the rent in writing for three years, then sixty-five.”
+
+      Do you see what’s come out of it? It isn’t only a number. **It’s the one thing that she ought to do next week.** If you’d said, “You’ll make it, I believe in you!”, then that would’ve felt nicer. For about a year.
+  - title: "Learning by heart isn’t understanding"
+    body: |
+      How do you build a model from data? And here there’s a trap that catches the *clever* ones.
+
+      A teacher gives her class ten old exam papers to practise with. Musa learns all of the answers *by heart*. If you test him on the ten papers: 100 per cent! Halima has tried to understand what it’s about. She gets 85.
+
+      Then comes the real exam, with new questions. Halima gets 83. Musa gets 30.
+
+      Models can do that, too. You can build one that fits the past *perfectly*. You only have to put enough screws in it. With enough screws, it’ll go through every single point, and it’s also learned every accident by heart: that it rained on that Tuesday, and that the driver had a cold. It’s got the noise in it as well. It’s called **overfitting**.
+
+      The mathematician John von Neumann is supposed to have said, “With four parameters, I can fit an elephant, and with five, I can make him wiggle his trunk.”
+
+      How do you notice it? Just as the teacher does. **Test it with something that it’s never seen.** Take a part of your data away beforehand and lock it up. Build the model with the rest. Then take the key.
+
+      And watch out for anybody who shows you how brilliantly their system would’ve explained the *past*. “With my method, you’d have made eleven times your money since 2010!” Of course. He’s learned the ten papers by heart.
+  - title: "The simple rule wins"
+    body: |
+      You’d think, “The more a model takes into account, the better it is.” It often isn’t so.
+
+      There have been a great many comparisons between experts and *stupidly simple rules*. Who’ll do well in their studies? Who’ll be back in prison? Which patients will pull through? Take three or four things that matter, count them up, and you’re done. **In most of the comparisons, the simple rule was at least as good as the expert.** And usually, it cost nothing.
+
+      It’s not that experts know less. They know more! But they judge the same case one way on Monday and another way on Friday. They let themselves be impressed by a tie. *The rule has no Friday.*
+
+      And the simplest of them all is one that you should always hold up against any clever forecast: **“It’ll be just like last time.”** Tomorrow will be like today. Next month, you’ll sell what you sold this month. It’s an embarrassing rule. It’s astonishingly hard to beat. When Google was forecasting flu with billions of search queries (we’ll get to that tomorrow), later research found that the rule “as many as in the last report” did *better*.
+
+      So whenever somebody shows you their wonderful forecasting tool, don’t ask, “How good is it?” Ask, “**Is it better than the stupid rule?**“ It’s amazing how seldom anybody’s looked.
+  - title: "The rats of Hanoi"
+    body: |
+      Now for the second half of today, and it begins with rats.
+
+      In 1902, there was plague in Hanoi, and the French, who ruled there, wanted to get rid of the rats. So they paid money for each rat that was killed. One didn’t have to bring the entire rat (who wants that on their desk?). *The tail* was enough.
+
+      It was a tremendous success. Thousands of tails, every day! The number shot up, week after week. Everybody was satisfied.
+
+      Then officials noticed something odd out in the city. There were rats running about **without tails**. People were cutting off the tail and letting the rat go, so that it could have young ones. And on the edge of the city, they found people who were *breeding* rats.
+
+      There’s a similar story about cobras in Delhi under British rule. You’ll find it in many books. But nobody’s found any good evidence for it, so take the rats.
+
+      What had happened? They’d wanted fewer rats. You can’t count that so easily. So they’d counted something that *went along with it*: tails. That was a good idea, as long as nobody was being paid for it. **As soon as there was money for tails, they got tails.**
+  - title: "When a measure becomes a target"
+    body: |
+      It’s got a name: **Goodhart’s law**. An economist, Charles Goodhart, wrote about it in 1975, and it was about money. Later on, somebody put it in a form that you can hang over your desk.
+
+      *When a measure becomes a target, it ceases to be a good measure.*
+
+      Look around you. Schools are judged by their marks, so they teach for the exam. The police are judged by how many cases they solve, so they take down fewer of the difficult ones. A call centre’s judged by how short the calls are. After four minutes, the line goes dead. A hospital in England was judged by how long people waited in the casualty department, from the moment that they came in at the door. *So the ambulances waited outside, with the patients in them.*
+
+      A big American bank wanted every customer to have eight accounts. The staff were under terrible pressure. They opened **millions of accounts** that nobody had ordered, for people who knew nothing about it. In 2016, it came out. More than five thousand people had been dismissed, most of them from right at the bottom.
+
+      And you’ve got it, too. Ten thousand steps a day! In the evening, at a quarter to twelve, you’re walking round the table. Books read in a year: suddenly you’re choosing thin ones.
+
+      None of these people is bad. **They were asked for tails.**
+  - title: "The tail on your own rat"
+    body: |
+      It’s easy to laugh at officials. So let’s look for the tails at home.
+
+      You want to be *healthy*. You can’t see that on the scales. So you weigh yourself. After a while, it’s about the number. You drink nothing before stepping on it. You’re pleased about a bout of flu. **Tail.**
+
+      You want your child to *learn*. You ask what marks he’s got. He learns that you ask about marks. He copies from his neighbour. **Tail.**
+
+      You want to be *close* to your friends. You answer all the messages at once, with a thumb. The red number’s gone. **Tail.**
+
+      You want to *understand* something. (I’m looking at both of us.) You count lessons. “I’ve finished three!” One of them went past you while you were thinking about dinner. **Tail.**
+
+      It isn’t bad to count. On some days, the little number’s the only thing that gets you up from the chair. But every now and then, perhaps on a Sunday, you’ve got to put the number aside and ask the real question. It’s always a bit vaguer and a bit more uncomfortable. *Am I well? Does he like asking questions? When did I last talk to her properly? What do I know now that I didn’t know in October?*
+
+      If you’ve got an answer to that, you don’t need the number any more. If you haven’t, the number won’t help you.
+  - title: "What you can do about it"
+    body: |
+      “Then let’s not measure anything at all!” That’d be a pity. Without numbers, whoever shouts the loudest gets their way. So how do you do it better?
+
+      **Use several that pull in different directions.** Only “short calls” is bad. “Short calls *and* how many people have to ring again” is much better. Whoever cheats on the one will be caught by the other.
+
+      **Look, don’t pay.** As long as a number’s only there for you to learn from, it stays honest. As soon as somebody’s wages hang on it, it starts to lie. You can’t always avoid that. But you should know which of the two you’re doing.
+
+      **Ask those who are being measured how they’d cheat.** I mean it. “If you wanted to make this number look good without doing any better, how would you do it?” They’ll know in ten seconds. Do that *before*.
+
+      **Go there.** Now and then, somebody has to leave the table, go out and look if the rats have got tails.
+
+      **Keep hold of what it was about.** You wanted fewer rats. You wanted children who can think. You wanted people to be helped on the phone. Write it above the table, in big letters. *The number’s the finger, and that’s the moon.*
+  - title: "A forecast that changes what it forecasts"
+    body: |
+      The weather has one great advantage. *It doesn’t listen.* If the radio says “Rain tomorrow”, then the cloud doesn’t care.
+
+      People do listen. And then something odd happens to forecasts.
+
+      Some of them **make themselves come true**. “The bank’s going to collapse!” Everybody runs there and fetches their money. *It collapses.* It was perfectly healthy in the morning. “There’ll be no petrol next week!” Everybody fills up, including canisters. There’s no petrol. “This boy won’t amount to anything.” He hears it for ten years.
+
+      Others **prevent themselves**. “If we do nothing, there’ll be hundreds of thousands of dead!” People do something. There are thirty thousand. “You see? They were exaggerating!” At the end of 1999, everybody was afraid that computers would crash at the turn of the year. People worked on it for years and spent hundreds of billions. *Then nothing happened.* People have been arguing ever since whether it was because of the work or whether it wouldn’t have been that bad anyway.
+
+      A warning that works looks like a mistake afterwards. So people who warn us have an ungrateful job. If they’re listened to, they’ll be laughed at.
+
+      That’s why you’ve got to ask one more question with forecasts about people. **“Is it a weather report or an alarm?”** The first wants to be right. The second would like to be wrong.
+  - title: "Not one future, but several"
+    body: |
+      What do you do if something really can’t be foretold? How the dollar will stand in three years. What work there’ll be in ten.
+
+      Then stop trying to guess *one* future. Think of **three or four**.
+
+      It’s an old method, and big companies and armies use it. You take the two things that matter most and that you know least about. “Will money be worth much less, or not? Will I still have my big customer, or not?” That makes four worlds. Give each of them a name, so that you can remember it. Then go for a walk in each of them. *What am I doing there? What do I wish I’d done today?*
+
+      You’ll notice something nice. There are a few things that you’re glad of in **all four worlds**. Having fewer debts. Being able to do a second thing. Having got on with people. *Do those first.* You don’t need any forecast for them.
+
+      And then there are things that are wonderful in one world and terrible in another. With those, keep your bet small, or wait until you can see which way it’s going.
+
+      It takes the fear out of it. You don’t have to know what’s coming. **You just have to have been there once, in your thoughts, before you arrive.**
+  - title: "How to tell a good one from a bad one"
+    body: |
+      Tomorrow, somebody’s going to predict something for you. Here’s what you can check, in a minute.
+
+      *Does it have a number and a date?* “There’ll be a crisis” is always true at some time or other. “The naira will be above so and so by December, 70 per cent” is a forecast.
+
+      *Does it have a cloud?*
+
+      *How often has this person already been right, and who counted?* Not they themselves, please.
+
+      *Do they find out quickly whether they were right?* Then they’ve been able to learn. With weather, yes. With “the next generation”, no.
+
+      *Do small mistakes grow?* Then ask how far ahead it’s supposed to go.
+
+      *Does the thing listen?* Is it a cloud or a crowd?
+
+      *Are they better than the stupid rule?*
+
+      *And do they get anything if I believe it?*
+
+      You’ll find that hardly any of the forecasts you hear in a week get through. That isn’t because the world can’t be understood. It’s because most people who “predict” aren’t trying to predict at all. They want to encourage you, or frighten you, or sell you something. *You’re allowed to enjoy it as a story.* Only don’t sign anything.
+  - title: "What Richardson did later"
+    body: |
+      I’d like to tell you what became of the ambulance driver.
+
+      He’d wanted to calculate the weather so that ships could find their way home and farmers would know when to sow. When he saw that the army wanted to use weather research for poison gas, he gave it up. It was said that he even destroyed some of what he hadn’t published yet.
+
+      Then he asked himself if one could do the same thing with *wars*. He collected all the wars since 1820 and counted the dead in them, in his free time, for decades. He found a pattern that you know from last Friday: many small ones, few big ones, and no point at which it stops. It’s from the second country. He couldn’t predict when the next one would come. *He’d hoped that somebody would find a screw that one could turn.*
+
+      In 1950, a computer made the first real weather forecast by calculation. He was sent the results. He was nearly seventy, and he wrote back that it was “an enormous scientific advance”. For a forecast of 24 hours, the machine had taken nearly 24 hours. It had just about kept up with the weather.
+
+      He was wrong with his first forecast, by 145 units, and he printed it. **I think that everything else came from that.** Whoever hides his first wrong forecast doesn’t get a second one.
+
+      Tomorrow, we’ll go into the hall with the 64,000 people, as it looks today. It’s been filled with all of your clicks. And we’ll ask what it does with you.
+plain:
+  - "You can look ahead well where you know the reasons, use real numbers and quickly find out if you were right."
+  - "In some things, tiny mistakes grow, so there’s a limit however well you measure. The average over many cases can still be known."
+  - "Good forecasters start from how common something is, change their minds in small steps and keep the score."
+  - "A model that explains the past perfectly may only have learned it by heart. Test it on something new."
+  - "As soon as you reward people for a number, they’ll give you the number, and not what you wanted."
+terms:
+  - { term: "Model", meaning: "A simplified picture of a part of the world, made for a purpose. It always leaves something out." }
+  - { term: "Overfitting", meaning: "When a model has learned the accidents of the past as well and so fails with new cases." }
+  - { term: "Goodhart’s law", meaning: "When a measure becomes a target, it ceases to be a good measure." }
+  - { term: "Chaos", meaning: "When tiny differences at the start grow so quickly that you can’t look far ahead, although everything follows rules." }
+questions:
+  - { q: "Why can one say something about the climate in fifty years, but nothing about the weather in three weeks?", a: "The single day depends on tiny things. The average over many days depends on large, slow ones. It’s like one throw of a dice and six thousand." }
+  - { q: "Why do weather forecasters get better all the time, and commentators don’t?", a: "They give numbers, they know the physics, and they find out the next day if they were right." }
+  - { q: "Someone’s system would have earned a fortune in the past ten years. What do you ask?", a: "How it does with data that it’s never seen. It’s easy to find a rule afterwards that fits the past." }
+  - { q: "A clinic pays its staff for each patient who’s seen. What’s likely to happen?", a: "They’ll see more patients for a shorter time, and perhaps split one visit into two. A second measure, such as how many have to come back, would help." }
+  - { q: "The warning came, people acted, and nothing bad happened. Was the warning wrong?", a: "Not necessarily. It may have been right and have prevented what it predicted. You’d have to look at what happened where nobody acted." }
+recall:
+  - { prompt: "What did Tetlock find out about well-known experts?", answer: "On average, they were hardly better than simple rules, and the better known they were, the worse their forecasts were." }
+  - { prompt: "What happened in Hanoi when people were paid for rats’ tails?", answer: "They cut off the tails and let the rats go, and some people even bred them." }

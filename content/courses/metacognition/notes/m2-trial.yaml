@@ -4,8 +4,8 @@ day: 4
 title: A famous idea on trial
 question: Are the people who know least really the most confident?
 why: "You've probably seen the graph and the joke that goes with it. Today you'll look at what the study really found, meet the scientists who doubt it, and learn an idea that will protect you from false patterns for life."
-minutes: 21
-sources: [magnus-peresetsky-2022, jarry-dk, regression-mean, kahneman-nobel]
+minutes: 25
+sources: [magnus-peresetsky-2022, jarry-dk, regression-mean, kahneman-nobel, illusory-truth, fazio-2015]
 parts:
   - title: The idea everybody knows
     body: |
@@ -166,6 +166,42 @@ parts:
       Any idea that's short, flattering, scientific-sounding and has a picture will travel a long way, whether it's true or not. This doesn't mean that it's false. Some true ideas are short and flattering, too. It means that **popularity isn't evidence, and the more fun an idea is to share, the more carefully you should look at it before you do.**
 
       And there's something funny here. For more than twenty years, people have been confidently explaining the Dunning–Kruger effect to each other, without knowing what the study said, and with no idea that they didn't know. If you wanted an example of the effect, you could hardly find a better one. Dunning's own reading fits them all, and it fits us too.
+  - title: Say it three times
+    body: |
+      There's one more reason why false stories last, and it's the most unsettling of them all, because it works on careful people too.
+
+      In 1977, three researchers, Lynn Hasher, David Goldstein and Thomas Toppino, gave students a list of sixty statements. They were all believable, and hardly anybody would know whether they were true. “Basketball became an Olympic sport in 1925” was one of that kind. The students had to say how true each one seemed, on a scale from 1 to 7.
+
+      Two weeks later, they came back and got another list, and after two more weeks they got a third. Most of the statements were new each time. But twenty of them were on *all three* lists. Some of those were true, and some were false.
+
+      For the new statements, nothing changed. For the repeated ones, belief crept upwards: from **4.2** to **4.6** to **4.7**.
+
+      Nobody had given any evidence. Nobody had argued. The students had just seen them before. It's called the **illusory truth effect**, and it has been found again and again since then.
+
+      You can probably say why it happens, since you've met the same mistake in three different lessons. Something that you've seen before goes down *smoothly*. The mind feels the smoothness and takes it for something else. With a page that you've reread, it says, “I know this.” With a technical word, it says, “I understand this.” And with a claim that you've heard three times, it says, **“This is true.”**
+
+      It isn't a stupid rule. In a village where most people tell the truth, something that you hear from many mouths probably *is* true. But it was never made for a world in which one person can press a button and be heard forty times.
+  - title: Surely not if I know better?
+    body: |
+      For a long time, researchers assumed that knowledge would protect you. If you *know* the answer, then hearing the wrong one a few times shouldn't matter.
+
+      In 2015, Lisa Fazio and her colleagues tested it. They used statements that people could check against what they already knew, such as this one: “A sari is the name of the short, pleated skirt worn by Scots.”
+
+      It's a kilt, of course. And many of the people in the study knew that it's a kilt. When they were asked straight out, “What's the name of the skirt that Scots wear?”, they gave the right answer.
+
+      Yet when they'd seen the false sentence before, they rated it as **more true** than if they hadn't. The knowledge was there in their heads, and they didn't go and get it. The sentence went down easily, and that was enough. The researchers have a good name for it. They call it *knowledge neglect*.
+
+      It's worth letting this sink in. It means that you can't say, “I'm educated, I won't be affected by the rubbish on my phone.” Being educated gives you the *means* to check. It doesn't make you use them.
+
+      What does help?
+
+      **Judge it the first time.** When you meet a claim, ask at once, “Is that so?” If you've looked at it properly when it was new, there's a label on it when it comes back.
+
+      **Notice the thought “I've heard that”, and finish the sentence.** I've heard that… *from whom?* If the answer is, “I don't know, everywhere,” then you've learned how loud it is, and nothing else.
+
+      **Be careful with your own mouth.** Every time you repeat a false claim, even in order to laugh at it, somebody hears it once more. If you have to correct something, begin with what's true, and end with it as well. “It's a kilt. Some people say *sari*, but that's the Indian dress. Scots wear kilts.”
+
+      And be a bit suspicious of the things that you say yourself, again and again. You're the voice that you hear most often. There's probably a story about your own life, about why something failed or why somebody left, that you've told fifty times. It's very smooth by now. When did you last check it?
   - title: Using regression in your own life
     body: |
       The verdict about one study may not change your day. Regression to the mean will, if you let it. Here are a few places to look for it.
@@ -213,10 +249,12 @@ plain:
   - "Pure random numbers can make a graph very like the famous one."
   - "“It could have happened this way” isn't “it did”. The first is only a reason to look."
   - "Ask what you'd expect to see if nothing special were going on."
+  - "Hearing a claim several times makes it feel truer, even when you know better. Ask where you heard it, not how often."
 terms:
   - { term: Regression to the mean, meaning: "Extreme results tend to be followed by less extreme ones, because part of any extreme result is luck." }
   - { term: Dunning–Kruger effect, meaning: "The finding that low scorers overestimate their results, on average, and high scorers underestimate theirs. Why it happens is disputed." }
   - { term: Noise, meaning: "The part of a measurement that comes from luck and accident." }
+  - { term: Illusory truth effect, meaning: "The way a claim seems truer simply because we've heard it before." }
 questions:
   - q: An instructor shouts after every bad flight, and the next one is usually better. Why doesn't this show that shouting works?
     a: "A very bad flight is partly bad luck. Next time, the luck will probably be ordinary, so the flight will probably be better, whether anyone shouts or not. To find out, he'd need to compare with bad flights after which nobody shouted."
@@ -226,6 +264,9 @@ questions:
     a: "No. It proves that noise could make the pattern. It doesn't prove that noise is the only thing at work in real people. To decide, you'd need to look at something where the two explanations predict different results."
   - q: A subject you've just started looks very simple to you. What might that be a sign of?
     a: "That you can't yet see the difficulties. Try asking an expert what beginners usually get wrong. If the answer surprises you, there was something you were missing."
+  - q: "You know quite well that a claim is false. Can hearing it every day still affect you?"
+    a: "Yes. In Fazio's study, repeated false statements seemed more true even to people who knew the right answer. Knowledge only helps when you stop to use it, so check the claim the first time you meet it."
 recall:
   - { prompt: "What is regression to the mean?", answer: "Extreme results tend to be followed by more ordinary ones, because part of any extreme result is luck, and luck doesn't usually repeat." }
   - { prompt: "What does it prove if random numbers can produce the same graph as a study?", answer: "That noise could explain the graph, so the graph alone isn't enough evidence. It doesn't prove that noise is the whole explanation. “Could” isn't “did”." }
+  - { prompt: "What is the illusory truth effect, and does knowledge protect you from it?", answer: "Claims that we've met before feel truer, because they go down smoothly. Knowing the right answer doesn't fully protect you, since you may not stop to use it." }

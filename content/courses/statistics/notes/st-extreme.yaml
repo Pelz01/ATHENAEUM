@@ -1,0 +1,270 @@
+id: st-extreme
+week: 2
+day: 5
+title: "The day that’s bigger than all the others"
+question: "What if the worst thing hasn’t happened yet?"
+why: "There are two countries of chance. In the one, nobody’s a hundred times as tall as you are. In the other, somebody’s a million times as rich. If you use the rules of the first country in the second, then everything goes well for a long time, until one afternoon it doesn’t. Today you’ll learn to tell them apart."
+minutes: 24
+sources: [art-of-statistics-book, pareto-principle, fat-tails, black-swan, ltcm, black-monday, gutenberg-richter, superspreading, fukushima-seawall, tsunami-stone, sigma-25, turkey-russell, return-period, nigeria-floods-2022]
+parts:
+  - title: "The tallest and the richest"
+    body: |
+      Imagine a hall with a thousand people in it, picked at random. Now the *tallest person in the world* comes in. How much does the average height of everyone in the hall change?
+
+      By about one millimetre. You wouldn’t notice.
+
+      Now they go out again, and the *richest person in the world* comes in. How much does the average wealth change?
+
+      Before, it was perhaps a few thousand dollars each. Now it’s **several hundred million** each. The one person has practically everything. The other thousand are a rounding error.
+
+      It’s the same hall, the same thousand people and the same calculation. But these are two different countries. In the first one, no single person counts for much. In the second, *one of them can outweigh all of the others put together*.
+
+      The writer Nassim Taleb gave the two countries names: **Mediocristan** and **Extremistan**. You needn’t remember those. But you need to know which of the two you’re standing in, since nearly every rule that you’ve learned about averages is only valid in the first.
+
+      That was why I left something open in the first week, when we were talking about spread. I said that there’d be a whole day on it. This is it.
+  - title: "The first country"
+    body: |
+      In the first country, there are things that have a *natural size*.
+
+      Height. Weight. How long you sleep. How much a hen lays. How many minutes the bus is late. How many mangoes a tree bears. The heartbeat, the blood pressure, the shoe size.
+
+      Why are they so well-behaved? Because a lot of small things add up in them, and because there are limits. Your height comes from thousands of genes and thousands of meals. One of them’s a little more, and the other a little less, and most of it cancels out. *Nobody’s ever been four metres tall.* The bones wouldn’t stand it.
+
+      That’s the country of the bell curve. If you’ve measured a hundred people, then you know pretty well what the next hundred will look like. If you go twice as far out, it doesn’t get half as common but *incredibly much rarer*. One man in about seven hundred is three standard deviations or more above the average. For six, it’s one in a billion.
+
+      It’s a comfortable country. Experience is worth something there. If somebody has worked as a midwife for thirty years, then she’s seen everything that there is to see.
+
+      And here’s the trouble. **Our gut grew up there.** For hundreds of thousands of years, nearly everything that it had to do with came in natural sizes: animals, rivers, days’ marches, people.
+  - title: "The second country"
+    body: |
+      In the second country, there aren’t any natural sizes.
+
+      Wealth. The number of followers. How many copies a book sells. How big a city is. How many people a war kills. How strong an earthquake is. How much damage a fire does. How many people one infected person infects. How often a word’s used.
+
+      Most books sell a few hundred copies. A few sell a million. One sells a *hundred million*. There’s no point at which somebody would say, “It can’t be any bigger than that.”
+
+      What makes them so wild? Usually it’s that they feed on themselves. Whoever’s already got money can earn with it. Whoever’s already well known gets invited. A song that a lot of people are listening to is shown to even more people. A burning house sets fire to the next. **In the first country, things add up. In the second, they multiply.** (You saw that yesterday, with the coin that ate up the thousand naira.)
+
+      There, it’s only the exceptions that count. If you want to know how the book trade’s doing, then you needn’t look at the ten thousand ordinary books. You need to look at the five big ones.
+
+      And the average? It’s there, you can calculate it. But it doesn’t describe *anybody*. And it jumps as soon as the next giant comes in through the door.
+  - title: "Eighty and twenty"
+    body: |
+      At the end of the nineteenth century, an Italian economist, Vilfredo Pareto, was looking at who owned the land in Italy. About 20 per cent of the people owned about 80 per cent of it. He looked at other countries, and it was similar there.
+
+      Fifty years later, Joseph Juran, an engineer who worked on quality in factories, noticed that it was the same with faults. A few causes make up most of the trouble. He named it after Pareto, and since then, people have been finding it *everywhere*. A fifth of the customers bring in four fifths of the turnover. A few of the patients cause most of the costs. A few of the words in a language make up most of what’s said.
+
+      It isn’t a law of nature. It isn’t always 80 and 20. Sometimes it’s 90 and 10, and sometimes 60 and 40. (And the two numbers needn’t add up to a hundred. They’re about two different things.) But the picture’s right. *In the second country, things are never shared out evenly.*
+
+      You can use it. Don’t ask, “How do I improve everything by a bit?” Ask, “**Which few are doing most of it?**“ Which three customers? Which two habits eat up your evening? Which one mistake keeps turning up in all of your sums?
+
+      But be careful, too. The eighty per cent of the people who bring in only twenty per cent of the turnover are still people. A clinic isn’t allowed to say, “We’ll only treat the ones who are worth it.”
+  - title: "The clever people’s money"
+    body: |
+      In 1994, some of the best-known people in finance founded a fund, *Long-Term Capital Management*. Two of them, Myron Scholes and Robert Merton, got the Nobel Prize for economics in 1997. If anyone could calculate risk, it was them.
+
+      For the first few years, it went brilliantly. In two of them, the profit was over 40 per cent! The bets were small and safe, and almost always went well. So they borrowed. For each dollar of their own, they’d borrowed about twenty-five.
+
+      In August 1998, Russia stopped paying some of its debts. All over the world, people became afraid at the same time and wanted to have their money in safety. Bets that had nothing to do with one another suddenly *all* went wrong together. In under four months, the fund lost about **4.6 billion dollars**. The big banks had to step in, for fear that everything else would be dragged down with it.
+
+      According to their models, it couldn’t have happened. Losses like that weren’t supposed to come up in the whole lifetime of the universe.
+
+      *It took four years.*
+
+      If something happens that, according to your model, comes up once in a billion years, then there are two possibilities. Either you’ve been unbelievably unlucky. Or the model’s wrong. **You know from Wednesday which of the two is more likely.** They’d done sums from the first country, and they were living in the second.
+  - title: "Twenty-five standard deviations"
+    body: |
+      The same thing, once again, nine years later. In August 2007, some of the funds at a very large bank were losing money. Its head of finance told a newspaper that they’d been seeing things that were *twenty-five standard deviations* away from normal, *several days in a row*.
+
+      You know what a standard deviation is. Three’s rare. Six is one in a billion. For twenty-five, there’s no comparison left at all. Four researchers worked it out for fun. The number of years that you’d have to wait has more than a hundred and thirty noughts in it. The universe is about 14 billion years old, and that has *nine*.
+
+      And it had happened to him *on several days in one week*.
+
+      He wasn’t lying. He’d calculated correctly, with a bell curve. It was just that nobody had told him that the thing he was measuring *hadn’t got one*.
+
+      On 19 October 1987, the American stock market fell by nearly 23 per cent in **a single day**. According to the bell curve, that’s impossible. According to history, it’s a Monday.
+
+      So here’s what you can take with you. If anybody tells you, “That was a *once-in-a-million-years* event”, and it’s the third one that you’ve heard about in your life, then don’t be amazed at the world. Be amazed at the person who did the calculating.
+  - title: "The turkey"
+    body: |
+      There’s a story that the philosopher Bertrand Russell told about a chicken. Today, it’s usually told about a turkey.
+
+      A turkey’s bought by a farmer. On the first morning, she’s given food. “Interesting,” the turkey thinks. “But one morning doesn’t mean anything.” On the second morning, there’s food again. She’s a careful bird. She writes it all down. Rain, sun, weekday, Sunday: always food, at nine in the morning. After a hundred days, she says, “I’m beginning to believe that people mean well by us.” After three hundred days, she’s certain. *She’s never had as much evidence as now.*
+
+      It’s the evening before Christmas.
+
+      Look at what’s so nasty about it. Her confidence grew with every day. On the day on which it was **greatest**, the danger was greatest, too. And nothing in her data, not a single point, had hinted at it.
+
+      Did she calculate wrongly? No. She’d just never asked, “*Why* is he feeding me?” She had the pattern, but not the reason behind it.
+
+      You know a few turkeys. The man who’s been driving home drunk for twenty years. The state that’s always lived on its oil. The firm with one big customer. “It’s never happened before” is a sentence about **yesterday**. In the first country, it’s worth quite a lot. In the second, it’s worth almost nothing.
+  - title: "The wall that was high enough"
+    body: |
+      On the coast of Fukushima, in Japan, there was a nuclear power station. They knew that there were tsunamis there. So they’d worked out how high a wave could be, and they’d prepared for *5.7 metres*.
+
+      On 11 March 2011, there was one of the strongest earthquakes that have ever been measured. The wave that reached the station was about *14 or 15 metres* high.
+
+      “Nobody could have foreseen that!” people said afterwards.
+
+      But they could have. In the year 869, there’d been a huge tsunami on the same coast. Geologists had found its sand, kilometres inland, and had written about it. In 2008, engineers in the company itself had worked out that a wave of more than 15 metres was possible. It was thought to be unrealistic.
+
+      You see how the mistake works. They’d looked at what had happened **in the time that they remembered**. In the second country, that’s always too little. *The largest thing you’ve ever seen is only the largest so far.* When it happened for the first time, it was larger than everything before it as well.
+
+      If you want to know how high the wall has to be, then don’t just ask, “How high was the highest one?” Ask, too, “**What’ll happen if it’s higher than that?**“ At Fukushima, the emergency power was standing down in the cellar.
+  - title: "What a hundred-year flood is"
+    body: |
+      “It’s a *hundred-year flood*.” So we’ll have peace for a hundred years now!
+
+      You know what’s wrong with it. The river has no memory, either. A hundred-year flood is one that has a chance of **one per cent in each single year**. There can be one this year and one next year.
+
+      Work it out with Tuesday’s trick. How likely is it that you’ll have at least one in the thirty years in which you’re paying off your house? 0.99 times itself thirty times is 0.74. So it’s *26 per cent*. One in four. Would you buy a house if somebody told you, “In one case out of four, there’ll be water in the living room”?
+
+      And then there’s something else. The number comes from the past. But rivers *change*. People build on the land where the water used to spread out. They cut down the trees. It gets warmer, and warm air holds more water. What was a hundred-year flood for your grandfather may be a twenty-year one for you.
+
+      In 2022, Nigeria had its worst floods for ten years. According to the authorities, 662 people died, and far more than a million had to leave their homes. After that, too, some people said, “That only comes round once in a generation.” The last one before it had been in *2012*.
+  - title: "Earthquakes keep their books"
+    body: |
+      You’d think that something as wild as an earthquake hadn’t got any rules at all. But it has, and they’re beautiful.
+
+      If you count all of the earthquakes in the world, then you find the following. For each step up on the scale, there are about **ten times fewer**. In a year, there are about 1,500 of around magnitude 5. There are about 130 of around 6. There are about 15 of around 7, and one of 8 or above.
+
+      And with every step, about *thirty-two times* as much energy is let loose. So the few big ones make up for all the thousands of small ones together, and more.
+
+      Do you see what that means? The small and the big ones follow the same rule. **They aren’t two different kinds of thing.** A gigantic earthquake’s an ordinary one that didn’t stop. When it begins, probably not even the earth knows how big it’s going to be.
+
+      With a line like that, you can do something that’s worth its weight in gold. You can estimate from the *small* ones, which happen all the time, how often the big one ought to come, even if you’ve never seen it. Not when! But how often.
+
+      You can do it, too. A business that has had fifty near misses this year isn’t lucky. **It’s been sent the bill in small instalments.** Whoever writes down the small ones needn’t wait for the big one in order to learn something.
+  - title: "One person at a wedding"
+    body: |
+      How many people does somebody with an infectious illness infect? People say, “About three on average.” So you imagine that everybody passes it on to three.
+
+      That’s nearly always wrong. For SARS, in 2003, researchers worked it out exactly. Most people infected **nobody**. A few infected a great many. One man who stayed one night in a hotel in Hong Kong passed it on to more than a dozen others, and they carried it all over the world.
+
+      There are illnesses in which 20 per cent of the infected are responsible for 80 per cent of the infections. *Second country.*
+
+      It changes what you’ve got to do. If everybody infects three, then you’ve got to slow *everyone* down. If it’s a few big occasions that do it, then find **those**: the crowded room without a window, the choir, the wedding with four hundred guests. With one rule for the right places, you can achieve more than with a hundred rules for everybody.
+
+      And it also explains something that puzzled people. In one town, the illness arrived, and nothing happened. In the next, everything broke out. “What did they do right there?” Perhaps nothing at all. *They just hadn’t had the wedding yet.* In the second country, luck looks like merit for a very long time.
+  - title: "Which country am I in?"
+    body: |
+      Now for the practical question. You’re standing before something, and you want to know which of the two rules it follows. Here are five questions.
+
+      **Can one case be bigger than all the rest put together?** One patient’s blood pressure: no. One debtor who doesn’t pay: yes.
+
+      **Is there a wall?** Something that physically can’t be any bigger? Human bodies have one. Amounts of money, rumours and computer viruses haven’t.
+
+      **Does it add up, or does it feed on itself?** If success leads to more success, or a fire to more fire, then you’re in the second.
+
+      **What happened to the average the last time that something big came along?** If one new case shifts the average noticeably, then don’t trust the average.
+
+      **Does everything hang together?** If all of them can fall over at the same time, because they’re all leaning on one another, then you’re in the second, even if each on its own looks harmless.
+
+      And if you aren’t sure? *Then act as if it were the second.* If you’re wrong, you’ve been a bit too careful. In the reverse case, you’re the turkey.
+
+      By the way, the same thing can live in both countries. The number of guests at your restaurant this evening’s from the first one. Whether you’ll still have a restaurant in five years is from the second.
+  - title: "The good giants"
+    body: |
+      Up to now, it’s sounded as if the second country were a horrible place. It isn’t. It’s only one-sided if you’re on the wrong side.
+
+      There are giants there that you’d *like* to meet. The one friend who changes your life. The one photo that everybody sees. The one customer who tells all the others. The one idea out of a hundred. Nearly every great discovery’s of that kind. Penicillin, as you know, came from a dish that had gone mouldy.
+
+      You can’t plan them. But you can arrange your life so that they’ve got a door to come in by. **Put out many small, cheap lines.** Write to people. Go along to things. Show what you make. Try something, stop, and try something else. Each of them costs hardly anything, and nearly all of them bring nothing. And that’s all right! In this country, *you only need one*.
+
+      It’s exactly the other way round with the bad giants. There, you don’t want to have a single door open that a great misfortune could come in by, however small it is.
+
+      So it’s the same rule twice over, only mirrored. **Where the worst case is small and the best case is without limits: do it often. Where the best case is small and the worst case is without limits: don’t do it at all.**
+
+      People often have it exactly the wrong way round. They’re too shy to send a message, and they stand surety for a brother-in-law.
+  - title: "Preparing for something you don’t know"
+    body: |
+      “But if I can’t know *what’s* coming, then how can I prepare for it?”
+
+      You can’t foretell. But you can become *hard to knock over*. That’s something else, and it’s a lot easier.
+
+      You don’t know if it’ll be an illness, a flood, a dismissal or a war. But the same few things help against nearly all of them. **Some money that you don’t touch.** Three months, if you can manage it. **No debts that grow while you sleep.** **More than one thing that you can do.** **People who’d come if you rang them up at three in the morning.** And papers that aren’t all in the same drawer.
+
+      An engineer would say: leave some *slack*. A bridge is built so that it can carry several times as much as will ever drive over it. In good times, that looks like a waste. “Why have we got two nurses on the night shift if hardly anything ever happens?” You remember, from the first week, how somebody who only looks at the average makes everything as tight as possible. It works wonderfully on average.
+
+      **Slack is what you pay so that the unknown doesn’t become the end.** It’s like insurance, only that you don’t need to know what against.
+
+      A house in which every shelf’s full right to the edge looks efficient. Until somebody bumps into it.
+  - title: "The word that explains nothing"
+    body: |
+      The thing with the *black swan* has become famous. For Europeans, all swans were white. They’d seen thousands. Then, in 1697, Dutch sailors came to Australia, and there they were, black ones. Taleb used it as a name for an event that nobody had expected, which changes everything and which everybody explains *afterwards* as if it had been clear from the start.
+
+      It’s a good picture. But since then, the word’s been used as an excuse. “It was a black swan! There was nothing we could do!” Financial crisis: black swan. Pandemic: black swan. The generator breaking down: black swan.
+
+      Taleb himself was furious when the pandemic was called that. Experts had been warning about one for *decades*. There were plans, reports, films. That wasn’t a black swan. It was a completely white one, and someone had put it off until next year.
+
+      So ask, whenever you hear the word: **who didn’t see it coming? Nobody at all? Or only the person who’s speaking?** For the turkey, Christmas was a black swan. For the farmer, it was in the calendar.
+
+      There are critics of the whole idea as well, and you should know that. Some statisticians say that good methods for extreme events have been around for a long time, and that Taleb makes his colleagues look more stupid than they are. That’s probably true. *But the bank in 2007 wasn’t using them, either.*
+  - title: "The opposite mistake"
+    body: |
+      And now I’ve got to protect you from today’s lesson. Somebody who’s just learned about giants sees them everywhere.
+
+      “The plane might crash!” Yes. But then compare it. “The vaccine might have a terrible effect that’ll only show up in twenty years!” In theory. Is there any way in which it could? Has there ever been one like that? “A tiny chance of an infinite catastrophe!” With that sentence, you can forbid *everything*, including getting up in the morning. After all, lying in bed might also…
+
+      You see that it’s yesterday’s St Petersburg game turned upside down. If you put in “infinitely bad”, then every calculation comes out as you want it to.
+
+      What helps is to ask for a **route**. It’s like on Monday with the memory. *By what route would this get so big? What would it feed on?* With an epidemic, there’s a route: one infects two, and those two infect four. With a bank, there’s one: everybody’s lent money to everybody else. With a fire, too. With a broken lift? No. A lift falls down on its own. The others don’t catch it.
+
+      **It’s what can spread that deserves your fear.** Things that stay where they are can be dreadful, but they’ve got a wall.
+
+      The rest belongs to the first country, and you may live there in peace.
+  - title: "When the record falls"
+    body: |
+      One more thing, since you’ll be hearing it on the news all your life: “It’s a new record!”
+
+      Suppose that nothing whatever changes. Every year’s a fresh throw of the same dice. How often would there be a new record? In the first year, always. In the second year, with a chance of one half. In the third, a third. In the tenth, a tenth. So after a hundred years, you’d expect only about **five** records in all, and nearly all of them at the beginning. *Records ought to get rarer and rarer.*
+
+      And that gives you a tool. If records keep falling, year after year, long after the counting began, then the dice have been changed. The hottest year since measuring began? If it were only chance, that would hardly ever happen any more. But the ten hottest years have all been among the last few. *That’s* how you can tell, without knowing anything about physics, that it isn’t simply weather.
+
+      The reverse holds, too. In a new sport, a new app or a new firm, there are records all the time. “Our best month ever!” After four months, that doesn’t mean very much. **At the beginning, everything’s a record.**
+
+      So when somebody says “record”, ask how long they’ve been counting. If it’s three years, then yawn. If it’s a hundred and fifty, then sit up.
+  - title: "Three questions before you go to sleep"
+    body: |
+      Let’s make something out of it that you can use.
+
+      *First*: **what’s the one thing that would throw everything over?** For most people, there are two or three. An illness. A lawsuit. The one person on whom everything depends. The one hard disk. You needn’t brood over it every night. You only need to have looked at it *once*, properly, and done something about the worst of it.
+
+      *Secondly*: **where am I a turkey?** What’s been going so well for so long that I no longer ask why? Who’s feeding me, and what does he get out of it? It’s uncomfortable. But it’s a question that you can only ask *before* Christmas.
+
+      *Thirdly*: **where have I got a line in the water?** What am I doing at the moment that will most probably come to nothing and could possibly become something huge? If you can’t think of anything, then your life’s a little bit too safe. That’s a risk, too. It just doesn’t make any noise.
+
+      Two of them are about the bad giants, and one of them’s about the good ones. I’d recommend that proportion for anybody who’s got children.
+
+      And then really do go to sleep. Because the first country’s still there as well. The sun will rise, the bus will be eight minutes late, and nobody will be four metres tall.
+  - title: "The measuring stick"
+    body: |
+      There’s an old habit in Japan. Along the coast where the tsunamis come, there are stones, some of them hundreds of years old. The people who’d survived put them up at the point the water had reached. On one of them, near the village of Aneyoshi, it says, more or less: *“Do not build your homes below this point.”*
+
+      It was put up after the great wave of 1933, when only a handful of the village had survived. Those who came after them kept to it. In 2011, the water came again. It stopped **about ninety metres short of the stone**. Every house was still standing.
+
+      There’s an entire lesson in it. The people who carved it didn’t know when it would come. They didn’t work anything out. They knew only that it was a country in which there are giants, and that people *forget*. Forty years go by without water. The view down by the sea’s so beautiful. The land’s cheap. And who knows, that old stone…
+
+      Statistics is really a stone like that. **It’s how those who’ve seen it tell those who haven’t.** One lifetime’s too short to have experienced the second country for yourself. You need other people’s lifetimes.
+
+      Tomorrow, it’s Saturday, and we’ll turn to the other side of the same question. Today, it was about people who called something impossible that wasn’t. Tomorrow, it’ll be about a nurse who went to prison because the others thought, “*That can’t be a coincidence.*“
+plain:
+  - "In one kind of world, no single case matters much. In the other, one case can outweigh all the rest together."
+  - "Things that add up have a natural size. Things that feed on themselves don’t."
+  - "The biggest thing you’ve seen is only the biggest so far."
+  - "“It’s never happened before” is a sentence about yesterday. Ask why it’s been going well."
+  - "Take many small chances where you can win a lot and lose a little. Avoid the ones where it’s the other way round."
+terms:
+  - { term: "Fat tail", meaning: "When extreme cases come up far more often than the bell curve would lead you to expect." }
+  - { term: "Pareto principle", meaning: "The observation that a small part of the causes often makes up most of the effect, roughly 80 and 20." }
+  - { term: "Black swan", meaning: "An event that was unexpected to those it hit, had huge consequences, and was explained afterwards as though it had been obvious." }
+  - { term: "Hundred-year flood", meaning: "One with a chance of one per cent in every single year. It isn’t one that comes every hundred years." }
+questions:
+  - { q: "Why does one billionaire change the average wealth in a hall, while one giant hardly changes the average height?", a: "Height has a natural size and a limit. Wealth has none, and one person can have more than all of the others put together." }
+  - { q: "What was the turkey’s mistake?", a: "She took a long run of good days as proof that it’d go on. She never asked why she was being fed." }
+  - { q: "“We had a hundred-year flood last year, so we’re safe now.” What’s wrong with that?", a: "The chance is one per cent every year, whatever happened last year. Over thirty years, that makes about one in four." }
+  - { q: "What does it tell you if something happens that a model gives once in a billion years?", a: "Most likely that the model is wrong. It’s far more common for a model to be wrong than for something like that to happen." }
+  - { q: "How do you prepare for something you can’t foresee?", a: "By being hard to knock over: savings, no growing debts, more than one skill, people you can rely on, and some slack." }
+recall:
+  - { prompt: "Name three questions that show whether you’re in the world of extremes.", answer: "Can one case be bigger than all the rest together? Is there a physical limit? Does it feed on itself?" }
+  - { prompt: "What did the stone at Aneyoshi say, and what happened in 2011?", answer: "It told people not to build below that point. The village had kept to it, and the wave stopped below the houses." }

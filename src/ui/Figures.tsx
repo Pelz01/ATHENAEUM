@@ -200,4 +200,17 @@ export const FIGURES: Record<FigureName, ReactNode> = {
         <text x={year(20)} y="304" textAnchor="middle">Years</text>
       </Art></Fig>
   ),
+  blindspot: (
+    <Fig caption="Close your left eye and look at the cross. Move slowly closer or further away until the dot disappears.">
+      <Art h={110} label="A cross on the left and a black dot on the right, with empty space between them.">
+        <path d="M26 55 H54 M40 41 V69" stroke={INK} strokeWidth="3.5" strokeLinecap="round" /><circle cx="326" cy="55" r="13" fill={INK} />
+      </Art></Fig>
+  ),
+  mullerlyer: (
+    <Fig caption="The two long lines are exactly the same length. Lay a piece of paper beside them.">
+      <Art h={150} label="Two horizontal lines of the same length. The upper one has small arms that open outwards at each end, and looks longer. The lower one has arms that fold inwards, and looks shorter.">
+        <path d="M78 40 H298 M56 18 L78 40 L56 62 M320 18 L298 40 L320 62" fill="none" stroke={INK} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M78 112 H298 M100 90 L78 112 L100 134 M276 90 L298 112 L276 134" fill="none" stroke={INK} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      </Art></Fig>
+  ),
 }

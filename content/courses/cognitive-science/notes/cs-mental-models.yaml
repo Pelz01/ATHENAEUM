@@ -1,0 +1,231 @@
+id: cs-mental-models
+week: 2
+day: 1
+title: "The small world in your head"
+question: "What do I think will happen next, and where did I get that from?"
+why: "You carry a small working copy of the world about with you, and you use it to see what would happen before it does. It’s one of the best things that a mind can do. It’s also where many of our most stubborn mistakes live, because the copy feels exactly like the world."
+minutes: 24
+sources: [naive-physics, mccloskey-1980, impetus-theory, mental-models, thermostat-kempton, johnson-laird]
+parts:
+  - title: "How many windows are there?"
+    body: |
+      How many windows does your home have? Don’t look round. Just work it out.
+
+      What did you do? Most people say that they *walked through it*. You stood in the front room and counted: one, two. You went down the passage. The kitchen, one. You turned round to see the one behind you.
+
+      But you didn’t go anywhere. There was nothing in front of you, no passage, no kitchen. You’ve got something in your head that’s enough like your home for you to walk about in it. And notice this: you’d probably never *learned* the number. Nobody had asked. The answer wasn’t stored. You **made** it, by running something.
+
+      In 1943, a young Scottish psychologist called Kenneth Craik described this. He suggested that the mind carries a *small-scale model* of the outside world and of its own possible actions. With it, you can try out several things, decide which is the best, and act on the future before it arrives. He was killed in a road accident two years later, at thirty-one. His little book was hardly noticed at the time. Today, it’s seen as one of the starting points of our subject.
+
+      We call them **mental models**. This week, we’re going to watch the mind at work, and this is the bench that it works on.
+  - title: "What a model lets you do"
+    body: |
+      Think about what it’s worth to have such a thing.
+
+      You’re carrying a table through a door. Before you’ve lifted it, you know that it won’t go through the right way up, and that it’ll have to be turned on its side with the legs first. You’ve *tried* it, and nothing got scratched.
+
+      You’re about to say something to your brother. You hear yourself saying it. You see his face. You decide to say something else.
+
+      You’re crossing the road. In your head, that car is already *here*. So you wait.
+
+      A creature without a model can only learn by doing. It has to hit its head in order to find out that the wall is hard. A creature that has one can let its ideas die instead of dying itself. That’s how the philosopher Karl Popper liked to put it: we can let our guesses die in our place.
+
+      And you build them out of almost nothing. I say: “The fork’s to the left of the plate. The knife’s to the right of the plate. The glass is above the knife.” Now tell me: is the fork to the left of the glass? Yes, it is. I never said so. You didn’t work it out by logic, line by line. You *laid the table*, and then you looked.
+
+      The psychologist Philip Johnson-Laird has spent his life studying this. He thinks that it’s how we do most of our reasoning. We don’t use rules, as in a logic book. We picture a situation in which everything we’ve been told is true, and we look at what else is true in it.
+  - title: "Where reasoning goes wrong"
+    body: |
+      If that’s how we reason, then we ought to go wrong in a certain way. We’d go wrong when there’s **more than one** situation that fits, and we’ve pictured only one of them.
+
+      Try this:
+
+      > The fork is to the left of the plate. The fork is to the left of the spoon.
+
+      Is the plate to the left of the spoon? You may have laid the table like this: fork, plate, spoon. Then the answer’s yes. But you could also have laid it: fork, spoon, plate. Everything I said would still be true. So the honest answer is “I can’t tell.”
+
+      Most of our bad reasoning is of this sort. It isn’t that we’ve broken a law of logic. **We’ve built one world, looked at it, and forgotten that there were others.**
+
+      An invented example. Kemi’s phone has been switched off since this morning. Her sister sees it all before her: the bus, the accident, the hospital. Every single thing that she knows *fits*. It fits so well that she’s in tears. But a flat battery would fit as well. So would a stolen phone, a meeting, or a film. She’s got one table laid, and it’s laid beautifully.
+
+      So here’s the most useful sentence in today’s lesson. When a picture explains everything, and you feel quite sure, say to yourself: **“That’s one way. What’s another one that would look exactly the same from here?”** You needn’t believe the second one. It’s enough that it’s there. It takes the first one down from a fact to a possibility.
+  - title: "The ball that leaves the tube"
+    body: |
+      Now let’s look at what’s in these models. Take a piece of tube that’s been bent into a curve, like a question mark lying down on the floor. You’re looking at it from above. A ball is pushed in at one end, runs round through the curve, and shoots out at the other end. What path does it take *after it’s come out*?
+
+      Do it in your head. Watch the ball.
+
+      In 1980, Michael McCloskey, Alfonso Caramazza and Bert Green put this to American college students, and asked them to draw the path. A large number of them drew a **curve**. They thought that the ball, having got used to going round, would go on going round for a while, and would then gradually straighten out.
+
+      It doesn’t. As soon as it’s out of the tube, it goes *straight*, in the direction that it had at the moment of leaving. It was the wall of the tube that had been making it turn. There’s no wall any more. A ball doesn’t have habits.
+
+      What’s interesting is that quite a few of those students had taken physics at school. They could have written down the law: a moving thing goes on in a straight line unless something acts on it. They’d passed the exam. **And when they closed their eyes, the ball curved.**
+
+      You know why, from last week. The law had gone into one store, and the ball was living in another.
+  - title: "The bomb and the runner"
+    body: |
+      Here’s another one. A plane’s flying along, straight and level. It lets go of a heavy box. Where does the box come down?
+
+      Many people say, “Straight down, underneath the place where it was let go.” Some even think that it goes a little *backwards*. You can almost see it.
+
+      But the box had been in the plane. It was travelling forwards just as fast as the plane was, and when it’s let go, nobody has told it to stop. So it goes on forwards *while* it falls. If there were no air to hold it back, it’d be exactly underneath the plane all the way down. It lands a long way further on.
+
+      You can test it. Walk quickly across a room with a ball or an orange in your hand, and let it drop onto a spot on the floor as you pass. Don’t throw it. Just open your hand. If you let go when you’re right above the spot, you’ll miss it. The orange comes with you.
+
+      People have been studied while they did just this. They were asked to walk along and drop a ball so that it would hit a mark, and a good number of them waited until they were directly above it.
+
+      Isn’t that astonishing? You’ve been walking about with things in your hands since you were one year old. You’ve dropped thousands of them. *Every one of them has gone forwards.* You’ve seen it, over and over. And nobody noticed, because what you **saw** was corrected, on the way in, by what you “knew”.
+  - title: "You think like a scholar from Paris"
+    body: |
+      Is it just ignorance, then? Do people simply have no idea?
+
+      No, and this is the best part. The mistakes aren’t scattered about at random. They hang together. People who study them have found that behind the mistakes, there’s a proper **theory**. It goes like this:
+
+      > When you push something, you put a sort of force *into* it. That force keeps it going. Little by little, the force runs out, and then the thing stops, or falls.
+
+      You’ll probably feel that this is simply true. You throw a ball. Your arm gives it something. When it’s used up, the ball comes down.
+
+      And it’s exactly what the cleverest people in Europe believed for hundreds of years. In the 1300s, a scholar in Paris named Jean Buridan worked it out in detail. He called that something **impetus**. Before him, there was John Philoponus in Alexandria in the 500s, and in between, scholars such as Ibn Sina in Persia thought along similar lines. It was a great step forward, compared to what Aristotle had said. It took a Galileo and a Newton to get beyond it.
+
+      The students had never heard of Buridan. They’d built his theory again by themselves, out of the same everyday experience: *things that you push stop moving after a while.* In a world with rubbing and air, that’s what it looks like. It took one of the greatest minds in history to see that stopping is the thing that needs a cause, and not moving.
+
+      So don’t be ashamed of the curved ball. **You’re in the company of eight hundred years of good thinkers.** But notice that a theory can be in your head, neat and complete, without your ever having been told that it’s there.
+  - title: "Two theories of a thermostat"
+    body: |
+      It isn’t only about physics. We have such theories about everything we use, and they decide what we do with it.
+
+      In the 1980s, an American anthropologist, Willett Kempton, asked ordinary people how the thermostat for the heating in their homes worked. We don’t have many heaters here, so think of an air conditioner. You come home, it’s terribly hot, and you’d like to be cool *quickly*. The room ought to be at 24 degrees. Do you set it to 24, or to 16?
+
+      Plenty of people set it to 16. Behind that is a model: the control is like a **tap**. The further I turn it, the more cold comes out.
+
+      But with most ordinary machines, it doesn’t work like that. The control is a **switch with an eye on the thermometer**. The machine is either blowing cold or it isn’t. The number says only *when it should stop*. Set to 16, it’ll cool the room no faster than if you’d set it to 24. It just won’t stop when you’re comfortable. An hour later you’re freezing, and the bill’s larger. (Some modern ones do work harder when there’s further to go, so there’s a grain of truth in the tap for those.)
+
+      Kempton found that both theories were common. And people with the tap theory weren’t stupid. It’s a good theory *for taps*, for gas cookers, and for the pedal in a car.
+
+      What I like about it is that you’d never discover the mistake. You turn it to 16. The room gets cool. “You see? It works.” **A wrong model that gives you what you wanted will be with you for life.**
+  - title: "The model of your own body"
+    body: |
+      It’s the same with matters that are more serious than a cool room.
+
+      Ask people what a *fever* is, and why you should or shouldn’t drink cold water with it. Ask what high blood pressure is. Many people picture it as something that you’d **feel**: a tension, a headache, being worked up. The name itself suggests it. And in that model, it’s perfectly sensible to take the tablets on the days when you’re feeling tense, and to leave them out when you’re well.
+
+      But as a rule, high blood pressure can’t be felt at all. That’s what makes it so dangerous. The person who’s stopped taking their tablets isn’t being careless or stubborn. They’ve got a clear picture, and they’re acting on it.
+
+      A doctor who says only, “You must take it every day!” has given an order that doesn’t fit the picture. It’ll last for about two weeks. A doctor who asks, “What do you think is happening in your body?”, and listens, and then says, “I see why you’d think so. But it’s more like water in an old pipe. The pressure’s wearing the pipe away, and you don’t hear a thing,” has done something else. She’s changed the model. Then the tablets take care of themselves.
+
+      You can use this wherever somebody goes on doing the wrong thing, although they’ve been told a hundred times. A hundred and one won’t help. Ask them **how they think it works.** Then be quiet, and be prepared for a surprise.
+  - title: "How to find out what’s in there"
+    body: |
+      The trouble with your own models is that they don’t feel like models. They feel like the world. So how do you get at them? Here are four ways, and none takes longer than a couple of minutes.
+
+      **Predict, out loud, before you look.** “I think that it’ll take twenty minutes.” “I think she’ll say no.” If you predict only in general (“it might take a while”), then you’ll never be wrong, and you’ll never learn anything. It’s only the *clear* prediction that can come back to you with a bruise.
+
+      **Ask what would happen if you changed one thing.** If you know how something works, you can say what would follow if this part were bigger, or slower, or missing. If you’ve only got a slogan, you can’t. What would happen to the price of tomatoes if the road to Jos were closed for a week? What if there were twice as many buses, and the same number of people?
+
+      **Go to the edges.** What if it were *zero*? What if it were enormous? If there are no customers at all, what does the business still have to pay? If *everybody* did it, what would happen then? At the edges, a bad model starts to say silly things.
+
+      **Be surprised, and don’t waste it.** Surprise is the sound of a model hitting the world. We usually hurry past it. “Funny, I thought it was shut on Mondays.” Stop for ten seconds. *What did I believe, that made me expect something else?* That’s the only moment at which the thing shows itself.
+  - title: "When you’ve got two at once"
+    body: |
+      You might think that once somebody has learned the right model, the wrong one goes away. It doesn’t seem to.
+
+      Give adults a list of statements and ask them to say “true” or “false” as quickly as they can. “The moon goes round the earth.” True, straight away. “The earth goes round the sun.” True, but it takes them a little longer, although they’ve known it since they were children. “A stone that’s thrown and a stone that’s been dropped are both pulled down by the same force.” It’s slow, and there are more mistakes. It’s slow wherever science says one thing and early experience says another. **The old picture’s still there, and it has to be held back.** Even professional scientists show it, when they’re hurried.
+
+      It’s rather like moving house. You’ve lived at the new place for a year. Then, one evening, when you’re tired and thinking about something else, you find that you’ve driven to the old one.
+
+      There’s something kind in this, and something useful as well. If you’ve really understood that a thing isn’t so, and catch yourself acting as if it were, then you haven’t failed. The old one got there first, because it was in a hurry. So don’t try to pull it out. Learn **when it comes back**: when you’re tired, when you’re rushed, when you’re upset. On those days, check the important things twice.
+
+      And be patient with someone who agreed with you completely last night, and who’s saying the old thing again this morning.
+  - title: "The mechanic who thinks in pictures"
+    body: |
+      Let me show you what a *good* model looks like while it’s working, with an invented mechanic called Baba Sule.
+
+      A customer drives in. “It’s making a noise.” Sule doesn’t open the bonnet. He asks, “When you turn left, or when you turn right?” Only left. “When it’s cold, or all the time?” All the time. “Does it get quicker when you go faster?” Yes. He nods, and goes straight to the front wheel on the right-hand side.
+
+      To the customer, it looks like magic. But look at the questions. Each of them splits the possible worlds in two. If it only happens on a left turn, the car’s leaning on its right side, so it’s something that suffers when there’s weight on it. If it gets quicker with the speed, then it’s something that goes round with the wheel, and not with the engine. He’s *running the car in his head*, with this part broken, and then with that one, and listening to which of them would make that noise.
+
+      His apprentice does it differently. He changes the parts one after another until the noise stops. He’ll get there as well. It’ll take him two days, and the customer will pay for four parts that were perfectly good.
+
+      That’s the difference between having a list and having a model. **With a list, you can only try what’s on it. With a model, you can ask a question that nobody’s asked before, and know what the answer would mean.** It’s what makes a good doctor, a good electrician, and a good parent. “Does he do it at school as well, or only at home?”
+  - title: "Good models are wrong in the right places"
+    body: |
+      Up to now, I’ve been talking as if models were either right or wrong. But no model is *right*. It’s small, and the world’s large. Something has to be left out.
+
+      A map of Lagos that showed everything would have to be as large as Lagos, and you couldn’t fold it up. The map of a city’s trains shows the stations in the right order, with neat straight lines and even spaces, and it’s false in almost every other way. It gets the distances wrong, and the directions wrong, and it’s *better* because of that. When you’re in a train, all you need to know is where to change.
+
+      So the question isn’t, “Is my picture true?” It’s, “**What is it for, and where does it stop?**“ The earth is flat, as far as building a house is concerned. It’s round if you want to fly to New York. Someone who builds a kitchen while allowing for the curve of the earth isn’t more scientific. They’re just slow.
+
+      You’ve got a model of your mother, and it’s a very good one. It tells you what she’ll say when you come home late. It doesn’t tell you what she was like at nineteen, or what she’s afraid of at night. If you ever find that you’re quite sure what someone will say, and you stop asking them, then it’s the model that you’re living with, and not your mother.
+  - title: "Sharing one"
+    body: |
+      Things get much more interesting when two people have to work together, because then there are two models, and nobody can see the other one’s.
+
+      Imagine two people who are carrying a sofa down the stairs. “Turn it!” says one of them. The other turns it, the other way. They’ve got two different pictures of what “turn” means. For a sofa, that costs you a scratch. For a company, it can cost years.
+
+      An invented example. Two friends open a restaurant. In Femi’s picture, a restaurant is a *place*: people come for the evening, the light’s low, and nobody’s in a hurry. In Zainab’s picture, it’s a *kitchen*: good food, quickly out of the door, two hundred plates a day. They argue about chairs, about music, and about the printing on the bags. Every argument’s about something small. After eight months, they can hardly look at each other. And neither of them has ever said out loud what they think a restaurant **is**.
+
+      They’d have needed one afternoon and a big sheet of paper. “Draw it. Show me a Friday at eight o’clock. Who comes in? What happens then?” It’s hard to hide a model when you have to draw it. You’ve met this before, with the bicycle.
+
+      If you find that you’re quarrelling with somebody again and again over little things, that’s a sign. It’s probably one big thing, and it’s sitting where neither of you can see it.
+  - title: "A model of somebody else’s model"
+    body: |
+      There’s a step further up that only people seem to be really good at. You’ve got a model of the world. You’ve also got a model of *other people*. And inside that, there’s a model of **what they think the world is like**.
+
+      You’re hiding a present for your wife. You know that it’s in the wardrobe. You know that she *thinks* the wardrobe’s full of old coats. You know that she knows that you’re up to something. So you look in the wrong direction on purpose, when she comes in.
+
+      That’s three floors, one on top of the other, and you did it without any effort. Every joke, every bargain and every surprise party needs it. We’ll see on the sixth day of this week how small children get there, and that there’s a clear moment before which they can’t.
+
+      It’s also the thing that most often breaks down at work. “But I told them!” You told them something that makes sense *in your picture*. What does it look like in theirs? People who teach well, sell well or lead well don’t necessarily know more than others. They’ve got a better copy of the inside of the other person’s head. And they keep it fresh, by asking.
+  - title: "What stories do to your model"
+    body: |
+      There’s one more way in which these small worlds get into your head, and it’s the most pleasant.
+
+      When you read a story, you don’t store sentences. You *build the place*. Researchers have shown it with little tricks. If a person in the story puts on a sweatshirt and then goes for a run, readers recognise the word “sweatshirt” faster than if the person had taken it off and left it behind. The words on the page are nearly the same. But in one of them, the sweatshirt has gone along on the run, and so it’s still in the picture.
+
+      That’s why you can have “been” in places where you’ve never set foot. It’s why a good novel can leave you knowing something about being a widow, or a soldier, or poor. You’ve run a small world for a few evenings, and part of it stays.
+
+      But a film does the same, and the world inside a film was built to be exciting. If most of the courts, hospitals and police stations that you’ve ever been in were on a screen, then your model of a court is a *television* court. People who’ve sat on real juries were sometimes disappointed that nobody did a laboratory test in ten minutes. And if all that somebody’s ever seen of your continent was three minutes of news, they’ve got a model of it, too. They’ll be surprised that you have traffic jams.
+
+      It’s a fair question to ask about anything that you’re sure of. *Have I been there? Or have I seen it?*
+  - title: "When the model talks you out of looking"
+    body: |
+      I’d like to add one danger, since it grows as you get better.
+
+      A beginner has a poor model and knows it, so a beginner looks. After twenty years, you’ve got a wonderful model. You hardly need to look any more. You hear three words of the story, and you’ve already seen the end.
+
+      Most of the time, you’ll be right. That’s just what makes it dangerous. The doctor who’s seen four thousand cases of malaria hears “fever and headache”, and writes the prescription before the patient has sat down. For the four thousand and first, that’s fine as well. And then one day it isn’t malaria. The signs were all there. The patient even said, “But, Doctor, my neck’s so stiff.” It went past, because the film was already running.
+
+      There’s a simple habit that helps, and you’ll find it among the best people in many trades. **Let the other person finish.** Then ask one question to which you *don’t* know the answer. It costs a minute. It keeps a window open in the wall, so that the world can still get in.
+  - title: "Your turn at the bench"
+    body: |
+      Let’s finish with something that you can carry out of the door.
+
+      You’ve got a small world in your head. It isn’t a luxury. Without it, you couldn’t cross a road or finish a sentence. It was built out of what you’ve lived through, what you’ve been told, and what you’ve filled in. It runs quickly and quietly. **And it uses the same light and the same colours as the real thing**, so there’s no line round it saying “this is only the model”.
+
+      You can’t put it down. But you can do three things with it that make a real difference.
+
+      1. **Let it say something definite**, so that it can be wrong.
+      2. **Lay the table twice**, when it matters.
+      3. **When something surprises you, ask what you’d believed.**
+
+      If you do only the third, then you’ll be ahead of most people. The world’s very generous with its corrections. It hands them out all day long, free of charge. Most of them are returned unopened, with “That’s funny” on the envelope.
+
+      Tomorrow, we’ll take the model and give it a problem that it can’t solve.
+plain:
+  - "You think by running a small copy of the world in your head and looking at what happens there."
+  - "Bad reasoning often comes from building one picture that fits and forgetting that others would fit as well."
+  - "Our untaught ideas about how things move form a real theory, much like one that scholars held for centuries."
+  - "To change what somebody does, find out how they think the thing works. Repeating the order won’t help."
+  - "A surprise is the moment at which you can see your own model, so it’s worth stopping for."
+terms:
+  - { term: "Mental model", meaning: "A small working picture of some part of the world, which you can run in your head to see what would happen." }
+  - { term: "Naive physics", meaning: "The untaught beliefs that people have about how objects move and behave." }
+  - { term: "Impetus", meaning: "The old idea that a push puts a force into an object, which keeps it going until it’s used up. It feels true, and it’s wrong." }
+questions:
+  - { q: "Students who’d passed physics still drew a curved path for the ball. How’s that possible?", a: "The law was stored as something that they could say. The picture that they ran in their heads came from everyday experience, and it hadn’t been changed." }
+  - { q: "Kemi’s sister is sure that there’s been an accident, as everything fits. What should she ask herself?", a: "What else would look exactly the same from where she’s standing? A flat battery would fit all the facts just as well." }
+  - { q: "Why does somebody go on setting the air conditioner to 16 degrees for years?", a: "They think that the control works like a tap. The room does get cool, so nothing ever tells them that the model’s wrong." }
+  - { q: "A map that leaves out most of the city is better than one that shows everything. Why?", a: "A model is for something. The train map drops what you don’t need and keeps the order of the stations, which is what you do need." }
+  - { q: "Two partners keep on quarrelling about small things. What might be underneath?", a: "They may have two different models of what they’re building, and have never said so. Drawing or describing one ordinary day in detail would bring it out." }
+recall:
+  - { prompt: "What path does the ball take when it leaves the curved tube, and what do many people expect?", answer: "It goes straight on in the direction it had at the end of the tube. Many people expect it to go on curving for a while." }
+  - { prompt: "What did Kenneth Craik suggest about the mind?", answer: "That it carries a small-scale model of the world, with which it can try out possible actions and react to things before they happen." }

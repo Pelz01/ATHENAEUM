@@ -1,0 +1,221 @@
+id: cs-distributed
+week: 3
+day: 2
+title: "The ship that thinks"
+question: "Can a group know something that none of its members knows?"
+why: "No single person can steer a large ship into a harbour. No one in the cockpit has all of the speeds in their head. And yet it works, hundreds of thousands of times a day. So who’s doing the thinking? Today you’ll learn to look at a family, an office or a kitchen as if it were one mind."
+minutes: 23
+sources: [hutchins-cockpit, cognition-in-the-wild, distributed-cognition, transactive-memory, wegner-1991, mars-orbiter]
+parts:
+  - title: "Forty tonnes, two hundred people, and a number"
+    body: |
+      An aeroplane’s coming in to land. It mustn’t be too fast, or the runway will be too short. It mustn’t be too slow, or it’ll fall out of the sky. The right speed depends on how heavy it is on that day, and it’s got to be flown to within a few knots. On the way down, the shape of the wings is changed several times, and for each shape there’s another speed.
+
+      So where are these speeds? Who’s got them?
+
+      You’d say, “The pilot, in their head.” In the 1980s, Edwin Hutchins sat in the cockpit and watched. He’s an anthropologist. He’d studied law cases on the Trobriand Islands, he’s got a pilot’s licence, and he wanted to know how work’s done *in the wild*, and not in the laboratory.
+
+      What he saw was this. There’s a book of cards, one for each weight. The crew read off the weight and pull out the right card. One of them props it up where both can see it. Then they move little markers on the edge of the speed dial, one for each of the speeds. They’re called **speed bugs**. After that, one flies, and the other calls out.
+
+      And during the landing itself, nobody needs to remember a *number* at all. The pilot only looks to see if the needle’s next to the marker. **A task for the memory has been turned into a task for the eye.**
+  - title: "Who remembers?"
+    body: |
+      Hutchins gave his article a title that you should read twice. *How a Cockpit Remembers Its Speeds.*
+
+      It doesn’t say how a *pilot* remembers. It says how a **cockpit** does.
+
+      People had said to him that the markers are a memory aid for the pilots. No, he said. They don’t help the pilots to remember. The pilots *don’t* remember. If you ask them after the landing what the speed was, they’ve often got no idea. And yet the speeds were there the whole time, exactly right, at the moment when they were needed. So *something* remembered them. It was only that the something was made up of two people, a book of cards, four little markers, and the habit of saying certain words out loud at certain times.
+
+      Look for the memory in any one of those, and you won’t find it. The card doesn’t know what’s being landed. The markers don’t know what they mean. It’s like looking for the word in one of its letters.
+
+      Yesterday, we asked whether *one* person’s mind reaches out as far as their notebook. Today, it’s gone a step further. There isn’t any centre here. There’s no Otto. **There’s a system, and the people are parts of it.** It’s called *distributed cognition*.
+  - title: "The ship"
+    body: |
+      Hutchins’ great book about it is called *Cognition in the Wild*, and it takes place on a ship of the American navy, a helicopter carrier about a hundred and eighty metres long.
+
+      A ship like that can’t stop. It weighs thousands upon thousands of tonnes. If you want it to turn, you’ve got to begin long before. So you’ve always got to know where you are, and in a narrow harbour entrance, you’ve got to know it again every few minutes.
+
+      How did they do that, before there were satellites? On each side of the ship, there’s a person with an instrument through which they look for a landmark: a church tower, a lighthouse. They read off the *direction*, and call it down a telephone. Inside, somebody puts it down, with the time. Somebody else lays a ruler on the chart, and draws a line in that direction from the lighthouse. We must be somewhere on this line. Then a second one, from the tower. A third. **Where the three lines cross, there we are.** Then a little further on: where will we be in three minutes? And what should we look for then? That’s called back up to the two who are outside.
+
+      Now ask, who *knows* where the ship is? The one outside knows that a tower’s at 237 degrees. What use is that to him? He hasn’t got a chart. The one inside has got a chart, and can’t see a tower. The one at the wheel does what he’s told. **The position isn’t in any one of them.** It comes about *in between*, over and over, every three minutes, on a sheet of paper.
+  - title: "What travels round"
+    body: |
+      If you want to understand such a system, there’s a way of going about it that’s surprisingly simple. **Follow the piece of information.** Don’t ask who’s clever. Ask: where does it come in? What’s it made into? Where does it wait? Who picks it up?
+
+      The direction of a tower begins as an *angle between a ship and a stone*. It becomes a figure on an instrument. It becomes a *word*, in a telephone. It becomes a figure in a book. It becomes a *line* on a chart. It becomes a point. It becomes a word again: “Two degrees to port!” It becomes a movement of a hand. And then the ship turns.
+
+      At each step, it’s changed its form. And that’s no accident. **In each form, something different is easy.** As a figure, it can be shouted across a noise. As a line, it can be crossed with another line. Try to cross two *numbers* in your head! The clever part of navigation isn’t inside anybody. It’s in the *chart*. Whoever invented it, hundreds of years ago, solved one of the most difficult calculations that there is by turning it into something that you can do with a ruler.
+
+      You can do this in any place where people work together. In a restaurant, an order begins as a *wish*. It becomes a word, then a scribble, then a slip on a rail, then a pan on the fire. Where does it get lost? Nearly always at the same spot: **where it changes its form.** “I said *without* onions!” She did say it. It just didn’t survive the scribble.
+  - title: "Knowing who knows"
+    body: |
+      Let’s go into a smaller system, one that you live in: a couple, a family, or two old friends.
+
+      “When was it that we were in Abeokuta?” “Ask Dele, he knows things like that.” Dele can’t cook. But he knows that Mum’s got the recipe.
+
+      In 1985, the psychologist Daniel Wegner gave it a name: **transactive memory**. Two people who’ve been living together for a long time don’t both keep everything. They divide it up. One’s got the birthdays, and the other’s got the bank. And each of them has got something else as well, and it’s the most important part of all: a *list of who has got what*.
+
+      It’s an enormous gain. Each of you has got nearly the memory of two. All that you need to pay for it is to know whom you’ve got to ask.
+
+      Wegner tested it with 59 couples who’d been together for at least three months. They were to learn as much as possible from a list, each for themselves, without talking to each other. Some were tested with their own partner. Others were paired up with a stranger. **The real couples remembered more.** Without a word, each of them had left aside whatever belonged to the other.
+
+      But when the researchers told them how to share it out (“*You* do food, and *you* do history”), it was the other way round. Now the real couples were *worse* than the strangers. They’d got an order already, one that had grown up over time and that nobody had ever put into words. The new one ran straight across it.
+  - title: "When half of the memory goes"
+    body: |
+      Once you know that, you’ll understand better what it means when somebody dies, or leaves.
+
+      People say, “I feel as if I’d lost a part of myself.” We take it for a figure of speech. Wegner would say: in a certain way, it’s **quite literally true**. She’d kept half of their life. What was the name of the little place by the sea? What did our son say when he first saw snow? You’d never made a note of it. You had *her*. You reach out for it, in the evening, and there’s nothing there.
+
+      It’s what makes the first months so confusing. It isn’t only the sorrow. You suddenly don’t know how things work. You stand before the washing machine. Somebody asks when the insurance has to be paid, and *there’s nobody there who knows it*.
+
+      It works on a large scale as well. A firm lets go of forty older employees in order to save money. On paper, everything’s been documented. Three months later, a machine stops. “Who knows about that one?” “Musa did.” It wasn’t in the documents that Musa knew it, for nobody had thought that it was something that one could *know*.
+
+      So there’s something here for you to do, and it isn’t sad. If there’s somebody who’s got half of your world, then ask them now and then to tell you about it, even if you don’t need it at the moment. And if there’s something that only *you* know, about the money, the keys, the medicines, or what your grandfather was called, then tell somebody. You’re a memory. You aren’t only a person who’s got one.
+  - title: "How a system goes wrong"
+    body: |
+      Systems make mistakes in quite a different way from people. If you know that, you’ll stop looking for the guilty one.
+
+      In September 1999, a spacecraft reached Mars after nine months’ travel, was supposed to go into orbit, and was never heard from again. It had cost more than a hundred million dollars. What had happened? One of the teams had supplied its figures in *pounds*, the American unit of force. The other team’s program had taken them for *newtons*. There’s a factor of about four and a half between them. On every correction of the course, it had been a tiny bit out. In the end, the spacecraft came much too close to the planet.
+
+      Who was stupid there? Nobody. Every one of them could calculate. In *each* of the two buildings, everything was right. The mistake was **in between**. It lay in a place that didn’t belong to anybody.
+
+      And there’d been signs. Some of the navigators had noticed that something wasn’t quite as it should be. They’d said so, and, according to the report, they hadn’t gone through the proper channels, and it had petered out. *One part of the system knew. The system didn’t.*
+
+      You’ll find it in every hospital, in every family, in every government. “But I *told* you!” “But not that it was *urgent*!” After something’s gone wrong, we ask, “Who was it?” It’s the easy question. The better one is: **“Where was it lost, between whom and whom, and what would have caught it?”**
+  - title: "Say it back"
+    body: |
+      What do people do, then, when it really matters? They’ve come up with some astonishingly simple things.
+
+      **Repeat.** The tower says, “Descend to four thousand.” The pilot says, “Descending to four thousand.” It sounds silly. It costs two seconds. And whenever he says “*three* thousand”, the other one hears it.
+
+      **Say it out loud, even if everybody can see it.** In the cockpit, one says, “Gear down,” although the other one’s sitting beside them. What’s been said belongs to both.
+
+      **Do it twice, in two different ways.** One counts the swabs before the operation, and another counts them afterwards. The figures have to agree.
+
+      **Hang it where everyone can see it.** In the kitchen, the slip stays on the rail until the plate’s gone out. Nobody needs to ask, “What about table four?” You can *see* it.
+
+      **Let the least important person speak.** In some terrible plane crashes, the younger officer had seen it coming, and had only dared to hint at it. “Perhaps we ought to look at the weather, Captain?” Since then, crews have been trained in it. The older one’s got to learn to ask. The younger one’s got to learn to say it so that it can’t be missed.
+
+      You’ll have noticed that not one of these makes anybody cleverer. They all look after the *gaps*. In a system, it isn’t mainly the heads that need improving. It’s the places where one hands something over to another.
+  - title: "A kitchen on a Friday evening"
+    body: |
+      Let’s go back to Mama Ronke’s canteen, with our new eyes. On the first day, we were admiring everything that goes on in *her* head. Now look again. How much of it’s really in there?
+
+      There are four orders. They’re on the counter: a slip of paper under each of the four spoons. She turns over a spoon when it’s gone out. *The counter’s remembering.*
+
+      The pots are in the same order as the plates go out: rice, stew, meat, greens. She only needs to move along from left to right. *The row’s thinking.*
+
+      The girl at the till calls out, “Two swallow, one without pepper!” Ronke calls back, “One without pepper!” *The calling-back is checking.*
+
+      Behind her, there’s an old clock that’s ten minutes fast. She’s never put it right. She knows that when it says one, the office people are coming. *The clock’s warning her.*
+
+      If Ronke’s ill, her sister comes and takes over. She’s just as good a cook. And it’s chaos. “How do you manage it?” she asks in the evening, dead tired. Ronke doesn’t know. “I just do it.” She’d never thought that half of what she can do is *standing about in the kitchen*, and that nobody had told her sister what the spoons mean.
+
+      Before you hire somebody because they were brilliant elsewhere, think of that. **How much of it did they bring along with them, and how much of it was the kitchen?** Researchers who’ve followed star analysts from one bank to another have found that many of them stopped shining for years.
+  - title: "Is it really a mind?"
+    body: |
+      Now a philosopher clears their throat. “That’s all very nice. But a cockpit doesn’t *remember*. It’s a manner of speaking. There are two people there who think, and some cards.”
+
+      There’s something in that. A cockpit isn’t afraid. It doesn’t notice anything. If you ask, “Is there anything that it’s like to be a cockpit?”, then the answer’s surely no. In the lesson about machines, we took four questions apart. For the first, *Does it do the job?*, the cockpit gets full marks. For the second, *By what steps?*, it’s got a real answer. For the last, *Is anybody there?*: only the two with the headphones on.
+
+      Hutchins didn’t claim any more than that, either. He said: if you want to understand **how the job gets done**, then you’ve got to take the whole cockpit. Anyone who looks only at the pilots will be puzzled about how they can remember so much. And they’ll be tempted to put things into their heads that aren’t in there at all.
+
+      And then he turned it round, and that’s the part that I find best. When people said “the mind’s a computer”, they were taking as their model something in which signs are moved about according to rules. But where had they got that from? A computer was made after the pattern of *a person who’s working with paper and pencil, together with others*. **It was never a picture of what goes on in one head.** It was a picture of an office.
+  - title: "Your own ship"
+    body: |
+      Let’s make something out of it. Think of a place where you’re part of a system: at home, in a shop, in a team. Go through these five questions. You’ll find something, I promise you.
+
+      **What has it got to know, in order to work?** Not you: *it*. Who’s coming when, what’s running out, what’s been promised to whom.
+
+      **Where’s that kept?** In somebody’s head? On a wall? In a chat, four hundred messages up?
+
+      **Who’d have to be ill for it to stop?** If there’s one person, then you’ve got a problem that hasn’t happened yet. It isn’t praise when they say, “Without her, nothing works here.” It’s a warning light.
+
+      **Where does something change its form?** From speech to paper, from paper to the phone, from one shift to the next. That’s where it gets lost.
+
+      **Where would a mistake be noticed?** If the answer is, “By the customer,” then you’re missing somebody who says it back.
+
+      You don’t need any money for it. In many offices, the best thing that’s ever been bought was a whiteboard. And in many families, it’s a calendar on the fridge. It isn’t that people had been careless before. Up until then, there’d been a system with five heads and *no table*.
+  - title: "How a system learns"
+    body: |
+      If a system can remember, can it also *learn*? It can, and in two quite different ways.
+
+      The first is that the people in it get better. That’s what we usually mean, and it’s what training courses are for.
+
+      The second is more interesting. **The arrangement gets better, although nobody in it has.** After a nurse has once reached for the wrong bottle, the two bottles are put on different shelves. The next nurse doesn’t know why. She doesn’t need to. The mistake has turned into a shelf.
+
+      If you look around with that thought, you’ll see old mistakes standing everywhere. A petrol nozzle for diesel is too thick to go into the tank of a car that runs on petrol. A microwave stops when you open the door. A cash machine gives you back your card *before* it gives you the money, because people used to take the money and walk away. There are a number of forgotten cards in that little pause.
+
+      It’s a kind of memory that doesn’t ask anything of anyone. And it also has a weakness. Since nobody remembers the reason, somebody will come along one day and tidy up. “Why are these two on different shelves? That’s silly.” There’s an old piece of advice, from the English writer G. K. Chesterton, for anyone who finds a fence across a road and can’t see the use of it. **Don’t take it down until you’ve found out why it was put up.** When you know that, you may have it taken away.
+
+      So if you change something in your own small system because something went wrong, leave a word beside it that says why. It takes a second, and it’s a letter to somebody whom you’ll never meet.
+  - title: "The new person is worth more than you think"
+    body: |
+      There’s a moment in every system when you can see it clearly, and it doesn’t last long. It’s the first two weeks of somebody new.
+
+      They ask, “Why do we send that to three people?” “Where’s this kept?” “What does that word mean?” The others smile. “You’ll get used to it.” And that’s exactly what happens. After a month, they don’t see it any more, either. *It has sunk into the walls.*
+
+      On Hutchins’ ship, there were always newcomers, since people were posted elsewhere after a year or two. It might have been a weakness. He describes how it became a strength. Everyone starts with the simplest job, out at the instrument. All the talk goes over an open telephone line, so that each of them hears what the next one up is doing, and hears it when that person makes a mistake and is corrected. By the time they move up, they’ve been listening to that job for months. **The way in which the work was organised was at the same time the school.**
+
+      You can take two things from that. If you’re new somewhere, *write down your questions in the first two weeks*, even those that you don’t dare to ask. You’ll never again see so well. And if somebody new comes to you, don’t say, “You’ll get used to it.” Ask them on the second Friday, “What have you noticed that we don’t see any more?”
+  - title: "When everyone thinks that someone else has got it"
+    body: |
+      There’s one danger that belongs to shared memory in particular. I call it the *empty hand*, and an invented family will show it.
+
+      A father, a mother and two grown-up children are driving to a wedding, five hours away. At the gate, the father pats his pockets. “Who’s got the present?” The mother thought that he had it. He’d seen the daughter wrap it. She’d told her brother that it was on the table. He’d understood that as a piece of information, and not as a job.
+
+      Four people. **Each of them knew where the present was. Each had good reason to believe that it was in good hands.** One person alone would never have forgotten it.
+
+      That’s the price of sharing things out. The more people there are who know about something, the easier it is for each of them to rest easy. In hospitals, it’s the patient whom three departments are looking after. In offices, it’s the message with eleven names at the top.
+
+      The cure’s as old as it’s simple. Everything that matters needs *one* name. It needn’t be the one who does it. It’s the one who’ll know, when asked, whether it’s been done. “You’ve got the present.” “I’ve got the present.” And there you have the repeating again, from the cockpit. It takes two seconds at the gate, and it would’ve saved this family a very quiet drive.
+  - title: "When the many are one too many"
+    body: |
+      Perhaps you’re thinking of the first course by now, and of all that can go wrong in groups: that everybody follows the first speaker, that nobody says what they see. Is there a contradiction?
+
+      No. It depends on *what the group’s for*.
+
+      If twelve people are to judge the same thing, then it’s best if each of them does so alone first, and only then do you put it together. Otherwise, you’ve got one opinion twelve times. That was the ox, and that was brainstorming.
+
+      But the ship’s something different. Nobody there’s got the same job. Each of them sees something that the others don’t. If the one on the left shut his eyes and simply joined in with what the one on the right says, they’d run aground. **A group’s cleverer than its members when it’s got *different* pieces, and a way of putting them together.** If all of them have got the same piece, then it’s only louder.
+
+      That’s the best argument that I know for sitting down with people who aren’t like you. It isn’t about being nice. If everybody at the table’s been to the same school, read the same books and lives in the same part of town, then you’ve got ten people, and *one lighthouse*. With one line on the chart, you know nothing. You need a second one, that comes from another direction.
+  - title: "The unseen crew"
+    body: |
+      And now, something that goes on beyond the ship.
+
+      The one who’s outside with the instrument is looking for the lighthouse. Who built it? It’s marked on the chart. Who measured the coast? The instrument shows degrees. Who first had the idea of dividing a circle into 360 of them? You know that one: the Babylonians. The ruler, the numbers, the telephone, the word “port”…
+
+      There are people working on that bridge **who’ve been dead for three thousand years.** They’re each doing their bit. The chart’s a very long conversation, and today’s crew have come in towards the end of it.
+
+      Hutchins says that whenever someone uses a tool, they’re using the thinking of those who made it. What takes you a second was once somebody’s life’s work. When you draw two lines, and say, “Here we are,” you’ve just had help from several hundred people, and not one of them was in the room.
+
+      You’ve probably never thought about it. That’s the sign of a good crew.
+  - title: "Not alone in there"
+    body: |
+      Let’s collect it up. We asked if a group can know something that none of its members does.
+
+      Yes, it can. The ship knew its position. The cockpit knew its speeds. The old couple knew what the little place by the sea was called. In each of these cases, you could’ve shaken everyone in it by the shoulders and asked, “Do you know it?” and each would have said, “I’ve only got this bit here.”
+
+      It’s an odd thought to begin with, and then it’s a comforting one. We’re brought up to look for cleverness *in* people. Who’s the cleverest in the class? Who’s got the highest score? Then we put twenty of the cleverest into one room, and wonder why nothing comes of it. **Cleverness is at least as much a question of how people have been joined up.** Three average people with a good chart, who say things back to each other and aren’t afraid of the captain, will bring the ship in. Three geniuses who don’t talk to one another will lose a spacecraft.
+
+      And tomorrow, we’ll take the biggest ship that there is. There are eight billion people on board. Nobody’s at the wheel, and everyone believes that they know roughly how it works.
+plain:
+  - "In a cockpit or on a ship’s bridge, the knowledge is in the whole system of people, tools and habits, and not in any one head."
+  - "Turning a task into another form, such as a number into a line, can make something hard quite easy."
+  - "Couples and teams remember by knowing who knows what, so losing a person means losing part of your memory."
+  - "Mistakes in a system usually happen in between, where something’s handed over or changes its form."
+  - "A group is cleverer than its members when they’ve got different pieces and a good way of putting them together."
+terms:
+  - { term: "Distributed cognition", meaning: "Edwin Hutchins’ idea that thinking can be spread over several people and their tools, so that it has to be studied as a whole." }
+  - { term: "Transactive memory", meaning: "A shared memory in which each person keeps different things and everyone knows whom to ask." }
+  - { term: "Speed bug", meaning: "A small marker on an aeroplane’s speed dial that shows the crew a speed they’d otherwise have to remember." }
+questions:
+  - { q: "Why does Hutchins say that the cockpit remembers, and not the pilot?", a: "The pilots often couldn’t tell you the figures. The right speed’s still there at the right moment, thanks to the cards, the markers, the calls and the two people together." }
+  - { q: "Why did it harm the real couples to be told how to divide up the learning?", a: "They’d already got their own way of sharing, which had grown over time and which neither had put into words. The new rule got in its way." }
+  - { q: "Something’s gone wrong between two departments. What question is better than “Who was it?”", a: "Where did the information get lost, between whom, and what could have caught it? In each department, everything may have been correct, as with the two teams and the units of force." }
+  - { q: "A brilliant cook joins your kitchen and does badly. What might be the reason?", a: "Much of what she could do was in her old kitchen: where things stood, what the signals meant, who called what. She couldn’t bring that along." }
+  - { q: "When does a group know more than its best member?", a: "When its members see different things and there’s a method for putting those together, like the lines on the chart. If all of them see the same thing, it’s only the same opinion several times over." }
+recall:
+  - { prompt: "What are speed bugs, and what do they turn the task into?", answer: "Markers on the speed dial. The pilots needn’t remember a number any more. They only look to see whether the needle’s next to the marker." }
+  - { prompt: "What does transactive memory consist of?", answer: "Of what each person keeps, and of the knowledge of who keeps what." }

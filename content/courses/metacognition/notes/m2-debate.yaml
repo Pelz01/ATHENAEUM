@@ -4,8 +4,8 @@ day: 5
 title: "Two sides: opinions about things you haven't seen"
 question: Should I have opinions about things I haven't seen for myself?
 why: "You've learned how little of what you believe is first-hand. So should you keep quiet about the rest? Today we'll argue it both ways, and end with a way of speaking that's honest and still useful."
-minutes: 22
-sources: [hallen-yoruba, testimony-sep, plato-apology, fernbach-2013, group-polarization]
+minutes: 25
+sources: [hallen-yoruba, testimony-sep, plato-apology, fernbach-2013, group-polarization, asch-conformity, pluralistic-ignorance]
 parts:
   - title: The quiet guest and the loud one
     body: |
@@ -166,6 +166,36 @@ parts:
       No one has lied, and no new facts have come in. Yet everybody goes home at strength 1 with an opinion that arrived at strength 3.
 
       You're probably in several rooms like this, and most of them are on your phone. So here's a small habit. When you leave a conversation feeling *much* surer than when you came, ask: **“What did I learn that somebody on the other side would accept as a fact?”** If the answer is “nothing, but it was a great evening”, enjoy the memory of the evening, and put the opinion back where it was.
+  - title: Seven people and a line
+    body: |
+      It isn't only agreement that pulls on us. Sometimes, everybody around you says something that you can *see* is wrong.
+
+      In the 1950s, the psychologist Solomon Asch invited students to what they thought was a test of eyesight. Eight people sat in a row. They were shown a line, and then three other lines, A, B and C. Which of the three was the same length as the first? It was easy. People who did it alone were wrong less than once in a hundred times.
+
+      But seven of the eight were working for Asch. Only the last one to answer was a real participant. And on some of the turns, all seven calmly gave *the same wrong answer*.
+
+      Imagine sitting there. The first one says “A”. You're looking straight at it, and it's plainly B. The second says “A”. The third says “A”. They don't look as though they're joking. It's coming down the row towards you.
+
+      About **one answer in three** went along with the group. Roughly three people in four gave in at least once.
+
+      When it was over, Asch asked them why. Some had thought that their own eyes must be wrong. Many had known perfectly well that the answer was false, and hadn't wanted to stand out.
+
+      That's how the study is usually told, and it's true. But we're in the habit of asking what's been left out. If one answer in three went along, then **two in three didn't**. A quarter of the people never gave in at all. And nearly everyone stood up to the group at least once. The books don't always mention this. So what do we have here, a story about sheep, or a story about courage? It depends on which column you read aloud.
+  - title: One other voice
+    body: |
+      The most useful part of Asch's work is what he tried next. He put in **one other person who gave the right answer**. It was six against two, and no longer seven against one.
+
+      It nearly ended the effect. People now went along with the group in only about 5% of cases.
+
+      Think about what that means. The majority was still there, and it was still wrong, and there were still six of them. A single voice was enough to let people say what they saw. In another version, the other voice was *also wrong*, but wrong in a different way from the group. It helped even so. What people needed wasn't proof that they were right. They needed to know that it was possible to disagree in this room and go on living.
+
+      There's a sad cousin to this. Suppose that *everybody* privately disagrees, and each person thinks that they're the only one. American students were asked how comfortable they were with the heavy drinking at their university. On average, they weren't very comfortable, and they believed that the others were. So nobody said anything. And because nobody said anything, everyone's belief about the others was confirmed. Psychologists call it **pluralistic ignorance**. You could call it a room full of people being polite to a mistake.
+
+      You've sat in that room. The meeting ends. “Any questions?” Nobody has any. In the corridor afterwards, somebody says quietly, “Did you understand that?” and six people breathe out.
+
+      So we can add something to the case for speaking. When you say, “I'm sorry, I don't see it that way,” or only, “I didn't follow that,” you may lose the argument, and you may even be wrong. But you've changed what the others are able to do. **The first person to speak doesn't have to be right. They have to be first.**
+
+      And if you're the one who's running the meeting, you know what to do now. Don't ask, “Does everybody agree?” Ask, “Who sees it differently?” Then wait, and be very kind to whoever goes first.
   - title: Speaking when you're the junior
     body: |
       There's a difficulty that I've been stepping around. It's easy to say, “Let your voice match your evidence.” It's harder when the person who's wrong is your boss, your father or your pastor.
@@ -226,10 +256,12 @@ plain:
   - "Say where you got it. “Two customers told me” is worth more than “I strongly believe”."
   - "“I don't know” is useful information. It's a poor hiding place when you have a good guess that someone needs."
   - "In big arguments, separate what's true from what matters to you."
+  - "A single other voice, even a wrong one, makes it much easier for people to say what they really see."
 terms:
   - { term: Hearsay, meaning: "Something you've heard from others and haven't checked." }
   - { term: The money test, meaning: "Imagining a real bet on what you've just said, to find out how sure you are." }
   - { term: Fact and value, meaning: "What's true, and what matters. Arguments often mix the two." }
+  - { term: Pluralistic ignorance, meaning: "When most people privately disagree with something and each of them believes that the others agree." }
 questions:
   - q: How did the silent guest mislead the table, when she didn't say anything false?
     a: "She let people think that she had nothing to add, and she left the loud guest's version standing. She knew more than she let them see."
@@ -239,6 +271,9 @@ questions:
     a: "It tells you how strongly you really believe what you've said. It often makes you more exact as well, because a bet forces you to say what would count as winning."
   - q: Two friends are fighting over a new tax. What question could help them?
     a: "“Are we disagreeing about what it'll do, or about what we want?” The first can be settled by evidence. The second is about what each of them cares for."
+  - q: "A meeting ends, nobody has any questions, and the manager takes it as agreement. What else could the silence mean?"
+    a: "Each person may think that they're the only one with a doubt. That's pluralistic ignorance. Asking “Who sees it differently?”, or having one person speak first, would show whether they really agreed."
 recall:
   - { prompt: "What are the five strengths of speaking?", answer: "I saw it. I'd bet a lot on it. I lean this way. I'm guessing. I don't know. The common mistake is saying a guess in the voice of something you saw." }
   - { prompt: "What should you separate when people argue about politics or other big subjects?", answer: "What's true, which needs evidence, and what matters, which is about what each person cares for." }
+  - { prompt: "In Asch's study with the lines, how often did people go along with a wrong group, and what nearly stopped it?", answer: "About one answer in three. When one other person gave the right answer, it fell to about 5%." }

@@ -4,8 +4,8 @@ day: 6
 title: What an expert sees
 question: What does an expert see that I don't?
 why: "Two people can look at the same thing and one sees far more. Today is about what's in that difference, when you can trust it, and how to get some of it for yourself."
-minutes: 20
-sources: [chess-expertise, drew-2013, kahneman-klein-2009, curse-of-knowledge, klein-rpd]
+minutes: 24
+sources: [chess-expertise, drew-2013, kahneman-klein-2009, curse-of-knowledge, klein-rpd, macnamara-2014, macnamara-maitra-2019]
 parts:
   - title: The same head, twice
     body: |
@@ -200,6 +200,45 @@ parts:
       **Learn the names of things.** You may be surprised to hear me say this, after a whole lesson warning you about words. But once you *have* the thing, a name helps you to see it again. Before someone tells you that there's such a thing as a “whirl”, all hair is only hair. Afterwards, you'll see whirls on the bus. The order matters: first the thing, and then its name.
 
       **Be patient with the middle.** At some point, you'll know enough to see how bad you are, and not enough to be good. It's unpleasant, and many people stop there. But look at what has happened. You used to look at your photographs and think, “Nice.” Now you see what's wrong with them. Your pictures haven't got worse. **Your eyes have got better, and your hands haven't caught up yet.**
+  - title: How much of it is practice?
+    body: |
+      You may have heard that anybody can become excellent at anything if they practise for long enough. There's even a famous number of hours. Where does the idea come from, and is it true?
+
+      In 1993, K. Anders Ericsson and two colleagues studied young violinists in Berlin. They sorted them by how good they were, and asked them to think back and estimate how much they'd practised alone since childhood. The better the group, the more hours. The authors concluded that differences between people at the very top could *largely be accounted for* by how much of the right kind of practice they'd had.
+
+      “The right kind” matters. They called it **deliberate practice**. It isn't playing your favourite pieces. It's working on the exact thing that you can't yet do, slightly beyond your reach, with full attention, and finding out straight away whether you got it.
+
+      It's a fine idea. Then it went out into the world, and by the time it reached your phone, it said, “Talent doesn't exist. Do your hours.”
+
+      So other people checked. In 2014, a group led by Brooke Macnamara gathered the studies that had been done up to then and asked, “Of all the differences in how well people perform, how much goes together with differences in practice?” They found this.
+    table:
+      columns: ["In…", "How much of the difference practice accounts for"]
+      rows:
+        - ["Games, such as chess", "26%"]
+        - ["Music", "21%"]
+        - ["Sport", "18%"]
+        - ["Education", "4%"]
+        - ["Professions", "Less than 1%"]
+    after: |
+      And in 2019, Macnamara and Megha Maitra repeated the study with the violinists itself, more strictly. The people who asked the questions didn't know who belonged to which group. Practice still mattered a good deal, but clearly less than in the first study. The simple staircase, in which each better group had practised more, didn't come back.
+  - title: What to make of the hours
+    body: |
+      Is it good news or bad news? Let's read it carefully, because it's easy to misread in both directions.
+
+      **It doesn't say that practice doesn't matter.** Nobody who doesn't practise can play the violin. The numbers are about the *differences between people*, most of whom have practised a lot already. If everyone in a room has eaten breakfast, then breakfast won't explain why some of them are faster than others. It doesn't follow that you should skip it.
+
+      **It doesn't tell us what the rest is.** It would be natural to say, “So the other 79% is talent.” The study doesn't say so. It could be when somebody started, how good the teacher was, how healthy they were, how much they loved it, whether there was money for a proper violin, and pure luck. And yes, probably also something that they were born with.
+
+      **The low numbers deserve a second look.** Under 1% for professions? It's much harder to say who's a “good” manager than who's a good chess player. If you can't measure the result well, nothing will seem to explain it. A blurry instrument finds nothing.
+
+      So what's left for you, on an ordinary Friday? I'd say this.
+
+      1. **Hours alone don't do it.** You know people who've driven for thirty years and haven't got better since the second. They're repeating, and not practising.
+      2. **Find the edge.** What's the smallest thing that you can't yet do reliably? Work on *that*, and not on the whole piece from the beginning.
+      3. **Compare yourself with last year, and not with the person beside you.** Your practice explains a great deal about the difference between you now and you then. It explains much less about the difference between you and her.
+      4. **Be kind about other people's failures.** If somebody worked hard and didn't get there, it isn't proof that they didn't work hard.
+
+      That last one is the ugly side of the cheerful slogan. If anyone can do anything with enough practice, then everyone who hasn't is lazy. It isn't true, and it isn't kind, and you can now show both.
   - title: What the beginner has
     body: |
       It might sound as if being a beginner is simply being without something. Let's finish by being fair to beginners, since you'll be one many times in the next few years.
@@ -230,10 +269,13 @@ plain:
   - "Trust an expert's feeling when the field has regular patterns and gives quick, clear answers. Their confidence tells you little."
   - "Don't ask “How do you do it?” Ask about mistakes, differences and changes of plan, or say it back wrongly."
   - "To grow your own eye, meet many cases, compare them side by side, and guess before you're told."
+  - "Practice matters, but it explains only part of the difference between people: about a fifth to a quarter in music and games."
+  - "Practise at the edge of what you can do, with quick answers. Repeating what's easy doesn't make you better."
 terms:
   - { term: Chunk, meaning: "Several things that you've learned to see as one, such as letters in a word or a familiar group of chess pieces." }
   - { term: Pattern recognition, meaning: "Knowing what something is, and often what to do about it, because you've met its kind before." }
   - { term: Inattentional blindness, meaning: "Failing to see something in plain view because you're busy looking for something else." }
+  - { term: Deliberate practice, meaning: "Practice aimed at the exact thing you can't do yet, with full attention and quick feedback." }
 questions:
   - q: Chess masters remembered real positions far better than beginners. How do we know that it wasn't simply because they had better memories?
     a: "When the same pieces were scattered at random, their advantage almost disappeared. A better memory in general would have helped with any arrangement. They were recognising familiar groups."
@@ -243,6 +285,9 @@ questions:
     a: "“What do people get wrong when they make this?” “Why did you add water this time and not last time?” Or say it back wrongly and let the cook correct you: “So you always put the salt in first?”"
   - q: Why might the newest person in an office notice a problem that everyone else has missed?
     a: "The others have patterns that tell them what to look for, so anything outside of those can pass unseen, like the gorilla. The newcomer hasn't learned yet what to ignore."
+  - q: "Someone says, “Practice explains only 21% of the differences in music, so don't bother.” What have they got wrong?"
+    a: "The number is about differences between people who mostly practise already. Without practice, nobody plays at all. It means that hours don't explain everything about who's best, and not that hours are useless."
 recall:
   - { prompt: "What did Chase and Simon find when chess pieces were placed at random?", answer: "The masters' big advantage in memory almost disappeared. Their skill lay in recognising familiar groups of pieces, not in having better memories." }
   - { prompt: "When can you trust an expert's gut feeling?", answer: "When their field has regular patterns, and they've had plenty of practice with quick, clear answers. How confident they feel isn't a good guide." }
+  - { prompt: "What is deliberate practice, and how much of the difference between people did it explain in music?", answer: "Working with full attention on exactly what you can't yet do, with quick answers. In the 2014 review, it went with about 21% of the differences in music, and much less in education and professions." }

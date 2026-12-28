@@ -1,0 +1,272 @@
+id: np-ageing
+week: 2
+day: 6
+title: "The nun who never noticed"
+question: "What gets worse as we grow old, what gets better, and what can we do about it?"
+why: "Everybody’s afraid of losing their mind one day. Today, you’ll meet an order of nuns, two cities on two continents that were compared for years, and a brain that was full of Alzheimer’s without its owner having known. You’ll learn what’s normal, what isn’t, and which of the hundred tips are really worth something."
+minutes: 23
+sources: [livewired-book, nun-study, nun-study-2009, cognitive-reserve, dementia-prevention, ibadan-2001, peak-2015, achieve-2023, blood-pressure-2019, turning-points-2025, ageing-memory]
+parts:
+  - title: "Six hundred and seventy-eight sisters"
+    body: |
+      In 1986, a young scientist called David Snowdon knocked on the door of a convent in Minnesota. He’d got a request that you don’t make every day. *He’d like to have the sisters’ brains.* After their deaths, of course.
+
+      He’d thought it through well. If you want to find out why some people become forgetful in old age, you’ve got a problem. People are too different. One smokes, one drinks, one’s poor, one’s got a doctor in the family. You can’t see the wood for the trees.
+
+      But nuns! They get up at the same time. They eat the same. Nobody smokes, nobody’s got children, they’ve all got the same doctor. **And there’s a cellar with files**, going back seventy years. It says what mark each of them had in school, and in what year she’d had pneumonia.
+
+      He explained it to them. They were all over 75. They’d be tested every year, and afterwards, their brains would be examined.
+
+      There was silence for a while. Then an old sister said something like, “All our lives, we’ve been teaching others. *When we’re dead, we can go on doing it.*“
+
+      678 of them signed.
+  - title: "The essay from the attic"
+    body: |
+      In the files, there was something that nobody had been looking for. When the girls entered the convent at about 22, each had had to write a page about her life. By hand. There they lay, from the 1930s.
+
+      A linguist sat down and counted. *How many ideas are there in ten words?* One had written, more or less, “I was born in 1913. There were eight of us. I like school.” Another one, “Two years before the turn of the century, on a stormy night, while my father was still on his way home across the fields…”
+
+      They laid the pages next to the brains of those who’d died in the meantime. It gave them goose pimples. Of those whose text had been *thin* at 22, about 80 per cent later had Alzheimer’s. Of those with a dense one, only about 10 per cent.
+
+      **A page, written sixty years before!**
+
+      What does that mean? Slowly. You’ve had a course on this. Does it mean that dense writing protects you? Or that somebody who’s got a strong brain at 22 writes densely *and* stays healthy for longer? Or that the illness was already nibbling away at 22 in secret, and that you could see it in the sentences?
+
+      They couldn’t say. Nor can you tell from this study. But one thing became clear that was new at the time: **old age doesn’t begin when you’re old.**
+  - title: "Sister Mary"
+    body: |
+      And then there was Sister Mary. She was the star of the study.
+
+      She’d taken a teaching job at 19, and stood in front of a class until she was 77. After that, she went on part-time until 84. When somebody asked her whether she was retired, she said, “I retire only at night.” At 101, she was still doing the memory tests, and did them *better than most of the 80-year-olds*. A few months later, she died.
+
+      Snowdon was curious to see her brain. He was expecting something particularly healthy.
+
+      It weighed 870 grams. That’s little. And under the microscope, *it was full*. There were clumps between the cells and tangles in them. It was the full picture of Alzheimer’s. If you’d shown the doctor only these slides, he’d have said, “This woman no longer knew what her name was.”
+
+      She’d known. She knew everybody’s name.
+
+      She wasn’t the only one. In studies all over the world, you find that among old people who died with a clear head, **a good quarter have a brain that looks ill**. They’d have been given the diagnosis. They’d only never picked it up.
+
+      So the clumps aren’t the same as being forgetful. Something’s got to stand in between. What’s that?
+  - title: "The bank account"
+    body: |
+      The best word for it that they’ve found is *reserve*.
+
+      Imagine two towns. In one, there’s a single bridge across the river. In the other, there are nine. Now the water comes and each year washes away a bridge. In the first town, everything’s at a standstill after one year. In the second one, people have to drive a bit further round. They grumble. In the eighth year, *it still works*. In the ninth, it collapses, and everybody says, “But that happened suddenly!”
+
+      That’s how one imagines it with Sister Mary. The illness washed away just as much as with others. **But she’d got more paths.** If one was blocked, there was another one leading round it.
+
+      What builds bridges? What one finds again and again: *school*. Those who went to school for longer show the first signs on average years later. A job in which you’ve got to think and have to do with people. Friends. Books. Languages, perhaps. Things that you do because you like them.
+
+      And there’s a strange point about it that’s often misunderstood. If somebody with a lot of reserve *does* fall ill, then it goes downhill faster after that. It’s logical, isn’t it? By the time you notice anything in them, nearly all of the bridges have already gone. **Reserve doesn’t make you invulnerable. It gives you years**, good ones, and in return, the bad ones are shorter. I’d sign that straight away.
+  - title: "Ibadan and Indianapolis"
+    body: |
+      And now something that you should know, since it happened on your doorstep and hardly anybody here talks about it.
+
+      In 1992, a team led by scientists from *Ibadan* and from Indiana began to compare two groups. About 2,500 Yoruba aged over 65 in the Idikan area of Ibadan. And about 2,100 African Americans of the same age in Indianapolis. Many of their ancestors had come from West Africa. Nobody had dementia at the start. They visited them again and again, for five years, with the same tests, translated with great care.
+
+      How many got ill each year, out of a hundred people?
+    table:
+      columns: ["Per year, out of 100 people", "Ibadan", "Indianapolis"]
+      rows:
+        - ["Dementia altogether", "1.4", "3.2"]
+        - ["Alzheimer’s", "1.2", "2.5"]
+    after: |
+      **In Ibadan, it was fewer than half!**
+
+      Why? They’d had less schooling in Ibadan, so according to the reserve theory, it ought to have been the other way round. They had lower blood pressure, less sugar, less fat in their blood. They were slimmer. They ate mostly yam, vegetables, a little fish. They walked. And they lived in the middle of their families, in the compound, with children who wanted something from them.
+
+      There’s a gene, APOE4, that makes Alzheimer’s more likely in many countries. In Ibadan, that link was *hardly to be found* at first. So the same gene does one thing in one life and another in another.
+  - title: "What do you make of it?"
+    body: |
+      You’re trained. What could be wrong with it?
+
+      *Perhaps they were overlooked.* In Ibadan, somebody says, “Mama’s just old.” Nobody goes to the doctor about it. But the team hadn’t waited for anybody to come. They went from house to house.
+      *Perhaps the ill ones died sooner* and so weren’t counted. It’s possible. That’d make the number smaller in a place where people die earlier.
+      *Perhaps the tests weren’t right.* They’d taken a lot of trouble over that. But you can never rule it out.
+
+      Even so. It’s one of the most careful comparisons that there are. And it says something to which I’d like to draw your attention: **how much dementia there is isn’t written in the blood.** It depends on how one lives.
+
+      And now comes the sad second half. In Lagos and Ibadan today, people sit in the traffic for four hours. There’s fizzy drink instead of water. High blood pressure’s everywhere, and most people don’t know they’ve got it. The compound’s become a flat, and Grandma’s sitting alone in front of the TV, with the door locked for safety.
+
+      *We’re busy importing Indianapolis.* If that study were done again in the year 2040, I’d be afraid of the numbers. It’s perhaps the only field in which our grandparents were far ahead of the richest country on earth. And nobody told them.
+  - title: "What’s normal"
+    body: |
+      Let’s sort out what happens to everybody and isn’t an illness.
+
+      **Slower.** From your mid-twenties on, you react a little more slowly each year. At 60, you clearly need longer to work something out in your head under time pressure. If you’re given time, then the difference is often gone.
+      **Names.** “The one with… he used to live next to… it’s on the tip of my tongue!” It annoys everybody over 45. The name’s there. The road to it has got narrower.
+      **Doing two things at once.** It becomes harder. (You were never good at it, by the way. You only believed that you were.)
+      **Things that you’ve just heard**, if you weren’t quite there.
+
+      And what *isn’t* normal? It isn’t “I can’t find my glasses”. It’s “What are these for?”
+
+      Not, “What’s his name again?” but *not recognising the neighbour*.
+      Not a wrong turn in a strange town but **getting lost on the way home**.
+      Not a bill that you’ve forgotten but no longer understanding what a bill *is*.
+      Somebody who was always gentle becomes suspicious or crude. Somebody asks the same question four times in half an hour, and doesn’t notice.
+
+      If *you’re* worried about your memory, then that’s usually a good sign. In most cases, it’s the others who notice first. If the others notice, then go to a doctor with that person. For the next bit’s important.
+  - title: "Not everything’s Alzheimer’s"
+    body: |
+      There are causes that you can **treat**. Every one of them’s been taken for dementia, and people have been sitting in a corner because of it for years.
+
+      *The thyroid.* (The iodine from Thursday.) If it’s working too slowly, the head works too slowly as well.
+      *Vitamin B12.* If it’s missing, you become confused and forgetful. A few injections, and many people clear up again.
+      *Depression.* In old people, it often doesn’t look like sadness. It looks like forgetting. “I don’t know. I can’t. Leave me alone.”
+      *Tablets.* Sleeping pills, some allergy pills, things for the bladder. Five from three different doctors. **Take all of the boxes along with you in a bag!**
+      *Something in the head.* After a harmless fall three weeks ago, a little blood may be pressing on it.
+      *An infection.* In old people, a bladder infection can cause complete confusion within a day. Without any fever.
+      *And ears.* Somebody who doesn’t hear the question gives a strange answer.
+
+      So “she’s just old” isn’t a diagnosis. “It’s an attack, somebody’s bewitched her” isn’t one, either. There are places in this country where old women who talk in a confused way have been called witches and beaten. *These were ill people.* If you take only one thing with you from today, then let it be that: with an old person who’s changed, somebody first has to do a blood test.
+  - title: "What helps"
+    body: |
+      Now for the tips. You’ve read a hundred of them: blueberries, turmeric, sudoku, green tea, coconut oil. What’s really behind it?
+
+      Every few years, a big commission puts together everything that’s known. In 2024, they came to a list of 14 points. If you could do away with all of them for everybody, they reckon, then **up to 45 per cent** of all dementia could be prevented or put off. (That’s a calculation, not an experiment. It assumes that they’re causes and not just companions. You know the difference.)
+
+      *In youth:* too little school.
+      *In the middle of life:* **bad hearing**, high cholesterol, depression, knocks on the head, too little exercise, diabetes, smoking, high blood pressure, being very overweight, too much alcohol.
+      *Later:* loneliness, dirty air, bad eyesight.
+
+      Read the list through once more. There isn’t a single blueberry in it. There’s no puzzle and no app.
+
+      And look at what *is* in there! It’s nearly the same list as for the heart. That’s no accident. The brain weighs two per cent of you and takes a fifth of your blood. Whatever furs up the pipes to the heart furs up the ones to the head as well. **What’s good for the heart is good for the head.** You can remember that on one hand.
+  - title: "The one you don’t notice"
+    body: |
+      Among them, there are two on which most can be done, and with neither do you feel anything.
+
+      **Blood pressure.** In Nigeria, about one in three grown-ups has high blood pressure. Most of them don’t know it. It doesn’t hurt. For twenty years, it hammers away at the finest pipes in the head, and one day, somebody says, “But he was always healthy!”
+
+      In a study with over 9,000 people, they drew lots over whether the pressure should be brought down a bit or *right down*. In the second group, fewer people had early memory trouble. With real dementia, there were fewer as well, but there it could still have been chance. The study had been stopped early, since in the group with the lower pressure, so many fewer people were *dying*.
+
+      So have it measured. It takes two minutes. In a lot of chemists’ shops, it costs next to nothing. If you’re over 35 and don’t know your numbers, then that’s more important than this lesson. Put it down and go.
+
+      **And the ears.** Who’d have thought of that? Why should somebody get dementia from bad hearing? Perhaps because the brain has to guess all the time and hasn’t got anything left over for remembering. Perhaps because it gets less in. Or because at some point, they *no longer go to the party*, since they can’t follow anything anyway and just smile.
+  - title: "Does a hearing aid help?"
+    body: |
+      You could test it. And in 2023, the result was there.
+
+      Nearly a thousand people between 70 and 84 with bad ears. Half of them, drawn by lot, were given hearing aids and somebody who explained them. The other half got lessons on healthy living. After three years, they looked at how much their thinking had gone down.
+
+      Taken all together: *no difference*.
+
+      What a pity! The newspapers wrote, “Hearing aids slow down dementia by half.” Huh? How does that fit?
+
+      The people had come from two groups. In one, they were quite healthy volunteers. In them, hardly anything went downhill in three years, *neither with nor without*. So there was nothing that you could’ve slowed down. In the other group, they were older, poorer and with more heart trouble. There, it was going down. And there, it was **48 per cent slower** with the hearing aids.
+
+      That’s a result from part of a study. You know what we think of that. Somebody could’ve drawn the target round the hole afterwards. But they *had* planned beforehand to look at these two groups separately. So it’s more than nothing and less than a proof.
+
+      And I’d say this. What does a hearing aid cost you, if it does nothing for dementia? *You can hear your grandchild.* There are bets that you can’t lose.
+  - title: "What about the puzzles?"
+    body: |
+      “But I do my crossword every day!”
+
+      Carry on, if you enjoy it. But do you remember last Sunday? *What you practise is what you get better at.* Whoever does crosswords gets better at crosswords. They’ll know more and more rivers with three letters.
+
+      With grown-ups who do a lot for their head, there’s less dementia. That’s true. But which way round is it? Dementia begins 15 to 20 years before anybody notices. Somebody in whom it’s begun stops reading, stops going to choir, stops doing puzzles. *And then it says in the study, “Those who did puzzles stayed healthy.”* When people were followed for long enough, then the advantage of many hobbies shrank a good deal.
+
+      So what do I believe? I believe that a **difficult new thing with other people** is a better bet than a puzzle on your own. A choir: remembering, breathing, listening, getting there, laughing, being missed when you’re not there. Dancing. A garden with somebody who knows better. Teaching children to read. Learning Hausa.
+
+      It can’t be proved with certainty. But if I’m wrong, then you’ve been singing for twenty years. You’ll have had somewhere to go on Thursday evenings, and somebody there will have known your name. If I’m wrong about the puzzles, on the other hand, then you’ve been sitting on your own for twenty years, looking for a river with three letters. When you can’t be sure which bet’s the right one, *take the one that’s good even if it loses.*
+
+      And what does nobody mention? *Sister Mary had 30 children in front of her for 58 years who wanted something from her.* She hadn’t been training her brain. She’d been needed.
+  - title: "What gets better"
+    body: |
+      So far, it’s all been about losing things. That’s how one talks about old age. It’s only half of it.
+
+      In 2015, two researchers looked at nearly 50,000 people on the internet, and in addition at old test results. “At what age are you best at what?” It was all over the place!
+
+      Being quick: around 18.
+      Holding numbers in your head for a moment: around 30, after which it goes down slowly.
+      Reading *feelings* from somebody’s eyes: around 48, and then it hardly goes down for a long time.
+      **Words**: the top was at 65 or so. In the last few years, it’s been moving further and further back.
+
+      And then there are things that you can’t measure with a click. Older people quarrel for a shorter time. They forgive more easily. They remember the good more than the bad. They know which problems will go away by themselves if you leave them alone for a week. When you ask people how satisfied they are with their life, then in many rich countries, it’s worst at around 47, and goes *up* again after that. (It isn’t like that everywhere.)
+
+      If you had a head that at 18 already knew what it knows at 65, then nobody would be able to stand you. And if at 65, it were still as quick as at 18, then perhaps you’d still be running after every bus.
+
+      *It isn’t the same machine getting worse. It becomes another one.*
+  - title: "The thing with the new cells"
+    body: |
+      “In old age, you lose a hundred thousand brain cells a day!” Everybody’s heard that. It isn’t right.
+
+      It was an old estimate. People had counted cells in thin slices, and the brains of old people had shrunk differently from the young ones when they were prepared. When people learned to count better in the nineties, it turned out that a healthy old person has **nearly as many cells as a young one**. Over the whole of a life, perhaps a tenth goes.
+
+      So why does an old brain look smaller in the tube? The cells get smaller, like people. They let go of branches. The fat round the cables gets thin in some places. There’s more water in between.
+
+      And do new ones come? You’ll remember the argument from last Thursday. Some find thousands of new ones in the seahorse up to 90, others find practically none after childhood. It still isn’t settled.
+
+      But look at what’s more important. *An old brain goes on learning.* It’s slower, yes, and it needs more repetition. In the jugglers of sixty, you could see something change. In the taxi drivers, there were people over fifty. At 70, you can learn a language, an instrument or how to use a phone. **“I’m too old for that” is hardly ever a sentence about cells.** It’s usually a sentence about being ashamed in front of the grandchildren.
+  - title: "The pill that everybody’s waiting for"
+    body: |
+      “Isn’t there anything you can take?”
+
+      People have been searching for that for forty years. The idea sounded so simple: there are clumps in the brain, *so let’s get rid of the clumps*. Dozens of medicines were built, billions were spent. For a long time, not one of them worked.
+
+      In the last few years, there’ve been a few that really do clear the clumps away. You can see it in the picture: before, it’s all red, and afterwards, it’s clean. And the people? Those who were given it went downhill about a **quarter to a third more slowly** over a year and a half than those with the dummy. They didn’t get better. They went downhill more slowly. Many doctors say that the family would hardly notice the difference. In addition, there’s an infusion every few weeks, regular scans, and in some, swelling or bleeding in the brain.
+
+      It’s the first crack in the wall. It isn’t a door.
+
+      And you, who’ve read about Sister Mary, can perhaps guess why it’s so difficult. *The clumps are only a part of it.* Someone can have them and be clear. So if you take them away once the bridges are gone, then the river’s cleaner, and there are still no bridges.
+
+      Beware of everything that you can order without a doctor, “for the memory”. Ginkgo was tested on 3,000 old people over six years. **It did nothing.** That’s got no advertising budget, so nobody’s told you.
+  - title: "When it comes, all the same"
+    body: |
+      You can do everything right, and it still comes. Up to 45 per cent also means: *at least 55 per cent isn’t in your hands*. Whoever has a mother with dementia doesn’t need to be told what she ought to have eaten.
+
+      So a word about how to live with it. For if you’re lucky and get old, then you’ll have to do with it one day, on one side of the bed or on the other.
+
+      **Don’t argue about facts.** “Mum, Dad’s been dead for ten years!” For her, he’s just died. *Again.* Every time. Say, “You’re missing him. Tell me about him.”
+      **Feelings stay for longer than facts.** In a study, people with bad memories were shown sad films and funny ones. After a few minutes, they no longer knew that there’d been a film. *But they were still sad, or still cheerful.* So your visit isn’t wasted, even if she says in the evening that nobody was there. She’s in a good mood, and doesn’t know why.
+      **Music’s often the last to go.** Somebody who no longer speaks a word sings all of the verses.
+      **Old things are nearer than new ones.** The first language, the first house. Somebody who emigrated sometimes speaks only Igbo at the end, with nurses who can’t speak any.
+
+      *And look after whoever’s doing the caring.* It’s nearly always one woman, day and night, for eight years. Nobody brings her soup. Dementia’s got two victims, and one of them can still thank you.
+  - title: "What you do now"
+    body: |
+      If you’re 30, then you’ll think, “That’s far off.” You’ve seen that it isn’t so. The essay was written at 22. The hammering in the pipes begins at 40. The clumps are there 20 years before the first forgotten name.
+
+      So here’s what today says, in the order in which it’s worthwhile.
+
+      *Your blood pressure.* Know the number.
+      *Don’t smoke. Little alcohol. Move about.* (There’ll be a whole lesson on moving next week.)
+      *Ears and eyes.* Have them checked, and turn the music down.
+      *A helmet on the motorbike.* A knock on the head’s on the list. Okada drivers have been dying of that for years.
+      *Sleep.* That’s Monday’s subject.
+      *Have people round you who miss you if you don’t come.*
+      *And do something that’s a little too difficult.* For the whole of your life. You’re doing it at the moment.
+
+      You’re building bridges with all of that. You don’t notice anything. There isn’t a badge for it. One day, in forty years’ time, the water will come, and you won’t notice that, either. **You’ll only be sitting there, telling somebody a story, with all of the names in it.**
+  - title: "The bench in front of the house"
+    body: |
+      What stays in my mind from today isn’t the brain with its clumps. It’s a picture from Ibadan.
+
+      It’s late afternoon. There’s a woman of over eighty sitting on a bench in front of the house. She’s shelling melon seeds. A girl’s sitting next to her with a school book. “Grandma, what’s…?” A neighbour calls over that the price of tomatoes is mad. She calls something back, and both of them laugh. A little boy falls over, and she has a look at his knee. Somebody comes and wants to know who was married to whom back then, on account of a piece of land. **She’s the only one who still knows.**
+
+      Nobody there says, “We’re doing memory training.” Nobody’s got an app. And the study with its tables says that something’s happening on this bench that they’d like to have in Indianapolis, and can’t buy.
+
+      I don’t know whether it’s the bench. It could be the yam. But if I had to bet, then I’d get myself a bench in good time. And I’d make sure that there’s something that only I know.
+
+      Tomorrow, the week ends with an emergency. Sometimes, a brain doesn’t get old slowly. *Sometimes, it happens between two mouthfuls of soup.* Then it’s about minutes, then about months, and in the case of a stubborn poet and his son, about a floor in Mexico, along which a man of sixty-five learned to crawl.
+plain:
+  - "Some old people have a brain full of signs of Alzheimer’s and never notice. They’ve got reserve: more paths than the illness could block."
+  - "In Ibadan, old people got dementia less than half as often as in Indianapolis. How we live matters."
+  - "What’s good for the heart is good for the head: blood pressure, moving, not smoking, sugar."
+  - "A sudden change in an old person isn’t “just age”. Many causes can be treated."
+  - "Speed goes down from your twenties. Words, and reading people, stay good for a very long time."
+terms:
+  - { term: "Dementia", meaning: "When memory and thinking get so bad that somebody can no longer manage their everyday life. It’s got various causes." }
+  - { term: "Alzheimer’s disease", meaning: "The most common cause of dementia, with clumps and tangles of protein in the brain." }
+  - { term: "Cognitive reserve", meaning: "What makes some brains go on working well although a lot’s been damaged, a bit like additional bridges." }
+  - { term: "Risk factor", meaning: "Something that makes an illness more likely. It doesn’t have to be a cause, and not everybody who has it falls ill." }
+questions:
+  - { q: "Why were nuns such a good group for this study?", a: "They all lived in a similar way, with the same food, the same doctor and no children, and there were good records from their youth. So fewer other things could confuse the result." }
+  - { q: "Somebody’s always done crosswords and stays clear-headed. Why doesn’t that prove much?", a: "Dementia begins many years before it’s noticed. Those in whom it’s begun often give up such hobbies first. It might be the wrong way round." }
+  - { q: "Your grandmother’s been confused since yesterday. What could it be, apart from Alzheimer’s?", a: "An infection, her tablets, the thyroid, lack of B12, a bleed after a fall, or depression. Alzheimer’s doesn’t come overnight. She needs a doctor today." }
+  - { q: "The study on hearing aids found no difference for everybody together, but one in the weaker group. What do you make of that?", a: "It’s a hint and not a proof. The groups had been planned beforehand, which helps. And a hearing aid’s useful in any case." }
+  - { q: "What would you say to a mother with dementia who’s asking after her dead husband?", a: "Something like “You’re missing him. Tell me about him.” If you correct her, she loses him all over again." }
+recall:
+  - { prompt: "How did Ibadan compare with Indianapolis?", answer: "About 1.4 new cases of dementia a year per hundred people as against 3.2, so fewer than half as many." }
+  - { prompt: "Which two things on the list don’t you notice yourself, although a lot can be done about them?", answer: "High blood pressure and bad hearing." }

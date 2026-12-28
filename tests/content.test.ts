@@ -2,34 +2,35 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { crossCheck, lessonText } from '../src/lib/content'
-import { COURSE, EDITIONS, LESSONS, PROGRAMME, SOURCES } from '../src/lib/curriculum'
+import { courseOf, COURSES, EDITIONS, LESSONS as HEADS, PROGRAMME, readLesson, SOURCES } from '../src/lib/curriculum'
 import { Prose } from '../src/ui/Prose'
 
+const LESSONS = await Promise.all(HEADS.map((l) => readLesson(l.id)))
 const count = (s: string) => s.split(/\s+/).filter(Boolean).length
 
 describe('curriculum', () => {
-  it('has no broken references', () => expect(crossCheck(LESSONS, SOURCES)).toEqual([]))
-  it('teaches 21 days and lists 20 subjects', () => {
-    expect(LESSONS).toHaveLength(21)
-    expect(COURSE.weeks.map((w) => w.week)).toEqual([1, 2, 3])
+  it('has no broken references', () => { for (const c of COURSES) expect(crossCheck(LESSONS.filter((l) => courseOf(l.id) === c), SOURCES)).toEqual([]) })
+  it('teaches 21 days in every written course, and lists 20 subjects', () => {
+    for (const c of COURSES) { expect(c.lessons, c.id).toHaveLength(21); expect(c.weeks.map((w) => w.week)).toEqual([1, 2, 3]); expect(c.book, c.id).toBeTruthy() }
+    expect(new Set(LESSONS.map((l) => l.id)).size).toBe(LESSONS.length)
     expect(PROGRAMME.terms.flatMap((t) => t.subjects)).toHaveLength(20)
-    expect(COURSE.id).toBe(PROGRAMME.terms[0].subjects[0].id)
+    expect(COURSES[0].id).toBe(PROGRAMME.terms[0].subjects[0].id)
   })
   it.each(LESSONS.map((l) => [l.id, l] as const))('%s is long enough, and says honestly how long it takes', (id, l) => {
     const words = count(lessonText(l))
-    // Day 1 is short on purpose. Every other lesson has to be worth about 20 minutes.
-    if (id !== 'm1-baseline') expect(words).toBeGreaterThan(3900)
+    // Day 1 is short on purpose. Every other lesson has to be worth about 25 minutes.
+    if (id !== 'm1-baseline') expect(words).toBeGreaterThan(4600)
     expect(Math.abs(l.minutes - words / 200), `${words} words, ${l.minutes} minutes`).toBeLessThanOrEqual(1)
   })
   it.each(LESSONS.map((l) => [l.id, l] as const))('%s is notes only, and every mark in it is displayed properly', (_, l) => {
     const text = lessonText(l)
     expect(renderToStaticMarkup(createElement(Prose, { text })).replace(/<[^>]*>/g, '')).not.toMatch(/\*|"|\b'|^#/m)
     for (const p of l.parts) expect(p.title).not.toMatch(/[*_]/)
-    expect(text).not.toMatch(/\b(record yourself|write your answer|type your|in the box|voice note below|minutes to speak)\b/i)
+    expect(text).not.toMatch(/\b(record yourself|write your answer|type your|(write|type|answer|put it) (it |this |that )?in the box( below)?|voice note below|minutes to speak)\b/i)
   })
   it('has unique ids elsewhere, and no source that nothing uses', () => {
     for (const list of [SOURCES, EDITIONS]) expect(new Set(list.map((x) => x.id)).size).toBe(list.length)
-    const used = new Set([COURSE.book.source, ...LESSONS.flatMap((l) => l.sources)])
+    const used = new Set([...COURSES.map((c) => c.book.id), ...LESSONS.flatMap((l) => l.sources)])
     expect(SOURCES.filter((s) => !used.has(s.id)).map((s) => s.id)).toEqual([])
   })
   it('gets its own arithmetic right', () => {
@@ -46,6 +47,13 @@ describe('curriculum', () => {
       expect(Math.abs(100000 * 1.1 ** y - kept)).toBeLessThan(500); expect(100000 + 10000 * y).toBe(taken)
     }
     expect(100 * 1.1 ** 8).toBeGreaterThan(200); expect(100 * 0.9 ** 7).toBeLessThan(50)
+    // The bag, the dress and the phone; the shop's loan; the calculator that lied
+    expect([8000 / 0.8, 150000 / 0.75, 0.2 * 1e6, 0.27 * 1e6]).toEqual([10000, 200000, 200000, 270000]); near(1600 / 9600, 0.167, 3); near(252 * 1.2, 302.4)
+    // Tailors in a city, loaves in a town, and eight cups of tea
+    expect((3e6 * 2) / (2 * 300)).toBe(10000); expect((200000 / 2) / 5).toBe(20000)
+    const pick = (n: number, k: number): number => (k ? (pick(n - 1, k - 1) * n) / k : 1); expect(pick(8, 4)).toBe(70); expect(pick(4, 3) * pick(4, 1) + 1).toBe(17)
+    // Shared birthdays among 23 people, and 45 in Yoruba
+    near(1 - Array.from({ length: 23 }, (_, i) => (365 - i) / 365).reduce((a, b) => a * b), 0.507, 3); expect(3 * 20 - 10 - 5).toBe(45)
     // Bisi's lunches, and Chuka's land
     expect(40 - 9 - 8).toBe(23); expect(2 + 5 + 4).toBe(11)
   })

@@ -4,8 +4,8 @@ day: 5
 title: "Two sides: “If I can't explain it simply, I don't understand it”"
 question: If I can't explain it simply, do I not understand it?
 why: "It's a famous saying, and this whole week seems to agree with it. Today we'll put it on trial, hear both sides properly, and end up with something more exact and more useful."
-minutes: 22
-sources: [tacit-knowledge, knowledge-how-sep, curse-of-knowledge]
+minutes: 26
+sources: [tacit-knowledge, knowledge-how-sep, curse-of-knowledge, verbal-overshadowing, nestojko-2014]
 parts:
   - title: The tailor in Dugbe
     body: |
@@ -162,6 +162,36 @@ parts:
       **When it stops working.** If the jackets begin to come out wrong, the tailor feels that something is off, and has nowhere to look.
 
       But it works in the other direction too. Someone with only the explanation is in a worse position still. If you've read about tailoring for a year, please don't cut my cloth. **Skill without explanation is limited. Explanation without skill is only talk.** The strongest position is to have both, and to use each to check the other. When your hands succeed and your explanation says they shouldn't, one of them has something to learn.
+  - title: The robber's face
+    body: |
+      There's one more piece of evidence for the tailor, and it's a strange one. It suggests that putting something into words can sometimes make you *worse* at it.
+
+      In 1990, Jonathan Schooler and Tonya Engstler-Schooler showed people a video of a bank robbery. Afterwards, some of them were asked to describe the robber's face in words. The others spent the time on something that had nothing to do with it, such as naming American states. Then everyone was shown a row of faces and asked to pick out the robber.
+
+      You'd expect the ones who had described him to do better. They'd been thinking about him, after all. In fact, they were **25% worse**.
+
+      It got a rather splendid name, *verbal overshadowing*. The idea is that a face isn't stored in words. You know your sister's face perfectly, and yet if you described it to me, I couldn't find her in a crowd. When you force a face into words, you get “dark eyes, a round chin, quite young”. Then you go looking for *that*, and it fits half of the row.
+
+      But we're in a course about checking things, so let's check it. In 2014, a very large number of researchers, in many laboratories, repeated the experiment with the same materials. They'd published their plan before they started, so that nobody could adjust it later. In one version, people described the face immediately after the video, and they were only 4% less likely to choose the right man. In the other version, they described it twenty minutes later, and there they were 16% less likely.
+
+      So the effect is real. It's also **smaller than people had been saying**, and it depends a lot on the timing. This happens often with famous experiments, and you'll meet it again in week 3. The honest summary is a little less exciting than the first headline, and a good deal more useful.
+
+      What does it do to our saying? It adds one more crack. There are some things, such as a face, a taste, a voice or the feel of cloth, for which words are simply a poor container. If you can't explain them simply, it says something about *words*.
+  - title: Learning as though you'll have to teach
+    body: |
+      Now let's be fair and give something back to the other side. Even if explaining isn't a perfect *test* of understanding, it may be an excellent way of *getting* some.
+
+      In 2014, John Nestojko and his colleagues gave students a text to study. Half of them were told that there would be a test. The other half were told that they'd have to **teach it to another student**, who would then be tested.
+
+      It wasn't true. Nobody taught anyone. Everybody simply got a test. But those who had *expected* to teach remembered more of the text, their memories of it were better organised, and they were especially good on the main points.
+
+      They'd had the same text. All that was different was a sentence that somebody said to them beforehand.
+
+      What did it change? The researchers thought that people had studied in another way. You can try it on yourself. Imagine that I told you, “There'll be a few questions about this lesson.” You'd probably look out for names and numbers. Now imagine that I said, “Tomorrow, your little cousin is coming, and you're going to explain this to her.” Something shifts at once. *What's the main thing here? What would I say first? She's going to ask why. What will I tell her?* You stop collecting, and begin to arrange.
+
+      So here's the best use that I know for the saying. As a **judge** (“You can't explain it, so you don't understand it”), it's too harsh, and sometimes simply wrong. As a **question to carry with you while you read** (“How would I explain this to someone?”), it costs nothing, and it helps.
+
+      It often happens like this with old sayings. They make poor laws and good advice.
   - title: How to disagree and get something from it
     body: |
       We've just had an argument, although nobody raised their voice. It's worth looking at how we did it, because you can use the same steps with a friend, or alone.
@@ -226,6 +256,8 @@ plain:
   - "The fairest test for both is a case they haven't met before."
   - "Many arguments go on because one word is doing two jobs. Here it was “understand”."
   - "To repair a claim, find out what was really doing the work, and don't shrink it until it says nothing."
+  - "Some knowledge, such as a face or a taste, fits badly into words. Describing it can even get in the way."
+  - "Reading as though you'll have to teach it helps you find the main points, even if you never teach anyone."
 terms:
   - { term: Tacit knowledge, meaning: "Knowledge you can use but can't easily put into words, such as how to balance on a bicycle." }
   - { term: Curse of knowledge, meaning: "Once you know something, it's hard to imagine what it's like not to know it." }
@@ -240,6 +272,9 @@ questions:
     a: "It can no longer be wrong, so it no longer says anything. You could put almost any word in place of “travel”. A better repair says what does the work: living among people who do things differently and needing their help."
   - q: You're arguing with a friend about whether someone is “successful”, and you're getting nowhere. What might you check first?
     a: "Whether you both mean the same thing by “successful”. One of you may mean money and the other a good family life. You could both be right about different things."
+  - q: "What changed between the 1990 study of the robber's face and the big repeat in 2014?"
+    a: "The effect was still there, but it was smaller than the first 25%: 4% when people described the face at once, and 16% when they did it later. A finding can be real and still be weaker than its first headline."
 recall:
   - { prompt: "What did Michael Polanyi mean by “we can know more than we can tell”?", answer: "Some knowledge is tacit. We can use it, as in riding a bicycle or kneading dough, without being able to put it into words." }
   - { prompt: "What is a steelman, and why bother making one?", answer: "The strongest honest version of a view you disagree with. If you only beat a weak version, you've learned nothing, because nobody believed it." }
+  - { prompt: "What happened to students who expected to teach a text, though they never did?", answer: "They remembered more, in better order, and did especially well on the main points. Expecting to teach changed how they studied." }

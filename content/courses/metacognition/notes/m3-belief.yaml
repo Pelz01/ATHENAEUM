@@ -4,8 +4,8 @@ day: 1
 title: Beliefs that cost something
 question: Which of my beliefs would cost me something if it's wrong?
 why: "Some beliefs are like pictures on a wall. Others are holding up the roof. Today you'll learn to tell which are which, and how to turn a comfortable slogan into something you can actually check."
-minutes: 21
-sources: [fernbach-2013, popper-sep]
+minutes: 25
+sources: [fernbach-2013, popper-sep, sisk-2018, yeager-2019]
 parts:
   - title: Two kinds of belief
     body: |
@@ -150,6 +150,35 @@ parts:
       So here's how you might open one up. Take “I'm bad at languages”. Compared with whom? After how many hours? In what way were you taught? Suppose that you spent three years in a class of sixty, repeating verbs. What you know, first-hand, is that *you didn't learn much from three years in a class of sixty, repeating verbs*. That's a much smaller thing than “I'm bad at languages”. It says as much about the class as it does about you.
 
       This isn't a speech about how you can do anything you like. You can't, and neither can I. Some things will always come to you more slowly than to other people. But “slowly” and “never” are a very long way apart, and only one of them is a good reason to give up. Before you accept the word that someone hung round your neck as a child, it's fair to ask to see the measurements.
+  - title: Can you change how able you are?
+    body: |
+      Underneath all of these is a bigger belief, and it's usually invisible: whether ability itself can change at all.
+
+      Some people think of being clever, musical or good with people as something like height. You've got as much as you've got. Others think of it more like fitness. You start somewhere, and training moves you. The psychologist Carol Dweck called the first a **fixed mindset**, and the second a **growth mindset**. Her idea was that the belief changes what you *do*. If ability is fixed, then every failure is a measurement. It tells you how small you are. If it can grow, then a failure is only news about what to work on next.
+
+      You can see why it became popular. It was in schools, in offices and on posters. “You can't do it *yet*.” Some people said that it would change education altogether.
+
+      You know by now what we do with a sentence like that. *How much? For whom? Compared with what?*
+
+      In 2018, Victoria Sisk and her colleagues brought together the studies that had been done, with hundreds of thousands of people in them. How closely did this belief go together with doing well at school? And how much did teaching the belief help? **On the whole, both effects were weak.** There were some signs that poorer students, and those who were at risk of failing, might gain more.
+
+      Then in 2019, David Yeager and a large team published a very careful test. They took a sample of schools from all over the United States. Students were chosen by chance to get either a lesson about how the brain can grow stronger with use, or another lesson about the brain that didn't mention this. It was done online, and it took *less than an hour*. Afterwards, the grades of the students who'd been doing badly were a little better than the grades of similar students who'd had the other lesson. And it worked mainly in schools where the other students thought that it was all right to take on something hard.
+  - title: A small true thing
+    body: |
+      So is the idea true or false? Neither word fits. It's *small and true*, and that's a size that we aren't used to. We like ideas that change everything or that are rubbish.
+
+      Think about it again, though. Less than an hour, at almost no cost, and some of the students who needed it most did slightly better for months. If you could buy that in a shop, you'd buy it. But if somebody told you that it would turn a struggling school into a brilliant one, you'd be right to laugh.
+
+      Notice the last part as well, about the other students. It didn't work equally well everywhere. **A belief in your head needs somewhere to live.** Suppose you're told, “You can grow,” and then you go back to a classroom where everybody laughs when you try. The room wins. So if you want to help somebody with their belief about themselves, look at the room, and not only at the person.
+
+      What can you take from it for your own “I'm bad at…”?
+
+      1. **Change the tense.** “I'm bad at numbers” is about what you *are*. “I haven't learned this” is about what has *happened*. The second is nearly always closer to what you've actually seen.
+      2. **Don't put a new slogan in the hole.** “I can do anything” is no better opened up than “I'm no good” was. The honest version is, “I don't know how far I'd get, because I've never properly tried.”
+      3. **Let the trying be small.** You don't have to believe in yourself first. Many people wait for the feeling before they begin, and it mostly comes the other way round. Do a small piece, get slightly better, and the belief will follow the evidence, as it should.
+      4. **Look at the room.** Who's around you when you try? Is there one place where it's all right to be bad at something for a few months?
+
+      It isn't a poster. But I'd rather hand you something small that holds your weight.
   - title: An example from beginning to end
     body: |
       Here's Musa, who's invented. He's run a printing shop for six years, and he works until ten at night, six days a week.
@@ -200,10 +229,12 @@ plain:
   - "Open up a slogan: what does it mean, how will you judge, how much, and by when?"
   - "Ask what you'd have to see in order to believe the opposite. If the line keeps moving, you're protecting it."
   - "Test with small knocks: cheap, quick and easy to undo."
+  - "Believing that you can improve helps some people a little, mostly those who are struggling, and mostly where the people around them support it."
 terms:
   - { term: Slogan, meaning: "A sentence that sounds like a belief, but is too vague ever to be wrong." }
   - { term: Commitment, meaning: "Something you've promised or decided to stand by. It isn't a guess about the world, so evidence isn't what holds it up." }
   - { term: Updating, meaning: "Moving how sure you are, up or down, when you learn something new." }
+  - { term: Growth mindset, meaning: "The belief that ability can be developed through effort and good teaching, and isn't fixed at birth." }
 questions:
   - q: “If I ask for a higher price, my customers will leave.” Why might this belief last for years even if it's false?
     a: "It stops you from doing the one thing that could test it. You never ask, so you never see anybody agree to pay more. A belief that keeps you away from its own test can live for ever."
@@ -213,6 +244,9 @@ questions:
     a: "The difference is small and so is the sample, so it proves little by itself. But his belief had predicted a disaster and there wasn't one, so he should become less sure of it. He also found the hidden cause of the mistakes."
   - q: What's the difference between “I'll always love my brother” and “My brother would never steal from me”?
     a: "The first is a commitment, a promise about what you'll do. The second is a prediction about what he'll do, and it could be wrong. You can keep the first and still check the second."
+  - q: "A school says that teaching children “you can grow your brain” will transform its results. What would you say?"
+    a: "It's worth doing, and don't expect a transformation. Large reviews found weak effects overall. A careful American study found a small gain for lower-achieving students from less than an hour of teaching, mostly in schools where other students supported taking on hard things."
 recall:
   - { prompt: "What question helps you to find the hidden beliefs that your life rests on?", answer: "Look at where your time and money go, and ask: “What would have to be true for this to make sense?”" }
   - { prompt: "What should you ask to find out whether a belief is connected to the world?", answer: "“What would I have to see in order to believe the opposite?” A clear answer is a good sign. An answer that keeps moving means that you're protecting it." }
+  - { prompt: "What has careful testing shown about teaching a growth mindset?", answer: "The effects are small on the whole. Students who were doing badly gained a little, mainly where their fellow students supported trying hard things." }

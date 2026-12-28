@@ -1,0 +1,230 @@
+id: cs-working-memory
+week: 1
+day: 4
+title: "The small table"
+question: "How much can I hold in my mind at once?"
+why: "The part of your mind in which you do your thinking is surprisingly small. It has room for about four things. Once you know that, a lot of ordinary trouble makes sense: why instructions get lost, why some lessons leave people behind, and why paper is such a good invention."
+minutes: 24
+sources: [miller-1956, cowan-2001, working-memory-model, cognitive-load]
+parts:
+  - title: "Carry this to the next room"
+    body: |
+      Read this number once, look away, and say it in your head:
+
+      **4 9 1 7**
+
+      That’s no trouble. Now this one:
+
+      **6 2 8 0 5 3 9**
+
+      It’s harder, but it can probably be done, if you keep repeating it and nobody talks to you. And now this:
+
+      **7 1 9 4 0 6 2 8 5 3 1 7**
+
+      It’s gone. And it didn’t fade away politely from one end. Somewhere about the seventh or eighth figure, the whole thing collapsed, and you may have lost some of the ones you’d already had.
+
+      It isn’t that you’re bad with numbers. You know thousands of numbers: phone numbers, prices, birthdays. The place where you *keep* things is enormous. But the place where you hold things **while you’re using them** is tiny, and everybody’s is tiny. A professor’s is tiny.
+
+      Think of it as a workshop. There’s a great store at the back, with shelves that go on for ever. And there’s one small table under the lamp. Whatever you want to work on has to be brought to the table. You can bring anything you like from the store. You just can’t bring much of it at a time. When you put down something new, something else falls off the edge.
+
+      Psychologists call the table **working memory**. Today’s lesson is about how small it is, and what clever people do about it.
+  - title: "The most famous number in psychology"
+    body: |
+      On that day in 1956 that we talked about, the “birthday” of cognitive science, George Miller gave a talk about exactly this. The paper that came out of it has one of the most charming titles in science: *The Magical Number Seven, Plus or Minus Two*. He said that he was being persecuted by a number. Wherever he looked, whether people were remembering lists or telling tones apart, he seemed to run into something about the size of seven.
+
+      So for decades, books and business courses have told people that the mind can hold seven things. You’ll still hear it. “Never put more than seven points on a slide!”
+
+      It’s worth knowing that this isn’t quite what he meant. Miller was half joking. He was pointing out a curious likeness between several different limits, and he didn’t claim that they had one cause. And when you look more carefully, seven turns out to be too generous.
+
+      Why? Because of cheating. When you held those seven digits, you were helping yourself. You were *repeating* them in your head, over and over. And you probably put them in groups: “six-two-eight, oh-five, three-nine.” If researchers take away the tricks, by making people say “the, the, the” while they remember, or by flashing things too quickly to be grouped, then the number falls.
+
+      In 2001, Nelson Cowan went through a great pile of experiments of that sort and concluded that the real figure is **about four**: somewhere between three and five.
+
+      Four things. That’s the table on which you’ve planned your life.
+  - title: "What counts as one thing?"
+    body: |
+      But hold on. You’re reading this sentence, and it has more than four letters in it. How can you possibly be holding it?
+
+      Because the table doesn’t measure *how much* there is. It counts *how many pieces*. And a piece can be as big as you like, so long as it’s stuck together.
+
+      Look at these letters once, and look away:
+
+      **N E P A F I F A W A E C I N E C**
+
+      Sixteen letters are hopeless. Now look again, if you live in Nigeria: **NEPA, FIFA, WAEC, INEC**. That’s four. They’re the same sixteen letters. They haven’t got shorter. *You’ve* tied them into bundles, using what you’d already got in the store.
+
+      This is called a **chunk**, and you met it briefly in the first course, with the chess masters who could remember a whole board at a glance. (Mix up the pieces at random, and they’re not much better than anybody else.) Their table is no bigger than yours. They have bigger things to put on it.
+
+      That explains something that puzzles many people. Why does the same page seem easy to one person and impossible to another? The slow reader isn’t necessarily less clever. Look at a sentence like this: “The apprentice should chamfer the edge before he taps the thread.” For a machinist, it’s one simple thought. For the rest of us, two of the words have to be held up in the air like plates, while we wait to find out what they mean. After the second plate, there’s no hand free for the sentence.
+
+      **Knowing things makes your table bigger.** It isn’t literally so, but it might as well be. This is the best answer that I know to the question, “Why should I learn anything by heart, when I can look it up?” What you’ve got in the store can come to the table as *one* piece. What you’ve just looked up comes as six.
+  - title: "A voice, a picture and a manager"
+    body: |
+      Is the table all one thing? In the 1970s, two British psychologists, Alan Baddeley and Graham Hitch, found reasons to think that it isn’t.
+
+      Try the seven digits again, and hum a tune at the same time. It’s annoying. Now try them while you trace a circle with your finger. That’s hardly a problem at all. If the table were just one space, then any second job ought to disturb you about equally. It doesn’t. **Words get in the way of words, and pictures get in the way of pictures.**
+
+      So they suggested that it has several parts.
+
+      - **An inner voice.** It’s what you use when you walk to the kitchen muttering “salt, matches, onions, salt, matches, onions”. It holds about as much as you can say in two seconds or so, which is why long words are harder to hold than short ones.
+      - **An inner drawing board.** It’s what you use when you imagine whether the sofa will go through the door. Which way does the handle of your front door turn? You’ve just used it.
+      - **A manager**, who has no storage space, or very little. The manager decides what comes to the table, what gets thrown off, and which of the other two does what. This is the part that gets tired. It’s very close to what we called attention yesterday.
+
+      Later, Baddeley added a fourth part, a sort of tray where a voice, a picture and something from the store can be put together into one scene.
+
+      You can use this straight away. If you’re explaining something, **don’t make two things fight for the same part**. When a speaker puts a full paragraph up on the screen and then *talks*, about something slightly different, the audience has two streams of words and one inner voice. They’ll take in neither. But a picture on the screen and a voice explaining it get along very well, since each has its own place.
+  - title: "Why your mind goes blank in the shop"
+    body: |
+      Here’s an invented story. You’ll recognise it.
+
+      Bisi’s mother sends him to the shop. “Buy bread, two tins of milk, not the small one, the blue one, and if they don’t have the blue one then get the powder, and ask Alhaji if the gas has come. And bring back my change!”
+
+      He sets off, saying it over to himself. *Bread, two milk, blue one.* On the corner, a friend shouts, “Bisi! Did you see the match?” He answers, and they laugh for about ten seconds. Then he stands in front of the counter, and he’s got *bread*.
+
+      “You don’t listen!” his mother says when he’s back. But he’d listened. The table was full to the edge before he’d reached the gate. There were five things on it, and one of them had an *if* inside, which is the heaviest thing that you can put on a table, since you have to hold both possibilities. It was all being kept there by the inner voice alone. And when you use the inner voice in order to answer a friend, it drops whatever it was carrying.
+
+      You’ll see the same thing in offices. “Send it to Tunde, but only after Amaka has checked it, unless it’s past four, and then send it straight to me.” It’s the speaker who has forgotten something here, and not the listener. They’ve forgotten that for *them* it’s one chunk (“the usual way with these reports”), and for the new person it’s six loose pieces.
+
+      So the next time somebody forgets what you told them, before you ask, “Why don’t you listen?”, ask yourself, “How many pieces was it? And how many of those had an *if* in them?”
+  - title: "Too much on the table"
+    body: |
+      In the 1980s, an Australian researcher, John Sweller, was looking at how students learn to solve problems in mathematics. He noticed something uncomfortable. Many of them solved the problems and got the right answer, and then **hadn’t learned anything from it**. When they met the same kind of problem again, they were as lost as before.
+
+      Why? Because searching for the answer had taken up the whole table. They were holding the goal, the last step, the numbers and the next thing to try. There was no room left for noticing “Ah, so *this* is how these problems go.”
+
+      He called his idea **cognitive load**, which means how much is on the table. He made a distinction that every teacher, writer and boss should know about. Some of the load belongs to the thing itself. Learning how a car engine works really does involve several parts that depend on each other, and you can’t wish that away. But a lot of load is **put there by the person who’s explaining**. The diagram’s on one page, and its labels are on the next. Three new words are used before any of them has been explained. There’s a joke in the middle of the steps. The form asks for your number at the bottom, when you were told it at the top.
+
+      Every one of those puts something on the table that has nothing to do with learning. And since the table holds four things, two needless ones are *half of the student’s mind*.
+
+      One of the things that came out of his research is useful for anybody who’s learning a skill. For a beginner, it’s often better to **study an example that’s already been worked out**, step by step, than to be thrown at a problem and left to struggle. With the solution in front of you, the table’s free, and you can see the pattern. Later, when you’ve got some chunks, that changes, and then you learn more by doing it yourself. In the first course, I praised effort. I still do. But there’s effort that goes into the thing, and there’s effort that goes into carrying plates.
+  - title: "The waiter who forgets when you’ve paid"
+    body: |
+      There’s a story that’s told about a café in Berlin in the 1920s. A psychologist, Kurt Lewin, noticed that the waiters could remember long, unpaid orders without writing anything down. But once the bill had been settled, they couldn’t tell you what had been on it. One of his students, Bluma Zeigarnik, took up the idea. She gave people little jobs to do, and interrupted them in some of them. Afterwards, they tended to remember the *interrupted* ones better.
+
+      So an unfinished thing seems to go on asking for attention. It keeps a corner of the table for itself, and lets go only when it’s done.
+
+      I’d like to be honest about how solid this is. When others repeated Zeigarnik’s experiment, they didn’t always find the same thing, and people who’ve gone through all of the studies together doubt whether we really do *remember* unfinished tasks better. What seems to hold up better is a neighbouring idea, which is that we feel a pull to go back and *finish* them.
+
+      But there’s a practical trick connected with it that has some evidence behind it, and it costs nothing. In a number of experiments, people who had an unfinished matter on their minds did worse at other things. Then some of them were asked to make a **definite plan** for it: when, where, how. They hadn’t done the thing. They’d only decided. And it stopped disturbing them.
+
+      You’ve probably seen it yourself at night. “I mustn’t forget to call the plumber. I mustn’t forget the plumber.” You put it on a piece of paper, *plumber, nine o’clock, before work*, and you’re asleep in five minutes. The plumber hasn’t been called. But the table’s clear.
+  - title: "Worry takes up room"
+    body: |
+      There’s something else that lies about on the table, and it’s seldom noticed. It’s trouble.
+
+      You’re sitting in an examination. You’ve studied. You read the first question, and a small voice begins: *What if I fail? What will they say at home? Everybody else is writing already.* That voice is made of words. It’s using the inner voice. And it’s now sitting exactly where the question ought to be.
+
+      It explains a cruel thing that you may have lived through. Somebody who knew it all perfectly at home knows nothing in the exam, and it all comes back to them on the bus. It had never left the store. There was no room on the table to put it down.
+
+      It isn’t only about exams. A person who’s working out how to pay the rent by Friday is carrying that sum around with them all day long. They may forget an appointment, or miss a line in a form, and people say, “You see, they’re careless. That’s why they’re poor.” Some researchers have suggested that it’s often the other way round: being short of money *fills up the table*, and then you make the mistakes that anybody would make with half a table. They’ve had some striking results. But I should add that not all of them held up when other people repeated the experiments, so take it as a serious possibility and not as a proven law.
+
+      Still, you know it from your own life. On the day when you had bad news, you put the milk in the cupboard and the cups in the fridge. Nobody would say that you’d become less intelligent. *You were busy elsewhere.*
+
+      It’s worth remembering before you judge somebody’s mind. You can see what they did. You can’t see what else they were carrying.
+  - title: "Paper is a second table"
+    body: |
+      Now for the good news. If the table’s small, **get another one**.
+
+      Try to multiply 47 by 36 in your head. You start: seven sixes are forty-two, put down two, carry four… and by the time you’ve got to the second row, you’ve lost the first. Now do it on the back of an envelope. Any twelve-year-old can. You haven’t become cleverer. You’re still doing one tiny step at a time. But *the paper’s holding the rest*. (It’s 1,692, if you’d like to check.)
+
+      That’s what writing something down does. It isn’t mainly for remembering it next year. It takes things off the table *now*, so that there’s room to think. Every trade has its own version. The tailor pins the cloth so as not to have to hold the shape in mind. The waiter has a pad. The cook lays out all of the ingredients in a row before the oil’s hot, and then the *counter* remembers what comes next. The pilot, who’s done it a thousand times, reads from a list.
+
+      It’s not a sign of a weak mind. I’d say that it’s what a strong one looks like. People who are proud of “keeping it all up here” are using their best tool as a shelf.
+
+      You’ll remember this when we come to the third week. We’ll ask then whether the paper is only a *help* to thinking, or whether it’s actually a *part* of it.
+  - title: "Can you make the table bigger?"
+    body: |
+      It’s the obvious question, and there’s a lot of money in it. There are games and apps that promise to train your working memory, and with it your whole intelligence.
+
+      Here’s what’s been found, in brief. If you practise a memory game, you’ll get much better *at that game*. There’s a well-known student who practised remembering digits for more than two hundred hours. He began with seven, like everyone else, and ended with about eighty. It’s astonishing. But when he was tested with *letters* instead of numbers, he was back to about six. He was a keen runner, and what he’d done was to learn how to turn groups of digits into running times: 3492 was “3 minutes 49.2 seconds, nearly a world record for the mile”. He hadn’t grown a bigger table. He’d learned to make chunks out of one kind of thing.
+
+      So it doesn’t spread, or it spreads very little. We’ll look at this properly in the course on neuroplasticity, where there’s a whole lesson on brain training.
+
+      But don’t be discouraged. You don’t need a bigger table. You’ve seen the three ways round it, and they’re open to everybody:
+
+      1. **Bigger pieces.** Learn your field well, so that what’s six things to a beginner is one to you.
+      2. **Less rubbish.** Take off whatever doesn’t belong there: noise, needless steps, worry that you could deal with first.
+      3. **More tables.** Use paper, lists, drawings, and other people.
+  - title: "Why you can’t find the end of the sentence"
+    body: |
+      Your small table also decides which sentences are easy and which are hard, and once you’ve seen it, you’ll never write in quite the same way again. Compare these two:
+
+      > The man whom the dog that the boy fed bit shouted.
+
+      > The boy fed the dog, the dog bit the man, and the man shouted.
+
+      They say the same thing. The first is shorter. It’s also nearly impossible. Why? Because when you read “the man”, you’ve got to put him on the table and wait for his verb. Then you meet “the dog”, and you’ve got to put *that* down and wait. Then comes “the boy”. You’re holding three people, and all of them are waiting for something to do. When the verbs arrive at last, “fed bit shouted”, they come in the wrong order for your tired hands.
+
+      In the second sentence, each piece is finished before the next one comes. You never have to hold more than one thing.
+
+      Now look at a sentence from an official letter. *“Applicants who, having previously submitted the form referred to in section 4, have not, within the period of thirty days following notification, received…”* You haven’t become stupid on the way to the bank. The writer has given you seven things to hold, and hasn’t yet told you what any of them are for.
+
+      So here’s a rule for writing that comes straight out of the laboratory. **Don’t make the reader wait.** Put the person and what they do close together. Finish one thing, and then begin the next. If you’ve got a long sentence that you love, look for the place where the reader’s holding their breath, and put a full stop there.
+  - title: "Children, age and the table"
+    body: |
+      The table isn’t the same size all through life. A child of four can hold about two pieces where an adult can hold four. It grows through the school years, and is about full-sized somewhere in the later teens. In old age, it shrinks a little again, or perhaps it’s the *clearing* that gets slower, so that yesterday’s rubbish is still lying about.
+
+      This has consequences that every parent should know. “Go upstairs, wash your hands, bring down your school bag and tell your brother that food’s ready.” To you, that’s one simple request. To a five-year-old, it’s four, and she can hold two. She’ll wash her hands. She may bring the bag. Your son will not be told about the food. And then somebody will say that she’s disobedient.
+
+      She’d have done it all if she’d been given it in two halves. Better still, tie it into one bundle: “Get ready for dinner,” once she’s learned, over a few weeks, what’s inside that bundle. This is really what a routine is. *It turns five things that have to be remembered into one thing that has to be begun.*
+
+      Children who find school hard are sometimes simply children whose table is on the small side. They forget the second half of the instruction and lose their place in the sum, and they look as if they’re dreaming. Before deciding that such a child doesn’t want to learn, it’s worth trying shorter instructions, and leaving them up on the board. It costs nothing, and it’s surprising how often it helps.
+  - title: "Thinking aloud on the table"
+    body: |
+      Since the table is where thinking happens, you can learn a good deal about somebody’s thinking by hearing what’s on it. Researchers do this. They give someone a problem and ask them to say out loud whatever goes through their mind: *not* to explain it, only to let it come.
+
+      Listen to an invented learner driver at a junction. “Clutch. Clutch down. Now first. Mirror. Oh, I haven’t got my indicator on. What’s he doing? Am I in first?” And now to her instructor, going through the same junction: “That taxi’s going to stop.”
+
+      The learner’s table is covered with parts of the *car*. The instructor’s has one thing on it, and it’s the only one that matters. It isn’t that the instructor is thinking faster. The clutch, the gear, the mirror and the indicator have long ago been tied up into one bundle, and that bundle has slipped off the table altogether. It’s run from somewhere else now. Tomorrow we’ll see where.
+
+      So you can use the table as a sort of test of where you stand with any skill. **What are you thinking about while you do it?** If you’re thinking of your fingers, you’re a beginner at the guitar. If you’re thinking of the chord, you’ve got further. If you’re thinking about the person who’s listening, you’re a musician.
+
+      There’s a warning in it too. When someone’s very good, and you ask them how they do it, they can’t always tell you. “I just watch the road.” It’s true. That’s all that’s on their table. The rest went down into the kitchen so long ago that they’ve forgotten it was ever hard. If you want to learn from them, *don’t ask them. Watch them.* Or ask somebody who learned it last year.
+  - title: "How to talk to somebody with a small table"
+    body: |
+      Everybody has one, so this is really about how to talk to anyone at all. Here’s how you might change your way of explaining things, from tomorrow.
+
+      **Say how many.** “There are three things.” It gives them three empty hooks. They’ll know when they’ve got them all, and they’ll know if one’s missing.
+
+      **Give the main point first.** If you begin with the background, they’ve got to hold all of it without knowing what it’s for. If you say, “I think we should move the shop, and here’s why,” then every reason has somewhere to go.
+
+      **One new word at a time.** Use it, show what it means, use it again. Then bring in the next one.
+
+      **Stop.** A short silence isn’t empty. It’s when the table’s being cleared. People who speak well leave gaps, and people who are nervous fill them.
+
+      **Take the *ifs* out.** Instead of “send it to me unless it’s after four”, say, “Before four, send it to Amaka. After four, send it to me.” It’s the same information, but no one has to hold one half while waiting for the other.
+
+      **Put it where they can see it.** Then the wall’s holding it, and they can think.
+
+      You’ll notice that none of this means talking down to people. You’re not making the *thought* any simpler. You’re making the journey to it lighter. That’s how you get a big idea through a small door, and it’s what good teachers, good lawyers and good market women have always known.
+  - title: "What the table is really like"
+    body: |
+      Let me finish by spoiling the picture a little, since you ought to know where a comparison stops.
+
+      A real table is there even when there’s nothing on it. Working memory probably isn’t a *place* in your brain at all. Many researchers think that it’s more like a **light**. The things in the store stay where they are, and a few of them are lit up at a time. “Bringing it to the table” would then mean “shining the light on it”. When you stop paying attention, it goes dark. It hasn’t fallen off anything. That would explain why working memory and attention are so hard to tell apart. Perhaps they aren’t two things.
+
+      Whichever picture you prefer, the practical side is the same. There’s very little that you can have before your mind at one time, and you spend your whole life there. Every plan, every joke, every quarrel and every idea you’ve ever had has gone past in groups of about four.
+
+      And look at what’s been done with it. Someone with that same tiny table worked out how far away the sun is. People like that wrote down the laws of motion, and built cities. They didn’t do it by having bigger minds. They did it by making better pieces, by writing things down, and by passing them on to someone who began where they’d left off.
+
+      Tomorrow, we’ll go to the back of the shop and have a look at the store.
+plain:
+  - "Working memory is where you hold things while you’re using them, and it has room for about four pieces."
+  - "A piece can be large if you already know it well, so knowledge makes a small mind roomier."
+  - "Words disturb words and pictures disturb pictures, so a picture with a voice works better than a page of text with a voice."
+  - "Worry, noise and badly arranged explanations take up space that’s needed for thinking."
+  - "Writing things down is a second table, and using it is a mark of a good thinker."
+terms:
+  - { term: "Working memory", meaning: "The small amount of information that you can hold and work with at one moment." }
+  - { term: "Chunk", meaning: "Several things that you know so well as a group that they count as one." }
+  - { term: "Cognitive load", meaning: "How much a task puts on working memory at one time, both what belongs to it and what’s been added by a poor explanation." }
+  - { term: "Worked example", meaning: "A problem shown together with every step of its solution, so that a beginner can study the pattern." }
+questions:
+  - { q: "What’s wrong with “the mind can hold seven things”?", a: "Seven is about what people manage when they repeat the list and group it. When those tricks are taken away, it’s nearer four. Miller himself only offered seven as a rough and partly playful observation." }
+  - { q: "A new worker keeps forgetting instructions which the manager finds simple. What might be going on?", a: "For the manager, it’s all one familiar chunk. For the new worker, it’s five or six separate pieces, perhaps with an “if” among them. That’s more than the table can hold." }
+  - { q: "A speaker shows a slide full of text while saying something slightly different. Why is it tiring?", a: "Both are made of words, so they compete for the same inner voice. A picture would have used the inner drawing board and left the voice free." }
+  - { q: "If I can look up anything, why should I still learn things?", a: "What you know well comes to the table as one piece. What you’ve just looked up comes as many pieces and leaves little room to think." }
+  - { q: "The student who learned to remember about eighty digits could still remember only about six letters. What does it show?", a: "He hadn’t enlarged his working memory. He’d learned a way of making chunks out of numbers, and it didn’t carry over to anything else." }
+recall:
+  - { prompt: "About how many things can working memory hold, and what counts as one?", answer: "About four, somewhere between three and five. One thing is a chunk, which can be large if you know it well." }
+  - { prompt: "What are the three ways round a small working memory?", answer: "Bigger pieces, through knowing your field. Less rubbish, by taking away what isn’t needed. And more tables, such as paper, lists and other people." }

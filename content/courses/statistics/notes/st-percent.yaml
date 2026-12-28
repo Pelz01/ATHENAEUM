@@ -1,0 +1,292 @@
+id: st-percent
+week: 1
+day: 4
+title: "Twice as dangerous"
+question: "Per cent of what?"
+why: "A risk that’s doubled can be nothing to worry about. A small percentage can be a disaster. Nearly every misunderstanding about percentages comes from one missing word, and once you know it, you’ll see it missing everywhere."
+minutes: 23
+sources: [art-of-statistics-book, relative-risk, gigerenzer-stats-2007, nnt, pill-scare-1995, percentage-point, base-rate]
+parts:
+  - title: "A letter from the health authority"
+    body: |
+      In October 1995, doctors in Britain received an urgent letter. Certain new contraceptive pills *doubled the risk of a dangerous blood clot*. A hundred per cent more!
+
+      It was in every newspaper. Women were frightened. Many of them stopped taking the pill from one day to the next, some of them in the middle of the packet.
+
+      What did the study really say? Of every seven thousand women who took the older pill, about **one** had a clot in a year. With the new one, it was about **two**.
+
+      From one to two. That’s double. It’s a hundred per cent more. It’s completely correct. And it’s also correct to say, *“There’s one more case for every seven thousand women.”*
+
+      What did the headline bring about? In the following year, the number of abortions in England and Wales went up by around nine per cent. That’s thousands of pregnancies that nobody had wanted. And the bitter joke is that *a pregnancy itself* raises the risk of a clot far more than any pill does. A warning that was meant to protect women had put them at greater risk.
+
+      Nobody had lied. The number was right. **It had only been the wrong one of two right numbers.** That’s today’s lesson, and there isn’t a more important one in the whole of the first week.
+  - title: "The two ways of saying it"
+    body: |
+      Let’s take it slowly.
+
+      You can always describe a change of risk in two ways.
+
+      The **relative** way compares the one risk with the other: *twice as much, a third less, 50 per cent more.* It sounds big.
+
+      The **absolute** way says how many people it’s about: *from 1 to 2 in 7,000.* It mostly sounds small.
+    table:
+      columns: ["", "Relative", "Absolute"]
+      rows:
+        - ["The pill", "100% more", "1 more in 7,000"]
+        - ["Something that goes from 20 to 40 in 100", "100% more", "20 more in 100"]
+        - ["Something that goes from 1 to 2 in a million", "100% more", "1 more in a million"]
+    after: |
+      Look at the middle column. It’s the same number three times! *And they’re three completely different worlds.* The first one’s a rare misfortune. The second one’s a catastrophe. The third is a rounding error.
+
+      “The risk has doubled” says **nothing** at all about how large it is. It’s as if someone said to you, “I’ve got twice as much money as yesterday.” Good for you! *How much did you have yesterday?*
+
+      That’s the word that’s missing. It’s missing on every second front page. **Per cent of what? Double what?** Always ask for the number from which it starts.
+  - title: "How it’s done when somebody wants to sell something"
+    body: |
+      Once you know that, you’ll see a certain trick, and you won’t be able to stop seeing it.
+
+      An invented leaflet for a medicine. On the front, in large letters: *“Reduces the risk of a heart attack by 50 per cent!”* On the back, quite small: *“Side effects: stomach bleeding in 1 per cent of patients.”*
+
+      So it’s half as many heart attacks, against only one per cent of bleeding. That’s a good bargain, isn’t it?
+
+      Now put both into the same language. Without the medicine, 2 in 100 people like you will have a heart attack in the next few years. With it, 1 in 100. That’s one *fewer* in a hundred. And with the medicine, 1 in 100 will have a bleed. That’s one *more* in a hundred.
+
+      **One against one.** The benefit had been given in relative terms, and the harm in absolute ones. Researchers who’ve looked through medical journals have found this again and again, even in the best of them.
+
+      It mustn’t make you stop taking your tablets. For somebody whose risk isn’t 2 but 20 in 100, half is *ten* fewer in a hundred, and that’s an excellent trade. That’s just it: **“by half” means something different for each person.** So ask your doctor, “How many out of a hundred people like me? With it, and without it?” A good doctor will be delighted by the question.
+  - title: "How many have to take it?"
+    body: |
+      There’s a way of saying it that I find the most honest of all, and doctors use it among themselves.
+
+      If 1 person fewer out of 100 has a heart attack, then you’ve got to treat **100 people** for *one* of them to have something from it. The other 99 have swallowed the tablet for nothing. Either they wouldn’t have had one anyway, or they had one in spite of it.
+
+      It’s called the *number needed to treat*. For a really good medicine for something acute, it’s perhaps 2 or 3. With antibiotics against a bad infection, nearly every one is a hit. For many tablets that you take as a precaution over many years, it’s 50, 100 or 200.
+
+      It sounds disappointing. But look at it like this. A tablet for a few naira, taken by a million people, with a number of 100, will prevent *ten thousand* heart attacks. For a country, that’s enormous. For you alone, it’s a ticket in a lottery: most probably, you’ll never notice anything.
+
+      Both are true at the same time. **What’s worth it for everyone together may hardly be noticeable for the individual.** Seat belts, vaccinations and hand-washing are all of that kind. It’s why it’s so hard to feel grateful for them. The one who was saved doesn’t know that it was them.
+  - title: "Points and per cent"
+    body: |
+      Now for a mix-up that you’ll hear on the radio every week.
+
+      The interest rate goes up from 10 to 15 per cent. By how much has it gone up?
+
+      “By 5 per cent!” No. It’s gone up by 5 percentage **points**. In per cent, it’s gone up by *half*: 5 is half of 10. Your interest used to be ₦10,000. Now it’s ₦15,000. That’s 50 per cent more to pay.
+
+      The one who’s raising it will say, “We’ve only put it up by five per cent.” The one who’s got to pay it says, “They’ve put it up by fifty!”
+
+      And the other way round, too. In an election, a party goes from 4 to 6 per cent. “We’ve grown by 50 per cent!” And the paper writes, “A small gain of 2 points.” You can choose.
+
+      When there are per cent of per cent, it’s worth stopping to ask: *are they subtracting, or are they dividing?* Then say it once with real things. **Out of a hundred people, there used to be four, and now there are six.** Nothing can go wrong any more after that. This little sentence, “out of a hundred people…”, is the best tool that you’ll be given today.
+  - title: "Up by half, down by half"
+    body: |
+      What’s the matter here? A share costs 1,000 naira. It *falls by 50 per cent*. The next day, it *rises by 50 per cent*. “So we’re back where we started!”
+
+      Count along. 1,000 falls by half: 500. 500 rises by half: **750**.
+
+      A quarter of it’s gone! How’s that possible? The two “50 per cent” weren’t the same size. The first was 50 per cent *of 1,000*. The second was 50 per cent *of 500*. It’s the same missing word as before.
+
+      To make up for a loss of 50 per cent, you need a gain of *100*. For a loss of 80 per cent, you need 400.
+    table:
+      columns: ["You lose", "You’re left with", "To get back, you need"]
+      rows:
+        - ["10%", "900", "11%"]
+        - ["25%", "750", "33%"]
+        - ["50%", "500", "100%"]
+        - ["80%", "200", "400%"]
+        - ["90%", "100", "900%"]
+    after: |
+      That’s one of the reasons why careful people pay more attention to not losing much than to winning a great deal. The way down’s steep, and the way back up is long.
+
+      The trader who first puts the price up by 30 per cent and then writes “30 per cent off!” on it hasn’t gone back to the old price, by the way. She’s gone 9 per cent below it. If she’d wanted to cheat, then she’s cheated herself.
+  - title: "The discount on the discount"
+    body: |
+      And what about this? “**20 per cent off! And today only: another 20 per cent off on top!**“
+
+      It isn’t 40 per cent. It’s 20 per cent, and then 20 per cent of *what’s left*. From 10,000, it goes to 8,000, and from there to 6,400. That’s 36 per cent. All right, you’ll survive.
+
+      It works in the other direction too, and there, it isn’t so funny. *Prices go up by 25 per cent a year.* After four years, is it 100 per cent? 1.25 times 1.25 times 1.25 times 1.25 is about 2.44. So it’s gone up by **144 per cent**. What cost 1,000 now costs 2,440.
+
+      If your wages have gone up by 15 per cent a year over the same time, then 1,000 has become about 1,750. You’ve been given a rise four times, and shaken somebody’s hand four times. And in the end, you can buy 28 per cent *less* than before.
+
+      So with everything that goes on over several years, don’t add. **Multiply.** If it’s something that grows by 25 per cent, take it times 1.25. If it falls by 20 per cent, take it times 0.8. If you do it that way, step by step, then you won’t need to remember any rule.
+  - title: "The base that’s been swapped"
+    body: |
+      “In our city, 70 per cent of all accidents happen within ten kilometres of the driver’s home. **It’s safest far away!**“
+
+      It’s nonsense, and you can feel it at once. But where exactly is the mistake?
+
+      Seventy per cent *of the accidents*. And what percentage *of the driving*? If people do 80 per cent of their driving near home, then it’s actually *safer* there. **You can only understand a share if you’ve got the share of the other thing next to it.**
+
+      Another one: “Half of all drownings happen to people who can swim. So swimming lessons don’t help!” Who goes into deep water in the first place?
+
+      “Sixty per cent of those who were ill had been vaccinated! **The vaccine doesn’t work!**“ Let’s count. There are 1,000 people, and 900 of them have been vaccinated. Of the 100 without the vaccine, 20 fall ill. Of the 900 with it, 30 do. So there are 50 ill people, and 30 of them, *60 per cent*, had been vaccinated. It’s quite right. And the risk was 20 in 100 without the vaccine, and about 3 in 100 with it. It works splendidly.
+
+      It’s only that hardly anyone was left who *hadn’t* been vaccinated. If everybody had been, then 100 per cent of the sick people would’ve been vaccinated. This particular trick frightened a great many people in 2021. Now it won’t frighten you any more.
+  - title: "Turned round"
+    body: |
+      Here comes the most dangerous mix-up of them all. It looks so harmless.
+
+      “**Ninety per cent of all professional footballers played in the street as children.**“ So if my child plays in the street, he’s got a 90 per cent chance of becoming a professional?
+
+      You laugh. It’s turned round. Nearly all of the professionals played in the street. Hardly any of those who played in the street become professionals.
+
+      But look at how it goes with something that isn’t funny.
+
+      “Most of the people in prison for robbery come from this part of town.” *So most of the people in this part of town are robbers?*
+
+      “Nearly everybody who has this illness has a headache.” *So whoever’s got a headache has this illness?* (You’ve typed that into a search engine at two in the morning. I have, too.)
+
+      “If he were innocent, it would be very unlikely for his blood group to match.” *So if it matches, it’s very unlikely that he’s innocent?*
+
+      There are always two percentages. **How many of A are B?** And: **How many of B are A?** They can be 90 and 0.01. We mix them up because the sentences sound so alike. For next Wednesday, that’s the whole subject. A woman went to prison because a court of law had got it the wrong way round.
+  - title: "From nothing"
+    body: |
+      “In our town, burglaries went up by **300 per cent** this year!”
+
+      From one to four.
+
+      A small base makes every percentage enormous. The fastest-growing economy in the world is often a country in which a war has just ended. The fastest-growing religion is usually the one with the fewest members. “Our newsletter is growing by 200 per cent a month!” Your aunt’s joined, and so has her neighbour.
+
+      It’s true in the other direction, too: with a *large* base, tiny percentages are gigantic. “Only 0.5 per cent of flights have a problem.” There are about a hundred thousand flights a day in the world. That would be five hundred a day.
+
+      “Our website’s working 99 per cent of the time.” That sounds reliable. It means that it’s *down for more than three and a half days a year*. With 99.9 per cent, it’s still almost nine hours. With electricity, water, and machines in an intensive care unit, “99 per cent” would be a scandal.
+
+      So there’s a double rule. **If the percentage is large, ask if the base is tiny. If the percentage is small, ask if the base is huge.** Or do the same as always, and ask for the real number.
+  - title: "Whose half is it?"
+    body: |
+      Percentages can also be used for hiding *who*.
+
+      “The state’s cutting taxes by 10 per cent for everybody! It’s fair: everybody gets the same.” Somebody who pays 20,000 saves 2,000. Somebody who pays 20 million saves *2 million*. It’s the same percentage. Is it fair? You can argue about that. You may even be in favour of it. But don’t let anybody tell you that everyone’s getting the same.
+
+      “Bread’s gone up by 40 per cent, and televisions have gone down by 40 per cent. **It balances out.**“ For whom? A poor family buys bread every day, and a television never.
+
+      “Everyone’s going to give up 5 per cent of their pay.” For somebody who puts ten per cent into savings every month, that’s less saving. For somebody who’s got nothing left over on the 25th, it’s three days without food.
+
+      You don’t need a political opinion in order to ask here. Just ask, **“What does that come to for her, and what does it come to for him?”** Then you’ll have two real amounts on the table. *After that*, people can quarrel about what’s just. It’s a much better quarrel.
+  - title: "What do 30 per cent mean when it rains?"
+    body: |
+      On the weather app, it says “Chance of rain tomorrow: 30 per cent”. What does that mean?
+
+      Think about it for a moment before you read on.
+
+      When people in several big cities were asked, the answers were wonderful. “It’ll rain in 30 per cent of the area.” “It’ll rain for 30 per cent of the day.” “Three out of ten weather people think that it’ll rain.” In several of the cities, only a minority knew what’s really meant. **On 30 per cent of the days that look like tomorrow, it rains.**
+
+      It’s a beautiful example, since nobody’s cheating there. The number’s good. The people who make it are good at it. Only one tiny thing has been left out: *per cent of what?* Of the days. Everyone filled in the hole in their own way, and nobody noticed that the others were filling it differently.
+
+      It’s like that with doctors as well. A psychiatrist used to tell his patients, “With this medicine, there’s a 30 to 50 per cent chance of a problem with sex.” Some of them were horrified. They’d thought that things would go wrong in 30 to 50 per cent of *their* attempts. Then he began to say, “**Out of ten people who take it, three to five have a problem.**“ All at once, they were calm, and able to ask him about it.
+  - title: "People instead of per cent"
+    body: |
+      You’ll have noticed that every time something had become confused, we got out of it by the same door. We stopped saying “per cent”, and said, “**out of a hundred people**“ or “out of a thousand”.
+
+      It isn’t a crutch for people who can’t calculate. It’s the best way of thinking about it, for professors too. The psychologist Gerd Gigerenzer has shown this in one experiment after another. Doctors were given a problem in percentages, and most of them got it wrong. They were given the *same* problem with real numbers of people, and most of them got it right. They hadn’t grown any cleverer in the meantime. It was only that the numbers now had a shape that fits into a human head.
+
+      You know why. In the last course, we saw that our feeling for amounts is ancient, and that “0.7 per cent” is about four hundred years old. For millions of years, there’d been *so many of those, and of those, so many*.
+
+      So when a percentage confuses you, draw a hundred little heads. Or imagine a wedding hall with a hundred guests, and have some of them stand up. “Two of you would have had a heart attack. With the tablet, one of you sits down.” You can *see* it. **And whoever can see it can’t be frightened any more by a doubling.**
+  - title: "The test that finds it early"
+    body: |
+      There’s one more trap that I’d like to show you, because it’s a matter of life and death and because even politicians have walked into it.
+
+      “In our country, *82 per cent* of men with prostate cancer are still alive after five years. In that other country, it’s only *44 per cent*. **We’ve got the better doctors!**“ An American mayor said something very much like that in 2007.
+
+      It sounds as though there’s nothing left to say. But let’s imagine a man who’ll die of this illness at the age of 70, whatever’s done.
+
+      In country A, it’s discovered when he gets symptoms, at 67. He dies three years later. *Alive after five years: no.*
+
+      In country B, everybody’s tested early. In his case, it’s found at 60. He dies ten years later, at 70. *Alive after five years: yes!*
+
+      He’s died **on the same day**. He hasn’t been given a single extra hour. He’s only known about it for seven years longer. If you look only at survival after five years, then B looks wonderful.
+
+      And it gets worse. If you test everybody, then you’ll also find a lot of tiny growths that would never have bothered anyone. Those people all “survive”. That pushes the percentage up as well.
+
+      In fact, about *the same number* of men per hundred thousand were dying of it in both countries at the time. That’s the number that one should have asked for. **Not, “How many of those diagnosed are alive after five years?” but, “How many die of it, out of a hundred thousand people?”** It’s the same question as ever: per cent *of what*? Here it’s of those who’ve been told. And the more people you tell, the better it looks.
+
+      Early detection can really save lives. For some illnesses, it’s been well shown. But a survival rate can’t prove it.
+  - title: "Try it on this one"
+    body: |
+      Let’s do one from beginning to end. An invented headline:
+
+      *“Shock study: eating suya once a week raises your risk of bowel cancer by 18 per cent!”*
+
+      **From what?** You look it up. In people who don’t eat it, let’s say, about 5 in 100 get it in the course of their lives. (It differs a great deal between countries. In Nigeria, it’s a good deal lower than in Britain.)
+
+      **To what?** 18 per cent more than 5 is about 5.9. So 6 in 100 instead of 5.
+
+      **So:** if a hundred people eat it every week for their whole lives, then there’ll be about *one* additional case. Ninety-four wouldn’t have got it either way, and five would have got it either way.
+
+      **Is it the suya?** It’s a different question, and we’ll get to it on Sunday. Perhaps the people who eat a lot of it also smoke more.
+
+      **And what do I do now?** That’s *yours* to decide. One in a hundred isn’t nothing. You might like suya so much that it’s worth it to you. You might say, “Then once a month.” Both are sensible, and in both cases, you know what you’re doing.
+
+      You didn’t need to be a doctor for it. You needed three questions, and it took two minutes. The headline had needed only one second to frighten you.
+  - title: "The same in reverse"
+    body: |
+      Don’t think, though, that the relative number’s always the villain and the absolute one always the hero. It can also be the other way round. It’s a matter of who wants to make something *small*.
+
+      “The factory raises the risk of leukaemia by *only one case in 10,000 people* a year.” It sounds like nothing. But the normal risk is perhaps one in 20,000. So it’s gone up to **three times as much**. And in the city with 2 million people, it’s 200 additional sick people, every year. Somebody’s hidden behind the small number there.
+
+      Or: “The vaccine reduces the risk of measles for your child by *only 2 percentage points* this year.” This year, yes, because at present almost everyone’s been vaccinated and there’s hardly any about. As soon as people stop, there will be.
+
+      So there’s only one fair rule. **Always ask for both.** What was it before, and what’s it now, in real people? And how many times as much is that? Whoever gives you only the one has usually got a reason for it. It doesn’t have to be a wicked reason. But you’re allowed to ask for the other one, and it’s a good sign if they’ve got it with them.
+  - title: "The eight o’clock news"
+    body: |
+      Let’s sit down in front of the television, you and I, with a cup of tea. What have we got?
+
+      *“The number of cases has risen by 40 per cent.”* From what?
+
+      *“Three out of four of those questioned are satisfied.”* How many were questioned? Who answered at all?
+
+      *“The central bank has raised the interest rate by 0.5 per cent.”* Points, or per cent?
+
+      *“This medicine cuts the risk of death by a third.”* From what to what? For whom?
+
+      *“Women make up only 15 per cent of the accident victims.”* And how much of the driving do they do?
+
+      *“Exports have doubled.”* Since the year of the war?
+
+      You needn’t get up and shout. It’s enough to say it quietly to yourself, like a spell. *Per cent of what?* After a few weeks, it’ll go by itself. And one evening, someone will be sitting next to you, and it’ll be your mother, or a child, and they’ll say it before you do.
+  - title: "The interest that doesn’t look like interest"
+    body: |
+      Let’s take something that costs people money every day.
+
+      “Borrow 50,000 now. **Only 10 per cent!** Pay it back in two weeks.” You’ve seen the app.
+
+      Ten per cent, that’s 5,000. For two weeks, that’s bearable, in an emergency. But 10 per cent *for what length of time*? The bank gives you its percentage for a whole *year*. Here, it’s for fourteen days. There are twenty-six fortnights in a year. If you can’t pay it back and have to renew it every time, with interest on the interest, then the 50,000 becomes 50,000 times 1.1, twenty-six times over. That’s almost **600,000**. In the bank’s language, that isn’t 10 per cent. It’s over a thousand.
+
+      Nobody’s lied to you. It says “10 per cent” in large letters, and “14 days” just below, in small ones. The hole in the sentence was only: *per cent per what?*
+
+      It’s the same with, “Our fund made 3 per cent!” In a month? In a year? In five? It’s the same with, “He runs at 10.” You’d ask at once, “Ten what? Kilometres an hour, or minutes for a kilometre?” With money, we’re strangely shy about asking.
+
+      So here’s a little addition to the two words. Whenever something grows, whether it’s a debt, a savings account, a city or an illness, there are *two* things missing if you’ve only got a percentage. **Of what? And in how long?**
+  - title: "Two words"
+    body: |
+      If you forget everything else today, then keep two words. They’re “**of what**“.
+
+      They fit onto your thumbnail. They would have spared thousands of women a great deal of misery in 1995, and the mayor an embarrassment twelve years later. They’ll find out most advertisements, half of all speeches, and quite a lot of what’s in serious newspapers. There’s no arithmetic in them at all.
+
+      A percentage is never a thing. It’s a *relationship* between two things, and one of the two likes to keep in the background. Fetch it out. Have a look at it. Ask if it’s big or tiny, if it’s the right one, and if somebody’s swapped it on the quiet.
+
+      And do it in your own case, too. “I’ve got twice as much done today as yesterday!” (Yesterday was Sunday.) “Ninety per cent of my worries are about him.” (How many have you got?) “I’m giving a hundred and ten per cent!” *Of what?*
+
+      Tomorrow, we’ll look at how you can lie without any words whatsoever, with nothing but a line, two colours and a ruler. You’ll also meet a woman who saved more lives with a drawing than most doctors do with a knife.
+plain:
+  - "A percentage is a relationship. Always ask, per cent of what?"
+  - "“Double the risk” says nothing about how large the risk is. Ask for the numbers before and after, in real people."
+  - "Going from 10 to 15 per cent is 5 percentage points, but it’s half as much again."
+  - "Losses and gains in per cent don’t cancel out, because they start from different amounts."
+  - "“How many of A are B” and “how many of B are A” are two different questions."
+terms:
+  - { term: "Relative risk", meaning: "How one risk compares with another, for example twice as high." }
+  - { term: "Absolute risk", meaning: "How many people it actually affects, for example 2 in 7,000." }
+  - { term: "Percentage point", meaning: "The difference between two percentages. From 10 to 15 per cent is 5 points." }
+  - { term: "Number needed to treat", meaning: "How many people have to take a medicine for one of them to benefit." }
+questions:
+  - { q: "A headline says that a food doubles the risk of a rare illness. What’s your first question?", a: "How high was the risk before? Doubled from one in a million is still tiny. Doubled from 20 in 100 is a disaster." }
+  - { q: "Sixty per cent of the sick people had been vaccinated. Why can the vaccine still be good?", a: "Because nearly everyone’s been vaccinated. You need to compare how many out of a hundred vaccinated people fall ill with how many out of a hundred unvaccinated ones do." }
+  - { q: "A leaflet gives the benefit as “50 per cent less” and the side effects as “1 per cent”. What’s the trouble with that?", a: "The one’s relative, and the other’s absolute. In the same language, it might be one fewer heart attack in a hundred against one more bleed in a hundred." }
+  - { q: "A price goes up by 40 per cent and then down by 40 per cent. Is it back where it was?", a: "No. From 1,000 it goes to 1,400 and then to 840, since the second 40 per cent are taken from a larger amount." }
+  - { q: "Why is “out of a hundred people” better than “per cent”?", a: "Because it names what it’s a share of, and because we can imagine a number of people. Studies show that even doctors make far fewer mistakes like that." }
+recall:
+  - { prompt: "What did the British pill warning of 1995 leave out?", answer: "That the risk had gone from about one to about two in 7,000 women. “Double” was correct, and it frightened many into stopping." }
+  - { prompt: "If prices rise by 25 per cent a year, how much have they risen after four years?", answer: "By about 144 per cent, since you multiply 1.25 by itself four times." }

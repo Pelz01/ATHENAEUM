@@ -1,0 +1,236 @@
+id: cs-mind
+week: 1
+day: 1
+title: "What a mind is for"
+question: "What is a mind, if you can’t open it and look?"
+why: "You can open a skull and see a brain, but nobody has ever opened one and found a thought. Cognitive science is the attempt to study thinking all the same. Today you’ll learn how it’s done, and get one tool that will serve you for the whole course."
+minutes: 24
+sources: [marr-levels, cognitive-revolution, knowledge-illusion-book]
+parts:
+  - title: "The cashier at the counter"
+    body: |
+      You’re at the counter of a small supermarket. You’ve picked up bread, milk and a tin of tomatoes. The cashier presses some keys. The machine says ₦6,400.
+
+      Now I’d like to ask you a strange question. **What is that machine doing?**
+
+      One person says, “It’s adding. Three prices go in, and one total comes out.”
+
+      A second person, who repairs these machines, says, “It keeps the prices as numbers in a certain form, and it goes through them one by one from the right-hand digit, carrying when it has to.”
+
+      A third, an engineer, opens the back. “There’s electricity moving through these tiny switches. That’s all that’s really happening.”
+
+      Who’s right? All three. They aren’t arguing about the machine. They’re answering three different questions about it. The first tells you *what the job is, and why it’s that job*. The second tells you *how the job is done, step by step*. The third tells you *what it’s made of*.
+
+      And look at how freely they come apart. You could do the same job with a different method: count on your fingers, or use an abacus. You could use the same method with different stuff: metal wheels, paper and pencil, a chip. So if you knew everything about the switches, you could still have no idea that the thing was adding up somebody’s shopping.
+
+      This example was used by a young British scientist called David Marr, who worked on vision and died in 1980, when he was only thirty-five. He believed that people who study the brain were getting lost, since they kept mixing up those three questions. His way of separating them is one of the most useful ideas in this whole subject.
+  - title: "Three questions to ask about any mind"
+    body: |
+      Let’s give the three questions names, and try them on something that’s alive.
+
+      Imagine catching a ball. Someone throws it high, and you run, look up, stretch out your hands, and there it is.
+    table:
+      columns: ["Question", "For the cash machine", "For catching a ball"]
+      rows:
+        - ["What’s the job, and why?", "Finding the total, so that the customer pays the right amount", "Getting your hands to the place where the ball will be, at the right moment"]
+        - ["By what steps?", "Adding digit by digit and carrying", "Perhaps: run so that the ball seems to rise at a steady speed in front of your eyes"]
+        - ["In what stuff?", "Electrical switches", "Eyes, nerves, muscles"]
+    after: |
+      The middle row holds a small surprise. You might think that your brain must work out the path of the ball, as a student of physics would. But there seems to be a much cheaper way. If you keep moving so that the ball looks as if it’s going up *steadily*, neither speeding up nor slowing down, then you’ll end up where it lands. You needn’t know where that is. A dog can do it too, and dogs are weak at physics.
+
+      So the *job* can sound terribly difficult (“calculate where a flying object will come down”) while the *steps* turn out to be simple. We’d never have guessed it if we’d stopped at the first question. And we’d never have found it by looking only at nerves.
+
+      Remember these three: **the job, the steps, the stuff.** Whenever somebody explains a piece of the mind to you, ask which of the three they’ve explained. Very often, a headline says, “Scientists find the part of the brain responsible for love.” That’s the stuff. It tells you *where*. It says nothing about what love is for, or how it goes about its business.
+  - title: "How people tried to look inside"
+    body: |
+      How do you study something that can’t be seen? People have been trying for a long time, and the story has three acts.
+
+      **Act one: ask the owner.** In the late 1800s, the first psychology laboratories in Europe tried the obvious thing. They trained people to look inward and to report exactly what was going on in their own minds. The trouble is that different laboratories got different reports, and there was no way of finding out who was right. If I tell you that my thought of an apple has a picture in it, and you tell me that yours doesn’t, who can check? You’ll remember from the first course how badly people judge their own understanding. Asking the owner isn’t useless, but the owner isn’t a reliable witness.
+
+      **Act two: forget the inside.** In the early 1900s, a group of psychologists had had enough. Let’s be a proper science, they said, and talk only about what everybody can see. We can see what goes into an animal (a bell, a flash of light, some food), and we can see what comes out (it runs, it presses a lever). Whatever’s in the middle is a closed box, and we should stop talking about it. They were called *behaviourists*, and they discovered a great deal, particularly about how rewards shape habits. For several decades, especially in America, a serious researcher hardly dared to use the word “mind”.
+
+      **Act three: open the box from the outside.** Then, in the 1950s, the closed box began to look different. What had changed? Mostly, it was one new machine.
+  - title: "The machine that made the mind respectable"
+    body: |
+      Until then, there were two sorts of things in the world. There were *things*, which you could weigh and measure, like stones and wheels. And there were *thoughts*, which you couldn’t.
+
+      Then came the computer. Here was a plain, solid object, made of metal. And yet to say what it was doing, you *had* to talk about rules, memory, symbols and goals. “It’s looking for the largest number in the list.” No one thought that this was mysterious or unscientific. Everybody could see that there was no ghost inside.
+
+      So a new thought became possible. If you can talk about the steps that a machine goes through, without being mystical, then maybe you can talk about the steps that a *person* goes through. You can’t see them. But you can make a guess about what they are, work out what would follow from your guess, and then go and look whether it does.
+
+      One of the people who were there, George Miller, even gave the new science a birthday: **the 11th of September 1956**. On that day, at a meeting near Boston, a number of researchers from different fields spoke one after another. Some of them talked about computers that could prove theorems. A young linguist named Noam Chomsky talked about the rules of language. Miller talked about how little we can hold in mind at once (we’ll come to that on day 4). Miller went away with the feeling that they’d all been looking at different sides of the same thing.
+
+      That’s why cognitive science has never belonged to one department. It’s a crossing where psychologists, linguists, philosophers, anthropologists, computer people and brain researchers keep running into each other.
+  - title: "Catching a thought with a stopwatch"
+    body: |
+      But how can you *test* a guess about steps that nobody can see? Let me show you one way. It’s clever, and you can feel it working on yourself.
+
+      Hold a capital letter R in your mind. Now imagine it lying on its side. Now upside down. Is it still a proper R, or is it a mirror-image R, facing the wrong way?
+
+      Researchers have shown people pairs of shapes like this, one of them turned round by some amount, and asked, “Are they the same?” They don’t care much about the answer, since people usually get it right. They care about *how long it took*. And there’s a beautifully regular result: **the further the shape has been turned, the longer people take.** Twice as much turning, twice as much extra time.
+
+      Think about what that suggests. If you were comparing two lists of facts about the shapes, the amount of turning shouldn’t matter. The time behaves as if something in your mind really has to *turn*, and needs longer to turn further. Nobody has seen the turning. But we’ve caught its shadow.
+
+      This is how most of cognitive science works. We can’t look at the steps, so we look for **traces that the steps would have to leave**: how long something takes, which mistakes people make, what gets in the way of what, and what’s lost when a certain part of the brain is damaged.
+
+      Mistakes are the most useful of these. When a machine works perfectly, you learn nothing about its insides. When it fails, and always in the same strange way, you begin to see how it’s built. So don’t be surprised that this course is full of people getting things wrong. It isn’t in order to laugh at them. Each regular mistake is a small window.
+  - title: "What a child’s mistakes can tell you"
+    body: |
+      Let me give you an example of a window like that. It’s from schoolwork, and any parent can use it.
+
+      A boy is learning to subtract. He hands in this page:
+
+      - 65 − 23 = 42
+      - 48 − 15 = 33
+      - 52 − 27 = **35**
+      - 83 − 46 = **43**
+
+      Two are right and two are wrong. A busy teacher writes “2 out of 4. Be more careful,” and goes on to the next book.
+
+      But look again at the wrong ones. Suppose that he isn’t careless at all. Suppose that he’s following a rule, and following it perfectly. What rule would give 35 for 52 − 27? Take the right-hand column: 2 and 7. He’s written 5. Now the other one: 3 and 6. He’s written 3. Do you see it? **He always takes the smaller digit from the bigger one, whichever is on top.** In the first two sums, the bigger digit happened to be on top, so his rule gave the right answer.
+
+      Now you know something about the inside of his head, without ever having been there. You can even *predict* him. Ask him for 71 − 38. He’ll say 47. If he does, you’ve caught the rule. If he doesn’t, you’ve guessed wrong, and you’ll have to think again.
+
+      And look what it does to the teaching. “Be more careful” is no use to him. He was being extremely careful. He needs somebody to show him what to do when the top digit is too small.
+
+      In the 1970s, American researchers collected a great many pages of children’s sums and found that a large part of the mistakes were like this. They weren’t accidents. They were *small, wrong programs, carried out faithfully*. It’s a lovely thing to know about people in general. When somebody keeps getting something wrong, always in the same way, they’re probably not being stupid or lazy. They’ve got a rule. Find it, and you can talk to them.
+  - title: "When a piece goes missing"
+    body: |
+      There’s a sadder kind of window, and much of what we know has come through it.
+
+      If you want to find out how a radio’s built, you could take out one part and see what stops. Nobody may do that to a person. But strokes, accidents and illnesses do it, and people who’ve been through it have let themselves be studied, often with great generosity.
+
+      What comes back is often astonishing. There are people who, after an injury, can see a glove perfectly well and describe it: “a surface with five little pouches.” And they can’t tell you that it’s a glove. There are people who can read a word, and not write it. There are people who can write a sentence and then *not read what they’ve just written*. Some recognise everything except faces, and don’t know their own wives until they speak.
+
+      Before you heard of it, would you have thought that seeing a glove and *knowing* that it’s a glove are two different things? It feels like one act. You’d have sworn that it was one. These people show that there’s a joint there, and that things can come apart at the joint.
+
+      There’s a rule for reading this kind of evidence, and it’s worth remembering. If somebody loses A and keeps B, it might only mean that A is harder. (If you’re tired, you’ll lose chess before you lose noughts and crosses. It doesn’t prove that they’re two separate abilities.) But suppose that you also find **another** person who’s lost B and kept A. Then neither of them can simply be the harder one. They must depend, at least in part, on different things. Researchers call it a *double dissociation*, and it’s one of the strongest arguments that they have.
+
+      You can use the same reasoning anywhere. If one worker is quick and careless, and another is slow and exact, then speed and care are two things, and “good at the job” is hiding both of them.
+  - title: "Understanding by building"
+    body: |
+      There’s one more method, and it belongs especially to this science. **If you think you know how something works, build it.**
+
+      Words are generous. You can say, “First the child notices the pattern, and then forms a rule,” and everyone nods. But a computer won’t nod. If you try to write the program, you’ll get stuck at the first word. *Notices*? How? What does it look at? What does it do if there are two patterns? You’ll find out within an hour how much of your lovely theory was air.
+
+      You’ll recognise it. It’s the bicycle again, from the very first day of the first course. Building is the hardest form of explaining, since nobody’s kind enough to fill in the gaps for you.
+
+      And if you do manage to build it, a second surprise is waiting. You run it, and you see what it does. Does it make *the same mistakes that people make*? A program that does sums perfectly is no use as a model of a child. The one we want gets 35 for 52 − 27.
+
+      Of course, even a perfect imitation doesn’t prove that you’ve got it right. Two machines can do the same thing with different insides. A bird flies, and an aeroplane flies. But if nobody can build *anything* that works in the way you describe, it’s a sign that something’s missing.
+  - title: "The mind in your kitchen"
+    body: |
+      All of this may sound like laboratory work. Let’s bring it home with an invented person.
+
+      Mama Ronke runs a small canteen. It’s half past one, and it’s full. She’s stirring a pot. Without turning round, she says, “Table four, that’s fried rice, not white.” She takes money from one customer, gives change, and sees from the corner of her eye that the oil on the second burner has begun to smoke. She laughs at somebody’s joke, and she decides not to give any more credit to the man at the door.
+
+      If you asked her what she’d been doing, she’d say, “Serving lunch.”
+
+      But let’s ask our first question, *what’s the job?*, about each small piece. She’s holding four orders in mind for a few minutes (memory of one kind). She knows how much salt to put in (memory of quite another kind, which she couldn’t put into words). She’s picking out one voice in a noisy room. She’s recognising a face, and with it a whole history of unpaid bills. She’s noticing smoke that she wasn’t looking for. She’s doing sums. She’s reading somebody’s intentions. She’s holding back a sharp reply.
+
+      Each of these is an astonishing achievement. For decades, engineers tried to build a machine that could walk into a messy kitchen and find the salt. It turned out to be far harder than building one that can beat the world champion at chess.
+
+      And that’s the strangest thing about minds. **What feels hard to us, such as long division, is often easy to explain. What feels easy to us, such as seeing a cup, is often terribly hard to explain.** You notice the sums, since they cost you effort. You don’t notice the seeing, because it’s done before you get there.
+  - title: "The part that you don’t see"
+    body: |
+      Try this. What’s your mother’s name?
+
+      It came at once. But *how*? Where did you look for it? What did you do to find it? You have no idea. You sent for it, and it was there, like a drink that’s been put down in front of you by a waiter whom you never saw.
+
+      Nearly everything your mind does is like this. You get the results, and you don’t get to see the kitchen. You hear a sentence, and its meaning is simply there. You see a face and know that something’s wrong with your friend, before you could say what gave it away. You open your mouth, and out comes a sentence that you hadn’t planned word by word.
+
+      Most people think that their mind *is* the part that they’re aware of: the voice in their head, the decisions, the worries. But that’s more like the counter of the canteen. It’s where things arrive. The cooking happens behind.
+
+      This has a consequence that’ll come back many times in this course. If you want to know *why* you did something, you’ll naturally ask yourself. And you’ll get an answer. It’ll come promptly, and it’ll sound sensible. But the person who’s answering is standing at the counter. They may be telling you what they saw, or they may be guessing about the kitchen from the smell.
+  - title: "Is the mind really a computer?"
+    body: |
+      You’ll often hear, “The brain is a computer.” Is it true?
+
+      You know from the last course what to do with a comparison. Match the parts, and then say where it breaks.
+
+      **Where it fits.** Something comes in, something is done to it according to certain rules, some of it is stored, and something goes out. The same job can be done in different stuff. You can talk about the program without talking about the wires. That was a very fruitful idea, and without it this science might not exist.
+
+      **Where it breaks.** A computer keeps its memory in one place and does its work in another. In a brain, the same connections do both. A computer’s memory doesn’t change each time it’s read, and yours does. A computer doesn’t care whether it’s running, and has no reason to do one thing and not another. You get hungry. You’re afraid. You want things. And a computer sits on a desk, while you have hands, and other people.
+
+      Those last two will occupy the third week of this course. For a long time, researchers studied the mind as if it were a lonely thing in a dark room, being passed notes under the door. Later, many of them came to think that they’d left out something important. *A mind has a body, and it lives among other minds, and it leans on tools.* It might be that a large part of what we call “my thinking” doesn’t happen in my head at all.
+
+      So keep the comparison, but hold it by the handle. Every age has compared the mind to its cleverest machine. It’s been a wax tablet, a clock, a system of water pipes, a telephone exchange. Each time, people were struck by how good the comparison was. And each time, it was partly right.
+  - title: "What’s inherited and what’s learned"
+    body: |
+      There’s a question that people have fought over for more than two thousand years, and you’ll meet it every few days in this course, so let’s get it out on the table. **How much of the mind is there at birth, and how much is put in by life?**
+
+      One side says: a baby arrives as an empty page, and experience writes on it. The other says: nobody could learn anything from an empty page. Somebody has to be there who can already do the reading.
+
+      Cognitive science has made the quarrel more useful by making it smaller. It doesn’t ask, “Is the mind born or made?” It asks about one ability at a time, and it asks *which part of it*. Take language. No baby is born speaking Yoruba. If you’d been carried off at birth to a family in Seoul, you’d be thinking in Korean at this moment. So the language is learned. But a cat that grew up in the same house, hearing the same words, would have learned none of it. So the *power to learn it* isn’t put there by the house.
+
+      Or think of a phone. It comes out of its box with some things already on it, and you couldn’t put anything else on it if they weren’t there. Then you fill it, and after a year, no two phones are the same. If somebody asks, “Is what this phone does due to the factory or to the owner?”, you’d have to say, “Which thing that it does?”
+
+      So when you hear that something is “in our nature”, or that it’s “all upbringing”, ask the smaller question. Which part? And how would we know? A good answer usually involves somebody who grew up differently, and we’ll be meeting several of those.
+  - title: "Three ways to be fooled by an explanation"
+    body: |
+      Since you’ll be reading about minds for three weeks, here are three traps that catch nearly everybody, newspapers included.
+
+      **The little man inside.** Someone explains seeing like this: “Light enters the eye, and a picture is sent to the brain, *where it’s looked at*.” Looked at by whom? If there’s a little man inside who’s looking at the picture, then how does *he* see? Is there a smaller one in his head? Whenever an explanation needs somebody inside who already has the ability you’re trying to explain, nothing has been explained. You’ve only pushed it further in. You can hear the little man in many ordinary sentences: “My brain told me to do it.” And who listened?
+
+      **The name as an answer.** Why do opium tablets make you sleepy? “Because they have a sleep-giving power.” The French playwright Molière made fun of doctors for this in the 1600s. It’s the box with nothing in it, from the first course. “He forgets things because he has a poor memory.” Well, yes.
+
+      **The place as an answer.** “This happens in the frontal part of the brain.” Suppose that I ask how a bank decides who gets a loan, and you tell me, “It happens on the third floor.” It’s true, and it might even be useful to know. But I’d still like to hear how they decide.
+
+      An explanation that really helps does something that these three don’t. It tells you about **parts that are simpler than the whole**, and shows how, when they’re put together, they produce the thing you were wondering about. None of the parts is clever by itself. That’s how you know that you’ve got somewhere.
+  - title: "One question, asked from five sides"
+    body: |
+      You may wonder why so many different kinds of people are needed for this. Take one small fact and watch them gather round it: *a child of three says “I goed to school.”*
+
+      The **linguist** says, “Nobody ever told her *goed*. She’s found the rule for the past and applied it.”
+
+      The **psychologist** asks, “At what age does it begin, and when does it stop? Does she say it more when she’s tired?”
+
+      The **computer scientist** says, “Let me build something that hears what she’s heard, and see if it makes the same mistake.”
+
+      The **brain researcher** asks, “Are the rule and the exceptions kept in the same place? Can somebody lose one and keep the other?”
+
+      The **anthropologist** asks, “How do grown-ups in different places talk to a child of three? Do they talk to her at all?”
+
+      And the **philosopher** asks the awkward one: “What do we mean when we say that she *has* a rule, if she couldn’t tell us what it is?”
+
+      Any one of them alone would give you a flat picture. It’s when two of them disagree that something interesting usually begins.
+  - title: "What we’ll do in these three weeks"
+    body: |
+      Here’s the road.
+
+      **The first week is inside your head.** How do you see? What do you miss? How much can you hold, and what do you keep? How do you sort the world into kinds of things? And could a machine do it?
+
+      **In the second week we’ll watch the mind at work**: reasoning, solving problems, guessing, using comparisons, feeling, learning to count. We’ll look at how it does so much with so little, and where the shortcuts let it down.
+
+      **In the third week we’ll go outside.** We’ll look at notebooks and phones, at ships that no single person can steer, at how your hands help you think, and at people whose minds have been shaped by a different life from yours. At the end, we’ll come back to the question that this whole course is hanging from: *how much of what I know is in my own head?*
+
+      You might like to make a guess now, and carry it with you. Take something that you know well, such as your work, your city or your language. How much of that would still be there if I took away your phone, your notes, your tools and all of the people you ask? Half? Nearly all? A tenth?
+
+      Most people begin with a high number.
+  - title: "Try it on yourself"
+    body: |
+      Before you go, here are three small things to notice today. They’ll take you a second each, and they’ll make the rest of the week more real.
+
+      **Notice something arriving.** At some point today, a name or a word won’t come, and then, ten minutes later, while you’re doing something else, it will. Ask yourself: who was looking for it?
+
+      **Notice your eyes.** When you read this line, your eyes feel as if they’re gliding along it. They aren’t. They jump, stop, and jump again, several times a second. Watch another person’s eyes while they read, and you’ll see it at once. *You can’t feel it in your own.* What else might you be wrong about, concerning something that you do all day long?
+
+      **Notice a job.** Choose something that you do without any effort, like walking through a crowded market without bumping into anyone. Then ask Marr’s first question. What exactly *is* the job? What would a machine have to know, in order to do it? Go on until you’re impressed with yourself. It usually takes about a minute.
+plain:
+  - "You can ask three different questions about any mind or machine: what’s the job, by what steps is it done, and in what stuff?"
+  - "We can’t see thinking directly, so we look for traces that it must leave: time, mistakes, and what gets in the way of what."
+  - "You see the results of your own thinking, and hardly ever how they were made."
+  - "What feels easy, like seeing a cup, is often the hardest to explain."
+  - "Beware of explanations that only give you a name, a place in the brain, or a little man inside."
+terms:
+  - { term: "Cognitive science", meaning: "The study of how minds work, shared by psychology, linguistics, computing, philosophy, anthropology and brain research." }
+  - { term: "Behaviourism", meaning: "An approach that studied only what can be seen from outside, what goes in and what comes out, and left the mind out of it." }
+  - { term: "Levels of analysis", meaning: "David Marr’s three questions about any system that handles information: the job, the steps and the stuff." }
+questions:
+  - { q: "A headline says, “Scientists find where jealousy lives in the brain.” Which of the three questions has been answered?", a: "Only the stuff, and really only its address. We still don’t know what jealousy is for, or by what steps somebody becomes jealous." }
+  - { q: "Why did the computer make it easier to study the mind scientifically?", a: "It was a solid object that could only be described by talking about rules, memory and goals. That showed that you can talk about steps inside something without believing in a ghost." }
+  - { q: "What’s wrong with saying that the eye sends a picture to the brain, where it’s looked at?", a: "It needs someone inside who can already see. That’s the thing we wanted to explain, so nothing has been explained." }
+  - { q: "People take longer to compare two shapes when one has been turned further. What does it suggest?", a: "That something in the mind goes through a step like turning, which takes longer for a bigger turn. If we only compared lists of facts, the amount of turning shouldn’t matter." }
+recall:
+  - { prompt: "What are Marr’s three questions?", answer: "What’s the job, and why? By what steps is it done? In what stuff? The cash register adds up prices, digit by digit, using electrical switches." }
+  - { prompt: "What is the “little man” mistake in explaining the mind?", answer: "Explaining an ability by putting somebody inside who already has it, such as someone who looks at the pictures sent by the eyes." }

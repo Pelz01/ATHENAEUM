@@ -1,0 +1,250 @@
+id: cs-problem-solving
+week: 2
+day: 2
+title: "When you’re stuck"
+question: "Why can I stare at a problem for an hour and then see the answer in the shower?"
+why: "Being stuck isn’t the same as not being clever enough. Very often the answer’s in plain sight, and something in the way you’ve seen the problem is standing in front of it. Today you’ll learn what that something is, and seven ways of getting round it."
+minutes: 24
+sources: [candle-problem, functional-fixedness, nine-dots, einstellung, insight-warmth, incubation-2009, subtraction-2021]
+parts:
+  - title: "A candle, some matches and a box of tacks"
+    body: |
+      You’re sitting at a table that stands against a wooden wall. On it there’s a candle, a book of matches, and a small box full of drawing pins. You’re asked to fix the candle to the wall and light it so that no wax drips on the table.
+
+      Think about it for a little. How would you do it?
+
+      A German psychologist, Karl Duncker, gave this to people in the 1930s. Many tried to pin the candle to the wall. The pins were too short, or the candle split. Some melted a bit of the wax to use as glue, and that didn’t hold. A lot of them gave up.
+
+      Here’s the answer. **Tip the pins out. Pin the *box* to the wall. Stand the candle in the box.**
+
+      If you didn’t get it, look at how I described it: “a small box full of drawing pins”. You saw a candle, matches and pins. You didn’t see a box. You saw what it was *in*. The box had already got a job. It was the thing that holds the pins, and so it wasn’t one of the things that you *had*.
+
+      Duncker tried it a second way. He put exactly the same things on the table, but this time the box was empty, and the pins were lying next to it. Now nearly everybody found it.
+
+      Nothing had been added, and nobody had become more intelligent. *The box had simply lost its job.*
+  - title: "The thing that has only one use"
+    body: |
+      Duncker called this **functional fixedness**. When you know what a thing is for, it gets hard to see what else it could do. It’s the drawer from last week, stuck shut.
+
+      You can catch it around the house. You’re looking for a screwdriver, and there isn’t one. You’ll be annoyed for five minutes before you see the knife, the coin, and the edge of the key. The light’s gone, and you’re searching for a torch, with your phone in your hand.
+
+      Children of five are better at it than you are. When they’re given problems like the one with the box, it hardly matters to them whether the box has got something in it. By six or seven, it does. They’ve learned by then what boxes are *for*. It’s one of those cases where learning something takes something away.
+
+      Is it only a disease of rich countries, where there’s a special tool for everything? Researchers wondered about that and went to the Shuar, who live in the Amazon forest of Ecuador and grew up with only a few manufactured things. They got stuck in the same way. It seems to come with knowing *what things are for*, and not with the number of tools you’ve got.
+
+      So don’t scold yourself. Being fixed on the use of a thing is the price of a great convenience, which is that you needn’t wonder, every morning, what a spoon is.
+  - title: "Nine dots"
+    body: |
+      Here’s another one, more than a hundred years old. There are nine dots, in three rows of three. Without lifting your pencil, join them all with **four straight lines**.
+
+      If you’ve never seen it, try it in your head for a minute.
+
+      Most people go round the outside, and then there’s one dot left in the middle. They start in the middle, and then there’s a corner left. After a while, they’re quite certain that it can’t be done.
+
+      It can. But two of the lines have to **go on past the edge of the square**, and turn round out there, where there’s no dot at all. You start at one corner and go along the top row, and *out*, further than the last dot. Then you come back slantwise.
+
+      Nobody told you to stay inside. Read it again: it isn’t in the rules. *You* put it there. You saw a square, though there are only dots, and then you took the edge of the square for a fence.
+
+      That’s where the phrase “thinking outside the box” is said to have come from. It’s been said so often in offices that it’s worn quite smooth. But there’s a sting in it that people tend to forget. When researchers *tell* people, “You’re allowed to go outside the square,” it helps much less than you’d think. Most of them still can’t do it. Taking the fence away isn’t enough. You’ve still got to find out where to go once you’re out there.
+
+      So a hidden rule was *one* of the things in the way. It’s seldom the only one.
+  - title: "The road that worked yesterday"
+    body: |
+      The third thing that stands in the way is success.
+
+      In 1942, Abraham Luchins gave people little problems with jugs of water. You’ve got three jugs of different sizes, and you have to measure out a certain amount. In the first few, there’s one method that works every time: *fill the big one, pour off the middle one once, and the small one twice.* They find it, and they’re pleased. The second goes faster, and the third and fourth are quite easy.
+
+      Then comes a problem in which the old method still works, but there’s also a much shorter way: *just fill this one and pour off that one.* A child could see it. And most of the people who’d done the first ones **didn’t see it**. They went the long way round. People who’d started straight away with that problem saw the short way at once.
+
+      And then it got worse. He gave them one where the old method *doesn’t work at all*, and the simple way does. Many of them said that it couldn’t be solved.
+
+      It’s called the **Einstellung effect**. That’s a German word for the way something’s been set. What you learned a moment ago isn’t only a help. It also decides where you look. And it held for clever people just as much as for others.
+
+      You’ll see it in every firm that’s been successful. “But this is how we’ve always done it” is only the last and most obvious stage. By then, it can be heard. The dangerous stage comes much earlier. No one says anything, because no one sees that there’s anything to see.
+  - title: "Two sorts of being stuck"
+    body: |
+      We ought to tell two kinds of problems apart, because they want quite different treatment.
+
+      In the first kind, **you know the way, and it’s long**. Work out your tax. Paint the fence. Learn forty words. You get a bit closer with every step, and you can feel it. If you’re stuck, then you need more time, or a bigger piece of paper. The best advice is to go on.
+
+      In the second kind, **you’re looking at it in a way that makes it impossible**. Two sticks are too short to reach each other. She wants the house, and you want the house. In these, you can go on for a week and not be one centimetre closer. And then it *flips*, and you can hardly understand why you hadn’t seen it.
+
+      There’s a neat experiment about this from the 1980s, by Janet Metcalfe and David Wiebe. While people were working, they were asked every fifteen seconds, “How warm are you? How close do you feel?” With ordinary problems such as algebra, the answers climbed steadily: cold, cooler, warm, hot. With the flipping kind, they stayed cold, cold, cold, cold, right up to the moment when the answer was there.
+
+      So with a problem of the second kind, **your feeling of being nowhere near means nothing**. You may be ten seconds away. And if you do feel that you’re getting warmer with a problem like that, be careful. In the experiment, those who felt warmer and warmer were more often on the way to a *wrong* answer.
+
+      How can you tell which sort it is? Ask, “Am I getting closer, or am I just getting tired?”
+  - title: "What the shower does"
+    body: |
+      Everybody knows the story. The ancient Greek Archimedes is in the bath when he sees how to measure the king’s crown. The chemist Kekulé, dozing by the fire, dreams of a snake that’s biting its own tail, and wakes up with the shape of a molecule. You were in the shower.
+
+      We ought to be careful with the stories. The one about Archimedes was first told some two hundred years after his death. Kekulé told his own story twenty-five years after the event, in a speech at a party in his honour. And the people who tell such stories never mention all the times when they dozed by the fire and got nothing except a stiff neck. You know that mistake from the first course.
+
+      But is there something in it? In 2009, two British researchers, Ut Na Sio and Thomas Ormerod, put together all the experiments that they could find in which people had left a problem for a while and then gone back to it: more than a hundred comparisons. **Yes, there is something in it.** On average, a break helps. It has a name: *incubation*, like an egg.
+
+      The details are the useful part.
+
+      - It helps most with problems that have **many possible answers**.
+      - It helps more if you’ve **worked hard beforehand**. An egg that hasn’t been laid won’t hatch.
+      - What you do in the break matters. **Something light** was best, better than sitting and doing nothing, and better than something difficult.
+
+      So it isn’t “do nothing, and it’ll come”. It’s: work on it properly, then wash the dishes, then come back.
+  - title: "What happens in the break?"
+    body: |
+      What goes on while you’re washing the dishes? There are three guesses, and perhaps there’s some truth in all of them.
+
+      **You forget the wrong thing.** You’d been running down the same path until there was a rut in it. While you’re away, the rut fills up. When you come back, the wrong idea isn’t standing in the doorway any more, and another one can get through. You’ll remember the name that wouldn’t come because a different name was in the way.
+
+      **You meet something.** You’re outside, you see somebody hang a bucket on a nail, and suddenly the candle’s there. Your problem was still open, like a drawer that’s been pulled out a little way, and now something’s fallen in. That only happens if you’ve got a problem with you in the first place. As Louis Pasteur put it, chance favours only the prepared mind.
+
+      **It goes on working by itself.** Somewhere behind the counter, the kitchen carries on without you. It’s what people like best to believe. There’s some evidence for it and some against it, and the quarrel isn’t over.
+
+      For our purposes, it doesn’t much matter which one’s right. All three of them recommend the same thing: **load it up, let it go, and come back.** And all three explain why it doesn’t work with the phone in your hand. The phone isn’t a light job. It’s a hundred small, demanding ones, and it takes every seat in the waiting room.
+  - title: "Reading the problem again"
+    body: |
+      Now for things that you can *do*. The first is so simple that people skip it.
+
+      An invented example. A woman runs a guest house with a slow lift. The guests complain. “How can I make the lift go faster?” She gets a quotation. It’s the price of a small house.
+
+      Then her nephew asks, “What do they say, exactly?” They say, “It’s such a long wait.” So the problem isn’t that the lift’s *slow*. It’s that the *waiting’s boring*. She hangs a mirror beside the lift door. The complaints stop.
+
+      It’s an old story that’s told in many versions, and I can’t tell you whether it ever happened. But the step’s a real one. **The first way in which you put a problem already has half a solution in it**, and it’s usually the most expensive one. “How do I make the lift go faster?” has only got one sort of answer. “How do I make the waiting pleasant?” has got twenty.
+
+      So put your problem in a different way, three or four times, before you start. Change the verb. Change who it belongs to. Go one step up: *What do I want that for?*
+
+      > I need more customers. → I need more money. → I need to worry less at the end of the month.
+
+      The first can only be solved with advertising. The second could be solved with a better price. The third might be solved with a cheaper flat.
+  - title: "Start at the other end"
+    body: |
+      The second tool: **go backwards.**
+
+      If you want to get from where you are to where you’d like to be, you’ve got a hundred paths in front of you, and most of them lead nowhere. But if you stand at the *goal*, and ask, “What must have been true just before this?”, then there are often only two or three.
+
+      Here’s a small one. There’s a kind of lily that covers twice as much of a pond every day. After thirty days, the pond’s full. On which day was it half full? If you begin on day one, you’ve got a lot of counting ahead of you, and you’ll go astray. If you begin at the end, it takes a second. It was half full *the day before*: day twenty-nine.
+
+      You can do that with real life. “I’d like to have opened by December.” What would have to be finished the day before the opening? The sign, the stock, the licence. And for the licence, what would have to be there the day before *that*? You go on until you arrive at something that you can do this afternoon.
+
+      It’s how a good cook plans a meal for seven o’clock, and how a lawyer builds a case: “What will the judge need to have seen, in order to be able to say yes?” There’s another advantage in it, too. Now and then, you’ll find that one of the steps ought to have been done last month. It’s better to know that today.
+  - title: "Make it smaller, or make it silly"
+    body: |
+      Third: if it’s too big, **solve an easier one first.** “I can’t organise a conference for three hundred people.” Could you organise a dinner for eight? What would you need? Now, which of those things would break if there were eighty? Mathematicians do this all the time. If you can’t prove it for every shape, prove it for a triangle.
+
+      Fourth: **take one of the conditions away.** “If money didn’t matter, how would I do it?” It sounds like dreaming. But often you’ll find that only a tenth of the answer really needs the money. Then put the condition back, and see how much is left standing.
+
+      Fifth: **turn it upside down.** Don’t ask how to get your staff to stay. Ask how you could drive them all away within six months. Everybody has ideas about *that* one straight away! Don’t greet them. Change the times at the last minute. Praise the wrong person. Now go down the list, and see which of these you’re already doing.
+
+      It works because it’s easier for us to see what’s wrong than what’s missing. And because it’s funny. People who are laughing aren’t defending themselves.
+  - title: "You forgot that you could take away"
+    body: |
+      Here’s the sixth, and it comes from a study that was published in 2021. It’ll change the way you look at things.
+
+      Researchers showed people a small building made of toy bricks. The roof was resting on a single brick at one corner, so that it would tip over if anything were placed on it. “Make it stable enough to hold a weight.” Each brick that you added cost ten cents. Most people added bricks, to hold up the other corners. But it was much simpler to **take the single brick away**. Then the roof sits flat on what’s underneath, and it costs nothing.
+
+      They found the same thing with recipes, essays, travel plans and patterns on a screen. When people are asked to make something better, they *add*. It isn’t that they’ve thought about taking something away and decided against it. **It doesn’t occur to them.** If they’re reminded that removing something is allowed, many more do it. If they’re tired or distracted, even fewer do.
+
+      Look around you. Forms get longer. Laws get longer. The meeting that isn’t working gets a second meeting, to prepare it. A house gets another cupboard. A child who’s struggling gets another lesson. An essay that isn’t convincing gets another argument.
+
+      It needn’t be the right answer. Sometimes more *is* what’s needed. But it’s a question that has to be asked on purpose, since it won’t come by itself: **“What could I take away?”**
+  - title: "Borrow somebody else’s problem"
+    body: |
+      And the seventh is the most powerful of all, and the hardest. **Find something that’s quite different and that has the same bones.**
+
+      You’ve seen it at length in the first course: the general and the fortress, the doctor and the rays, and how few people make the connection by themselves, even when they’ve been given both of them within ten minutes. So I’ll add just one thing here, which is how to go about looking.
+
+      Take your problem and strip it, until nobody could tell what it was about. “How do I stop customers from cancelling at the last minute?” becomes “How do I get people to stick to a promise when it’s become a nuisance to them?” Now ask, *who else has got that?* Dentists. Airlines. People who organise weddings. Parents. Anyone who’s ever tried to give up smoking. Each of them has been working on your problem, some of them for a hundred years. They just call it by another name.
+
+      It’s one of the best arguments for reading things that have nothing to do with your work. You’re not looking for answers in there. You’re collecting bones.
+
+      And it’s a good argument for telling your problem to someone who knows nothing about it. They won’t understand the details. That’s just the point. You’ll have to take the details off.
+  - title: "When a reward makes it harder"
+    body: |
+      Suppose that you wanted people to solve the candle problem quickly. You’d offer them money. Surely that would help?
+
+      In 1962, the psychologist Sam Glucksberg tried it. Some were told that they’d win a prize if they were among the fastest. With the *empty* box, where the way was clear, the money did no harm. With the *full* box, where people had to see something in a new way, **those who’d been promised money took longer.**
+
+      Think of the torch from last week, with the ring that makes the beam narrow. Money, fear and hurry all turn the ring the same way. If the answer’s straight ahead, that’s just what you need. You’ll run faster. But if the answer’s off to the side, in the shadow, then a narrower beam is the last thing that’ll help you.
+
+      I wouldn’t build a whole theory of management on one experiment with a candle, and some people have. The research on rewards is large, and it isn’t simple. But it fits what most of us have lived through. “Think of something! *Now!*“ has never yet made anybody think of something.
+
+      So if you’re in charge of people who are stuck, look at which kind of being stuck it is. If they know the way and they’re slow, then a deadline and a prize might do some good. If they can’t see the way, take the pressure off for an afternoon. And if it’s *you* who’s stuck, with a deadline breathing down your neck, there’s a way out that sounds foolish and often works. Say to yourself, “For the next ten minutes, it doesn’t have to be good.”
+  - title: "Two heads, or one?"
+    body: |
+      Should you sit down with other people when you’re stuck? The usual advice is *brainstorming*. Put everyone in a room, let them shout out ideas, and don’t criticise. It was invented by an advertising man, Alex Osborn, in the 1940s, and he promised that it’d double the number of ideas.
+
+      People have tested it many times since, and it came out badly. Take six people and let them brainstorm together. Then take six others, let them think *alone* in six rooms, and put their ideas in one heap. **The six who worked alone get more ideas, and at least as many good ones.** Nearly everybody who’s been in the group believes that it was the other way round.
+
+      Why? Only one person can talk at a time, and while you’re waiting, you forget yours, or it no longer seems good enough. Some people lean back. And the first idea that’s said out loud pulls all of the others along behind it. You remember what the first course said about groups.
+
+      But it’d be wrong to conclude that other people are useless. They’re wonderful at something else. They can see the fence that *you’ve* put up, since it isn’t theirs. So change the order. **First, everybody alone, on paper. Then together: put it all on the table, combine, and pick holes.** You get the best of both, and it takes no longer than the bad meeting.
+  - title: "When to give up"
+    body: |
+      There’s one question that books about problems usually leave out. When should you stop?
+
+      “Never give up!” is what it says on the posters. But you know now that going on is exactly the right thing with the first sort of problem, and exactly the wrong thing with the second. If you’re running round in a square, *more effort only makes the rut deeper*.
+
+      Here are three signs that it’s time to stop, at least for today.
+
+      - You’ve had the same idea three times, and each time it felt new.
+      - You’re no longer asking questions. You’re only getting angry with the thing.
+      - You couldn’t tell somebody what you’d try next.
+
+      Stopping isn’t giving up if you do it properly. Put down where you are in a few words: “It won’t hold the candle, and the pins are too short.” Say to yourself when you’ll come back. You learned last week that this calms the part of you that keeps nagging. Then go and do something light.
+
+      And there’s a last possibility, and you shouldn’t be afraid of it. **It may be that the thing can’t be done.** For two thousand years, people tried to draw a square with exactly the same area as a circle, using only a ruler and a pair of compasses. In 1882, it was proved that it’s impossible. It wasn’t a defeat. It was the answer.
+  - title: "All seven, on one afternoon"
+    body: |
+      Let’s see the tools together on one invented problem, so that you can hear what they sound like in use.
+
+      Tola bakes cakes at home. Orders come in on the phone, all day long, and she can’t work because she’s answering questions. “How do I find an assistant whom I can afford?” she asks. She’s been turning that over for a month.
+
+      **Put it differently.** Is it an assistant that she needs? “How do I stop the phone from interrupting me?” That’s already another problem.
+
+      **Go backwards.** On a perfect Friday, what’s happened? Twelve cakes are ready, and nobody rang after nine. So the orders must have been settled by Thursday.
+
+      **Make it smaller.** How would she do it if she had only three customers? She’d ring them herself, once.
+
+      **Take away a condition.** If she never had to answer the phone, how would people order? They’d choose from a list.
+
+      **Upside down.** How could she make sure that everyone rings four times? By not putting up any prices. By letting them ask, “Do you do chocolate as well?” She has to laugh. That’s exactly what she’s doing.
+
+      **Take something away.** She offers thirty-one kinds of cake. Nearly all of the questions are about those. Six of them make up most of the sales.
+
+      **Same bones.** Who else gets asked the same questions all day? A bus station. What does a bus station do? It hangs up a board.
+
+      An hour later, there’s a picture with six cakes, six prices, and one sentence: “Order by Thursday, six o’clock.” She didn’t need an assistant. She’d been looking for the money to pay for an answer to the wrong question.
+
+      It doesn’t always turn out so neatly. In real life, two of the seven will give you nothing, and one will annoy you. But you see how it goes. *None of them is clever.* They’re only ways of making you stand somewhere else.
+  - title: "What it’s like when it flips"
+    body: |
+      Let me end with the moment itself, since it’s one of the nicest that a mind can have.
+
+      You’ve been stuck. There’s nothing there. Then, between one second and the next, it’s *all* there. You laugh, or you hit yourself on the forehead. There’s even a word for it in every comic: a little lamp above somebody’s head.
+
+      People who study it say that several things come together. It’s sudden. It’s easy, all at once, after having been so hard. It feels good. And you’re **sure**.
+
+      Take care with the last one. The feeling of “That’s it!” is a fairly good sign. In experiments, answers that came with a flash were right more often than those that came slowly. But it isn’t a proof. There are wonderful, shining, completely wrong ideas, and they feel exactly the same. Enjoy it. Then check.
+
+      And one more thought to take away with you. When it flipped, *nothing had arrived from outside*. All the pieces were on the table an hour ago: the box, the pins, the candle, the wall. You had everything that you needed, and you couldn’t see it.
+
+      I find that comforting. The next time you’re quite sure that there’s no way out, remember what that certainty is worth. **It’s just what you’d feel one second before you saw it.**
+plain:
+  - "Knowing what a thing is for can stop you from seeing what else it could do."
+  - "We often obey rules that nobody has given us, and a method that worked yesterday can hide a better one today."
+  - "With some problems, you get no feeling of coming closer, so feeling lost doesn’t tell you how far away you are."
+  - "A break helps if you’ve worked hard first and do something light in between."
+  - "Ask what you could take away. It hardly ever comes to mind by itself."
+terms:
+  - { term: "Functional fixedness", meaning: "Not seeing a new use for something because you know its usual use so well." }
+  - { term: "Einstellung effect", meaning: "When a method that has worked before stops you from noticing a simpler one." }
+  - { term: "Insight", meaning: "A solution that comes suddenly, when you begin to see the problem in a different way." }
+  - { term: "Incubation", meaning: "Leaving a problem alone for a time and coming back to it, which often helps after hard work." }
+questions:
+  - { q: "Why was the candle problem so much easier when the box was empty?", a: "A box full of pins already has a job, so people don’t count it among their materials. An empty one is simply a thing that they can use." }
+  - { q: "You’ve worked on something for two hours, and you don’t feel any closer. Should you give up?", a: "It depends on the kind of problem. If it’s one where the answer comes suddenly, that feeling tells you nothing. Stop for a while, do something light, and come back." }
+  - { q: "What does the study with the toy bricks show about how we improve things?", a: "We tend to add and don’t even think of removing. It isn’t a considered choice, since a small reminder is enough to change it." }
+  - { q: "How would you run a meeting to find ideas?", a: "Let everyone think alone and on paper first. Then put the ideas together, combine them and criticise them as a group." }
+  - { q: "A shop owner asks, “How can I get more customers?” How could the question be put differently?", a: "For example: How can I earn more from the ones I have? How can I need less? What do I want the customers for? Each way of asking opens up different answers." }
+recall:
+  - { prompt: "How do you fix the candle to the wall in Duncker’s problem?", answer: "Empty the box, pin the box to the wall, and stand the candle in it." }
+  - { prompt: "What does the research say about when a break helps?", answer: "It helps most with problems that have many answers, after a good deal of work, and when you do something light in the break." }

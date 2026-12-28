@@ -1,0 +1,15 @@
+id: statistics
+version: 1
+title: Statistics
+question: When does a number mislead?
+about: "Statistics is the art of learning from data without fooling yourself. You won't need any mathematics beyond adding, multiplying and a bit of patience. Week one is about how numbers come into the world: counting, averages, percentages, pictures, surveys and causes. Week two is about chance, and what it does to courts, hospitals and markets. Week three is about deciding: what counts as proof, how experiments work, and what happens when machines do the counting. On the last day, you take one headline apart from beginning to end."
+book:
+  source: art-of-statistics-book
+  plan:
+    - "Week 1: read the first third. It covers counting, comparing and causes."
+    - "Week 2: read the second third."
+    - "Week 3: finish the book. The last chapters are about how statistics goes wrong and how to do it better."
+weeks:
+  - { week: 1, title: Where numbers come from, question: "Who counted this, and how?", faculty: Science and Technology, connects: "journalism, medicine and government" }
+  - { week: 2, title: Chance, question: "What does luck look like when nobody's cheating?", faculty: Science and Technology, connects: "law, money and safety" }
+  - { week: 3, title: Deciding with data, question: "When is a number good enough to act on?", faculty: Science and Technology, connects: "medicine, politics and computing" }

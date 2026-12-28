@@ -1,0 +1,294 @@
+id: li-doing
+week: 1
+day: 6
+title: "What nobody said"
+question: "How do you hear something that nobody’s said?"
+why: "We hardly ever say what we mean, and mostly, it gets there all the same. Today you’ll learn the quiet agreement behind every conversation, how a sentence can marry people or ruin them, why politeness is so roundabout, and what your grandmother was really doing when she answered you with a proverb."
+minutes: 24
+sources: [language-glass-book, cooperative-principle, implicature, austin, speech-act, politeness, brown-levinson, proverb, achebe-things, turn-taking, turn-taking-2009, indirect-speech, plausible-deniability]
+parts:
+  - title: "“The shoes are nice”"
+    body: |
+      She’s standing in front of the mirror. New dress. “How do I look?”
+
+      You look up. “The shoes are nice.”
+
+      *Silence.*
+
+      What did you do? You said something kind! The shoes really are nice. Nobody can accuse you of a single wrong word. And yet you’ll be sleeping badly tonight.
+
+      What did she hear? “The dress is dreadful.” It isn’t there. You could play the recording to a court. **There’s no dress in that sentence.**
+
+      And you knew that she’d hear it. That’s the really mysterious thing. Between the two of you, there was something that was said by nobody and heard by both.
+
+      That happens dozens of times a day. “It’s a bit cold in here.” (Shut the window.) “Are you doing anything on Saturday?” (I’m moving house.) “That’s an interesting idea.” (No.) “We must meet up some time!” (We won’t.)
+
+      If you gave these sentences to somebody who only knew the words and the grammar, he’d understand every one of them. *And he’d have no idea what was going on.*
+
+      So there’s a third floor. The first was the sounds and words, the second was the building. And up here lives what you’re **doing** with it. Today, we’re going up.
+  - title: "The quiet agreement"
+    body: |
+      In 1967, a philosopher called Paul Grice gave some lectures at Harvard. He had a simple question: how can people *mean* more than they say, in such a way that it gets there?
+
+      His answer: because there’s an agreement that nobody ever signed. When two people talk, each assumes that **the other one’s trying to be helpful**. It’s got four parts.
+
+      **As much as necessary.** Not less, and no more either.
+      **True.** Don’t say what you think’s wrong, or don’t know.
+      **To the point.** Say something that belongs to the matter.
+      **Clear.** Not in riddles.
+
+      “But people don’t keep to that at all!” That’s the joke. Precisely *because* you assume it, you notice at once when somebody isn’t. And then you don’t think, “He’s gone mad.” You think, “**So he must be telling me something.**“
+
+      She asks about the look. You answer with the shoes. That’s less than necessary. You must’ve noticed it yourself. So why are you saying so little? *Because there’s something that you’d rather not say.* It took her half a second.
+
+      It’s as if two people were dancing. As long as both keep time, nobody thinks about the steps. If one suddenly stops, then that’s a message.
+  - title: "A letter of recommendation"
+    body: |
+      Grice had an example for that, and it’s been passed on among professors ever since with a wicked grin.
+
+      Somebody’s applying for a job as a philosopher. His old professor’s asked for a reference. He writes:
+
+      “*Dear Sir, Mr X’s command of English is excellent, and his attendance at tutorials has been regular. Yours, etc.*“
+
+      Finished. That’s the whole letter.
+
+      Would you take him?
+
+      Nothing bad’s been said! Good English, always punctual. **And he’s done for.** For the reader’s thinking, “The professor knows what I want to know: whether he can think. He says nothing about that. He can’t have forgotten it. So he’s telling me.”
+
+      You can do that in the other direction as well. “Is Ade good at his job?” “*Ade? He’s never late.*“ “Is she a good cook?” “The plates were lovely.”
+
+      And do you see how practical that is? The professor hasn’t insulted anybody. If he’s asked, he says, “But I only praised him!” With this kind of saying, there’s always a back door open. We’ll come back to that. It’s one of the reasons why we do it. **What’s not been said can’t be quoted.**
+  - title: "Some"
+    body: |
+      “Some of the students passed.”
+
+      What have you heard? *Not all of them.* But that isn’t there! If all of them had passed, the sentence would still be true: some of them certainly did. In logic, “some” goes with “all”.
+
+      But you’re thinking, “If it’d been all of them, he’d have **said** so. He’d have had it even easier.” So: not all.
+
+      That’s how it is all day long. “It’s warm” says: it isn’t hot. “I’ve got two children” says: not five. (If you’ve got five, you haven’t lied. But your wife will want a word with you.) “I like him” says, when somebody’s asked, “Do you love him?”, more than anybody wanted to hear.
+
+      Children learn that quite late! If you show a five-year-old a picture on which all of the elephants have got a trunk, and ask, “Do some of the elephants have trunks?”, it says, “**Yes!**“ An adult says, “Well, *all* of them.” So the child’s more logical than you are.
+
+      And lawyers and advertisers live on it. “*Up to* 70 per cent off.” “*Some* studies have shown…” “*Can* help with weight loss.” Everything’s true. They aren’t lying. They let **you** do the lying: you put in what a decent person would’ve meant. It only works because you believe in the agreement, and they don’t.
+  - title: "Saying is doing"
+    body: |
+      And now it gets really strange. We always think that sentences describe something. “It’s raining.” True or false.
+
+      In 1955, the English philosopher J. L. Austin asked: and what about these?
+
+      “I **promise** you that I’ll come.”
+      “I **name** this child Adaeze.”
+      “I **apologise**.”
+      “I **bet** you a thousand naira.”
+      “You’re **fired**.”
+      “I hereby **pronounce** you husband and wife.”
+
+      Is that true? False? *The question doesn’t fit.* The man at the front isn’t describing a wedding. **He’s making one.** Two minutes ago, they were single. Then somebody moved his lips, and now they’d need a lawyer to get out of it.
+
+      Nothing’s changed in the world. Nobody’s got a gram heavier. And still, everything’s different: whom they may sleep with, who inherits, what her name is.
+
+      Austin called his lectures *How to Do Things with Words*. And the longer he thought, the more often he found it. In the end, he said, **every** sentence is a deed! “There’s a dog in the garden” is a warning, or an offer, or a complaint, or an alibi. You’re never only saying something. You’re always up to something with it. *Now listen to yourself for a day.*
+  - title: "When it doesn’t count"
+    body: |
+      If it’s a deed, then something else can happen to it. It can’t be false, but it can **go wrong**.
+
+      A drunk stands in front of a ship and shouts, “I name this ship *Mr Biggs*!” and smashes a bottle on it. What’s it called now? *Not that.* He’s said the right words. But he’s not the right man.
+
+      You’re acting in a play and say, “I will” to the girl playing the bride. Are you married? No. Right words, wrong place.
+
+      If I say, “You’re fired”, nothing happens to you. If your boss says it, then you can pack your things. *It’s the same three words.* So the power isn’t in the words. It’s in an agreement that stands behind them: in who’s allowed to say it, where, and that everybody goes along with it.
+
+      And that gives you a new view of a lot of things. A **banknote** is a sentence like that. “I promise to pay the bearer…” A border. A judgment. A title. A traditional ruler’s told, “You’re the king now”, and from then on, people lie down flat in front of him. Yesterday, he was somebody who used to sell insurance.
+
+      It isn’t “only words”. Half of the world that you live in is made of it. *It holds as long as we all keep saying it.* And if enough people stop, a government can be gone overnight, although all its tanks are still parked in the same place.
+  - title: "“Sorry” and its poor relations"
+    body: |
+      Take apologising. It’s a deed as well, and it can go wrong in a dozen ways.
+
+      “*I’m sorry if anybody was offended.*“ If? “*Mistakes were made.*“ By whom? “*I’m sorry you feel that way.*“ That’s about your feelings. “*I said I’m sorry, what more do you want?*“
+
+      You notice at once that there’s nothing in it. How? You’re comparing. A proper one’s got parts: **I** did it. **It** was this. It was **wrong**, without any “but”. It did this **to you**. And this is what I’m going to **do** about it.
+
+      Leave out one, and it wobbles. Leave out the first, and it falls over.
+
+      Politicians pay people to write sentences that look like an apology and aren’t one. *It’s like a banknote on which one number’s missing.* It looks real from a distance.
+
+      And there’s the other side, as you know since yesterday. In this country, “Sorry!” isn’t an apology at all a lot of the time. “Sorry o” when you’ve bumped your head. It says, “I’m with you.” In England, a Nigerian can cause great confusion with that. “Why are you sorry? Did you do it?” *What poor people*, you think. They’ve got a word with which you can only beg for forgiveness. We’ve got one with which you can keep somebody company.
+  - title: "Why so roundabout?"
+    body: |
+      “Shut the window!” That’s four syllables, and it’s perfectly clear. And what do we say?
+
+      “I’m terribly sorry to bother you, but would you mind possibly shutting the window a little, if it isn’t too much trouble?”
+
+      Why all of this packing? *It breaks every one of Grice’s rules.* It’s too long, not clear and, strictly speaking, not even a request but a question about your mind.
+
+      In 1978, Penelope Brown and Stephen Levinson had an idea about that. Everybody’s got a **face**, in the sense of “losing face”. It’s got two sides. The one says, “*Like me!*“ The other one says, “*Leave me in peace!*“ And nearly everything that we want from each other scratches one of the two.
+
+      “Shut the window!” is an order. It scratches your freedom. So you wrap it up. The packing says, “**I know that you don’t have to.**“ It isn’t waste. It *is* the message.
+
+      And how thick the paper has to be you can work out. Three things go into it: how **big’s** the thing that I want? How well do we **know** each other? Who’s **above** whom? To your brother: “Window.” To the vice-chancellor, about a loan of money: half a page. *You can tell by the length of the sentence how afraid somebody is.*
+  - title: "The wrong paper"
+    body: |
+      And that’s where it goes wrong between countries.
+
+      A Dutch person says, “That’s not good, do it again.” He means, “I respect you, so I’m telling you honestly.” A Japanese person says, “It’s a bit difficult…” and draws in air through his teeth. It means “No. Never.” *The Dutch person hears: “Aha, difficult! So we’ll have to make an effort.”*
+
+      An Englishman says, “With the greatest respect”. Get under the table.
+
+      And in Yoruba, it isn’t even left to you how polite you want to be. It’s in the grammar. There’s an *o* for “you” and an **ẹ** for “you, whom I respect”. There’s an *ó* for “he, she” and a **wọ́n**, “they”, for one single old lady. You have to decide at every verb! An English-speaking child can be rude by its tone. *A Yoruba child can be rude by one vowel.*
+
+      And then the greetings! *Ẹ kú iṣẹ́*, to somebody who’s working. *Ẹ kú ìjókòó*, to somebody who’s sitting. *Ẹ kú ọjọ́ mẹ́ta*, after a long time. *Ẹ kú ooru*, about the heat. There’s one for nearly everything that somebody can be doing. A foreigner thinks, “They’re telling each other what they can both see!” Yes. **“I see you, and I see what you’re carrying.”** That’s precisely what’s in it.
+
+      There’s no language that’s polite and none that’s rude. There are only places where the paper’s got a different colour.
+  - title: "Talking about nothing"
+    body: |
+      “Morning!” “Morning! How are you?” “Fine, and you?” “Fine. Hot today.” “Very hot.”
+
+      How much information was in that? *Nought.* You could see for yourself that it was morning. Nobody’d wanted to know how you were. If you’d answered, “My liver’s giving me trouble”, then the other one would’ve looked at the clock.
+
+      An anthropologist, Bronisław Malinowski, sat on an island in the Pacific and listened to people saying things like that all day. He understood that it wasn’t about the content. **It’s about the thread.** “I’m here. You’re there. There’s peace between us.” That’s what it says. It’s what apes do when they look for lice.
+
+      You only notice how important it is when it’s missing. The neighbour doesn’t greet you one morning. *What have I done?* It keeps you busy till evening. He’d said nothing at all! That was it.
+
+      In a hurry, one likes to leave it out. “Hello. I need the figures by twelve.” Efficient! But in half the world, you’ve just gone into a house without knocking. In many Nigerian offices, you’ll be waiting for the figures for a long time. First comes your night, then your people at home, then the road, then the heat. *Then* the figures. It takes three minutes. It isn’t lost time. **You’re laying the cable through which it’ll go.**
+  - title: "The gap of a fifth of a second"
+    body: |
+      Have you ever noticed that hardly any gaps come up when two people are talking?
+
+      It’s been measured, in ten languages from all over the world. Between the end of one person’s turn and the start of the other’s, there’s about **a fifth of a second** on average. That’s as long as a blink.
+
+      But you need at least *six tenths* of a second to get a word ready! So you must have started building your answer while the other one was still talking. **You guess when he’ll be finished**, by the tune, by the grammar, by his breath, and you jump in just as the door’s opening. You do that thousands of times a day, and nobody ever practised it with you.
+
+      That’s why gaps talk. “Will you come with me on Sunday?” … … “*Of course!*“ Everybody’s heard it. The “of course” came four tenths of a second too late. That was a no. In one study, people were played answers in which only the gap had been made longer. The longer it was, the less the listeners believed the yes.
+
+      A “no” is nearly always late. It gets packed first. “Well… I’d love to, but…” *The “well” was all you needed.*
+
+      And if you want to hear something from somebody that they don’t want to say, then do nothing. Wait for two seconds longer than is comfortable. Most people can’t bear that. They’ll fill it up. Often with the truth.
+  - title: "The policeman and the back door"
+    body: |
+      Back to the question from this morning: why do we do that? Why don’t we simply *say* it?
+
+      Sometimes, because it’s kinder. And sometimes for a reason that’s rather less nice. A driver’s been stopped. He’d like to offer something, but he doesn’t know if this policeman’s one of the honest ones. So he says, “*Officer, isn’t there some way that we could settle this here?*“
+
+      Beautiful. If he takes money, he’s understood. If he’s honest, then nobody’s said anything about any money. “What do you mean by ‘settle’?” “Oh, I only thought, if I just sign here…”
+
+      The psychologist Steven Pinker calls that **the back door**. You say something so that the other one can understand it *if he wants to*, and so that you can still say, “That isn’t what I meant!” Bribes work like that. Threats work like that: “*Nice shop you’ve got here. It’d be a shame if anything happened to it.*“ And so does the oldest one in the world: “**Would you like to come up for a coffee?**“
+
+      Both of them know. And both of them know that the other one knows. But it isn’t on the table. If she says, “I don’t drink coffee this late”, then they can still be friends tomorrow. If he’d said it straight out, *then it’d be on the table*, and nobody would ever get it off again.
+
+      What’s been said out loud, both have to live with. What’s only been understood can go home quietly.
+  - title: "The palm oil"
+    body: |
+      And now to your grandmother.
+
+      You come to her full of anger. Your brother’s borrowed money again. You’ve got it all ready. She listens to you, turns over the plantain, and says: “*A river that forgets its source will dry up.*“
+
+      What did she just do?
+
+      She hasn’t said that you’re wrong. She hasn’t said that he’s right. She hasn’t said, “Give it to him.” If you ask, “What do you mean by that?”, she says, “Nothing. I was only thinking of the river.” *There’s the back door!*
+
+      And she isn’t saying it herself. It’s older than she is. **You can argue with your grandmother. With a proverb, you’d be quarrelling with everybody who’s ever said it.** That’s not her opinion now. That’s all of them, standing behind her in a row.
+
+      And you’ve got to do the last bit yourself. Who’s the river? What’s the source? She doesn’t tell you. She sets you a riddle about your own life and goes on frying. *What you’ve worked out yourself, you can’t be angry at.*
+
+      Chinua Achebe wrote that among the Igbo, the art of conversation is regarded very highly, and that proverbs are “the palm-oil with which words are eaten”. Dry yam gets stuck in your throat. *The truth does, too.*
+  - title: "What a proverb can do that an argument can’t"
+    body: |
+      Let’s have a look at a few and see how they’re built.
+
+      “*However long the night, the dawn will break.*“ (Hausa, and many others.)
+      “*When two elephants fight, it’s the grass that suffers.*“ (Swahili, Kikuyu.)
+      “*A child who’s never been to somebody else’s farm says that his father’s farm is the biggest.*“ (Yoruba, Igbo and others in various versions.)
+
+      First: **you see it.** It isn’t “In conflicts between powerful actors, uninvolved third parties bear the costs”. It’s grass.
+
+      Second: it’s got *rhythm*, or it rhymes, or it’s built like a pair of scales. So it stays in there without being written down. Experiments have even shown that people think a saying’s more likely to be *true* if it rhymes. (Careful with that!)
+
+      Third: it fits lots of cases, and nobody’s been named. In a meeting in front of forty people, somebody can say the one with the elephants. The two elephants know.
+
+      “But for every proverb, there’s an opposite one!” Yes. “Many hands make light work.” “Too many cooks spoil the broth.” So it isn’t a law of nature. **It’s a key ring.** Somebody’s wise not because he knows lots of them. He’s wise because he knows which one fits *this* door. Young people often know the proverb. Old ones know the moment.
+  - title: "When it goes wrong"
+    body: |
+      All of this packing’s lovely, as long as it arrives. Sometimes, it doesn’t, and then it’s expensive.
+
+      In 1990, a plane on its way from Colombia was circling over New York. Bad weather. They’d been waiting for over an hour. In the cockpit, everybody knew that **they were running out of fuel**. To the tower, the co-pilot said, “*We’re running out of fuel, sir.*“ Quite calmly. In a subordinate clause, after something else.
+
+      He never said the word “**emergency**“.
+
+      For the man in the tower, it was one plane among many. They’re all a bit low on fuel when they’ve been waiting. *He’d have heard one word.* A few minutes later, the engines went out. Seventy-three people died.
+
+      There were many reasons for it. But since then, people have looked very carefully at how pilots talk. The younger one often sees the mistake first. And then he says, “Don’t you think that there’s rather a lot of ice on the wing back there?” *Packed in paper.* The captain’s got a lot on his mind, and he hears a remark about the weather.
+
+      So now, they practise it. First: “Captain, I’m worried.” Then: “It isn’t safe.” Then: “**Stop!**“ It’s the rudest lesson in the world, and it’s saved a great many people.
+
+      So wrap things up as beautifully as you can. *But not when it’s on fire.*
+  - title: "Who’s allowed to be direct"
+    body: |
+      There’s something else in it that you should see. The thickness of the paper isn’t shared out fairly.
+
+      A boss says, “I need this by three.” He’s *decisive*. If an assistant says that, then she’s cheeky. The same sentence from a woman is, in study after study, heard as harder than from a man. A white professor’s direct, a black student’s “aggressive”. It isn’t the words that have changed. **It’s who’s allowed to leave out the paper.**
+
+      If you’re at the bottom, then you’ve got to learn to pack very well. You’ve got to be able to guess what the one above you means, by a cough. *He doesn’t have to be able to do that with you.* That’s why servants have always known more about their masters than the other way round.
+
+      And if somebody from below asks for something, very carefully, in the third subordinate clause, “I don’t want to disturb you, it’s probably nothing, but I was wondering…”, then that’s the moment to put down your pen. *It isn’t “probably nothing”.* The paper’s thick because it was hard for them.
+
+      You could do them a favour. You could say, “Say it to me without the paper. I won’t bite.” And then not bite. **If you do bite once, they’ll never unpack anything in front of you again**, and you’ll be surrounded by people who say that everything’s fine. Many bosses live like that. They’re the last to find out.
+  - title: "People who don’t hear the third floor"
+    body: |
+      For some people, this floor doesn’t open by itself.
+
+      Many autistic people have told us what it’s like. They understand every word and every sentence. But “Can you tell me the time?” is a question to which the answer’s yes. “We must have coffee some time!” is an invitation. And they get out their diary. And everybody laughs, and they don’t know why. *They have to learn by heart what the others get for free*, like the vocabulary of a foreign language.
+
+      And from there, we look quite odd. “Why do you ask how I am if you don’t want to know? Why do you say that it isn’t a problem if it’s a problem?” Well… Yes. Why, actually?
+
+      It used to be said that they’re missing something. More recently, researchers have looked at it from the other side. If two autistic people talk to each other, it often works very well! And non-autistic people are *just as bad* at guessing what an autistic person means as the other way round. So there may not be a hole in one of the two. There may be **two dialects of the third floor**.
+
+      It wouldn’t hurt anybody to say it a bit more plainly now and then. “I’d like to go home now. It’s not because of you.” You get into trouble a lot less that way. *And for somebody at the table, you’ve perhaps just switched on the light.*
+  - title: "And if you want to know for certain"
+    body: |
+      Let’s make something out of it that you can use.
+
+      **If you’ve heard something that nobody said**, then it’s a guess of yours. A good one, usually. But a guess. “The shoes are nice”: perhaps he really had only seen the shoes. If a lot depends on it, then ask. “When you said the thing about the shoes, did you mean the dress?” It feels silly for three seconds. It can save you three weeks.
+
+      **If somebody hasn’t understood your hint**, they aren’t necessarily stupid or cold. Perhaps your paper was too good. “I’ve been telling you for months!” *Really? Or did you say that it’s cold in here?*
+
+      **If you’ve got to say no**, then say a no. “It’s a bit difficult at the moment” is a “yes, in May” for somebody who’s hoping. It feels kind. For the other one, it’s a slow leak.
+
+      **If somebody’s upset with you and says, “It’s nothing”**, then you’ve now got a whole lesson about it. It isn’t nothing. “Nothing” was *less than necessary*.
+
+      And if you ever write to somebody who can’t see your face, then remember: *the third floor hardly fits into a text message*. “Fine.” With a full stop. What have you done? Nothing. He was only on the bus. But for the next two hours, your friend’s going to be building a whole house out of that full stop.
+  - title: "Who’s got the last word"
+    body: |
+      We always thought that a conversation was like the post. I pack something in, send it off, and you unpack it. Whatever was in there is now with you.
+
+      It isn’t like that. I throw you a few bits, *and you build it yourself*, from what I said, from what I didn’t say, from who I am, from what happened yesterday, and from the assumption that I’m a decent person and trying to be helpful. Most of what you understand, **you’ve put in yourself**. It’s a wonder that it so often comes out right.
+
+      That’s got something frightening about it. We’re always only guessing at each other.
+
+      But it’s got something beautiful as well. For it means that behind every “Could you pass the salt?”, there’s a whole little pile of trust. I trust that you’ll understand what I mean and not what I said. You trust that there’s a reason why I said it. *We do that with strangers! Thousands of times!* If that agreement didn’t hold, then not a single conversation would work, not at a bus stop, not in parliament.
+
+      It was never signed by anyone. And nobody’s keeping it but you.
+
+      Tomorrow, we’ll look at the smallest people who can do that. How does somebody who can’t tie their shoes yet learn all three floors, in four years, in passing? *And what do fifty deaf children in a schoolyard do whom nobody’s ever given a language to?* They made one.
+plain:
+  - "We nearly always mean more than we say. It works because we assume that the other person’s trying to be helpful."
+  - "If somebody clearly says too little, or something off the point, then that’s often the message."
+  - "Some sentences don’t describe anything. They do something: promise, name, dismiss, marry. It only works if the right person says it in the right place."
+  - "Politeness is packing. It says, “I know that you don’t have to.” In an emergency, leave it off."
+  - "What you’ve heard between the lines is a guess. If a lot depends on it, ask."
+terms:
+  - { term: "Implicature", meaning: "Something that you’ve understood although it wasn’t said, because you assume that the other person’s being helpful." }
+  - { term: "Speech act", meaning: "What you do by saying something: promise, warn, ask, dismiss, thank." }
+  - { term: "Face", meaning: "In linguistics, the picture of ourselves that we want others to respect. Politeness protects it." }
+  - { term: "Phatic talk", meaning: "Talk such as greetings or a chat about the weather. It isn’t there to tell you something but to keep up the thread." }
+questions:
+  - { q: "A reference says only, “She’s punctual and nicely dressed.” Why’s that a bad reference?", a: "The writer knows what the reader needs to know and isn’t saying it. So the reader draws the conclusion that there’s nothing good to say about her work." }
+  - { q: "Why isn’t “I hereby name you Tunde” true or false?", a: "It doesn’t describe anything. It does something. It can only work or go wrong, for instance if the wrong person says it." }
+  - { q: "What can a proverb do that a direct answer can’t?", a: "It names nobody, it’s got the authority of all those who said it before, and the listener has to draw the conclusion themselves." }
+  - { q: "Why does somebody say, “Can’t we settle this here?” instead of offering money outright?", a: "So as to have a way back. The other one can understand it if he wants to, and nothing’s been said that could be quoted." }
+  - { q: "What did the people in the cockpit over New York leave out?", a: "The word “emergency”. They’d said it too politely and in passing, and so in the tower, it sounded like nothing special." }
+recall:
+  - { prompt: "What are the four parts of the quiet agreement, according to Grice?", answer: "As much as necessary, true, to the point, and clear." }
+  - { prompt: "How long’s the usual gap between two speakers?", answer: "About a fifth of a second. That’s why a later answer already tells you something." }

@@ -1,0 +1,262 @@
+id: st-spread
+week: 1
+day: 3
+title: "How far apart"
+question: "How much do things vary, and is this one unusual?"
+why: "Two towns can have the same average and be completely different places to live in. The number that tells you so is nearly always left out. Today you’ll get to know it, and it’ll let you answer a question that comes up every day: is this normal?"
+minutes: 24
+sources: [art-of-statistics-book, standard-deviation, normal-distribution, control-charts, galton]
+parts:
+  - title: "Two bakers"
+    body: |
+      Two bakers sell bread rolls that weigh 60 grams on average.
+
+      With the first one, they weigh 59, 61, 60, 60, 58 and 62. With the second, they weigh 40, 85, 50, 70, 35 and 80.
+
+      Add them up, and you’ll find that the average is *the same*, down to the gram. Which one do you want to buy from if you’ve got to put breakfast on the table for thirty children?
+
+      Yesterday, we ended with the space on both sides of the middle. Today, we’ll give it a number. It’s called the **spread**, and it’s the most neglected number that there is. People say, “The delivery takes three days on average.” People say, “The bus takes forty minutes on average.” Nobody says, “… give or take what?”
+
+      And yet it’s often the only thing that matters. If the journey to the airport takes forty minutes, *give or take five*, then you leave an hour before. If it takes forty minutes, *give or take an hour*, then you leave at dawn. It’s the same average. It’s a completely different morning.
+
+      You already know this from people. There’s a friend who’s always ten minutes late. That’s no problem. You tell him ten minutes earlier. And there’s one who’s sometimes early and sometimes two hours late. On average, she may be the more punctual of the two. *She’ll drive you mad.*
+  - title: "How to measure it"
+    body: |
+      How could you turn “how far apart” into a number?
+
+      **The simplest way**: the largest minus the smallest. With the first baker, that’s 62 minus 58, so 4 grams. With the second, 85 minus 35, so 50. That says a lot. But it hangs on two rolls only. If a drunken apprentice makes a single one of 200 grams, then the whole number’s ruined.
+
+      **A more robust way** is the one that we used yesterday. Put them in a row, cut off the lowest quarter and the highest quarter, and look at how wide the *middle half* is. “Half of the deliveries take between two and four days.” You can say that to anybody.
+
+      **The one that experts use** goes like this. For each roll, take how far it is from the middle. With the second baker: 20, 25, 10, 10, 25, 20. The average of that would be about 18. “On average, a roll’s 18 grams off.” That’s already a very decent measure.
+
+      What they really do is one step more complicated. They square the distances, take the mean of those, and then take the root. In the case of the second baker, it comes to about 19. It’s called the *standard deviation*. They’ve got good reasons for the detour, from higher mathematics. For you, it’s enough to know what it **means**: *this is how far a typical one is from the middle.*
+  - title: "The famous hill"
+    body: |
+      If you measure the height of ten thousand grown-up women, put them in order and draw how many there are of each height, then you get a picture that you’ll have seen before. It’s a hill. There’s a high middle, it falls away gently on both sides, and at the edges, there are thin tails. It looks like a bell.
+
+      You’ll find the same hill with the weight of rolls, with the mistakes made in measuring, with the length of leaves on one tree, and with how long you take to get to work on an ordinary day.
+
+      Why’s that? There’s a beautiful reason. Your height wasn’t decided by *one* thing. There were hundreds of small ones: many genes, food, illnesses, sleep. Some pushed up a little, and some pushed down a little. For somebody to turn out very tall, nearly all of them would have to push up *at the same time*. That’s rare. Mostly, they cancel out, and you end up somewhere near the middle.
+
+      **Where many small, independent things add together, the hill comes into being.** It’s almost like a law of nature. Francis Galton, a cousin of Darwin’s, built a board with nails to show it. Hundreds of little balls roll down, and at every nail, they jump to the left or to the right by chance. At the bottom, they pile up into the hill, every single time. You can watch it for hours.
+
+      It’s called the *normal distribution*. It’s a silly name. The others aren’t abnormal.
+  - title: "Two thirds, ninety-five, nearly all"
+    body: |
+      The nice thing about the hill is that you need only two numbers in order to know nearly everything: the middle and the standard deviation. Then a rule of thumb holds that’s worth remembering:
+
+      - About **two thirds** (68 per cent) lie within *one* standard deviation of the middle.
+      - About **95 per cent** lie within *two*.
+      - **Nearly all** (99.7 per cent) lie within *three*.
+
+      Let’s try it. Let’s say that in some place, women are 160 centimetres tall on average, and the standard deviation is 6. Then two thirds are between 154 and 166. Ninety-five out of a hundred are between 148 and 172. Somebody of 178 would be a rarity: about one in a thousand.
+
+      Now you can do something that you couldn’t do before. If somebody says to you, “She’s 172!”, you know *how* unusual that is. It isn’t simply “tall”. It’s two steps from the middle, about one in forty.
+
+      You can do it with anything that has a hill. How many steps is it from the middle? One step’s everyday. Two’s worth a look. Three’s a reason to stop and ask what’s going on.
+
+      It’s a ruler that measures *surprise*. And the good thing about it is that it works for centimetres, for minutes, for naira and for blood values. It’s always the same question.
+  - title: "Is seven a lot?"
+    body: |
+      Your blood’s been tested. On the sheet, it says “6.9”. Beside it, in small print, “normal: 3.5 to 6.5”, and an exclamation mark. Your heart sinks.
+
+      Where does this “normal” come from? In most cases, like this. Somebody tested a large number of healthy people, and then marked off the range in which the **middle ninety-five per cent** lie. What does that mean for the other five? They were *healthy too*! They’d only been cut off.
+
+      So one healthy person in twenty gets an exclamation mark, simply because of the way in which the line’s drawn.
+
+      And now it gets really interesting. At a big check-up, you don’t have one value measured. You have twenty. What’s the chance that a perfectly healthy person has *no* exclamation mark anywhere? You multiply 0.95 by itself twenty times, and out comes about **0.36**. So nearly two thirds of all healthy people come home with at least one “abnormal” result, if the values have nothing to do with each other.
+
+      It doesn’t mean that you should ignore it. It means that you should ask the doctor a good question. **“How far outside is it? Is it the only one? Shall we measure it again?”** A 6.9 isn’t a 19. And a value that’s been a little high for years, and always the same, is probably just *you*.
+  - title: "Not everything’s a hill"
+    body: |
+      Now for the warning, and it’s as important as the hill itself.
+
+      Yesterday, a man with twenty million came into the restaurant. Imagine if *height* were like that. You’re sitting with nine people of normal size, the door opens, and in comes someone who’s **three hundred metres tall**.
+
+      It doesn’t happen with height. It happens all the time with money. That’s because wealth doesn’t come about by lots of small things being *added*. Things **multiply**. Whoever’s got a lot can put a lot to work, and gets even more. Whoever’s well known gets known by even more people. There’s no hill there. There’s a steep cliff on the left, and a tail on the right that never seems to end.
+
+      If you use the hill’s rules in that country, then you’ll go terribly wrong. “That’s ten steps from the middle, so it can’t ever happen!” And then it happens on a Tuesday. In 2008, clever people in banks had calculated with hills. One of them said that they’d been seeing things that ought to have come about once in many times the age of the universe, *several days in a row*.
+
+      So ask first: **is it a hill at all?** Do small things add up here, or do big things multiply? We’ll spend a whole day on it next week.
+  - title: "Why small villages are always at the top"
+    body: |
+      Here’s one of my favourites.
+
+      In the United States, researchers looked at which districts had the *lowest* rate of kidney cancer. They were mostly small, rural, thinly populated places. Of course! Clean air. Fresh food. No stress.
+
+      Then they looked at which ones had the *highest* rate. They were mostly small, rural, thinly populated places. Of course! Poverty. Long way to the doctor. Too much fat.
+
+      *Something’s not right.*
+
+      Both explanations sounded wonderful, and both of them were superfluous. The real reason is quite simply that the places are **small**. In a village of 500 people, there’s normally nobody with that illness. The rate’s zero: best in the country! If there’s *one*, then the rate jumps right to the top: worst in the country! In a city of a million, single cases don’t make a difference. It lies calmly in the middle, every year.
+
+      **Small groups swing. Large ones don’t.** That’s why you find small ones at both ends of every list, the top *and* the bottom.
+
+      People have fallen for it to the tune of a great deal of money. Somebody noticed that a striking number of the best schools were small. So for years, foundations paid to have big schools broken up into small ones. If they’d looked at the *other* end of the list, they’d have found that a striking number of the worst ones were small as well.
+  - title: "A hospital with forty-five babies"
+    body: |
+      Let’s stay with that for a moment. There’s a famous question on it, and most people get it wrong.
+
+      A town has two hospitals. In the large one, about 45 babies are born each day. In the small one, there are about 15. You know that about half of all babies are boys, some days more and some days less.
+
+      Over a year, both hospitals noted the days on which **more than 60 per cent** of the babies were boys. *Which of them had more such days?*
+
+      Most people say, “About the same.” But think of small villages. With 15 babies, 10 boys are quite enough for it, and that happens easily. With 45, there’d have to be 28 or more, and that’s rare. **The small one has far more of such days**, more than twice as many.
+
+      It’s worth getting used to this. If a small clinic has a miraculously good month, if a new salesperson has a fantastic first week, or if a restaurant has five stars from *four* people, then your first thought ought to be, “That’s a small number. It swings.” A restaurant with 4.6 stars from two thousand people is much more likely to be good than one with 5.0 from four.
+
+      Tiny amounts are loud. You only start to hear something from them when there are many.
+  - title: "The difference that isn’t one"
+    body: |
+      “Branch A sold 212 last week. Branch B sold 198. **What are they doing wrong in B?**“
+
+      The manager in B gets a phone call. She’s got to explain herself. She thinks up something: there were roadworks, and one of the staff was ill. Next week, it’s the other way round, and now it’s A who gets the phone call.
+
+      Nobody’s done anything. The numbers *breathe*.
+
+      In the 1920s, an engineer in a telephone factory, Walter Shewhart, had to deal with just that. The managers kept on turning the machines up and down whenever a part came out a little too large or too small. That was what *made* the parts worse. So he did something simple. He drew a line for the middle, and two more lines, above and below, three standard deviations away. As long as the values dance about between the two lines, **leave it alone**. That’s the breathing. If one falls outside, or if they’ve been climbing steadily for eight days, then get up and look.
+
+      It’s one of the most useful drawings ever made, and you can do it on squared paper. Take something that you often get annoyed about: your weight, your daily takings, how long you sleep. Put down thirty values. Draw the middle and the edges of what’s normal.
+
+      From then on, you’ll know the difference between *“it’s different today”* and *“something’s happened”*. A lot of managers have never learned it, and a lot of parents haven’t, either.
+  - title: "What the boss does to the numbers"
+    body: |
+      Let me take that a bit further, for something surprising follows from it.
+
+      Imagine you’ve got a boss who shouts whenever the figures are bad and gives praise when they’re good. The figures are only breathing. What does he see?
+
+      After a very bad week, the next one’s mostly *better*, for a very bad week’s rare. After a very good one, the next is mostly *worse*. So he learns from experience: “**Shouting helps. Praise makes them lazy.**“
+
+      You know this from the first course. It was called regression, and it was about flying instructors. I only want to show you where it comes from: out of the spread. Wherever something swings, the extremes are followed by something more ordinary. It’s got nothing to do with what you did in between.
+
+      And now you can see the way out as well. You’ve got to know how wide the swinging normally is. *Without the spread, you can’t judge a single measure that you’ve ever taken.* “Since we’ve had the new system, sales have gone up by 4 per cent!” How much do they go up and down from month to month in any case? If it’s 10, then you’ve seen nothing.
+
+      It would be a good sentence to have over the door of every meeting room. **“And how much does it wobble normally?”**
+  - title: "When a wide spread is good"
+    body: |
+      We’ve talked as if the spread were something bad: unreliable rolls, unpunctual friends. That isn’t always so.
+
+      Suppose you’ve got to choose between two shops to invest in. Both make a profit of 5 million a year on average. With the first, it’s between 4 and 6. With the second, it’s between minus 10 and plus 40. Which is better? It depends on what you’re looking for. If you’ll starve without the money, take the first. If you can afford to lose it and need *one* big success, take the second.
+
+      If you’re looking for a writer, a striker or a photographer for the most important day of your life, then ask yourself: am I looking for somebody who’s *never bad*, or for somebody who’s *sometimes incredible*? They’re usually not the same person.
+
+      There’s a rule in it. **Where a single failure’s fatal, look for a small spread.** Pilots, surgeons, water pipes. **Where a single success is enough, look for a large one.** Inventions, songs, applying for scholarships. For those, you don’t want ten solid attempts. You want ten *mad* ones.
+
+      Many people get it the wrong way round. They’re daring with their brakes, and careful with their ideas.
+  - title: "Overlap"
+    body: |
+      Now something that ought to be taught in every school, since so much harm comes from people not knowing it.
+
+      “Men are taller than women.” That’s true, on average, by perhaps 12 centimetres. If you draw the two hills beside each other, they’re shifted. But they **overlap**. There are a great many women who are taller than a great many men. If somebody tells you only, “This person is 170 tall”, then you can make a guess, and you’ll often be wrong.
+
+      And height is one of the *largest* differences between the two! With most things that people argue about, such as arithmetic, patience and language, the two hills lie almost exactly on top of one another. The difference between the middles is tiny compared with the width of the hills.
+
+      So when you read, “Group X is better at Y than group Z”, ask at once: **how far are the middles apart, compared with how wide the hills are?** Very often, it turns out that the difference between two people *within* the same group is many times larger than the one between the groups.
+
+      What does it mean, then, for the single person who’s standing in front of you with their application? *Almost nothing.* You’ve got them there. You can ask them. Whoever looks at the hill instead of at the person has got their statistics exactly the wrong way round.
+  - title: "But at the edges"
+    body: |
+      To be honest, there’s something that belongs to that, even though it’s easily misused.
+
+      If two hills are shifted a little bit, then you hardly notice it in the middle. Right out in the *tails*, though, you do. Suppose that one group’s a tiny bit taller on average than another. Among people of medium height, there’ll be about as many from both. But among those over two metres, there may be three times as many from the one group as from the other.
+
+      It works the same way if the middles are *equal* and only the widths differ. If one hill’s a little broader, then it’ll have more people at **both** ends, right at the top and right at the bottom.
+
+      Why should you know that? For two reasons. The first is so that you’re not fooled: a big difference among the very best (“Nearly all of the world’s fastest runners come from two countries”) tells you very little about ordinary people in those countries. The second is so that you’re careful with the *reverse*. If somebody shows you the extremes and draws conclusions from them about “the” people, then they’ve looked at one hair and described the dog.
+
+      Whether such shifts exist, how large they are, and where they come from (food, training, chance, history, who was allowed to take part), has to be shown for each case separately. *The mathematics only tells you what would follow.* It never tells you why.
+  - title: "Precise and wrong"
+    body: |
+      Imagine four people throwing darts at a board.
+
+      The first one’s darts are all close together, right in the middle. Good. The second one’s are scattered all over the board, but evenly, all round the middle. The third one’s are close together, *up in the left-hand corner*. The fourth one’s are scattered, up in the left-hand corner.
+
+      The second has got a **spread**. The third has got something different, a **bias**. He’s wonderfully reliable, and he’s always wrong by the same amount.
+
+      Here’s why it matters. You can get rid of a spread by doing something often and taking the average. If you do it a hundred times, then all the wobbles cancel out. *You can’t get rid of a bias like that.* If your bathroom scale shows two kilos too little, then weigh yourself a thousand times and take the mean. You’ll get a splendidly exact number, and it’ll be two kilos too low.
+
+      Which is more dangerous? The spread’s a nuisance, but it’s honest. You can see it. The bias is quiet. The darts are so nicely close together! A survey with a hundred thousand people that asked only those with a landline gives you a very precise wrong answer. We’ll see the most famous one of these on Saturday.
+
+      So when somebody tells you proudly how *exact* their figure is, ask in return, “And is it aimed at the middle?”
+  - title: "What “significant” bad luck looks like"
+    body: |
+      Let’s use the ruler for surprise on something that hurts more than bread rolls.
+
+      An invented case. A midwife has been working in a small clinic for eleven years. In that time, four children have died at birth there. Then, in one single year, it’s three. People begin to talk. “It never used to be like that. What’s she doing?”
+
+      Four in eleven years: that’s about one every three years. With something so rare, how often would you expect three in one year, *if nobody had done anything wrong*? It comes out at roughly one year in 160 or so. That’s rare. But there are thousands of small clinics. **If there are ten thousand of them, then every year about sixty will have a year like that, by sheer bad luck.** And there’ll be a midwife in each of them.
+
+      Does it follow that nothing’s wrong? No! It follows that you’ve got to *look*, and that you mustn’t have made up your mind beforehand. Was the water clean? Had something been changed? Had there been three very different causes? A spike in a small number is a reason for a question. It isn’t an answer.
+
+      There’ve been nurses who went to prison because of nothing but a cluster like that. We’ll come to it next week. When somebody says, “That can’t be chance!”, then ask, *“How many places are there where it could have happened?”*
+  - title: "The forgotten question at the market"
+    body: |
+      You can practise with the spread wherever you like. Take tomatoes.
+
+      “What does a basket of tomatoes cost?” “About ₦8,000.” It’s a sensible answer to a sensible question. But try asking a trader who’s been standing there for twenty years, “*What’s the cheapest that it’s been this year, and the most expensive?*“ She laughs. “In March, I couldn’t get rid of them at three. In August, they were fighting over them at twenty.”
+
+      Now you know something about tomatoes. You know that anybody who opens a restaurant and works out the menu with 8,000 will be in tears in August. You know that anyone who could dry them, freeze them or make them into paste in March could be rich. **The whole of the business is in the spread.** There’s nothing in the average but the average.
+
+      It’s a good question to try out on people in general. Don’t ask, “How’s business?” Ask, “What was your best day this year? And your worst?” You’ll get a story instead of a shrug, and nearly always, you’ll learn why.
+  - title: "The rolls again"
+    body: |
+      Let’s go back to the second baker, with his rolls from 35 to 85 grams. What would you say to him?
+
+      “Make them bigger!” It wouldn’t help. “Make more of an effort!” He’s trying hard. If you want to get rid of the spread, then you’ve got to find out *where it comes from*.
+
+      You’d watch him. He cuts off pieces from the dough **by eye**. There’s a scale. It’s standing at the back, under the flour sacks. It’s too far away.
+
+      Put the scale beside his hand. After a week, his rolls weigh between 57 and 63 grams. He hasn’t become a better baker. *He’s only got rid of one source of wobbling.*
+
+      That’s how it is with most things. An uneven result usually has one or two big causes and a lot of small ones. Sleep, for example. If on some days you work brilliantly and on others you can’t do a thing, then don’t ask, “How do I become better?” Ask, “**What’s different on the bad days?**“ Is it the same as it was the last time? Perhaps it’s simply that you hadn’t eaten.
+
+      People always want to raise the average. It’s often much easier, and worth much more, *to make the bad days less bad*.
+  - title: "What to ask from now on"
+    body: |
+      Let’s collect it.
+
+      **“… give or take what?”** Put it behind every average that you hear. “The operation takes two hours.” “The course costs 200,000.” “You’ll have it in a week.” If somebody can’t answer, they don’t really know their own business.
+
+      **“How many steps from the middle?”** One’s normal. Two’s worth a look. Three’s an alarm.
+
+      **“Is it a hill?”** Do small things add up, or do big things multiply?
+
+      **“How many are there?”** Small groups swing. Don’t celebrate or cry over four.
+
+      **“How much does it wobble anyway?”** before you say that something has worked.
+
+      **“How much do the hills overlap?”** before you draw a conclusion from a group about a person.
+
+      And if you’re the one who’s giving information, then give the spread along with it, without being asked. “It’ll take between two and five days, mostly three.” It sounds less certain. But people who’ve dealt with you twice will notice that *it’s true*. And there’s hardly anything rarer than that.
+  - title: "The width of a life"
+    body: |
+      There’s a thought that I’d like to leave with you.
+
+      If you wrote down how you’ve felt every evening for a year, from 1 to 10, then you’d also get a hill. Perhaps your middle’s at six. Another person’s is at seven. That’d be the average, and in films and advertisements, it’s all that anyone talks about: *how do I get it higher?*
+
+      But there’s the width, too. For one person, it runs from five to seven, year in, year out. For another, it goes from one to ten. They could have exactly the same average. I don’t know who’s got the better life. I only know that they’re two quite different ones, and that nobody would guess it from the “six”.
+
+      You probably can’t choose your width freely. But it helps to *know* it. If you’re somebody with a wide hill, then you don’t need to look for a reason for every bad evening. It isn’t a sign. It isn’t a judgement on your life. **It’s Tuesday, and you’re two steps to the left of the middle.** On Thursday, you probably won’t be any more.
+
+      Tomorrow, we’ll look at the most misused calculation in the world. Everybody learns it at eleven, and professors still trip over it. It’s the *per cent*.
+plain:
+  - "An average without its spread is half of a piece of information. Ask, give or take what?"
+  - "Where many small things add up, you get a hill. About two thirds lie within one standard deviation, and about 95 per cent lie within two."
+  - "Small groups swing widely, so they turn up at the top and the bottom of every list."
+  - "Before you explain a change, find out how much the figure wobbles when nothing has happened."
+  - "Two groups can differ on average and still overlap almost completely, so a group tells you little about one person."
+terms:
+  - { term: "Spread", meaning: "How far apart the values are." }
+  - { term: "Standard deviation", meaning: "Roughly, how far a typical value lies from the middle." }
+  - { term: "Normal distribution", meaning: "The bell-shaped hill that appears when many small independent influences add together." }
+  - { term: "Control chart", meaning: "A line for the middle and two for the limits of what’s usual, so that you can see when something has really changed." }
+questions:
+  - { q: "A clinic says that you’ll wait forty minutes on average. What else do you need to know?", a: "How much it varies. Forty minutes give or take five is quite different from forty give or take an hour and a half." }
+  - { q: "Your blood test shows one slightly raised value out of twenty. Is it a reason to panic?", a: "Not yet. The limits are often drawn so that one healthy person in twenty falls outside for each value. With twenty values, most healthy people have at least one. Ask how far outside it is, and whether it should be measured again." }
+  - { q: "The five best schools in the state are all small. Should all schools be made small?", a: "Look at the worst ones as well. Small schools swing more, so they’re found at both ends of the list, even if size makes no difference." }
+  - { q: "Sales rise by 5 per cent after a training course. When would that mean something, and when wouldn’t it?", a: "If sales normally go up and down by one per cent, then it’s worth a look. If they normally vary by ten, then you can’t tell it apart from ordinary wobbling." }
+  - { q: "“Women from there are more musical on average, so let’s take her.” What’s the mistake?", a: "Two overlapping hills say next to nothing about a single person. She’s sitting there, and you can listen to her." }
+recall:
+  - { prompt: "What does the rule of thumb for the bell-shaped hill say?", answer: "About 68 per cent lie within one standard deviation of the middle, about 95 per cent within two, and nearly all within three." }
+  - { prompt: "Why does the smaller hospital have more days with over 60 per cent boys?", answer: "Because small numbers swing more. With 15 births, such a day comes about easily by chance. With 45, it’s much rarer." }

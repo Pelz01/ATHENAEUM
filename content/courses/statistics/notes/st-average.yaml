@@ -1,0 +1,292 @@
+id: st-average
+week: 1
+day: 2
+title: "The man in the middle"
+question: "What does an average hide?"
+why: "An average squeezes a whole crowd into a single person who usually doesn’t exist. Sometimes that’s just what you need. Sometimes somebody drowns in it. Today you’ll learn which average to use for what, and how to see what it’s been keeping quiet about."
+minutes: 23
+sources: [art-of-statistics-book, average, median, will-rogers, average-man, gould-median, inspection-paradox]
+parts:
+  - title: "On average, one metre deep"
+    body: |
+      There’s an old warning among statisticians: don’t wade through a river just because it’s *on average* one metre deep.
+
+      You see him before you, don’t you? He’s got a degree. He’s rolled up his trousers. He’s walking confidently into the brown water, and it’s up to his ankles, his ankles, his knees, and then he’s gone.
+
+      The number was right. Somebody had measured it at twenty places, added it up and divided it by twenty. **It was only that he didn’t cross the river at the average.** He crossed it at one particular place, and there it was four metres.
+
+      That’s today’s lesson in one picture. An average is an answer to the question, “What’s it like if I smooth everything out?” But *you* never live in what’s been smoothed out. You live in one particular month, in one particular house, with one particular body. The average rainfall won’t fill your tank. The average waiting time isn’t the time that you’re standing there with a sick child.
+
+      And still, we can’t do without it. If you want to say something about a hundred thousand people, then you’ve got to leave something out, or you’ll need a hundred thousand sentences. So it’s about doing it *well*. And first of all, you need to know that there isn’t one average. There are at least three, and they can tell quite different stories about the same people.
+  - title: "Nine people and a visitor"
+    body: |
+      There are nine people sitting in a small restaurant in Surulere. Let’s say that in a month they earn, in thousands of naira:
+
+      *60, 70, 80, 90, 100, 120, 150, 180, 230*
+
+      Add it up, and it comes to 1,080. Divide it by nine, and you get **120**. That’s what most people mean by average. Its proper name is the *mean*. In this room, it’s a reasonable description. Some have less and some have more, and 120’s somewhere in the middle.
+
+      Now the door opens. In comes a man who earns *20 million* a month. He sits down and orders a malt.
+
+      Now there are ten. In all, they earn 21,080. Divided by ten, that’s **2,108**.
+
+      “The average guest in this restaurant earns more than two million naira a month!”
+
+      It’s correct. You can work it out for yourself. And there’s *nobody in the room whom it describes*. Nine of them earn less than an eighth of that. And one earns nearly ten times as much. Nothing’s changed for the woman with the 60. She’s still counting whether it’ll be enough for a second drink.
+
+      The mean’s got a weakness: **it lets itself be pulled along by a single person.** It treats money as though it were being tipped out onto the table and shared out equally. “If it were shared out, everybody would have two million.” Yes. If.
+  - title: "The one in the middle"
+    body: |
+      There’s another way. Put the people in a row, from the poorest to the richest. Then go to the one who’s standing **exactly in the middle**, and ask *her*.
+
+      With the nine, it’s the fifth: 100. Four have less, and four have more. When the rich man’s come in, there are ten. The middle’s now between the fifth and the sixth, between 100 and 120, so 110.
+
+      That’s called the *median*. You see how calmly it takes it. A man with twenty million comes in, and the median moves from 100 to 110. He could’ve been earning twenty *billion*. It’d make no difference at all. He’d just be the last one in the row.
+
+      So the two of them answer different questions. The **mean** asks, “How much would there be for each if it were shared out equally?” The **median** asks, “What’s it like for the person in the middle?”
+
+      With things that don’t differ very much, such as the height of grown-up women, the two are nearly the same. But with everything that’s got a long tail towards the top (income, wealth, the price of houses, the number of followers, the length of hospital stays), they drift apart. In those cases, the mean is always the larger of the two.
+
+      So if somebody gives you an “average income”, ask, “*Mean or median?*“ If they don’t know, that tells you something as well.
+  - title: "The most common one"
+    body: |
+      There’s a third one, and it’s got its uses too. What occurs **most often**?
+
+      A woman sells shoes. The mean size that her customers wear is 39.4. She can’t order that. What she needs to know is the size of which she’ll need the most: 38. That’s the *mode*.
+
+      If you ask people how many children they have, then the mean might be 4.6. Nobody’s got four point six children. The most common number is perhaps 4.
+
+      And sometimes the mode’s the only one of the three that makes any sense. “What’s the average colour of the cars?” You can’t add up red and white. “Most are white” is a sensible answer.
+
+      Sometimes there are *two* humps, and that’s especially interesting. Imagine a restaurant that’s full at one o’clock and at eight in the evening. “On average, our guests come at half past four.” At half past four, there’s nobody there but the cat! If you have your staff come in at half past four, you’ll go broke.
+
+      **Two humps nearly always mean that two different things have been thrown into one pot.** Here, it’s lunch and dinner. If you see that, then don’t calculate an average. Take them apart.
+  - title: "Who picks which one?"
+    body: |
+      Let’s look at one invented company, and at what one can do with all of this if one wants something.
+
+      A boss and nineteen employees. Sixteen of them get 100,000 a month, and three get 200,000. The boss pays himself 3 million.
+
+      Altogether, that’s 1.6 million, plus 600,000, plus 3 million: 5.2 million for twenty people.
+
+      In the newspaper, the **boss** says, “With us, people earn *260,000 on average*.” That’s the mean, and it’s right.
+
+      At the meeting, the **union** says, “The typical employee earns *100,000*.” That’s the median, and the mode too, and it’s right.
+
+      An **economist** says, “The employees without the boss earn on average *about 116,000*.” That’s right as well.
+
+      There are three numbers for one company, and not one of them’s a lie. And you now see why the shouting begins at this point: each side thinks that the *other* one’s cheating.
+
+      What would you do? Not choose the “right” one. Ask for **the whole lot**: how many get how much? For twenty people, that fits onto a small piece of paper. The best answer to an argument about averages is very often to leave out the average.
+  - title: "The man who doesn’t exist"
+    body: |
+      In the 1830s, a Belgian astronomer named Adolphe Quetelet had an idea that changed the world.
+
+      Astronomers had long known that if ten people measure the position of the same star, they get ten slightly different results. You take the mean, and you’re closer to the truth. The differences are only *mistakes*.
+
+      Quetelet measured people. The chests of thousands of Scottish soldiers, the heights of conscripts. And they lay just as beautifully around a middle as the measurements of a star. So he thought: perhaps nature’s *aiming* at something too. There’s an ideal, the **average man**. And we’re all slightly botched copies of him.
+
+      You may laugh. But it’s sunk in deep. When someone asks, “Is that normal?”, it’s Quetelet who’s speaking. He also thought up the calculation that’s now called body mass index, for describing *populations*. Doctors use it today for the single person who’s sitting in front of them.
+
+      With a star, there’s one true position, and the scatter’s a mistake. With people, **the scatter is the truth**, and the middle’s something that you’ve calculated. Nobody’s a wrong version of somebody else.
+  - title: "No one fits the average"
+    body: |
+      In the late 1940s, the American air force had a problem. Its planes were crashing, and it wasn’t the engines. It turned out that the cockpits had been built for the *average pilot* of 1926. Perhaps pilots had grown larger?
+
+      So they measured more than four thousand of them, in 140 places. And a young researcher, Lieutenant Gilbert Daniels, asked a question that nobody had asked him to. **How many of these pilots are really average?** He took the ten most important measurements: height, chest, arms and so on. He was generous. Anyone who lay roughly in the middle third for a measurement was to count as average.
+
+      How many of the 4,063 would you guess were average in all ten?
+
+      *None. Not a single one.*
+
+      One had long arms and short legs. Another had a broad chest and narrow hips. Even if you took just three of the measurements, fewer than four in a hundred were average in all three. If you build a cockpit for the average pilot, then you’re building it for **nobody**.
+
+      The air force drew the right conclusion. Don’t look for a better average. Make the seat *adjustable*. When you push the seat in your car forwards today, you’re using the result of it.
+
+      Think about it when somebody’s designing a school for the average child. The child who’s average in arithmetic, reading, patience and drawing, all at once, probably isn’t sitting in the class.
+  - title: "When the average of a group tells you nothing about you"
+    body: |
+      In 1982, the biologist Stephen Jay Gould was told that he had a rare and serious cancer. He was forty. As soon as he could stand up again, he went to the library. There he read that the median survival was **eight months**.
+
+      Most people understand by that, “In eight months, I’ll be dead.” Gould knew what a median is. Half of them die within eight months. *And the other half live longer.* How much longer?
+
+      He looked at the shape of the curve. On the left, it can’t go further than zero. But on the right, there was a long tail, and some people lived for many years. Then he asked himself, “Which half do I probably belong to?” He was young, it had been discovered early, he had good doctors, and he wanted to live.
+
+      He lived for twenty more years, and in the end, he died of something else.
+
+      He later wrote about it in an essay, “The Median Isn’t the Message”. I’d put it into the hand of everybody who’s been given a number by a doctor. He doesn’t promise a miracle in it. *Half of them do die.* But he shows that **a middle isn’t a sentence**. It’s one point in a landscape, and before you give up, you’re allowed to ask what the landscape looks like and where in it you’re standing.
+  - title: "Put the crooked line down"
+    body: |
+      An average doesn’t only smooth out people. It also smooths out *time*.
+
+      “I spend about ₦40,000 a month on average.” Yes. And in January, there are the school fees, and there it’s 200,000. Whoever plans with 40,000 will have to borrow in January, every year, and be surprised every year.
+
+      A photographer has 6 million a year in orders. “So that’s 500,000 a month, and with that, I can take on an assistant.” But of the 6 million, 3 come in December. From February to April, there’s nearly nothing. The assistant would like to eat in March, too.
+
+      A power station delivers “on average 60 per cent”. Is that all day long at half strength? Or full strength from midnight until two in the afternoon, and then nothing? For the hospital, it’s a matter of life and death which of the two it is. The average can’t tell you.
+
+      So you should add a question to every average that goes over time. **“What’s the worst month like?”** You’ve got to be able to survive that one. *You don’t live in the average. You live from one month to the next.*
+  - title: "The average of averages"
+    body: |
+      Now a place where even careful people come to grief.
+
+      You drive to Ibadan at 60 kilometres an hour, and back at 120. What was your average speed?
+
+      “Ninety!” It’s on the tip of everyone’s tongue. Let’s say that it’s 120 kilometres. The way there takes two hours, and the way back takes one. That’s 240 kilometres in three hours: **80**. Why isn’t it 90? You spent twice as much *time* driving slowly. The slow part weighs more.
+
+      It’s the same with averages. One school has 1,000 pupils, and 50 per cent pass. A small one has 100, and 90 per cent pass. “On average, 70 per cent pass.” No! 500 and 90 make 590 out of 1,100. That’s just under **54**.
+
+      You can’t simply put two averages into one pot and halve it. First you’ve got to ask *how many are behind each one.*
+
+      It looks like a small thing. But newspapers do it, managers do it, and ministries do it. “The average across our states is…” Lagos and Bayelsa each count as one? There’s a grand-sounding word for the right way of doing it: *weighted*. It only means that you should let everybody count, and not every heap.
+  - title: "How to make everyone better by moving one person"
+    body: |
+      A riddle. Is it possible to raise the average of two groups at the same time, without a single person getting any better?
+
+      It sounds impossible. Look:
+
+      *Class A:* 80, 85, 90. The mean is 85.
+      *Class B:* 50, 55, 60, 65, 70, 75. The mean is 62.5.
+
+      Now move the one with 80 from A to B. In A, there are now 85 and 90, so the mean is **87.5**. In B, 80 has joined them, and the mean is 455 divided by 7: **65**.
+
+      *Both classes have improved!* The head gets a bunch of flowers. Not one child has learned anything.
+
+      It’s called the *Will Rogers phenomenon*, after a comedian who’s supposed to have made a rather rude joke about it.
+
+      It’s no game. In medicine, it really happens. When better scanners came along, doctors found tiny spread of cancer that they’d have overlooked earlier. So some patients were moved from the group “early” to the group “advanced”. They were *sicker* than the rest of the early ones and *healthier* than the rest of the advanced ones. In both groups, people now lived longer. The statistics showed progress at every stage. **Nobody had lived a day longer.** They’d only been put in another drawer.
+
+      If two groups get better at the same time, then ask if anybody’s changed sides.
+  - title: "Why your friends have more friends than you have"
+    body: |
+      Another one that’s got nothing to do with calculating mistakes. It’s got to do with *whom you ask*.
+
+      You’re at the bus stop. The company says, “On average, a bus comes every ten minutes.” Yet you nearly always wait longer than five. Is it bad luck?
+
+      Let’s say that two buses always come one right after the other, and then nothing for nineteen minutes. The *average gap* is ten minutes, and the company’s right. But when do you arrive? Most likely in the **long** gap, simply because it’s longer. You hardly ever get into the one that’s one minute long.
+
+      So the average from the company’s point of view and the average from *yours* are different. Neither of them is wrong. The company’s counting gaps. You’re counting people who are waiting.
+
+      It’s everywhere, once you’ve seen it. A university says, “Our classes have on average 30 students.” The students say, “I’m always sitting with 200 people!” Both are right. In the class with 200, there are 200 people who are telling you about it. In the seminar with five, there are only five.
+
+      And the same thing explains why *most people have fewer friends than their friends have*. It isn’t your character. Somebody with a thousand contacts turns up in a thousand lists. Somebody with three turns up in three. So when you look about you, you keep running into the popular ones.
+
+      **Before you compare yourself with “the average”, ask who’s doing the counting: the company, or the ones who are standing there waiting.**
+  - title: "What the average does well"
+    body: |
+      So that you don’t get me wrong: I don’t want to take the average away from you. It’s one of the best tools that people have ever invented. There are places where it’s stronger than any single observation.
+
+      **Where there’s a true value and the errors cancel out.** If a tailor measures a leg three times and takes the mean, he’s better off than with one try. The same goes for a thousand guesses about the weight of an ox.
+
+      **Where there’s a lot of noise and you’re looking for a small signal.** Did the medicine help? You can’t see it in *one* patient. In the average of a thousand, you can.
+
+      **Where it’s really being shared out.** Food for eighty wedding guests: some eat a lot, and some hardly anything. Eighty times the average, and a little on top, and it’ll be enough. Insurance companies live on that.
+
+      **Where you want to compare over time.** Is the river lower than it was thirty years ago?
+
+      What do these cases have in common? *The many are really being thrown together*, in one pot, and it’s a matter of the pot. The average becomes dangerous as soon as you take it out of the pot again and pin it on a *single one*: on this patient, this child, this month, this spot in the river.
+  - title: "Three little pictures of a crowd"
+    body: |
+      What would be better than a single number? It doesn’t take much. With **five** numbers, you can describe a crowd so well that hardly anybody can fool you any more.
+
+      Put them in a row again. Take down the *smallest*, the *one a quarter of the way along*, the *middle one*, the *one three quarters of the way along*, and the *largest*.
+
+      For our restaurant with the visitor, that’d be about: 60, 80, 110, 180, 20,000.
+
+      You see it at a glance! Half of the people are between 80 and 180. And then there’s somebody up there on another planet. No average in the world could’ve told you that.
+
+      You can use this on anything. How long do our deliveries take? “Three days on average” says little. “Half of them take between two and four days, and *one took nineteen*“ gives you something that you can work with. Go and see the one with nineteen.
+
+      It’s a good habit when you’re the one who’s speaking as well. If somebody asks you what a wedding shoot costs, don’t say, “On average, 300,000.” Say, “Most of them are between 200 and 400, and it’s been as much as a million.” It’s more honest, and the customer feels at once that you know what you’re talking about.
+  - title: "An argument at the family table"
+    body: |
+      Let’s listen to an invented family once more, and you can be the referee.
+
+      “People are doing *better*,” says Uncle Femi. “It was in the paper. The average income has gone up by 8 per cent!”
+
+      “Not with anybody I know,” says Aunt Bisi.
+
+      “That’s only your feeling. These are figures!”
+
+      *Who’s right?*
+
+      It could be both of them. Suppose that there are ten people in a village. Nine earn 100, and one earns 1,100. In all, that’s 2,000, so on average 200. The next year, the nine earn 95, and the one earns 1,305. That’s 2,160. On average, it’s **216: up by 8 per cent**. The paper’s told the truth. And nine out of ten have *less*.
+
+      Bisi doesn’t need any better eyes than she’s got. She’d only need one question. “Uncle, was that the mean or the median?” The median has fallen from 100 to 95.
+
+      I like this little example because it shows that the “feeling” isn’t always the stupid one and the “figure” isn’t always the clever one. **When a number and what everybody’s experiencing don’t fit together, then one of two things is true.** Either the experience is only a small corner. Or the number’s measuring something other than what you’d thought. You’ve got to look and see. Don’t just give one of them the point beforehand.
+  - title: "What you should ask for"
+    body: |
+      So let’s put it in our pocket. When an average comes along, then:
+
+      **Which one?** Mean, median, or most common?
+
+      **Is there a long tail?** With money, time and fame, there almost always is. In that case, the median tells you more about people, and the mean more about the pot.
+
+      **Are there two humps?** Then somebody has mixed two things together.
+
+      **What’s the worst case, and can I survive it?** For the river, for the bank account, for the power.
+
+      **How many are behind it?** Especially if it’s an average of averages.
+
+      **Has anyone changed sides?**
+
+      **Who’s counting?** The one who’s running the buses, or the one who’s waiting?
+
+      And the most important one, for every sentence that begins with, “The average Nigerian…”, “The average customer…”, “The average woman…”: **does this person exist?** You remember Lieutenant Daniels. It’s quite possible that you could go through the whole country with a lamp and not find them.
+  - title: "Zero, and those who aren’t there"
+    body: |
+      One last trap, and it’s a sly one. What do you do with the zeros?
+
+      “Our members go to the gym 3.2 times a week on average!” It says so on the poster. How was it worked out? All the visits, divided by all those who *had visited*. The four hundred who pay every month and haven’t been since January don’t turn up in it. If you count them, then it’s 0.9.
+
+      “Nigerians who use the app save ₦12,000 a month on average.” Those who use it. And those who signed up, looked at it once and forgot about it?
+
+      “In this village, women have on average 5.1 children.” All women? Or all *mothers*?
+
+      There’s no rule for which is right. Both can make sense. If you’re planning how many machines to buy, then you need the ones who come. If you want to know whether *you* will go to the gym once you’ve paid, then you need them all, including the forgetful ones. Since most likely, you’ll be one of them.
+
+      So look for what an average’s been *divided by*. It’s the bottom half of the sum, and nobody ever talks about it. **Whoever’s allowed to choose who’s in it can choose the result.**
+  - title: "A mark for everything"
+    body: |
+      Your school-leaving certificate has an average on it. Universities use it for deciding who gets in. Let’s look at it with today’s eyes.
+
+      Tobi has got 90 in mathematics and 40 in English. Halima has got 65 in both. *On average, they’re the same.* Are they? For engineering, Tobi’s the better choice. For law, he’d be a disaster. Halima will manage fairly well anywhere, and won’t be the star of any class.
+
+      Averaging has made two very different people into one number, and thrown away exactly what one would have wanted to know. It’s done it because a number’s *practical*. You can put it in a list. You can draw a line under it. You can say, “Everybody above 64 gets in”, and nobody has to look at anybody’s face.
+
+      I don’t want to say that it’s wrong. If twenty thousand are applying and there are three people in the office, then you need something of the sort. But you ought to know the price. **Every time that several things become a single number, somebody has decided how much a weakness in one place can be made up for by a strength in another.** Can a surgeon make up for trembling hands with a good memory?
+
+      It’s the same with “the best hospital”, “the most liveable city”, “the ten best phones”, and with the stars under a restaurant. If it’s important to you, then don’t look at the average. Look at the *one* thing you need. If you’re travelling with a baby, you don’t want to know whether the hotel has got 4.3 stars. You want to know if it’s quiet at night and if there’s hot water. You’ll find that in the third comment from the bottom, and not in the number at the top.
+  - title: "The space on both sides"
+    body: |
+      I’ll finish by going back to the restaurant.
+
+      The man with the twenty million has paid and gone. The nine are still sitting there. The mean’s back at 120. *There’s nobody among them who earns 120, plus or minus nothing, except for one.* If you’d only been told the 120, then what would you know about this evening?
+
+      You wouldn’t know about the woman with the 60, who’s drinking water. You wouldn’t know that the one with the 230 has just quietly paid for her. You’d know where the middle is, and nothing about the space on both sides of it.
+
+      And that’s what’s interesting! **Nearly everything that matters is in the difference between people, and not in what they’ve got in common on average.** Why has one got this much, and the other that? Would it have been the same yesterday? Can it be changed?
+
+      For that, you need a second number, one that tells you how far apart they are. It’s far less well known than the average, and almost nobody asks for it. If someone leaves it out, then they’ve told you only half. We’ll get to it tomorrow.
+plain:
+  - "The mean shares everything out equally. The median asks the person in the middle. With incomes, the two can be far apart."
+  - "One very large value can pull the mean to where nobody lives."
+  - "An average person who’s average in everything probably doesn’t exist."
+  - "Never put averages together without asking how many are behind each one."
+  - "An average is for the pot. Be careful before you use it on a single person, month or spot in a river."
+terms:
+  - { term: "Mean", meaning: "Everything added up and divided by how many there are." }
+  - { term: "Median", meaning: "The value in the middle when you’ve put them all in order." }
+  - { term: "Mode", meaning: "The value that occurs most often." }
+  - { term: "Weighted average", meaning: "An average in which each part counts according to how many it stands for." }
+  - { term: "Will Rogers phenomenon", meaning: "When moving somebody from one group to another raises the average of both." }
+questions:
+  - { q: "When do the mean and the median lie far apart, and which one is then larger?", a: "When there’s a long tail at the top, as with incomes and house prices. A few very large values pull the mean up, so it’s larger than the median." }
+  - { q: "“The average income’s risen by 8 per cent, so people are better off.” What would you ask?", a: "Was it the mean or the median? If only a few at the top have gained, then the mean can rise although most people have less." }
+  - { q: "Two departments have both improved their average since last year. Why might that be no improvement at all?", a: "Somebody may have been moved from one to the other. If they were below average in the first and above average in the second, then both averages go up without anyone getting better." }
+  - { q: "The bus company says that buses come every ten minutes on average, and you nearly always wait longer than five. Can both be true?", a: "Yes. If the gaps are uneven, then more people arrive in the long gaps. The company counts gaps, and you count waiting people." }
+  - { q: "A doctor tells somebody that the median survival is eight months. What does it mean, and what doesn’t it mean?", a: "Half live for less than that and half live longer, some of them much longer. It doesn’t mean that this person has eight months." }
+recall:
+  - { prompt: "You drive there at 60 and back at 120. What was the average speed, and why?", answer: "80. You spend twice as long on the slow half, so it weighs more." }
+  - { prompt: "What did Gilbert Daniels find when he looked for the average pilot?", answer: "Out of 4,063 pilots, not one was in the middle range for all ten measurements." }

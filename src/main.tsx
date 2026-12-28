@@ -14,16 +14,16 @@ import { spread } from './lib/recall'
 import { exportBackup } from './lib/backup'
 import { download } from './ui/bits'
 import { Today } from './pages/Today'
-import { Lessons, Subjects } from './pages/Lessons'
+import { Courses } from './pages/Courses'
 import { Lesson } from './pages/Notes'
 import { Library, Search } from './pages/Library'
 import { Saved } from './pages/Saved'
 import { Settings } from './pages/Settings'
 
-const NAV = [['today', 'Today'], ['lessons', 'Lessons'], ['library', 'Library']]
-const TITLES: Record<string, string> = { subjects: 'All subjects', search: 'Search', settings: 'Settings', saved: 'Things you saved before' }
+const NAV = [['today', 'Today'], ['courses', 'Courses'], ['library', 'Library']]
+const TITLES: Record<string, string> = { search: 'Search', settings: 'Settings', saved: 'Things you saved before' }
 /** Addresses used by earlier versions, so old bookmarks still open something sensible. */
-const MOVED: Record<string, string> = { study: 'lessons', practice: 'today', portfolio: 'saved' }
+const MOVED: Record<string, string> = { lessons: 'courses', subjects: 'courses', study: 'courses', practice: 'today', portfolio: 'saved' }
 
 function Site() {
   const { settings, update } = useSettings()
@@ -57,13 +57,13 @@ function Site() {
       reg.addEventListener('updatefound', () => look(reg.installing))
     }).catch(() => {})
   }, [])
-  const here = page === 'lesson' || page === 'subjects' ? 'lessons' : page, lesson = page === 'lesson' && LESSONS.find((l) => l.id === a)
+  const here = page === 'lesson' ? 'courses' : page, lesson = page === 'lesson' && LESSONS.find((l) => l.id === a)
   const name = lesson ? lesson.title : TITLES[page] ?? NAV.find(([k]) => k === here)?.[1]
   useEffect(() => { document.title = name ? `${name} | Athenaeum` : 'Athenaeum' }, [name])
 
   if (!settings) return null
   const id = [b, ...rest].filter(Boolean).join('/')
-  const body = page === 'today' ? <Today /> : page === 'lesson' ? <Lesson id={a} /> : page === 'lessons' ? <Lessons /> : page === 'subjects' ? <Subjects />
+  const body = page === 'today' ? <Today /> : page === 'lesson' ? <Lesson id={a} /> : page === 'courses' ? <Courses />
     : page === 'library' ? <Library view={a} id={id} /> : page === 'search' ? <Search /> : page === 'settings' ? <Settings /> : page === 'saved' ? <Saved />
     : <div className="narrow stack"><h1>There’s nothing at this address</h1><p><a href="#/today">Go to the first page</a></p></div>
   return (
@@ -72,7 +72,7 @@ function Site() {
       <header className="top">
         <a className="masthead" href="#/today">Athenaeum</a>
         {page !== 'lesson' && <nav className="nav" aria-label="Main">{NAV.map(([k, t]) => <a key={k} href={`#/${k}`} aria-current={here === k ? 'page' : undefined}>{t}</a>)}</nav>}
-        <div className="tools small">{page === 'lesson' ? <a href="#/lessons">All lessons</a> : <><a href="#/search">Search</a><a href="#/settings">Settings</a></>}</div>
+        <div className="tools small">{page === 'lesson' ? <a href="#/courses">All courses</a> : <><a href="#/search">Search</a><a href="#/settings">Settings</a></>}</div>
       </header>
       {fresh && <p className="top small">A new version is ready. <button type="button" className="link" onClick={() => { navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true }); fresh.postMessage('update') }}>Load it now</button></p>}
       <main id="main" tabIndex={-1}><Guard key={location.hash}>{body}</Guard></main>

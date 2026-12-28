@@ -4,8 +4,8 @@ day: 7
 title: Changing your mind well
 question: What changed this week, and what shouldn't have?
 why: "Learning means that something in your mind has changed. Today you'll see why we're so bad at noticing our own changes, how to tell a good change from a bad one, and how the whole week fits together."
-minutes: 21
-sources: [hindsight-bias, loftus-palmer, planning-fallacy, drew-2013, spacing-effect]
+minutes: 27
+sources: [hindsight-bias, loftus-palmer, planning-fallacy, drew-2013, spacing-effect, ross-1975, belief-perseverance]
 parts:
   - title: “I knew it”
     body: |
@@ -127,6 +127,51 @@ parts:
       And because the ice floats, it stays on top. In cold countries, a lake freezes from the top down, and the ice covers the water beneath like a lid. Fish can live under it all winter. If ice sank, a lake would freeze from the bottom up. All of this follows from molecules that hold hands at an awkward angle.
 
       Now “because of its molecular structure” means something. It has become a label with a full box.
+  - title: When the reason goes and the belief stays
+    body: |
+      So far today, we've talked about beliefs that change without our noticing. There's an opposite problem. Sometimes the reason for a belief is taken away completely, in front of our eyes, and the belief stays exactly where it was.
+
+      In 1975, Lee Ross, Mark Lepper and Michael Hubbard gave people a task that was new to them, and told them how well they'd done. Some heard that they'd done very well. Others heard that they'd done badly. The truth was that the results had been *decided beforehand, by chance*. They had nothing to do with what anybody had done.
+
+      Then the researchers told them so. “It wasn't real. We'd chosen your result before you came in.” Everybody understood it.
+
+      And after that, they asked people how good they thought they really were at this sort of thing. **Those who'd been told that they were good still thought better of themselves than those who'd been told that they were bad.** The only evidence had been thrown in the bin, and what it had built was still standing.
+
+      How can that happen? Suppose that you're told, “You're very good at this.” Within a second, your mind has gone off to find out why. *Well, I've always been observant. My teacher once said so. And I did notice something about the third one.* Now the belief is standing on four legs. When somebody comes and removes the first leg, the other three are still there. You've forgotten that they were only brought in to explain the first.
+
+      The researchers found something that helped. When they didn't only say, “The score was false,” but also explained *this very process*, how the mind builds reasons around a first impression and keeps them, then for most people the false belief about themselves did go away.
+
+      You've just had that explanation. So you've got a small advantage.
+  - title: The calculator that lied
+    body: |
+      It isn't only about our feelings. It works with sums as well.
+
+      In another study, people who were perfectly able to do arithmetic were given seven problems. They first worked out a rough answer in their heads, and then used a calculator for the exact one. But the calculator had been tampered with. It gave wrong answers, and they got worse as it went on. At one point, it said that 252 × 1.2 is 452.4.
+
+      Try it yourself. A bit more than 250, and a fifth more on top. It should come to about 300. (It's 302.4.) So 452 is absurd.
+
+      People looked puzzled. They frowned. And **36 in every 100 went through all seven problems without once saying that something was wrong with the calculator**.
+
+      In a similar study, scientists with doctorates were given a formula for the size of a ball that was wrong by half. Then they *measured* a real ball, by filling it with water. The water told them one thing, and the formula told them another. All but one of the nineteen stayed with the formula.
+
+      It's easy to laugh. But look at what each of them had. On one side was a tool that had always been right, and that everyone trusts. On the other was a small, private feeling of “Hm, that can't be so.” And who are you to argue with a calculator?
+
+      You carry a much more persuasive machine in your pocket now. It answers in full sentences, politely and at once. It's often right, and when it's wrong it sounds just the same. So the old habit is worth more than ever: **make your own rough guess *first*, before you look**. It needn't be good. It only has to be yours. Without it, nothing inside you will be able to say, “Wait. That can't be so.”
+  - title: Is it any use telling people the facts?
+    body: |
+      After all this, you might feel rather hopeless about other people. You may even have heard that it's worse than useless to correct someone, since *facts only make them believe the wrong thing more strongly*. It's called the **backfire effect**, and for some years it was in every other article about politics.
+
+      It's a good moment to use this week's tools, because the story is a nice example of the course eating its own cooking.
+
+      The idea came from real research, and it was striking. In some experiments, people who were shown a correction seemed to hold on to the false claim even harder. It *sounds* right, too. We all know somebody like that. So it spread.
+
+      Then other researchers tried to find it again, with more people and more topics. They mostly couldn't. In 2020, a review went through all the work on it and found that the effect usually fails to appear, even in conditions where you'd most expect it. One of the researchers who'd first proposed it has since written that it isn't the main reason why false beliefs last.
+
+      So the truth is more cheerful than the article you may have read. **When most people are shown a clear correction, they move at least a little in the right direction.** They may not do it in front of you. They may not go all the way, and the old belief may creep back later. But facts don't usually make things worse.
+
+      Did you notice how pleasant it was to believe in the backfire effect? It let us off. “There's no point in talking to them.” It explained why we'd lost the argument, and it did so in a way that made *us* look good. Whenever an idea is as comfortable as that, it's worth asking whether somebody has checked it.
+
+      What does help is quite ordinary. Say the true thing first, and clearly, and don't spend all of your time repeating the false one. Give people something to put in the hole: not only “that isn't why”, but “*this* is why”. And don't attack who they are. It's hard to take in a fact while you're defending yourself.
   - title: Good reasons and bad reasons to change your mind
     body: |
       This week's lessons have been asking you to change your mind, again and again. But changing isn't good in itself. A leaf in the wind changes direction all day.
@@ -201,10 +246,14 @@ plain:
   - "Notice surprise. Before you explain it, ask what you'd expected."
   - "You've learned something if you can name a mistake you would have made before and wouldn't make now."
   - "Change your mind because of the idea, not because of who said it. If nothing could change it, that's a warning."
+  - "A belief can outlive its evidence, because we've built other reasons around it. When the first reason falls, check the others too."
+  - "Make your own rough guess before you ask a machine. Otherwise nothing in you can object."
+  - "Correcting people usually helps a little. The idea that facts make things worse mostly didn't hold up."
 terms:
   - { term: Hindsight bias, meaning: "The feeling, once you know the answer, that you knew it all along." }
   - { term: Revision, meaning: "Changing your view or your words for a reason you can state." }
   - { term: Density, meaning: "How much something weighs for the space it takes up. Ice is less dense than water, so it floats." }
+  - { term: Belief perseverance, meaning: "Going on believing something after the evidence for it has been shown to be false." }
 questions:
   - q: Your friend says, “I always knew that business would fail.” Why might they believe this sincerely and still be wrong?
     a: "Memory is rebuilt, not replayed. Now that they know it failed, the warning signs stand out and their old hopes fade, so they remember more doubt than they really had. Nothing tells them that the memory has been changed."
@@ -214,6 +263,9 @@ questions:
     a: "A small stone is lighter than a lake, but it sinks. The better version compares equal amounts of space: a cup of ice weighs less than a cup of water, while a cup of stone weighs more."
   - q: Two people both refuse to change their opinion. How could you find out which of them is only being stubborn?
     a: "Ask what would change their mind. Someone with a tested belief can tell you what evidence would do it. Someone who's stubborn will say that nothing would."
+  - q: "You learn that the story that made you distrust a neighbour was completely false. Why might you go on distrusting them, and what can you do?"
+    a: "Since you heard it, you've read other things in the light of it: a look, a short answer, a closed door. Those reasons only existed because of the story. Go through them one by one, and ask whether you'd have noticed any of them without it."
 recall:
   - { prompt: "What did Fischhoff and Beyth find when people remembered their predictions about Nixon's trips?", answer: "For things that had really happened, people remembered giving them a higher chance than they had given. This is hindsight bias." }
   - { prompt: "What question shows whether your understanding has really improved?", answer: "“What mistake would I have made before that I wouldn't make now?” If you can't name one, you may only have learned new words." }
+  - { prompt: "What happened when people learned that their good or bad score had been decided by chance?", answer: "They still judged their ability by it. They'd built other reasons around the score, and those reasons stayed when the score was taken away." }

@@ -143,8 +143,23 @@ dl { margin: 0; } dt { font-weight: 700; } dd { margin: 0 0 1rem; max-width: 62c
 .list a, .list button.link { text-decoration-color: var(--rule); }
 .list a:hover, .list button.link:hover { text-decoration-color: currentColor; }
 .list > li:last-child { border-bottom: 1px solid var(--line); }
-.day { display: grid; grid-template-columns: 6.5rem 1fr auto; gap: .25rem 1rem; align-items: baseline; }
-@media (max-width: 34rem) { .day { grid-template-columns: 1fr auto; } .day > :nth-child(2) { grid-row: 2; grid-column: 1 / -1; } }
+.lesson { display: grid; grid-template-columns: 1fr auto; gap: .25rem 1.25rem; align-items: baseline; }
+.list > .lesson { padding: .625rem 0; }
+
+/* Courses: subjects, weeks and lessons open inside one another */
+.tree { margin-top: 1.25rem; }
+.tree details { padding: 0; }
+.tree summary { display: grid; grid-template-columns: 1rem 1fr auto; gap: .25rem .75rem; align-items: center; padding: .875rem 0; list-style: none; }
+.tree summary::-webkit-details-marker { display: none; }
+.tree summary::before { content: ''; width: .5rem; height: .5rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); }
+.tree details[open] > summary::before { transform: rotate(45deg); }
+.tree summary:hover :is(h3, h4) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.tree summary span { font-weight: 400; }
+.tree .inside { margin-top: .25rem; padding: 0 0 1.75rem 1.75rem; }
+h4 { font: 500 1.125rem/1.35 var(--sans); margin: 0; }
+.trail ol { display: flex; flex-wrap: wrap; gap: .125rem .5rem; list-style: none; margin: 0 0 .25rem; padding: 0; }
+.trail li + li::before { content: '›' / ''; margin-right: .5rem; }
+@media (max-width: 34rem) { .tree .inside { padding-left: 0; } .tree .tree { margin-left: 0; } }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: lining-nums tabular-nums; }
 caption { text-align: left; font-weight: 500; padding-bottom: .5rem; }

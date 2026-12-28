@@ -1,0 +1,285 @@
+id: st-value
+week: 2
+day: 4
+title: "What’s a chance worth?"
+question: "When is a bet a good bet?"
+why: "Lottery, insurance, business, a new job in a strange town: in each of them, you pay something certain for something uncertain. There’s a simple calculation for it, and there are three places where the simple calculation will ruin you. You need both."
+minutes: 24
+sources: [art-of-statistics-book, expected-value, st-petersburg, gamblers-ruin, ergodicity, kelly, lottery-gigerenzer, index-insurance]
+parts:
+  - title: "A ticket for a hundred naira"
+    body: |
+      An invented lottery. A ticket costs ₦100. One in a million wins ₦50 million.
+
+      Is it a good deal?
+
+      One person says, “Fifty million for a hundred! What have I got to lose?” The other says, “You’ll never win.” Both of them are talking only about *half* of it. The first is looking at the size of the prize, and the second at the chance. You need them **together**.
+
+      Imagine that you bought *all* the tickets, the whole million. You’d pay 100 million. You’d win for certain: 50 million. So you’d have lost half of it. For each ticket, you’d get back ₦50 on average.
+
+      That’s what the ticket’s **worth**: 50 naira. You pay 100.
+
+      You work it out quite simply: *chance times prize.* One millionth times 50 million is 50. It’s called the **expected value**. It’s a silly name, for you mustn’t expect it at all! You’ll never get 50 naira. You’ll get nothing, or fifty million. But if you did the same thing over and over, then that’s what it would come to for each time.
+
+      So the lottery’s a machine that you put a hundred into at the top, and on average, fifty comes out at the bottom. Where’s the rest? In the wages, the advertising, and whoever owns the machine.
+  - title: "The three pieces"
+    body: |
+      Let’s practise it once, on something that isn’t a lottery.
+
+      A trader’s offered a delivery of electrical goods. It costs 400,000. There’s a 70 per cent chance that she’ll be able to sell it for 700,000. There’s a 20 per cent chance that she’ll only get rid of it for 300,000. And there’s a 10 per cent chance that customs will take it away, and then she’ll get nothing.
+
+      Every outcome times its chance, and then add it all up:
+
+      - 0.7 times 700,000 is 490,000
+      - 0.2 times 300,000 is 60,000
+      - 0.1 times 0 is 0
+
+      Together, that makes **550,000**. Take away the 400,000 that she pays, and there’s 150,000 left. So on average, it’s a good bet.
+
+      That’s all. There isn’t any more to it. The hard part isn’t the multiplying. It’s that you’ve got to **write down all the outcomes**, even the ugly one with customs, and that you have to give each of them an honest number.
+
+      If you do that, then you’re thinking more clearly than most people in most meetings. They talk for an hour about what’ll happen “if it all goes well”. The three lines above fit onto the back of a receipt.
+  - title: "Seventy per cent wrong, and still right"
+    body: |
+      What follows from it is something that sounds strange. *You can be wrong most of the time and still get rich.* And you can be right most of the time and be ruined.
+
+      Somebody bets on small, crazy ideas. Nine out of ten fail, and each time, he loses 1. The tenth brings him 30. In ten attempts, that’s minus 9 and plus 30. **Wonderful!** But his mother-in-law says at every birthday party, “He’s failed *again*.”
+
+      Somebody else has got a safe method. In 99 out of 100 cases, she earns 1. “You see? It *always* works!” In the hundredth case, she loses 200. In a hundred attempts, that’s 99 minus 200. **She’s going under, and she’s got the best reputation in town.** People who worked in banks before 2008 were paid big bonuses for exactly that.
+
+      So the question, “How often are you right?” is the wrong one. The right one is, **“How often, *times how much*?”**
+
+      It holds in everyday life, too. If you say nothing in a meeting, you’ll be wrong less often. If you ask a silly question, it costs you one red face. Now and then, that question saves the company. Look for things where being wrong is cheap and being right is big. And be afraid of the ones that go well *nearly* every time.
+  - title: "Why anyone buys insurance"
+    body: |
+      Now for the opposite of a lottery, and it’s got the same arithmetic.
+
+      A machine in your workshop is worth 2 million. The chance that it’ll burn down this year is 1 in 200. The expected loss is 2 million divided by 200: 10,000. The insurance costs 16,000.
+
+      *So it’s a bad bet!* You’re paying 16,000 for something that’s worth 10,000. Naturally. The insurance company wants to live, too.
+
+      And still, you should probably take it. Why?
+
+      Because you haven’t got two hundred workshops. You’ve got **one**. For the insurance company, it’s an average. It’s got a hundred thousand machines, and every year, about five hundred of them burn down, year in, year out. For you, there isn’t any average. For you, there’s *nothing happened*, or **it’s all over**.
+
+      And there’s something else. The two million that you lose aren’t worth the same as the two million that somebody else gains. If you’ve got 2 million in all and lose it, you’re on the street. If you’ve got 2 million and win 2 more, you buy a nicer car. *The way down hurts more than the way up helps.*
+
+      So here’s the rule. **Insure yourself against what would ruin you. Don’t insure yourself against what would only annoy you.** The house, your life if children depend on you, a serious illness. Not the phone, not the washing machine, not the suitcase. In the long run, you’re paying the shop for its own fear.
+  - title: "The game that nobody wants to pay for"
+    body: |
+      In 1713, a Swiss mathematician named Nicolas Bernoulli thought up a game, and to this day, people haven’t finished with it.
+
+      A coin is thrown until it comes up heads for the first time. If it does so on the first throw, you get 2 naira. If it’s on the second, 4. On the third, 8. On the fourth, 16. *It doubles each time.*
+
+      What would you pay to be allowed to play once?
+
+      Let’s work it out. The chance of the first is one half, times 2: that’s 1. Of the second, a quarter, times 4: that’s 1. Of the third, an eighth, times 8: that’s 1. And so on: 1 plus 1 plus 1 plus 1… *It never stops.* The expected value is **infinite**. So you ought to sell your house and play!
+
+      But if you ask people, they’d pay 10, perhaps 20. Are they stupid?
+
+      Nicolas’ cousin Daniel thought about it in St Petersburg and gave an answer in 1738 that made history. *A naira isn’t always a naira.* If you’ve got a hundred, then a hundred more is a feast. If you’ve got a million, you don’t notice. So you mustn’t add up the money. You’ve got to add up **what it’s worth to you**.
+
+      You know that from the restaurant with the rich man. But it’s strange how long it took before anybody put it into a calculation.
+  - title: "The first place where it’ll ruin you: only once"
+    body: |
+      Now for the three places where “chance times prize” leads you into a trap.
+
+      Here’s a bet. You throw a coin. If it’s heads, you get *three times* everything that you own. If it’s tails, you lose *everything*. House, savings, shop.
+
+      The expected value? One half times 3 is 1.5. So on average, you come out at one and a half times. **“A brilliant bet!”**
+
+      Would you do it?
+
+      Your stomach says no, and it’s right. What use is the average to you? You can only play this game *once*. In half of the cases, you’re on the street with your family, and then you don’t get to have a go at evening it out.
+
+      The expected value’s an answer to the question, “What comes out **if I do it very often**?” If you can’t do it very often, then it’s the answer to a question that nobody asked.
+
+      It’s just like yesterday, when it was about “per cent of what?” Here, you’ve got to ask, **“On average over whom?”** Over a thousand people who each play once? Among them, there are 500 with triple the money and 500 beggars. If you add it up, it’s a fine sum. But you’re not a thousand people. *You’re one.*
+  - title: "The second place: when it multiplies"
+    body: |
+      This one’s subtler, and hardly anybody knows it, not even many of those who work with money.
+
+      You’ve got 1,000 naira. A coin’s thrown, again and again. If it’s heads, your money goes up by *50 per cent*. If it’s tails, it goes down by *40 per cent*. You leave everything in it every time.
+
+      On average, that’s plus 5 per cent for each throw. “**A great bet, and I can do it as often as I like!**“
+
+      Let’s play it. Heads: 1,500. Tails: 1,500 minus 40 per cent is **900**. One up, one down, and you’ve got less than before. And once more: 1,350, then 810. 1,215, then 729. *You’re sinking.*
+
+      After a hundred throws, half heads and half tails, there are only about **5 naira** left of the thousand.
+
+      But the average was plus 5 per cent! How can that be? If a million people play it, then a few of them get lucky eighty times and become so unbelievably rich that they pull up the *average* of all of them. Practically everyone else has been ruined. You remember: the man with twenty million in the restaurant. **The mean’s climbing, and the median’s drowning.**
+
+      When it’s not adding up but *multiplying*, when what you’ve got today depends on what’s left over from yesterday, then the average over everyone tells you nothing about what’ll become of you. And with money, health, reputation and trust, it’s always like that.
+  - title: "The third place: when you’re out of the game"
+    body: |
+      And that brings us to the most important one.
+
+      Two people are playing at throwing a coin, perfectly fairly, for 1 naira each time. You’ve got 100 naira. The other one’s got 10,000. You play until one of you has got nothing left.
+
+      *Who wins?* It’s a fair game! Fifty-fifty!
+
+      You lose in **99 out of 100 cases**. It’s not because he’s better. It’s because he can survive a long run of bad luck, and you can’t. If it goes badly for a while, he’s still got money, and you’re *out*. Whoever’s out can’t be there any more when the luck turns.
+
+      It’s called the **gambler’s ruin**, and it was already known in the seventeenth century. It’s the reason why the casino always wins in the end, even if its games were completely fair. (They aren’t.)
+
+      What do you take from it? There’s a rule that stands *above* every calculation of value. **First of all, stay in the game.** Whatever you do, never risk so much that you can’t sit down at the table again tomorrow. It doesn’t matter how good the bet is.
+
+      A trader who puts a tenth of her money into something new and loses it has got a story. One who puts in everything’s got a great chance *ninety-nine times over*. And the hundredth time, there isn’t any hundred and first.
+  - title: "How much to stake"
+    body: |
+      There’s an answer to the question of *how much* you should risk on a good bet, and it comes from a laboratory for telephones. In 1956, John Kelly worked it out.
+
+      With a coin that gives you even money, the rule’s so simple that you can remember it. **Take your chance of winning, minus your chance of losing. That’s the largest share of your money that you should stake.**
+
+      If you’re 60 per cent sure: 60 minus 40 is 20 per cent. If you’re 55 per cent sure: 10 per cent. If it’s fifty-fifty: *nothing at all*. With 90 per cent: 80, and never everything.
+
+      You see two things in it. The first is that even with a really good bet, it’s a surprisingly **small** part. The second is that you stake more, the *better* your chance is, and not the more you’ve lost. Many people do it the other way round. “I’m 50,000 down. Now I’ve got to bet big!”
+
+      And since nobody really knows how good their chance is, and since we usually think that it’s better than it is, careful people take *half* of what the formula says. Professional investors do as well.
+
+      You needn’t ever calculate it. The feeling’s enough. **If you find yourself thinking, “I’ll put it all on this”, then the calculation’s already wrong, whatever it’s about.**
+  - title: "Spreading it out"
+    body: |
+      There’s one more thing that you can do about risk, and it’s the closest that this subject comes to a free lunch.
+
+      An invented example. Two sisters each have 300,000 to put into something. The first one puts it all into umbrellas. In a wet year, she earns 40 per cent. In a dry one, she loses 20. The second one puts it all into sunglasses, and for her, it’s exactly the other way round.
+
+      Each of them’s got a good bet: 10 per cent on average. And each of them lies awake at night, looking at the sky.
+
+      Then they do it differently. *Each of them puts half into umbrellas and half into sunglasses.* In a wet year, that’s plus 40 on the one half and minus 20 on the other: 10 per cent. In a dry one, it’s 10 per cent as well. **The average’s the same. The fear has gone.**
+
+      It works that well only because the two go in *opposite* directions. If both sisters had bought umbrellas and raincoats, it would’ve helped them very little. So it isn’t enough to have “a lot of different things”. You remember Tuesday: what could hit all of them at once? Five shops in the same market are one shop if the market burns down. Three jobs that all hang on the same customer are one job.
+
+      You needn’t own any shares for it to concern you. It’s about skills, friends, customers, the crops in a field. My grandmother’s generation knew it from planting yam, maize and cassava next to one another. Something always comes up.
+  - title: "What the lottery really sells"
+    body: |
+      After all this, one could look down on people who buy lottery tickets. “It’s a tax on people who can’t do mathematics.” I used to think that was funny. I don’t any more.
+
+      Think of a woman who earns 60,000 a month. If she’s sensible and saves 500 a week, then after ten years, she’ll have 260,000, and prices will have eaten most of it. *That won’t change her life.* No sensible path of hers leads out. The ticket’s the only thing that she can buy for a hundred naira in which there’s a different life at all. And until the draw on Saturday, she can lie in bed at night and furnish the house.
+
+      That’s worth something. If it’s a hundred naira and she knows what she’s doing, then it’s cheaper than the cinema.
+
+      It gets bad when the *calculation* and the *dream* are mixed up. When it’s five thousand. When she says, “It’s got to be my turn soon.” When whoever’s selling it says that it’s an investment. Then they’re not selling her a dream. They’re selling her a lie about how close it is.
+
+      And another thought, a more uncomfortable one. **If a lottery’s the only way out that somebody can see, then there’s something wrong, and it isn’t with her arithmetic.**
+  - title: "Bets that don’t look like bets"
+    body: |
+      Now let’s use the calculation on things in which there’s no money at all.
+
+      *Do I speak to her?* It works out: one in ten. It doesn’t: nine out of ten, and what does it cost me? Two minutes with a red face. And if it does work out? Perhaps the rest of my life. Chance times prize. Off you go.
+
+      *Do I get this lump looked at?* It’s nothing: 98 per cent. It costs me a morning and a bit of fear. It’s something: 2 per cent. And if I find it early instead of late? *Off you go.*
+
+      *Do I send this angry message at eleven at night?* It does me good: for about ten minutes. The chance that it does damage that’ll take years: one in five. *Leave it until tomorrow.*
+
+      *Do I let him drive, after three beers?*
+
+      You see that you don’t need any exact figures here. You only need to ask **about both halves**, separately. How likely is it? *And how good or bad would it be?* Most silly decisions come from somebody having looked at only one of them. Fear looks only at how bad it’d be. Hope looks only at how good it’d be. Convenience looks only at how *unlikely* it is.
+  - title: "Paying to know"
+    body: |
+      Here’s something that the calculation can do that many people have never thought of. It can tell you what a piece of **information** is worth.
+
+      Our trader with the electrical goods was thinking: on average, plus 150,000. But 10 per cent of the time, customs takes it all. There’s somebody at the port who can find out, for 15,000, if the papers are in order. *Is it worth it?*
+
+      If he says, “It’s not in order”, then she doesn’t buy, and she’s saved the 400,000. That happens in one case out of ten. So on average, it’s worth **40,000** to her. She’d pay 15,000 for it. *Yes, ring him up!*
+
+      People haggle over the price of the goods for an hour, and they don’t spend five minutes on a phone call that’s worth more than all of the haggling.
+
+      But it goes the other way round as well. **A piece of information that wouldn’t change your decision isn’t worth anything.** If you’re going to buy it anyway, no matter what he says, then save the 15,000. If you’re going to accept the job anyway, then stop asking an eleventh person. A lot of what we call “finding out more” is only a way of not having to decide yet.
+
+      So before you research something, ask yourself, “*What would I have to hear in order to do something different?*“
+  - title: "The price of doing nothing"
+    body: |
+      In all of these calculations, there’s one line that’s nearly always left out: **what’ll happen if I do nothing?**
+
+      We treat “leave everything as it is” as though it were zero. No risk. Neutral ground. It isn’t. It’s a bet as well. You’ve only got used to it.
+
+      “I won’t change jobs. It’s too risky.” And how safe is the one that you’ve got? Will the firm still be there in five years? Will you still be able to stand it?
+
+      “I’ll leave the money in the account. Nothing can happen to it there.” With prices rising by 25 per cent a year, 100,000 has the buying power of 41,000 after four years. *That’s the most certain loss in this whole lesson.*
+
+      “We’ll wait and see with the operation.” That may be wise! With some things, waiting’s the best bet there is. But then write it down as such, with its own outcomes and its own numbers.
+
+      If you make a list of the possibilities, then write “nothing” at the very top, as the first one. And then treat it just as strictly as the others. You’ll be surprised how often the quiet, safe path is the one with the worst odds on the whole sheet.
+  - title: "Now or later"
+    body: |
+      In all of these examples, we’ve acted as if the prize came at once. Usually it doesn’t. And time changes what something’s worth.
+
+      “100,000 today, or 110,000 in a year?” If prices go up by 25 per cent in that year, then the 110,000 will only buy what 88,000 buys today. *You’d be lending someone money and paying them for it.*
+
+      But there’s another side to it. We’re also too impatient. Researchers ask people, “10 now, or 11 tomorrow?” Many take the 10. Then they ask, “10 in a year, or 11 in a year and a day?” Nearly all of them take the 11. It’s the same day’s wait for the same extra one! **Only when “now” is on the table do we lose our heads.**
+
+      It’s not a small matter. Nearly everything that’s good for you costs something *now* and pays *later*: learning, saving, exercise, an unpleasant talk. And nearly everything that harms you pays now and costs later. On the scales, the later side always seems lighter than it is, because it’s further away, just as a mountain on the horizon looks smaller than the house across the street.
+
+      There’s a trick that helps. Move both of them into the distance. Don’t ask, “Do I want to do it today?” Ask, “**If it were about a day next month, what would I want?**“ And then do that today.
+  - title: "What can’t be multiplied"
+    body: |
+      I’ve got to put up a fence here, too, or you’ll go too far with it.
+
+      A company had discovered that a part of its car could burst into flames in an accident. Somebody worked it out. So many accidents, so many dead, so much compensation for each: 49 million. Fixing all of the cars would cost 137 million. **“So we won’t fix it.”** That’s how it was told about the Ford Pinto in the 1970s. (Historians say that the paper was a bit different, and wasn’t written for that purpose. But the story’s become a parable, and rightly so.)
+
+      What’s wrong with it? The multiplying isn’t. *It’s what they put in.* They’d put in a price for a human being. And they’d worked out the bet **with somebody else’s life as the stake**, without asking them.
+
+      If it’s *your* money and *your* skin, then calculate as you like. As soon as others are paying for it, there are questions that come *before* the calculation. Do they know about it? Have they agreed? Who gets the profit, and who gets the harm?
+
+      We’ll come across this again in ethics. For today, it’s enough if you know this. **Expected value is a good servant for “how”. It isn’t allowed to have the last word on “whether”.**
+  - title: "Three farmers and the rain"
+    body: |
+      Let’s look at somebody who really has to live with these numbers.
+
+      An invented village in the north. Three farmers. Each of them can plant the old millet: it always brings about 100. Or they can plant the new maize: in a good year, it brings 220, and in a bad one, 20. Good and bad years are about equally common.
+
+      The adviser from the ministry works it out. Maize: one half times 220, plus one half times 20, is **120**. “It’s 20 per cent better! *Why don’t these people plant it? They’re so backward.*“
+
+      But the farmers know something that he doesn’t. *Below 60, somebody goes hungry.* It isn’t, “We’ll have a bit less.” It’s that a child will die, or that they’ve got to sell the ox, and then the next year’s over as well. The calculation that says 120 has got a hole in it, and it’s exactly as large as a grave.
+
+      **They’re not backward. They can calculate better than he can.** They’ve understood what “out of the game” means.
+
+      How could you help them? Not with a lecture. Take the *hole* away. If somebody pays out 60 in a dry year, then they’ll plant maize. There’ve been experiments in Ghana with insurance of that sort. It pays out as soon as too little rain’s been measured. As soon as they had it, the farmers sowed more, and took the more profitable crop. They hadn’t grown any braver. *The floor had only been put in under their feet.*
+  - title: "One page"
+    body: |
+      Here’s the whole thing on one page:
+
+      1. **Write down every outcome.** The ugly one, too. And “do nothing”.
+      2. **How likely?** An honest number for each. Altogether, 100.
+      3. **How good or bad?** In money, or in whatever it’s about.
+      4. **Multiply, add up.** That’s what it’s worth *if you do it often*.
+      5. **And now the three traps.** Can I do it only once? Does it multiply? Is there an outcome that throws me out of the game?
+      6. **If there’s such an outcome, then cross out the bet**, however good the average is. Or make it smaller, until it’s no longer there.
+      7. **Is there something I could find out** that’d change my mind?
+      8. **Whose skin is it?**
+
+      If you only want to remember two of them, then take the first and the sixth. Many smart people have worked it all out perfectly and forgotten to write down the thing that then happened. And many who’d written it down said, “Yes, but it’s so unlikely!”
+  - title: "The man who came back"
+    body: |
+      There’s an old story, and I don’t know who first told it. A young man was allowed to choose. He could have a bag of gold, or a throw of the dice for ten bags. He threw the dice, and lost, and went away laughing. “On average,” he said, “I’ve won.”
+
+      His grandmother shook her head. “You can’t eat an average.”
+
+      She was right, and so was he. *He’d made a good bet.* If you can go to a table like that a hundred times in your life, then go. Go every time, and shrug whenever it goes wrong. Most people go far too seldom.
+
+      But she knew something else. She’d seen men who went to the table with the *last* bag, with the seed corn, with the money for the doctor. They’d also calculated correctly. They’d also got a good average. *They just didn’t come back.*
+
+      **Play often, play small, and keep the seed corn at home.** I don’t know a better summary of the mathematics of risk than that, and there’s not one formula in it.
+
+      But all of today, we’ve quietly assumed that we *know* how bad it can get. Heads or tails. Good year, bad year. Tomorrow, we’ll go to a country in which nobody knows that. It’s the country in which one single day can be bigger than all the others put together.
+plain:
+  - "A chance is worth its likelihood times what you’d win. The lottery takes in more than it gives back."
+  - "You can be wrong most of the time and still win, or right most of the time and lose it all."
+  - "The average only helps you if you can play often. If you can only play once, look at the worst outcome."
+  - "Never risk so much that you can’t be there tomorrow, however good the bet is."
+  - "Doing nothing’s a bet, too, with its own chances and its own price."
+terms:
+  - { term: "Expected value", meaning: "Every outcome times its chance, added up. It’s what you’d get on average if you did the same thing many times." }
+  - { term: "Gambler’s ruin", meaning: "Whoever has less money goes broke first, even in a fair game, if it goes on long enough." }
+  - { term: "Utility", meaning: "What something’s worth to a particular person. A thousand naira is worth more to a poor person than to a rich one." }
+  - { term: "Risk of ruin", meaning: "The chance of an outcome after which you can’t go on playing at all." }
+questions:
+  - { q: "A bet pays you 5,000 with a 30 per cent chance and otherwise costs you 1,000. Is it a good one?", a: "0.3 times 5,000 is 1,500, minus 0.7 times 1,000 is 700. That’s plus 800 on average. It’s good if you can repeat it and if losing 1,000 doesn’t hurt you badly." }
+  - { q: "Insurance costs more than the average loss. Why can it still be sensible?", a: "Because you can’t average it out over many houses. It protects you from an outcome that would ruin you. For small losses, it isn’t worth it." }
+  - { q: "Your money goes up by 50 per cent or down by 40, each with the same chance. Why is that bad in the long run?", a: "Because it multiplies. One gain and one loss turn 1,000 into 900. The average rises only because of a few people with enormous luck." }
+  - { q: "Farmers won’t plant a crop with a higher average yield. Are they being irrational?", a: "Not if a bad year with that crop means hunger. They’re avoiding an outcome that throws them out of the game. Insurance against it could change their choice." }
+  - { q: "When is it not worth finding out more?", a: "When no possible answer would change what you’re going to do." }
+recall:
+  - { prompt: "How do you work out the expected value?", answer: "Multiply each outcome by its chance and add it all up." }
+  - { prompt: "What rule stands above the calculation of value?", answer: "Stay in the game. Never take a bet that has an outcome which ruins you." }

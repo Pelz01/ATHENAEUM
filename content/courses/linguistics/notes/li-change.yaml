@@ -1,0 +1,278 @@
+id: li-change
+week: 2
+day: 2
+title: "Why knights are silent"
+question: "Why does a language change although nobody wants it to?"
+why: "Every generation thinks that the young are ruining the language, and every generation has been right that something’s changing. Today you’ll read a line that’s a thousand years old, see how all of the long vowels in English moved house, find out how “nice” once meant “stupid”, and learn a law that a collector of fairy tales discovered."
+minutes: 23
+sources: [language-glass-book, sound-change, great-vowel-shift, grimm-law, jacob-grimm, semantic-change, old-english, caxton, grammaticalization, appendix-probi, language-change, euphemism-treadmill]
+parts:
+  - title: "A line that nobody can read"
+    body: |
+      Here’s some English.
+
+      “*Fæder ure, þu þe eart on heofonum, si þin nama gehalgod.*“
+
+      You don’t understand it? But you know it by heart! It’s been said in churches all over this country on Sunday. **“Our Father, which art in heaven, hallowed be thy name.”** That’s what it looked like a thousand years ago.
+
+      Look again now. *Fæder*: father. *Heofonum*: heaven. *Nama*: name. *Gehalgod*: hallowed. It’s peeping out everywhere! It’s like an old photo of your grandmother as a girl. You see nothing, and then suddenly, you see her nose.
+
+      Four hundred years later, in Chaucer’s time: “*Oure fadir that art in heuenes, halewid be thi name.*“ You’d manage that with a bit of a headache.
+
+      And nobody in between ever sat down and said, “Right, from today, we’ll talk differently.” Every mother wanted to pass it on to her child precisely as she’d got it from hers. Around forty mothers, one after another. **Every one of them was understood by her daughter.** And the first couldn’t talk to the last.
+
+      How can something change completely if nobody changes it? *That’s today’s riddle.* It’s the same one, by the way, as the one about animals that Darwin was working on. He’d learned it from the linguists, among others.
+  - title: "The young are ruining everything"
+    body: |
+      “The young people of today can’t speak properly any more. They mumble. They’ve got no grammar. They use foreign words. In fifty years, nobody’ll be able to express a thought.”
+
+      Who said that? Your uncle, yesterday. And your uncle’s uncle. And a bishop in 1762. And a scholar in 1387, who complained that English had been spoiled by mixing with the Danes and Normans, and that some people used “strange stammering, chattering, snarling and grating”. And in ancient Rome, a schoolmaster made a list of 227 words that people were getting wrong. “It’s *speculum*, not *speclum*! It’s *calida*, not *calda*! It’s *auris*, not *oricla*!”
+
+      Do you know what became of the wrong ones? *Specchio. Calda. Orecchio.* That’s **Italian**. Mirror, hot, ear. The schoolmaster had written down the birth of a new language and put a red line under each word.
+
+      There isn’t one single case, from the whole of history, in which a language got worse and worse until its people could only grunt. *Every time, there were complaints. Every time, there was another perfectly good language afterwards.*
+
+      You’ll do it, too. One day, you’ll hear a sixteen-year-old and pull a face. **When that happens, think of the schoolmaster.** You’re standing at a cradle, shouting that it isn’t dead properly.
+  - title: "Lazy, and still clear"
+    body: |
+      So where does it come from? There are a few engines, and they’re running all the time.
+
+      The first one is **laziness**. I mean that kindly. Your mouth wants to get by on as little as possible. “God be with you” was a lot of work, ten times a day. “Goodbye.” “Bye.” “‘Bye.” What’ll be left of it in two hundred years? *A lip movement.*
+
+      “Cupboard” was once a board for cups. Now it’s “cubberd”. “Handkerchief” has lost its *d*. “Good morning” is “morning” or “mrng”. In Nigeria, “How far?” has lost everything except for its warmth.
+
+      “Then we’ll only be humming in the end!” No, for there’s a second engine that’s pushing the other way. **I want you to understand me.** If I wear away too much, you say, “What?” So something has to be put on again. In French, *hodie*, “on this day”, had been rubbed down to *hui*. That was too short, nobody could hear it. So they said *au jour d’hui*, “on the day of today”. That got rubbed down, too: *aujourd’hui*. And now, people are beginning to say *au jour d’aujourd’hui*! On the day of the day of today. The schoolteachers are furious.
+
+      It’s like the tide. Rub down, build up, rub down. **It never stands still, and it’s never empty.**
+  - title: "The parrot in the group"
+    body: |
+      The third engine is the most human one. *We talk like the people whom we’d like to belong to.*
+
+      In the 1960s, William Labov (yes, him again, with the cups) went to a small island off the coast of America, Martha’s Vineyard. Fishermen. In summer, the rich came from the mainland, bought up the houses and took photographs.
+
+      He noticed that some of the islanders were saying “house” and “right” in an odd, old-fashioned way, something like “huh-oose” and “ruh-eet”. It’d been dying out. And now it was coming back, and more strongly among men of thirty than among those of seventy!
+
+      He asked them what they thought of the summer visitors. And there it was. **The more somebody loved the island and couldn’t stand the visitors, the stronger the vowel was.** The young ones who wanted to leave for Boston hadn’t got it at all. Nobody knew that they were doing it. If you’d asked them, they’d have said, “What vowel?”
+
+      They were voting with their mouths. “*I’m from here.*“
+
+      It goes like that everywhere. Somebody whom others look up to does something a little differently. His friends pick it up without noticing. Then his friends’ sisters. After thirty years, it’s “just how we talk”. It’s nearly always the young, and strangely enough, it’s mostly **young women** who are a generation ahead. *If you want to know how everybody will be talking in 2060, listen to the girls at the bus stop.*
+  - title: "The great move"
+    body: |
+      And now for the most famous move in the history of English. It explains why you nearly went mad in Year 2.
+
+      Around the year 1400, you said the vowels as it was written, roughly as in Italian or in Yoruba. “**Bite**“ sounded like “beet-uh”. “**Meet**“ like “mate”. “**Mate**“ like “mah-tuh”. “**House**“ was “hoose”. “**Goose**“ was more like “gohs”.
+
+      Then something began to slip. The vowel that was pronounced right at the top couldn’t go any higher, and broke in two: “bee-t” became “bite”. That left a gap at the top. So the next one moved up: “mate” became “meet”. Now there was space there. The next one moved up… *Like in a queue where somebody at the front has gone in.* It took around three hundred years, and then **all** the long vowels were living one floor further up.
+
+      It’s called the Great Vowel Shift. Nobody ordered it. Nobody knows for certain what set it off. The plague, some say, when half of London had died and strangers were moving in from everywhere, and everybody wanted to sound a bit more refined than the neighbours.
+
+      “So why do we write ‘bite’ with an *i*?” Now comes the sad part.
+  - title: "The printer came too early"
+    body: |
+      In 1476, William Caxton set up the first printing press in England. He had letters made of lead, and he had to decide how to spell things. *He took what he found.* His typesetters came from Flanders in part, and put an “h” into “ghost” because that’s how it was done at home.
+
+      And with that, it was fixed. Thousands of copies. Everybody got used to it. **Just while the vowels were still on the staircase!**
+
+      It was as if somebody had taken a photograph in the middle of a house move. There’s the sofa on the landing, and everybody’s been living with that picture for five hundred years.
+
+      That’s why there’s a *k* in “knight”. **People used to say it!** *K-n-i-CH-t*, with a scraping sound in the middle. “Knee”, “know”, “gnat”, “write”: you could hear every letter. The mouth’s thrown them away since then. The paper hasn’t. “Though, through, tough, cough”: they once all had the same scraping “gh”. Then it died out, and in each word in a different way.
+
+      So English spelling isn’t mad. *It’s a museum.* When you write “knight”, you’re writing down how somebody said it who’d really seen one.
+
+      And when a child in Aba cries because it’s got “enough” wrong again, then you can tell it: “You’re right. **It’s five hundred years late.** That’s not your fault.” After that, it’s still got to learn it.
+  - title: "What happened to the meaning"
+    body: |
+      It’s not only the sounds. What’s inside the words is on the move, too.
+    table:
+      columns: ["Word", "What it once meant"]
+      rows:
+        - ["nice", "stupid, not knowing anything"]
+        - ["silly", "blessed, happy"]
+        - ["girl", "a child, also a boy"]
+        - ["meat", "any kind of food"]
+        - ["deer", "any animal"]
+        - ["awful", "full of awe, wonderful"]
+        - ["clue", "a ball of thread"]
+        - ["villain", "somebody who works on a farm"]
+        - ["salary", "connected with salt"]
+    after: |
+      Look at **silly**. First “blessed”. Then “innocent”, like a blessed child. Then “harmless”. Then “to be pitied”. Then “simple”. And then “daft”. *Every single step’s quite tiny!* Nobody ever jumped. And at the end, you’re standing at the opposite.
+
+      With “nice”, it went the other way, from “stupid” by way of “fussy” and “precise” to “friendly”.
+
+      And “clue”! A ball of thread, because in the Greek legend, Theseus unrolled one so as to find his way out of the maze. Then it was “something that leads you out”. And then the thread was forgotten.
+
+      Look at the word “villain” again. *Somebody who works on a farm.* Who told that story? Certainly not the farmer. **Words for poor people have a way of sliding down.** Words for rich ones slide up. “Noble” once merely meant “well known”.
+  - title: "Four directions"
+    body: |
+      You can bring a bit of order into it. A meaning can move in four directions.
+
+      **It gets narrower.** “Meat” was all food. Now it’s only what had legs. In “sweetmeats”, you can still see the old one. *In Nigeria, “minerals” are something to drink.*
+
+      **It gets wider.** “Dog” was once one particular breed. “Tissue”, “Maggi”, “Omo” were one brand. Today, in many houses, every washing powder’s Omo.
+
+      **It goes up.** A “knight” was once a stable lad. A “minister” was a servant! (One would like to remind some of them.)
+
+      **It goes down.** “Hussy” comes from “housewife”. “Mistress” was simply the female “master”. Compare: master, mistress. King, queen. Bachelor, spinster. *Governor, governess.* Do you see it? The male one stays up there, or climbs. The female one slides down into the kitchen or the bed. Nobody decided that. It’s just that for five hundred years, somebody was smiling a certain way when they said it.
+
+      You can see from it what I mean by “a language remembers”. It hasn’t got any opinion. But it was present everywhere. **It was standing in the room when they were laughing.** And it’s still got it on it.
+
+      And when somebody says to you, “The *real* meaning of this word is…” and then comes out with something in Latin: that was the *first* one. The real one’s the one that it’s got today. Otherwise, you’d have to eat your “nice” neighbour’s meat out of the salt cellar.
+  - title: "The collector of fairy tales"
+    body: |
+      You know the Brothers Grimm. Snow White, Hansel and Gretel, the wolf. What hardly anybody knows is that the fairy tales were more of a sideline for the elder one, **Jacob**. By profession, he was looking for the roots of the German language.
+
+      In 1822, he published something so dry that you’d put it away at once. *A table with consonants.* Look at it all the same.
+    table:
+      columns: ["Latin", "English"]
+      rows:
+        - ["**p**ater", "**f**ather"]
+        - ["**p**iscis", "**f**ish"]
+        - ["**p**es (ped-)", "**f**oot"]
+        - ["**t**res", "**th**ree"]
+        - ["**t**enuis", "**th**in"]
+        - ["**c**entum (k)", "**h**undred"]
+        - ["**c**ornu (k)", "**h**orn"]
+        - ["**d**uo", "**t**wo"]
+        - ["**d**ecem", "**t**en"]
+    after: |
+      Do you see it? Wherever there’s a *p* in Latin, English has an *f*. Where there’s a *t*, there’s a *th*. Where there’s a *k*, there’s an *h*. Where there’s a *d*, there’s a *t*. **Not sometimes. Always.**
+
+      “Oh well, there’ll be exceptions.” There were some. And fifty years later, a Dane picked up a grammar book for his nap after lunch and found out the reason for *those* as well. A sound doesn’t change here and there, as it pleases. It changes **everywhere at once**, under the same conditions, like water that freezes.
+
+      Nobody had known that. *There are laws in history!* Something that nobody intended, that nobody noticed, went on for centuries with the precision of clockwork.
+  - title: "Why that was a bombshell"
+    body: |
+      Perhaps you’re thinking, “P and f, how nice. And?”
+
+      Think about what you can do with it. If the changes are **regular**, then you can calculate *backwards*. You’ve got “father” in English, “pater” in Latin, “pitár” in the old language of India. You know the laws. Then you can work out what it must have been before, *although nobody ever wrote it down*. *Pəter*, or something like it. Said by people without writing, more than five thousand years ago, on a plain north of the Black Sea.
+
+      It’s like with the planet Neptune, or with a detective who draws the face of the murderer from the footprints.
+
+      And was that just something in their heads? In 1878, a student of 21 worked out from the vowels that there must once have been two more sounds. They’d vanished everywhere. Not a single known language had them. People smiled. **Fifty years later**, in Turkey, clay tablets were dug up in Hittite, over three thousand years old. When somebody could finally read them, there it was, an *h*, in the very places that the student had calculated!
+
+      He didn’t live to see it. He’d died by then. You know him: it was **Saussure**, the one with the dog who could be called anything.
+
+      Tomorrow, we’ll see how far back you can get with that, and what it has to do with Yoruba.
+  - title: "How a word becomes an ending"
+    body: |
+      Sounds wear down. Meanings slide. *But where do new endings and little words come from?* You can watch that, too.
+
+      Take “**going to**“. “I’m going to Ibadan.” That’s walking. “I’m going to buy bread.” That’s walking, *in order to* buy something. “I’m going to sneeze.” **Nobody’s walking anywhere now.** It’s turned into the future! And because it’s now only glue, it can be worn down: “gonna”. “I’m gonna sneeze.” Try that with the first one: “I’m gonna Ibadan.” *It doesn’t work.* The one’s still a verb. The other isn’t one any longer.
+
+      That’s how it goes everywhere. A solid word with muscles is used so often that it gets thinner. It becomes glue. The glue sticks to the word next to it. Then it’s an ending. Then it’s rubbed off altogether, and somebody takes a new solid word.
+
+      The *-ly* in “friendly” was once a word for “body”. The *-hood* in “childhood” was “condition”. In French, “not” is *pas*: that’s really a “**step**“. “I’m not going a step!” First to make it stronger, like “not a bit”. Then everybody said it all the time. And today, the actual “not” at the front is dropping off, *and the step’s left as the “not”*.
+
+      In Pidgin, “**don**“ in “he don chop” comes from “done”, and “**go**“ in “he go chop” from “go”. The same trick, in the same places. Nobody copied from anybody.
+  - title: "It isn’t only getting simpler"
+    body: |
+      “So languages are getting simpler and simpler!” It looks like that in English. Old English had cases, three genders, endings on everything. Today, there’s an *-s* and an *-ed*, and that’s nearly it.
+
+      But others were getting *more* complicated during the same time. It goes in a circle, or more precisely, in a spiral. Words turn into endings, endings wear off, then order and little words take over the work, and then those stick together again. Chinese was long the textbook case of a language without endings. There are signs that it had some a good three thousand years ago, *and they’ve turned into its tones!* When the end of a syllable was falling off, the melody was left behind, as a footprint.
+
+      So where’s a complexity gone when it “disappears”? Mostly, it’s only moved to a different room. **If you’ve got no endings, you’ve got to keep strict order.** If you’ve got no strict order, you need endings. If your words are short, you need more tones. *The suitcase stays about equally heavy.* It’s only packed differently.
+
+      That’s not a law, more of a rule of thumb, and there’s a quarrel about it. But there’s never been a language where people sat there and said, “Now it’s too simple. We can no longer explain what we want for supper.”
+  - title: "“Literally”"
+    body: |
+      And now for your personal pain. Everybody’s got one. What makes your hair stand on end?
+
+      “*I literally died.*“ “*Irregardless.*“ “*Me and him went.*“ “*Can I get a coffee?*“ “*On ground.*“ “*Next tomorrow.*“ “*I’m coming*“, said by somebody who’s walking away from you.
+
+      Jane Austen wrote “literally” like that. Dickens did. “Me and him”: it’s been heard for a thousand years. “Ask” as “aks”, which so many people laugh at: it’s in the English Bible of 1535. *“Axe, and it shall be given you.”* Somebody who says “aks” is quoting Scripture.
+
+      And “next tomorrow” in Nigeria: that’s lovely! English once had a word for it, “overmorrow”, and threw it out. Now it takes seven syllables, “the day after tomorrow”. In Yoruba, it’s one word, *ọ̀tunla*. So people here took two bricks and mended the hole. **It isn’t a mistake. It’s a repair.**
+
+      I’m not saying that you should put “irregardless” in your job application. There, you’re not being read as a linguist. You’re being read by somebody who’s got a hair standing on end. That’s *Saturday’s* knowledge: who, to whom, when.
+
+      I’m only saying: don’t mix up “I don’t like it” with “It’s going downhill.” The first is allowed. **The second’s been wrong for two thousand years without a break.**
+  - title: "Can you stop it?"
+    body: |
+      Countries have tried. France has got its Academy, with forty members in green coats and with a sword. *They really do have a sword.* Since 1635, they’ve been guarding the language. “Don’t say *email*! Say *courriel*!” The French say *mail*.
+
+      Iceland does it better. When a new thing comes, they make a word for it out of old Icelandic bits. “Computer” is *tölva*, from “number” and “seer”: a **prophetess of numbers**. “Electricity” is *rafmagn*, “amber power”. And people go along with it! There are only 400,000 of them, and they’re proud that they can read their thousand-year-old stories.
+
+      Turkey swept out thousands of Arabic and Persian words in the 1930s by order. It worked so well that the famous speech by Atatürk from 1927 had to be *translated* for young Turks into Turkish, more than once.
+
+      So you can do something with words, if a whole people wants it. **With sounds and grammar, you’re nearly powerless.** They change underneath, where nobody’s looking.
+
+      What writing does is something else. It *slows things down*. Shakespeare’s over four hundred years old, and you can read him with a few footnotes. Without books, you’d probably need a translator by now. The museum’s a pain in Year 2. *But it’s also why you can still hear somebody who’s been dead for four hundred years.*
+  - title: "How fast it goes"
+    body: |
+      Is there a clock in it? People have looked for one.
+
+      In the 1950s, an American had the idea of taking a hundred words that every language needs: I, you, one, two, water, hand, eye, die, stone, night. Things that you hardly ever borrow. How many of them are replaced in a thousand years? *About fourteen in a hundred*, he thought. Then you’d be able to calculate when two languages separated, like with radioactive rocks!
+
+      It was too good to be true. Icelandic has hardly swapped any in a thousand years. English has thrown out far more. *There isn’t one clock. There are fast and slow ones.*
+
+      But something of it’s left. How long a word lives **depends on how often it’s needed**. “Two”, “who”, “I”, “tongue” and “night” are like granite. Some of them are said to live for ten thousand years or longer. “Dirty”, “to throw” or “guts” are changed like shirts.
+
+      And you can see from the numbers how stubborn they are. *Two, duo, dva, do.* That’s English, Latin, Russian, Hindi. “Three”: *tres, tri, tīn*. And in Yoruba, Igbo, Zulu? For “three”, you’ve got *ẹta, atọ, thathu*. Something’s flashing there as well, isn’t it?
+
+      Keep that in mind until tomorrow. **There’s a “t” in all three.** That’ll turn out not to be a coincidence.
+  - title: "What isn’t said any longer"
+    body: |
+      There’s one more engine, and it’s a rather quiet one. *We’re ashamed.*
+
+      Certain things have to be mentioned now and then, and nobody likes to. So you take a word that’s clean. After thirty years, it’s rubbed off on it. So you need a new one.
+
+      Look at the smallest room. “**Toilet**“ was once a little cloth, *toilette*, on which a lady put her combs. How delicate! Then it began to smell. So “**lavatory**“: a place for washing. Then “WC”. Then “bathroom”, though there’s no bath in it. “Restroom”, though nobody’s resting. In this country: “I want to ease myself.” *They were all perfumed once.* The psychologist Steven Pinker calls it a treadmill: you run and run, and the thing keeps up with you.
+
+      It’s the same with death, “passed on”, with money, “facility” for debt, and with people whom others look down on. “Cripple” was once an ordinary word. Then “handicapped”, which was supposed to be better. Then “disabled”. Then “differently abled”. “Idiot”, “imbecile” and “moron” were doctors’ terms, all neatly graded.
+
+      Is it pointless, then, to look for a better word? *No.* If somebody asks you to call them something else, it costs you nothing to do it. But you can see from the treadmill what a word can’t do by itself. **As long as you go on looking down on somebody, every new word goes bad.** It isn’t the word that smells.
+  - title: "Listen to yourself"
+    body: |
+      Changes aren’t something that was. You’re standing in the middle of it. Would you like to hear it?
+
+      *Listen to your grandmother and to your niece, saying the same sentence.* What’s different? A sound? The tune? Which words does one of them not know at all?
+
+      In Yoruba, many young people in the cities are saying “r” and “l” and certain vowels no longer quite like their grandparents. Some no longer count in the old numbers but switch to English at twenty. *Ogún, ọgbọ̀n, ogójì*… twenty, thirty, forty. “How much is it?” “*Fifteen hundred.*“ (We’ll have a look at what gets lost with that in the third week.)
+
+      In Nigerian English, “**dash**“, “**go-slow**“, “**long throat**“, “**k-leg**“, “**traffic**“ as something that you can hold in your hand, and “**japa**“ have come up. “Japa”: from Yoruba “to flee, to run off”, and in 2020, half the country suddenly knew it. It was in the Oxford English Dictionary before many of the people it’s about had got their visa.
+
+      Somebody ought to write it down. In five hundred years, a student will be sitting over it with a headache. “*How far? I wan japa.*“ “Interesting. ‘Far’ appears not to refer to distance here…”
+
+      **You’re the old photo.** You’re just being taken. Hold still. And while you’re at it, say something into the phone for your great-grandchildren, a minute or two, quite ordinary, about what there was to eat. Nobody ever does that with a recording. We only record weddings. *But it’s the ordinary sentences that they’d give anything for later.*
+  - title: "What it’s good for"
+    body: |
+      What do you do with that, apart from knowing why the knight’s silent?
+
+      First, it makes you more **patient**. If somebody says something that you’d call “wrong”, then you can ask, “Is it a mistake? Or is it only early?” Mostly, you can’t tell. *Neither could the schoolmaster in Rome.*
+
+      Second, it makes you **more careful with old texts**. The Bible, a contract, a constitution, a letter from your great-grandfather. If it says “let” there, then it may mean “hinder”. “Gay” meant “cheerful”. “Awful” was praise. Somebody who reads old words with today’s ears is hearing somebody who isn’t speaking at all.
+
+      Third, there’s something in it for life in general. *Forty mothers, one after another, each understood by the next.* No one did anything different. And at the end, everything was different. You know that from yourself, too. You’ve never woken up in the morning and been a different person. And still, there’s a child in an old photo, and you can’t work out what’s going on in its head.
+
+      **Big changes mostly have no day on which they happened.** They’re made of things that weren’t worth mentioning. It’s worth thinking about that with a friendship, with a marriage, with a country. “It’s only a tiny bit different from yesterday” has been true every single day.
+  - title: "Tomorrow, the family"
+    body: |
+      So now we’ve got the engine. Sounds change by law. Meanings slide. Nobody notices. And when a people splits up, then each half goes on rolling, in a slightly different direction. *After a thousand years, there are two.* After two thousand, there are eight. After five thousand, a hundred.
+
+      So languages have got **family trees**. With great-grandparents whom nobody’s ever met, and cousins who don’t know about each other.
+
+      Tomorrow, we’ll knock on a few doors. A judge in Calcutta reads old poems in the evening and notices something that nearly makes him fall off his chair. A German locks himself in in Sierra Leone with two hundred freed slaves and asks each of them, “What do you call a hand?” And at the end, there’s a wandering that began somewhere behind Taraba, on the border of Nigeria and Cameroon, *and ended at the Cape of Good Hope*.
+
+      It’s possible that your ancestors were the ones who stayed at home and said, “You go on ahead.”
+plain:
+  - "All languages change all the time, and nobody has to want it. Each generation understands the next, and the first no longer understands the last."
+  - "Complaints that the language is going to the dogs are at least two thousand years old. It’s never happened."
+  - "English spelling was fixed by printing while the vowels were still moving. That’s why “knight” has silent letters."
+  - "Sounds change regularly. That’s why you can calculate back to languages that nobody ever wrote down."
+  - "The first meaning of a word isn’t the “real” one. The real one’s what people mean by it today."
+terms:
+  - { term: "Great Vowel Shift", meaning: "The change between about 1400 and 1700 in which all the long vowels of English moved." }
+  - { term: "Grimm’s law", meaning: "The rule by which certain consonants changed regularly, so that Latin “pater” goes with English “father”." }
+  - { term: "Grammaticalisation", meaning: "When an ordinary word becomes glue or an ending, such as “going to” for the future." }
+  - { term: "Semantic change", meaning: "When the meaning of a word moves, such as “silly” from “blessed” to “daft”." }
+questions:
+  - { q: "Why do we write “knight” with a k?", a: "Because it used to be pronounced. Printing kept the spelling, and afterwards, the sound disappeared." }
+  - { q: "Which forces pull at a language from two sides?", a: "The mouth wants to save effort and wears words down. The wish to be understood builds something new again." }
+  - { q: "What did Labov find on Martha’s Vineyard?", a: "That people who felt strongly attached to the island pronounced certain vowels in the old island way, without knowing it." }
+  - { q: "Why was Grimm’s table so important?", a: "It showed that sounds change according to rules and not at random. With that, you can work out old forms that nobody’s ever written down." }
+  - { q: "Somebody says, “The real meaning of ‘decimate’ is to kill one in ten.” What do you say?", a: "That was an earlier one. A word means what people today mean by it." }
+recall:
+  - { prompt: "What did “nice” once mean?", answer: "Stupid, ignorant." }
+  - { prompt: "Which part of the population is mostly ahead when sounds change?", answer: "The young, and particularly young women." }

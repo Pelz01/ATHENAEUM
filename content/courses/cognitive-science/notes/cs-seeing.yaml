@@ -1,0 +1,216 @@
+id: cs-seeing
+week: 1
+day: 2
+title: "Seeing is guessing"
+question: "Do I see the world, or my best guess about it?"
+why: "It feels as though your eyes are windows, and the world simply comes in. It doesn’t. Today you’ll find a hole in your own vision, see two equal lines that refuse to look equal, and learn why a brain has to guess in order to see at all."
+minutes: 24
+sources: [blind-spot, checker-shadow, muller-lyer, unconscious-inference]
+parts:
+  - title: "Find the hole in your eye"
+    body: |
+      There’s a hole in each of your eyes. I don’t mean the pupil. I mean that there’s a patch in what you see where you’re completely blind, and you’ve probably lived with it all your life without knowing. Let’s find it.
+
+      Look at the drawing below. **Close your left eye, and look at the cross with your right eye.** You should still be able to notice the dot, from the side. Keep looking at the cross. Now slowly move your head closer to the screen, or further away. When you’re about three or four times as far away as the marks are from each other, the dot will disappear.
+    figure: blindspot
+    after: |
+      Go a little closer, and it comes back.
+
+      This was discovered in the 1660s by a Frenchman, Edme Mariotte. It surprised everyone, because of where the hole is. Your eye is lined at the back with cells that catch the light. All of them send their messages along fibres, and the fibres have to leave the eye somewhere. They collect at one point and go out through the wall together, like cables going out through a hole in a room. At that point, there’s no space for any cells that catch light. People had supposed that this would be the most sensitive spot in the eye. It’s the one place that sees nothing.
+
+      But the hole isn’t the interesting part. Think about what you saw *when the dot disappeared*. Was there a black patch? A grey one? A gap? No. There was just the background, smooth and white, going straight across.
+
+      **Your brain filled it in.** It had no information about that spot. It didn’t tell you so. It looked at what was round about and made something up. And it did it so quickly and so well that you’d never have known, if somebody hadn’t shown you a trick with a cross and a dot.
+  - title: "The rest of the picture is thin as well"
+    body: |
+      You might think, “Fine, there’s one small hole. The rest of it’s real.”
+
+      Try this. Hold your arm straight out and look at your thumbnail. That’s about the size of the area that you see *sharply*. Everything outside it is blurred, and the further out you go, the worse it gets. Far out at the edges you hardly see colour at all.
+
+      You don’t believe me, since it doesn’t look like that. Everything round about you seems sharp and full of colour. But pick a word in the middle of this line and stare at it. Don’t let your eyes move. Now try to read the words three lines further down. You can’t. You can tell that there are words, and that’s all.
+
+      So how do you come to have such a splendid, wide, clear view of the room? Because your eyes jump, three or four times a second, and wherever they land, it’s sharp. Every time you wonder, “Is it clear over *there*?”, you look, and it’s clear. It’s like the light in a fridge. Each time you open the door, it’s on, so you believe that it’s always on.
+
+      And while your eyes are jumping, you’re practically blind. You don’t notice that either. Go to a mirror and look at your left eye, then at your right, then back again. You’ll never once catch your own eyes moving. A friend who’s standing beside you will see it easily.
+
+      So what comes in is a small bright spot that hops about, with a hole near it, a blurred border, and the lights going out several times a second. What you *see* is a room. Something’s been added.
+  - title: "Why a brain has to guess"
+    body: |
+      Why should it be this way? Couldn’t nature have built something better?
+
+      It isn’t a matter of poor building. There’s a deeper problem, and no eye could get round it.
+
+      The world has depth. The back of your eye is flat. A small thing that’s near makes the same picture there as a large thing that’s far away. Hold up your thumb, close one eye, and you can cover a house. As far as the light is concerned, the thumb and the house are the same size.
+
+      It’s the same with everything else. A white wall in the shade can send *less* light into your eye than a black shirt in the sun. A round plate that’s tilted makes an oval. When a person walks away from you, the picture in your eye shrinks, and nobody thinks that the person is shrinking.
+
+      So the picture in your eye never tells you what’s out there. **It could always have been made in many different ways.** It’s like seeing the shadow of something on a curtain and having to say what it is.
+
+      What would you do with a shadow on a curtain? You’d guess. But you’d guess *well*, because you know a great deal about the world. You know that people are commoner than statues, and that light usually comes from above. You know that things don’t normally change size.
+
+      That’s what your brain does. In the 1860s, the German scientist Hermann von Helmholtz described it in a phrase that’s still used: seeing is **unconscious inference**. *Inference* means drawing a conclusion from clues. *Unconscious* means that nobody asked you.
+  - title: "Two squares that are the same grey"
+    body: |
+      If seeing is guessing, then we ought to be able to catch the guesses, by building a situation in which the usual guess is wrong. That’s what a good illusion is. It isn’t a failure of your eyes. It’s your eyes doing their normal job in a place that’s been specially prepared.
+
+      One of the most famous was made in 1995 by Edward Adelson. (It’s easy to find. Search for “checker shadow illusion”, or follow the source at the bottom.) He drew a board with light and dark squares, like a chessboard. A green cylinder stands on it and throws a soft shadow across the squares. One dark square, outside the shadow, is marked A. One *light* square, inside the shadow, is marked B.
+
+      A is obviously dark grey. B is obviously light grey. And they’re **exactly the same colour**. If you cover up everything else, you can see it. If you uncover the picture, they spring apart again, and knowing the truth doesn’t help you at all.
+
+      Why? Your brain isn’t trying to tell you how much light is coming from that spot on the screen. Who needs to know that? It’s trying to tell you *what colour the square is*. And it reasons, very sensibly: “This one’s in a shadow. If it sends me that much light although it’s in the shade, then it must really be a light square.” So it lifts it up a bit for you. In the real world, this would be exactly right.
+
+      Adelson himself said something of this kind. The illusion doesn’t show that your sight is bad. It shows how *good* it is at the job that it’s actually for.
+
+      You do this every evening. A white shirt looks white in the sun, under a yellow bulb and in the blue light of dusk. The light that comes from it is completely different each time. If you’ve ever taken photographs, you know this already. The camera reports the light honestly, and the shirt comes out orange. “But it was white!” It *was* white. The camera told you about the light, and your brain told you about the shirt.
+  - title: "Two lines that won’t agree"
+    body: |
+      Here’s an older one, from 1889. It’s called the Müller-Lyer illusion, after the German who first drew it. Which of the two lines is longer?
+    figure: mullerlyer
+    after: |
+      They’re the same. Measure them if you like. And then look again. The one with its arms spread outwards still looks longer. *You know, and it doesn’t care.*
+
+      Why does it happen? One well-known suggestion begins with corners. Look at the corner of a room, where two walls meet far away from you. The edges of the ceiling and the floor spread outwards from it. Now think of the corner of a building that’s sticking out towards you. There, the edges run backwards. If your brain takes the first line for a far corner and the second for a near one, then it’ll reason, “They make the same size of picture in my eye, but that one’s further away. So it must really be longer.”
+
+      If that’s the explanation, then something interesting should follow. What about people who haven’t grown up among square rooms and straight corners?
+
+      In the 1960s, three researchers, Marshall Segall, Donald Campbell and Melville Herskovits, tested exactly this. They and their helpers showed illusions to people in many communities, about a dozen of them in Africa, and also in the Philippines and the United States. They found that **people differ a lot**. The Americans were fooled the most. In some African groups, the lines looked nearly equal.
+
+      It’s a striking result, and we should be careful with it. The idea about corners is still disputed. Other explanations have been offered, and more recent researchers have argued about how much of the difference comes from buildings. But the finding itself makes an important point. *Even something as basic as how long a line looks isn’t quite the same for everyone.* For about a hundred years, books said that “humans” see it this way. They’d tested mostly students in Europe and America.
+
+      We’ll return to that in the third week.
+  - title: "The guess comes first"
+    body: |
+      There’s an even stranger idea that many researchers now find attractive. Perhaps the brain doesn’t wait for the light to come in and then guess. Perhaps it **guesses first, all the time**, and uses the light only to correct itself.
+
+      Think of how you walk down your own stairs in the dark. You don’t feel for every step. You put your foot where the step *ought* to be. As long as everything’s where you expect, you notice nothing. But if somebody’s left a shoe there, or if there’s one step fewer than you thought, you feel it in your whole body.
+
+      It’d be a very economical way of working. Most of what’s in front of you right now is just what was there a second ago. Why send the whole picture again? Just send the *differences*. Many video files on your phone work like that. They don’t store every frame completely. They store what’s changed since the last one.
+
+      This idea is called **predictive processing**. It explains some odd things nicely. It explains why you can’t tickle yourself: you know what’s coming. It explains why you don’t feel your clothes, until somebody mentions them. (Sorry.) It may explain why you sometimes hear your phone buzz in your pocket when it hasn’t.
+
+      I should tell you that it’s a big theory, and that not everyone is convinced. Some say that it explains so much that it’s hard to see how it could ever be shown to be wrong. You know from the last course what to think of an idea like that. *What would it forbid?* So I’d put it like this. That expectations change what we see is well established. That the *whole* brain works in this way is an exciting guess.
+  - title: "How flat pictures come to have depth"
+    body: |
+      Let’s look at how the guessing is done, in a case where you can watch the clues.
+
+      A photograph is flat. You can run your finger over it. And yet you look *into* it. Here are some of the clues that your brain uses, and painters and photographers have been playing with them for hundreds of years.
+
+      **What covers what.** If the tree hides part of the house, then the tree’s in front.
+
+      **How big things are, compared with how big they ought to be.** You know about how tall a person is. So a tiny person in a picture is a person who’s far away, and not a doll.
+
+      **Lines that meet.** The two sides of a long, straight road run together in the distance.
+
+      **Haze.** Far-off hills are paler and bluer than near ones, since there’s more air in between.
+
+      **Shadows.** If the shadow is at the bottom, the thing sticks out. If it’s at the top, it goes in. Your brain takes it for granted that the light’s coming from above. Turn a picture of a dent upside down, and it often becomes a bump.
+
+      None of these is certain. Each one can be fooled. That’s how you get the holiday picture in which somebody seems to be holding up a famous tower between two fingers. The photographer has made two clues disagree with the truth: the person and the tower were put so that they *touch* in the picture, and nothing shows the distance in between.
+
+      But when five weak clues all point in the same direction, they make a strong case. It’s the general and the fortress again, if you remember. Many weak rays meet at one point. And if you move your head, a sixth clue comes in, which is that near things slide past quickly and far things slowly. That’s why it’s so much harder to be fooled by a real room than by a picture of one. Whenever you aren’t sure what you’re looking at, you do the right thing without thinking. *You move.*
+  - title: "Faces in the clouds"
+    body: |
+      There’s one thing that your brain is so eager to see that it hardly waits for any evidence at all.
+
+      Look at an electric socket, at the front of a car, or at the knobs on an old cooker. Two round things above, and one thing below. It’s a face. It’s looking at you. It may even seem surprised. You know that it’s a socket. It’s still a face.
+
+      People have seen faces in clouds, on the moon, in the burnt marks on a slice of bread. In 1976, a spacecraft sent back a picture of a hill on Mars, and one patch of shadow looked just like a human face. Books were written about who’d built it. Later pictures, taken in better light and with better cameras, showed a hill.
+
+      Why are we so ready? Think about what a mistake costs. Suppose that you take a bush for a person. You jump, you feel silly, and you go on. Now suppose that you take a person for a bush. If it’s somebody who means you harm, it might be the last mistake that you ever make. **If the two mistakes don’t cost the same, a sensible guesser doesn’t sit in the middle.** They lean towards the cheaper one.
+
+      That’s worth remembering when you judge other people’s guesses, too. A smoke alarm that goes off when you make toast isn’t badly made. Would you rather have one that never disturbs you, and once in ten years stays silent when it shouldn’t? A mother who hears the baby crying when nobody’s crying has set her alarm in the right place.
+  - title: "Seeing with your ears"
+    body: |
+      We talk about the five senses as if they were five separate windows. But your brain has only one world to guess about, and it takes evidence wherever it can get it.
+
+      You’re watching a film. The hero speaks, and the voice comes from his lips. But it doesn’t. The loudspeakers are somewhere else, at the sides or behind you. Your ears report, “The sound’s coming from over there.” Your eyes report, “The only thing that’s moving in time with it is that mouth.” So the brain decides that the sound *must* be coming from the mouth, and that’s where you hear it. People who make puppets talk have lived off this for centuries. They don’t throw their voice. They move the puppet’s lips, and you do the throwing.
+
+      Food’s the same. Hold your nose and eat a piece of onion and a piece of apple, and you’ll be surprised at how hard it is to tell them apart by taste. Most of what you call taste is smell. And part of it is colour. Dye a drink the wrong colour, and people begin to name the wrong fruit.
+
+      It even works on your sense of where your own body is. In one well-known experiment, a person’s real hand is hidden behind a screen, and a rubber hand is put in front of them. Somebody strokes both of them with a brush, at the same moment and in the same place. After a minute or two, many people begin to feel that the *rubber* hand is theirs. If you raise a hammer over it, they pull back.
+
+      You’d think that if there were one thing in the world about which you didn’t have to guess, it would be which hand is yours. But that, too, is a conclusion. It’s based on excellent evidence, and it’s nearly always right.
+  - title: "When you see what you expect"
+    body: |
+      You’ve certainly had this experience. You’re waiting for a friend outside a cinema. Far away, somebody’s coming with the same walk, the same jacket, the same height. You lift your hand to wave. And then the face *changes*, right in front of you, into a stranger’s.
+
+      It didn’t feel like a wrong conclusion. For a second you *saw* your friend.
+
+      The less there is to go on, the more is supplied by you. In poor light, a coat on a chair is a man. In a noisy room, you hear your own name. When the recording’s bad, you can’t make out a word of the song, until somebody shows you the words, and then you hear them clearly. After that you can’t *not* hear them.
+
+      There’s an everyday example in this very sentence, and in every message you send. You’ve checked it twice, you send it, and only then do you notice the mistake. You weren’t being careless. You knew what you’d wanted to say. So when your eyes went over it, you were reading *that*. It’s why it helps to have somebody else check your work, or to leave it until tomorrow, or to change the letters to a different size. Anything that spoils your expectation will help you see what’s there.
+
+      Photographers learn it the hard way. You take a portrait. The face is lovely, and the light is perfect. At home, you open the picture, and there’s a pole growing out of the person’s head. “It wasn’t there!” It was there. *You* weren’t looking at it, and you weren’t told.
+  - title: "So is it all an illusion?"
+    body: |
+      Some people hear all of this and get rather excited. “So nothing’s real! We’re all living in a dream that our brain has made up!”
+
+      Slow down. Look at how the evidence was collected. We found out that the two squares were the same *by covering up the rest and looking*. We found the lines were equal *by measuring them*. If our senses were hopeless, we’d never have discovered that they’d made a mistake.
+
+      A guess isn’t the same thing as a fantasy. When a doctor listens to your chest and says, “It’s probably an infection,” that’s a guess, too. It’s based on evidence, and on years of experience, and it can be corrected. Your brain’s guesses have been trained by your whole life, and by the lives of all your ancestors who had to tell a stick from a snake. You’ll walk across a busy road today, and you’ll arrive on the other side. That’s a very good record for something that “makes it all up”.
+
+      So the honest position lies between two easy ones. It isn’t true that you simply see what’s there. It isn’t true, either, that you see only what’s in your head. **You see your brain’s best explanation of the light, and it’s usually right.** When it’s wrong, it’s wrong for reasons. And it won’t warn you.
+
+      That last point is what matters most in practice. A guess at work comes with a feeling of doubt: “I *think* it’s on Thursday.” Your eyes’ guesses come with none. They arrive looking exactly like the world.
+  - title: "Learning to see"
+    body: |
+      There’s one more thing that tells you how much of seeing is done by you, and that is that you can get better at it, although your eyes don’t change.
+
+      Show an X-ray of a chest to someone who’s never studied one. They’ll see grey clouds and some ribs. Show it to a doctor who has read thousands of them, and she points: “There. That shouldn’t be there.” The light’s the same, and it falls on eyes that are no better than yours. You stare at the spot, and you nod politely. You still can’t see it.
+
+      A mother can tell her twins apart from behind, at a distance. Somebody who sells cloth sees at once that two blues don’t match, when you’d have sworn that they were the same. A mechanic lifts the bonnet, and one hose *looks wrong*. A bird-lover sees a kestrel where I see a bird.
+
+      None of them is guessing more than you are. They’ve got **more to guess with**. Years of being right and wrong have taught them which small differences matter and which can be ignored. And notice that they don’t experience it as knowledge. They don’t say, “I conclude that it’s a kestrel.” They say, “Look, a kestrel.” What once took them effort has gone down into the kitchen, and now it’s handed to them ready-made.
+
+      This is a hopeful thought. You can’t get better eyes. But you can go on, all your life, getting more out of the ones you have. Whatever you spend your attention on, year after year, you’ll begin to *see*. Which raises the question of what you’ve been spending it on. We’ll come to that tomorrow.
+
+      It also has a price. The person who’s seen ten thousand normal X-rays has a very strong idea of what’s normal. Experts can be blind in their own way: they see so quickly what it *must* be that they don’t look at what it is. That’s why good hospitals have a second person look at the same picture, without telling them what the first one found.
+  - title: "The witness and the shop window"
+    body: |
+      What should you do with this? Mostly, nothing. You can’t stop your brain from guessing, and you wouldn’t want to. But there are a few moments in life when it’s good to know.
+
+      **When somebody swears they saw it.** “I know what I saw!” They’re being honest. But if it was dark, if it was quick, if they were frightened and expecting trouble, then they saw a *guess*. Two honest people can stand at the same corner and see different things. You don’t have to call either of them a liar.
+
+      **When you’re buying.** Every shop that sells meat knows about lighting. Under a slightly red lamp, it looks fresher. The same dress looks different under the lights of the shop and in the street. It’s not that your eyes are weak. Someone has understood what your brain assumes and has arranged things accordingly. Carry it to the door.
+
+      **When you’re checking your own work.** You’ll see what you meant. So change something: the size, the place, the time of day, or the person.
+
+      **When you and someone else see it differently.** You think he looked at you with contempt. He thinks he was squinting at the sun. A face, like a shadow on a curtain, could have been made in several ways, and *you* supplied the rest. It’s worth asking what you’d been expecting before you looked.
+  - title: "The dress that split the world"
+    body: |
+      In February 2015, someone in Scotland put a photograph of a dress on the internet and asked a simple question. What colour is it? Within a couple of days, millions of people were quarrelling. Some saw a blue dress with black lace. Others saw a white dress with gold lace. They were looking at the same picture, often on the *same phone, side by side*, and each thought that the other must be joking.
+
+      (It was blue and black. The shop confirmed it.)
+
+      You now know enough to see what was going on. The photograph was badly lit, and there was hardly anything round the dress to tell you what sort of light it was standing in. So every brain had to decide. If yours decided, “This is in a bluish shade,” it took the blue away, and left you with white and gold. If it decided, “This is under a warm, yellow lamp,” it took the yellow away, and left you with blue and black. Both are sensible. Both are what you do with a shirt every evening.
+
+      What makes it such a good example is that nobody *felt* themselves deciding. There was no moment of doubt. Each person simply looked and saw. And when somebody they trusted looked at the same thing and saw something else, their first thought wasn’t, “Ah, we must have assumed different lighting.” It was, “What’s wrong with you?”
+
+      Remember the dress in your next argument. Not every disagreement is like it, and sometimes one side is just mistaken. But when an honest, sensible person looks at the same thing as you and sees something different, there’s a question that’s more useful than “How can you be so blind?” It’s this one: **“What are you taking for granted about the light?”**
+  - title: "What it’s like to know this"
+    body: |
+      There’s a thing that people often say when they’ve seen the grey squares for the first time. They laugh, and then they go quiet, and then they say, “So what else?”
+
+      It’s a good question to stay with for a while. Not in a gloomy way. You’ll go on seeing rooms, faces and the evening sky, as richly as you did yesterday. In fact I find that it makes them richer. All of that depth and colour and solidness isn’t being poured into you. *You’re doing it.* At this very moment, without the slightest effort, you’re turning a pair of small, flat, trembling, upside-down patches of light, with a hole in each, into a world that has distances in it.
+
+      You’ve been doing it since before you could talk. No one ever thanked you.
+
+      Tomorrow, we’ll take up something that ought to worry you a bit more. Today, we’ve talked about what your brain *adds*. Tomorrow’s lesson is about what it leaves out.
+plain:
+  - "The picture in your eye could always have been made in many ways, so your brain has to guess what’s out there."
+  - "There’s a blind patch in each eye, and your brain fills it in without telling you."
+  - "An illusion isn’t a failure of sight. It shows the good rules that sight normally uses."
+  - "When there’s little to go on, expectation supplies more of what you see."
+  - "Your eyes’ guesses come without any feeling of doubt, so it’s worth remembering that they’re guesses."
+terms:
+  - { term: "Blind spot", meaning: "The small patch in each eye where the nerve leaves and no light can be caught. You don’t notice it, since the brain fills it in." }
+  - { term: "Unconscious inference", meaning: "Helmholtz’s name for how we see: drawing a conclusion from clues, without knowing that we’re doing it." }
+  - { term: "Predictive processing", meaning: "The idea that the brain is always guessing what comes next, and mainly takes notice of what it got wrong." }
+questions:
+  - { q: "Two squares in a picture are exactly the same grey, and one looks much lighter. Is something wrong with your eyes?", a: "No. Your brain is trying to tell you the colour of the square, not the amount of light. One square seems to be in a shadow, so it concludes that the square itself must be lighter." }
+  - { q: "Why can’t you find spelling mistakes in a message that you’ve just written?", a: "You know what you meant, and your expectation supplies it. Changing the size of the text, waiting a day or asking somebody else weakens the expectation." }
+  - { q: "“Seeing is guessing, so nothing we see is real.” What would you answer?", a: "We only found the mistakes by looking more carefully and measuring. The guesses are based on good evidence and long experience, and they’re nearly always right." }
+  - { q: "Why was it important to test the two lines on people outside Europe and America?", a: "Because people differed. Something that had been described as “how humans see” was partly how a particular group of people see." }
+recall:
+  - { prompt: "What happens at your blind spot, and what does it show?", answer: "There are no light-catching cells where the nerve leaves the eye. The brain fills in the gap from what surrounds it, and doesn’t tell you. So part of what you see is supplied by your brain." }
+  - { prompt: "What did Helmholtz mean by saying that seeing is unconscious inference?", answer: "The light in the eye could have come from many different scenes. So the brain draws a conclusion from clues and experience, without our knowing it." }

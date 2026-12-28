@@ -1,0 +1,285 @@
+id: st-risk
+week: 2
+day: 7
+title: "What should you be afraid of?"
+question: "How do you measure a danger, and why does it feel so different from what it is?"
+why: "We’re afraid of sharks, planes and strangers, and we die of mosquitoes, roads and blood pressure. There’s a small unit with which you can put dangers side by side on one table. But the feeling isn’t simply stupid, either. Today it’s about fitting the two together."
+minutes: 24
+sources: [art-of-statistics-book, micromort, microlives-2012, slovic-1987, gigerenzer-dread-2004, malaria-report-2026, maternal-mortality-2023, nigeria-roads-who, nigeria-roads-frsc]
+parts:
+  - title: "The people who took the car"
+    body: |
+      On 11 September 2001, terrorists flew planes into two towers in New York. Nearly three thousand people died.
+
+      In the months after that, a lot of Americans didn’t want to fly any more. You can understand that. They still had to travel, so they took the car.
+
+      The psychologist Gerd Gigerenzer looked at what happened next. In the following months, there was more traffic on the big roads, and more people died on them than usual. For the first twelve months, he later put it at about **1,500 people**. That’s many times as many as had been sitting in the four planes.
+
+      It wasn’t in any headline. Every one of them was a single accident, on a wet Tuesday, somewhere in Ohio. Nobody ever learned that these people *belonged together*. They hadn’t been killed by the terrorists. They’d been killed by the fear of them.
+
+      You can argue about the exact number. Others have calculated it, too, and got different ones. But there’s no doubt about the thing itself. **Being afraid of the wrong thing isn’t free. You pay for it with the right one.**
+
+      So today we want to do something that’s a bit cold and very useful. We want to put the dangers next to each other on one table, and measure them all with the same ruler. And after that, we’ll ask why it still feels so different, and if the feeling might perhaps know something that the ruler doesn’t.
+  - title: "A one-in-a-million chance of dying"
+    body: |
+      In order to compare, you need a unit. In the 1970s, the engineer Ronald Howard invented one. He called it the **micromort**: a chance of *one in a million* of dying.
+
+      How much is that? Throw twenty coins. If all of them come up heads, you’re dead. That’s about one micromort.
+
+      It sounds gruesome. But you take several every day, and you’ve got to. In a rich country such as England, an average person has about **24 a day**, simply from being alive: illness, age, accidents, everything together. (Most of these belong to the old. For a thirty-year-old, it’s far less.)
+
+      And now you can put a price tag on things.
+
+      One micromort is about: *14 kilometres by motorcycle* in England. Or *some 600 kilometres by car* there. Or *1,600 kilometres by plane*. A parachute jump: about 8. A dive with a bottle on your back: about 5. An attempt on Mount Everest: tens of thousands.
+
+      Do you see how useful that is? You used to have only two drawers, “dangerous” and “safe”. Now you’ve got a **ruler**. The parachute jump that your mother can’t sleep because of is worth about as much as a trip of 110 kilometres on a motorcycle. She’s got no objection at all to that.
+  - title: "The table for where you live"
+    body: |
+      The numbers above come from England. They aren’t valid everywhere, and that’s important. *A kilometre isn’t the same as a kilometre.*
+
+      In Nigeria, the road safety authority counted 5,421 deaths on the roads in 2024. The World Health Organization, which estimates what’s missing from the books, arrived at over **36,000** for 2021. That’s about seven times as many! You remember the first lesson: who counted it, and what fell through the net? (Somebody who dies in a village hospital three days later is hardly ever reported to the road authority.)
+
+      Let’s take the higher figure. It’s about 17 in 100,000 people a year. So that’s 170 micromorts a year for each person, about *one every two days*, only from the roads. Whoever travels a lot, at night, on the back of an okada and without a helmet, has got many times that.
+
+      And now for something that I had to read twice. In Nigeria, according to the UN estimate for 2023, **993 women died for every 100,000 births**. That’s nearly one per cent. In micromorts: about *10,000 for each birth*.
+
+      That’s as much as more than a thousand parachute jumps. For a birth in a rich European country, it’s about 50 to 100.
+
+      There’s no newspaper in the world that prints on its front page, “Again today, about two hundred women.” It’d be true. It’d be true *every day*.
+  - title: "The smallest animal"
+    body: |
+      Which animal kills the most people?
+
+      Sharks: worldwide, about six to ten a year. Lions: perhaps a hundred or two. Crocodiles: around a thousand. Dogs, mostly through rabies: tens of thousands. Snakes: around a hundred thousand.
+
+      And mosquitoes: *over 600,000*, from malaria alone. In its report of December 2026, the World Health Organization put it at 634,000 deaths for the year 2025. Almost three quarters of them were children under five. And of all the countries in the world, Nigeria had the most, about **180,000**. That’s one every three minutes.
+
+      There’s never been a film called *Mosquito* in which the music goes dum-dum, dum-dum.
+
+      It isn’t that people don’t know. Every mother in Nigeria knows about malaria. It’s that it’s *always been there*. It’s got no face. It comes in small portions. One child in this street, and one in the next. You can get used to anything that comes in small portions.
+
+      What helps against it is known, and it’s cheap: a treated net, a quick test, the right medicine within the first day, and for a few years now, a vaccine for children. A net costs a few dollars. **For each naira that you spend on being afraid, there’s hardly anywhere that you get more for it.**
+  - title: "Why the feeling’s different"
+    body: |
+      So the ruler says one thing and the stomach another. The psychologist Paul Slovic wanted to know *what* the stomach’s measuring. In the 1970s and 80s, he had people judge dozens of dangers: nuclear power, bicycles, pesticides, X-rays, swimming pools.
+
+      It turned out that the stomach isn’t measuring the number of dead at all. It’s got its own scale, with two main questions.
+
+      **How dreadful is it?** Can I control it? Does it kill many at once? Does it hit those who can’t help it? Is it a horrible death? Does it affect the children after us?
+
+      **How unknown is it?** Can you see it? Does it work at once, or only years later? Is it new? Do the experts understand it themselves?
+
+      If both are high, as with nuclear power, then people want it banned, however small the figure is. If both are low, as with the car, the stairs or alcohol, then nobody cares, however large it is.
+
+      So you can work out what people will be afraid of without knowing a single number. Something *new*, *invisible*, *made by others*, that hits *many at once* and, above all, *children*. And you can also work out what they’ll overlook. Something old, familiar, that you do yourself, and that takes people one at a time.
+  - title: "The stomach isn’t stupid"
+    body: |
+      It’d be easy now to say, “People are irrational. They ought to look at the numbers.” A lot of experts have said it. I think they’ve made it too easy for themselves.
+
+      Look at the questions that the stomach’s asking. *Did I choose it myself?* Somebody who climbs a mountain has decided to. Somebody who lives next to a factory that poisons the river hasn’t. Even if it’s the same number of micromorts, **it isn’t the same thing**. One’s a risk, and the other’s an injustice.
+
+      *Who gets the benefit, and who’s got the harm?* If it’s the same person, fine. If it’s two different ones, then the number isn’t enough.
+
+      *Many at once?* A hundred deaths spread over the whole country is dreadful. A hundred deaths in one village means that the village is gone. There’s nobody left to bury them.
+
+      *Do the experts understand it themselves?* That’s an excellent question! You remember Friday. If something’s new, then nobody knows how far its tail reaches.
+
+      So the stomach doesn’t have bad reasons. It’s got **different** ones. It only makes one real mistake: it can’t count. It doesn’t know if it’s one in a hundred or one in a hundred million. *And the ruler can’t do anything but that.*
+
+      So you need both. First ask the ruler, “How big is it?” And then the stomach, “Is it fair?”
+  - title: "One in how many?"
+    body: |
+      Let’s train the thing that the stomach can’t do. It’s got the same feeling for “one in a thousand” and “one in a million”. In both cases, it says, “It could happen to me!”
+
+      So give it pictures.
+
+      *One in ten*: a finger. *One in a hundred*: a small village school, and it’s one child. *One in a thousand*: a big secondary school. *One in ten thousand*: a stadium that’s fairly full for a local game. *One in a hundred thousand*: a town. *One in a million*: a city like Abeokuta or Jos, roughly, and it’s **one** person in it.
+
+      Now when somebody says, “One in a million gets this side effect”, go for a walk in your mind through the whole city. You’d have to walk for weeks before you met them.
+
+      And if they say, “One in a hundred”, then look into the school.
+
+      It works wonderfully with things that you’re worried about. Your child’s going to be kidnapped by a stranger on the way to school: a dreadful thought. How many children go to school every day? How many times has it happened in your town in the past ten years? There are places in which that’s a real danger, and there are others in which it’s a stadium of zeros. *You ought to know which of the two you’re living in.* Not by the feeling. By counting.
+  - title: "The dangers that don’t bang"
+    body: |
+      Micromorts are good for things that kill you at once. But most people don’t die of an accident. They die of something that they’ve been doing for forty years.
+
+      A cigarette doesn’t kill anyone. Nor does a doughnut. Nor does an evening on the sofa. *How do you measure something like that?*
+
+      The statistician David Spiegelhalter (it’s his book that goes with this course) had an idea for it. When you’re a young adult, you’ve got around fifty-seven years ahead of you on average. That’s about a million *half-hours*. So he called half an hour of life expectancy one **microlife**.
+
+      And then he looked into the big studies and worked out how much of it each habit costs per day. *Two cigarettes*: about one microlife, so half an hour. *A day’s smoking, a packet*: about five hours. *Being five kilos overweight*: half an hour for every day. *Two hours in front of the television*: half an hour. *Every drink in the evening after the first one*: about a quarter of an hour.
+
+      And in the other direction: *the first twenty minutes of exercise*: **plus an hour**! It’s the best exchange rate that there is. *Fruit and vegetables*: plus up to two hours.
+
+      (They’re averages from large studies, and you know since last Sunday how careful you’ve got to be with that, especially when it’s about food. But the order of magnitude’s right for smoking and exercise.)
+  - title: "Ageing faster"
+    body: |
+      You can put the same thing in a different way, and I like this one even better.
+
+      Every day, 24 hours of your life go by. That’s 48 half-hours. That’s the same for everyone.
+
+      Somebody who smokes a packet a day loses about 5 hours a day on top. So in every 24 hours, he gets **29 hours older**. He’s rushing towards his own end at 29 hours a day, and all the others are walking at 24.
+
+      When you say to a nineteen-year-old, “You’ll die ten years earlier”, he laughs. He’s nineteen. When he’s seventy, he’s a different person, and *let him sort it out*. But “You’ve got older by twenty-nine hours today” is now. That’s today’s bill.
+
+      With exercise, it’s the other way round. You run for twenty minutes, and it only takes 23 hours out of your day.
+
+      You see how much depends on *how* you say it. It’s the same study and the same calculation. The one sentence slips off, and the other one sticks. That isn’t manipulation, as long as the number behind it’s right. But you ought to have noticed it. For whoever knows how to make a number stick can also do it with one that *isn’t* right.
+  - title: "The seat belt, and a hole in the bucket"
+    body: |
+      In which danger is it worth putting your effort? Here’s a simple rule, and people hardly ever keep to it.
+
+      **Close the biggest hole first.**
+
+      Imagine a bucket with ten holes in it. Water’s shooting out of one of them, and it’s dripping out of the other nine. We’re kneeling in front of one of the drips and doing an excellent job.
+
+      People buy bottled water because of tiny traces of something, and drive there without a seat belt. They worry about the mobile phone in their trouser pocket, and haven’t had their blood pressure taken for twelve years. They won’t let the child climb the tree, and let it ride along on the motorcycle, three of them on one seat.
+
+      What are the big holes, for most adults? They’re so boring that you hardly want to write them down. *Blood pressure. Smoking. Too little movement. The road: belt, helmet, not at night, not after drinking. Alcohol. Sleep.* In our part of the world, also *malaria, dirty water and smoke from the cooking fire in a room with no window*. For women, *who’s there at the birth, and how far it is to someone who can help*.
+
+      You could be really good at all of those and otherwise eat what you like and use any phone. You’d be further along than somebody who’s afraid of three hundred things.
+
+      It isn’t exciting. **The most dangerous things in your life are the ones that you no longer notice.**
+  - title: "How much is a life worth?"
+    body: |
+      Now for a question that seems indecent, and it’s asked every day all the same. How much may it cost to save a life?
+
+      “No price is too high!” everybody says. But look at what we *do*. If we really meant it, then every road would be a tunnel with padded walls, and there’d be nothing left over for schools.
+
+      An invented minister of health has 100 million naira. With programme A (nets and tests), she can save a child for every 2 million: **50 children**. With programme B (a machine for a very rare illness), it’s 50 million for each: **2 children**. She’s got both files on her desk. In the file for B, there’s a photo. A girl, six years old, with a name. For A, there’s a table.
+
+      What would you do?
+
+      Almost everybody’s drawn to the photo. That does them credit. But if she takes B, then forty-eight children die who *haven’t* got a photo. Nobody will reproach her for it. Nobody will even know who they were.
+
+      I haven’t got any smooth solution for you. A person who only sees the table becomes a monster. A person who only sees the photo does too, and doesn’t notice. **You’ve got to teach yourself to see the faces in the table.** It’s an effort, every time. Perhaps that’s what people should be paid for when we give them power.
+  - title: "Your own number"
+    body: |
+      Averages are about everybody. But you aren’t everybody. How do you get from the big number to yours?
+
+      You begin with the base rate, and then you shift it, just as you did on Wednesday. Suppose the roads in your country cost each person 170 micromorts a year. Now ask what makes *you* different.
+
+      Do you sit in a car with a belt on, or on the back of a motorcycle? Do you travel at night? How many kilometres? Who’s driving? Each of these questions pushes the number up or down, and some of them push it by a factor of five or ten. In the end, two people from the same street may be living with risks that are *fifty times* apart, and neither of them knows it.
+
+      The nice thing is that you’ll nearly always find that a few choices make up most of it. You’ll remember the eighty and the twenty from Friday. “I don’t travel between ten at night and five in the morning” is one sentence, and it may be worth more than all of the good-luck stickers on the dashboard.
+
+      And there are things that you can’t shift: your age, your genes, the place where you were born. You ought to know those, too. Not in order to be sad about it, but because of what follows. If your father and his father both had high blood pressure, then for you, the check-up isn’t a good idea. **It’s an appointment.**
+  - title: "Doctors, chances and a leaflet"
+    body: |
+      Let’s use it where most of us will need it one day: on the chair in front of the doctor.
+
+      “There’s an operation. It could help you.” At that moment, nearly everybody asks, “Is it dangerous?” And the doctor says, “Every operation has its risks.” Now you both feel that you’ve talked about it.
+
+      Ask it like this instead, in four sentences.
+
+      *“Out of 100 people like me, how many are better off after it?”*
+      *“And out of 100 people like me who **don’t** have it done, how many get better anyway?”*
+      *“Out of 100, how many does something serious happen to?”*
+      *“What happens if we wait three months?”*
+
+      The second’s the most important one, and it’s the one that’s missing in nearly every conversation. If 80 get better with the operation, that sounds wonderful. If 70 get better without it, then you’re lying down on a table for the sake of ten.
+
+      And then there’s the leaflet, the one with the side effects that’s as long as your arm. “Very common” means more than one in ten. “Common”: up to one in ten. “Uncommon”: up to one in a hundred. “Rare”: up to one in a thousand. “Very rare”: fewer than one in ten thousand. These words are laid down exactly in Europe, and hardly anyone knows. When people are asked, they think that “common” means about *half*. So they put the box back into the cupboard. **It isn’t the medicine that’s frightened them. It’s a word.**
+  - title: "When everyone takes a bit"
+    body: |
+      Some dangers look small for each person and are still enormous, because so many people carry them.
+
+      You can see it with blood pressure. There are a few people whose pressure’s sky-high. They’re in great danger, and a doctor will treat them at once. And then there are the many, millions of them, in whom it’s *a little* too high. For each of them, the risk’s hardly worth talking about. But when you add it up, **more heart attacks and strokes come from the many than from the few**. It’s simply because there are so many more of them.
+
+      The English doctor Geoffrey Rose noticed that. He called it a paradox. Something that would help the whole country a great deal offers *each single person* only very little. A bit less salt in the bread, for example. No one will ever be able to say, “That saved me.” Nobody will write a letter to say thank you. And yet somewhere, there are ten thousand people who are still sitting at the table.
+
+      It’s the reverse with the famous rescue with a helicopter. There, everybody knows whom it saved.
+
+      So there are two ways of making things safer. You can look for the few who are in great danger, and do a lot for them. Or you can shift *everybody* a tiny bit. You need both. **But the second is invisible, and so it’s always the first one to be cut.**
+  - title: "Who’s selling the fear"
+    body: |
+      Fear’s a product. Let’s take a look at the shop.
+
+      *The news.* A hundred thousand planes land safely. One doesn’t. Which one will you see? It’s not a lie. But if you’ve watched the news for a year, then you’ve got a picture of the world that’s made up entirely of exceptions.
+
+      *The seller.* First he shows you a danger that you’d never thought about. (“Do you know what’s living in your mattress?”) And then the thing against it. The more you’re afraid, the less you ask about the size.
+
+      *The politician.* “They” are coming. “They” are dangerous. A single case with a photo’s enough. How often it happens, and whether it happens any more often than with “us”, isn’t mentioned.
+
+      *The well-meaning.* “If even *one* child can be saved…” It’s the sentence with which you can justify absolutely anything, because nobody dares to say anything against it. But the thing costs something, too, in money, in time and in freedom, and somewhere else, that’s missing.
+
+      All four of them are doing the same thing. **They show you the numerator, and they don’t tell you the denominator.** “Three people died!” Out of how many? In which time? Compared with what?
+
+      It’s the question from day four of the first week. It’s also the best thing for getting to sleep that I know.
+  - title: "The danger of too much safety"
+    body: |
+      There’s another side to it. You can also be careful until there’s nothing left.
+
+      Children who are never allowed to climb don’t learn how to fall. A person who avoids everything that’s got a risk is alone in the end, and being alone is itself one of the big dangers. An old woman whose family don’t let her cook, go out or climb the stairs any more because she might fall is safe. *What for?*
+
+      And sometimes safety makes things worse. If a playground’s got only soft floors and no height, then the children go to the building site. If a helmet leads you to ride faster, then part of it’s been used up again. (By the way, a large part of the protection usually remains. Wear the helmet!)
+
+      A micromort is a price. And with a price, you don’t ask, “Is it zero?” You ask, “**What do I get for it?**“ A trip to your grandmother, two hundred kilometres there and back, costs you a certain bit of risk. You could avoid it. You could never go there again.
+
+      I don’t think that a good life’s the one with the fewest micromorts. I think that it’s the one in which they were spent on the right things. Many people have squandered thousands of them, out of laziness, on an unfastened belt, and then didn’t have the courage to spend eight on a parachute.
+  - title: "Talking to somebody who’s afraid"
+    body: |
+      And what do you do if somebody you love is afraid of the wrong thing?
+
+      You *don’t* say, “Statistically, that’s nonsense.” It’s true, and it never helped anybody. For the fear isn’t there because a number’s missing.
+
+      First ask what it is exactly. “What do you see when you think about it?” There’s nearly always a picture. A film, a story from an aunt, something from childhood.
+
+      Then **take it seriously, without agreeing with it**. “Yes, that’d be terrible.”
+
+      Then, if they want to, the ruler, in a picture. “Do you know how many planes landed today? About a hundred thousand. All over the world. *All of them.*“
+
+      Then something that they can do. Fear with nothing to do gets bigger. “Would it help if we sat by the wing?”
+
+      And don’t laugh at them for the thing with the car. You’re afraid of something silly as well. *I know somebody who can give a talk on micromorts and still checks at night to see if there’s anything under the bed.*
+
+      With yourself, by the way, it’s the same. You won’t get rid of the feeling by calculating. But you can let it sit next to you, without letting it drive.
+  - title: "The table on the fridge"
+    body: |
+      If you wanted to hang one thing up in the kitchen from today, then I’d suggest this one:
+    table:
+      columns: ["When something frightens me", "I ask"]
+      rows:
+        - ["It was on the news", "How many times did it *not* happen?"]
+        - ["“The risk has doubled”", "From what to what?"]
+        - ["“One case has been confirmed”", "Out of how many people?"]
+        - ["It’s new and nobody knows much", "What’s the route by which it could get big?"]
+        - ["Somebody wants to sell me something", "Would I be afraid of it without them?"]
+        - ["It’s old and I’m used to it", "Is it perhaps my biggest hole?"]
+        - ["Somebody else has to bear it", "Were they asked?"]
+    after: |
+      The second to last’s the most important one. All of the others protect you from too much fear. *That one protects you from too little.*
+
+      And next to it, very small: “Belt. Helmet. Net. Blood pressure. Twenty minutes.” That’s five words and a number, and in them, there are more years of life than in everything that you’ll ever see on the news.
+  - title: "A week full of chance"
+    body: |
+      Let’s look back. It was a week about the thing that nobody can know, and it’s odd how much can be said about it.
+
+      On **Monday**: chance has no memory, and it’s lumpy. On **Tuesday**: together, small risks get large, and among many people, everything happens. On **Wednesday**: first ask how common it is, and then how much better the evidence fits. On **Thursday**: chance times prize, and never put yourself out of the game. On **Friday**: there’s a country in which one day can be bigger than all the rest. On **Saturday**: there’s always somebody at the top of the list. And **today**: measure the danger, and then ask whether it’s fair.
+
+      If I had to put it all in one sentence, then it’d be this: *We can’t know what’ll happen, but we can know how big it is.* That’s less than people would like. It’s far more than they usually use.
+
+      There were seven people at the edge of this week, and I’d like you not to forget them. The gamblers in Monte Carlo. The teacher in the space shuttle. Sally Clark. The farmers with the millet. The people who carved the stone. Lucia de Berk. And a woman today, in a village four hours from the nearest hospital, who doesn’t know that she’s a number that somebody ought to be shouting about.
+
+      Next week, we’ll put the two halves together. You can read numbers now, and you know what chance can do. So we’ll ask, “**Does it work, or was it luck?**“ It’s the question of every medicine, every school, every business idea and every government programme. It begins tomorrow with a poll, and with three little words that are read out so quickly at the end that nobody hears them: *plus or minus*.
+plain:
+  - "A micromort is a chance of one in a million of dying. With it, you can put very different dangers side by side."
+  - "Fear doesn’t measure how many people die. It measures how dreadful, how new and how unfair something is."
+  - "Ask the ruler how big the danger is, and then ask yourself if it’s fair."
+  - "Close the biggest hole first. It’s usually something old, boring and familiar."
+  - "The news shows you the exceptions. Ask how many times it didn’t happen."
+terms:
+  - { term: "Micromort", meaning: "A chance of one in a million of dying." }
+  - { term: "Microlife", meaning: "Half an hour of life expectancy, used to compare habits that work slowly." }
+  - { term: "Dread risk", meaning: "A danger that frightens people especially, because it kills many at once and can’t be controlled." }
+  - { term: "Denominator", meaning: "The number under the line. For any danger, it’s how many people or journeys it’s out of." }
+questions:
+  - { q: "Why did more people die on American roads after September 2001?", a: "Because many took the car instead of the plane. On long journeys, that’s far more dangerous for each kilometre." }
+  - { q: "What two questions does the stomach ask about a danger, according to Slovic?", a: "How dreadful is it? And how unknown is it? The number of dead hardly matters to it." }
+  - { q: "Two dangers have the same number of micromorts. Can one still be worse than the other?", a: "Yes. It matters if people chose it themselves, if they get the benefit from it, and if it wipes out a whole community at once." }
+  - { q: "Why is “If it saves even one child…” not enough as an argument?", a: "Because everything costs something. The money, time or freedom may be missing somewhere else, where it would have saved more." }
+  - { q: "What should you look at first if you want to live more safely?", a: "The largest risks that you take every day and no longer notice, such as blood pressure, the road, smoking and too little movement." }
+recall:
+  - { prompt: "Which animal kills the most people, and why does it frighten us so little?", answer: "The mosquito, through malaria. It’s familiar, has no face and kills one here and one there." }
+  - { prompt: "What does “ageing 29 hours a day” mean?", answer: "Somebody who smokes a packet a day loses about five hours of life expectancy each day, on top of the 24 that go by for everyone." }

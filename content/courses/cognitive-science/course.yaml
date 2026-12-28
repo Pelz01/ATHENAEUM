@@ -1,0 +1,15 @@
+id: cognitive-science
+version: 1
+title: Cognitive science
+question: How much of what I know is in my own head?
+about: "Cognitive science is the study of the mind by several fields at once: psychology, computing, philosophy, linguistics, anthropology and brain research. Metacognition looked at your thinking from the inside. This course looks at how the machinery works. Week one is about the parts: seeing, attention, memory and ideas. Week two watches them at work, in problems, quick judgements, feelings and small children. Week three goes outside the head, to notebooks, crews, hands and cultures, and then back in."
+book:
+  source: knowledge-illusion-book
+  plan:
+    - "Week 1: read the first third."
+    - "Week 2: read the second third."
+    - "Week 3: finish the book. It goes with this week best of all."
+weeks:
+  - { week: 1, title: What a mind is made of, question: "What is going on in there that I never notice?", faculty: Science and Technology, connects: "computing, medicine and language" }
+  - { week: 2, title: How a mind works things out, question: "How do I get from what I see to what I do?", faculty: Science and Technology, connects: "business, politics and bringing up children" }
+  - { week: 3, title: Outside the head, question: "Where does my mind stop?", faculty: Philosophy, connects: "anthropology, navigation and design" }

@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import { EDITIONS, LESSONS, SOURCES } from '../lib/curriculum'
+import { useEffect, useState } from 'react'
+import { EDITIONS, LESSONS, place, readLesson, SOURCES } from '../lib/curriculum'
 import { lessonText } from '../lib/content'
 import { useAll } from '../lib/hooks'
 import { SourceLine } from '../ui/bits'
@@ -26,12 +26,15 @@ const Glossary = () => <div className="stack"><p>Every new word from the lessons
 /** Ignores accents and tone marks, so “imo” finds “ìmọ̀”. */
 const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[’‘]/g, "'").replace(/\*/g, '').toLowerCase()
 export function Search() {
-  const [q, set] = useState('')
+  const [q, set] = useState(''), [texts, setTexts] = useState<Map<string, string>>()
+  // Searching looks inside every lesson, so they are all fetched here. One that can't be fetched is left out and mentioned.
+  useEffect(() => { void Promise.allSettled(LESSONS.map(async (l) => [l.id, plain(lessonText(await readLesson(l.id)))] as const)).then((r) => setTexts(new Map(r.flatMap((x) => (x.status === 'fulfilled' ? [x.value] : []))))) }, [])
+  const missing = texts && texts.size < LESSONS.length
   const notes = useAll('notes') ?? [], attempts = useAll('attempts') ?? []
   const n = plain(q.trim())
   const hit = (...s: string[]) => s.some((x) => plain(x).includes(n))
-  const res = n.length < 2 ? [] : [
-    ...LESSONS.filter((l) => hit(lessonText(l))).map((l) => ({ k: `Week ${l.week}, day ${l.day}`, t: l.title, d: l.question, h: `#/lesson/${l.id}` })),
+  const res = n.length < 2 || !texts ? [] : [
+    ...LESSONS.filter((l) => texts.get(l.id)?.includes(n) ?? hit(l.title, l.question, l.why)).map((l) => ({ k: place(l), t: l.title, d: l.question, h: `#/lesson/${l.id}` })),
     ...EDITIONS.filter((e) => hit(e.title, e.body, e.subject, e.word.term)).map((e) => ({ k: 'Short piece', t: e.title, d: e.subject, h: `#/library/edition/${e.id}` })),
     ...SOURCES.filter((s) => hit(s.title, s.author, s.note)).map((s) => ({ k: 'Source', t: s.title, d: s.author, h: '#/library/sources' })),
     ...notes.filter((x) => hit(x.words, x.comment, x.source)).map((x) => ({ k: 'Something you wrote', t: x.words.slice(0, 90), d: x.source, h: '#/saved' })),
@@ -41,7 +44,7 @@ export function Search() {
     <div className="page stack">
       <h1>Search</h1>
       <div className="field"><label htmlFor="q">A word or an idea</label><input id="q" type="search" value={q} onChange={(e) => set(e.target.value)} /></div>
-      {n.length > 1 && <p role="status" className="soft">{res.length ? `${res.length} found` : 'Nothing found. Try a shorter word.'}</p>}
+      {n.length > 1 && (texts ? <p role="status" className="soft">{res.length ? `${res.length} found` : 'Nothing found. Try a shorter word.'}{missing && ' Some lessons couldn’t be searched, because they haven’t been saved on this device yet.'}</p> : <p className="soft">Looking through the lessons…</p>)}
       {res.length > 0 && <ul className="list">{res.map((r, i) => <li key={i}><p className="soft small">{r.k}</p><a href={r.h}><strong>{r.t}</strong></a><p>{r.d}</p></li>)}</ul>}
     </div>
   )

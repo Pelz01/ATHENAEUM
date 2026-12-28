@@ -2,7 +2,7 @@ import { z } from 'zod'
 
 const id = z.string().regex(/^[a-z0-9-]+$/)
 /** Every name here needs a drawing in src/ui/Figures.tsx; the types make sure of it. */
-export const FIGURE_NAMES = ['bicycles', 'knowing', 'fridge', 'buckets', 'panning', 'neptune', 'converge', 'steps', 'calibration', 'forgetting', 'dk', 'ladder', 'stakes', 'flip', 'compound'] as const
+export const FIGURE_NAMES = ['bicycles', 'knowing', 'fridge', 'buckets', 'panning', 'neptune', 'converge', 'steps', 'calibration', 'forgetting', 'dk', 'ladder', 'stakes', 'flip', 'compound', 'blindspot', 'mullerlyer'] as const
 export type FigureName = (typeof FIGURE_NAMES)[number]
 
 const Part = z.strictObject({
@@ -21,14 +21,17 @@ export const LessonSchema = z.strictObject({
   title: z.string(), question: z.string(), why: z.string(), minutes: z.number().int(), sources: z.array(id).min(1),
   parts: z.array(Part).min(3),
   plain: z.array(z.string()).min(3), terms: z.array(Term).min(1),
-  questions: z.array(z.strictObject({ q: z.string(), a: z.string() })).min(2).max(4),
+  questions: z.array(z.strictObject({ q: z.string(), a: z.string() })).min(2).max(6),
   /** Brought back on later days, on the first page. */
   recall: z.array(z.strictObject({ prompt: z.string(), answer: z.string() })).min(1),
 })
+/** What lists and the first page need to know about a lesson. The rest is fetched when the lesson is opened. */
+export const HEAD = ['id', 'week', 'day', 'title', 'question', 'why', 'minutes', 'terms'] as const
+export const HeadSchema = LessonSchema.pick({ id: true, week: true, day: true, title: true, question: true, why: true, minutes: true, terms: true })
 export const CourseSchema = z.object({
   id, version: z.number().int(), title: z.string(), question: z.string(), about: z.string(),
   book: z.object({ source: id, plan: z.array(z.string()) }),
-  weeks: z.array(z.object({ week: z.number().int(), question: z.string(), faculty: z.string(), connects: z.string() })),
+  weeks: z.array(z.object({ week: z.number().int(), title: z.string(), question: z.string(), faculty: z.string(), connects: z.string() })),
 })
 export const SourceSchema = z.object({
   id, author: z.string(), title: z.string(), year: z.string(), kind: z.enum(['paper', 'article', 'book', 'talk', 'primary text']),
@@ -44,6 +47,7 @@ export const ProgrammeSchema = z.object({
 export const EditionSchema = z.array(z.object({ id, subject: z.string(), title: z.string(), body: z.string(), challenge: z.string(), carry: z.string(), word: z.object({ term: z.string(), meaning: z.string() }), source: z.string().optional() }))
 
 export type LessonT = z.infer<typeof LessonSchema>
+export type HeadT = z.infer<typeof HeadSchema>
 export type SourceT = z.infer<typeof SourceSchema>
 export type EditionT = z.infer<typeof EditionSchema>[number]
 

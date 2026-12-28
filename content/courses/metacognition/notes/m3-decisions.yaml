@@ -4,8 +4,8 @@ day: 4
 title: Wise, or lucky?
 question: Was I wise, or was I lucky?
 why: "Good decisions sometimes end badly, and foolish ones sometimes end well. If you judge only by how things turned out, you'll learn the wrong lessons. Today you'll see how to judge a decision, and how to make better ones."
-minutes: 21
-sources: [baron-hershey-1988, premortem, planning-fallacy]
+minutes: 25
+sources: [baron-hershey-1988, premortem, planning-fallacy, van-dongen-2003]
 parts:
   - title: Two drivers
     body: |
@@ -177,6 +177,36 @@ parts:
       1. What did I know at the time, and what could I have found out easily?
       2. Did I do what a sensible person would have done with that?
       3. How much of what happened next was luck?
+  - title: What state are you in?
+    body: |
+      We've talked about the odds, the boxes and the outside view. All of that assumes that somebody's at home to use them. So here's a question that's hardly ever asked before a big decision: *how are you today?*
+
+      In 2003, Hans Van Dongen and his colleagues published a study with 48 healthy adults in a laboratory. Some of them could spend eight hours in bed each night, for two weeks. Others had six hours. Others had four. (One more group had to stay awake for three nights.) Every day, they did tests of attention and memory. And they said how sleepy they felt.
+
+      For the people with four hours, and for those with six, the tests got **worse day after day**, for the whole two weeks. It piled up, like a debt. By the end, the researchers said, nights of six hours or less had done as much damage as going *up to two whole nights* without any sleep. And six hours is what many of us call a normal night.
+
+      But that isn't the reason why this study is in a course about knowing yourself. Look at the other half of it.
+
+      They'd been asked every day how sleepy they were. For the first few days, they said that they felt sleepier. After that, the answers hardly rose any more. They felt that they'd got used to it. **The tests went on falling, and the feeling had stopped reporting it.**
+
+      It's the bicycle again, in its most dangerous form. A tired mind is bad at many things, and one of the things that it's bad at is *noticing that it's tired*. “I'm fine, I'm used to it” is exactly what somebody would say who wasn't.
+  - title: Rules for a mind that can't see itself
+    body: |
+      If you can't trust the feeling, what can you trust? You can trust **facts about the situation**, since these don't depend on how you feel. How many hours did I sleep, really, on each of the last four nights? When did I last eat? Did somebody insult me an hour ago? Is it after eleven?
+
+      It isn't only about sleep. Anger works in the same way. When you're furious, you don't think, “I'm furious, so my judgment is poor.” You think, “At last I see him clearly.” It's the same with great excitement, with fear, and with being newly in love. *Each of these states feels like seeing, and not like a state.*
+
+      So make a few rules on a calm day for the person that you'll be on a bad one. Here are some that people use.
+
+      1. **No large decisions after a certain hour.** If it's a good idea at midnight, it'll be a good idea at nine in the morning.
+      2. **No answer to an angry message on the same day.** Think about what you'd say, as rudely as you like, and then go to bed.
+      3. **When somebody hurries you, slow down.** “Only today” is often there precisely because a rested person would say no.
+      4. **After several bad nights, put off what can't be undone.** The rest can go ahead.
+      5. **Ask someone who can see you.** “Do I seem all right to you?” Other people notice that you're tired days before you do. The hard part is to believe them.
+
+      Ulysses knew this. He was going to sail past the Sirens, whose singing made sailors steer onto the rocks. He didn't say, “I'm strong, I won't listen.” He had himself tied to the mast *beforehand*, and told his men not to untie him, whatever he said. It's a very old piece of wisdom about yourself. **The person who makes the rule should be the one who's thinking clearly.**
+
+      It also belongs in the way that you look back. When a decision went badly, you now know to ask, “What did I know at the time?” Add one more question: “And what sort of night had I had?” Sometimes there was nothing wrong with your method. It was just that nobody was at home.
   - title: Being fair to other people
     body: |
       We've been talking about your own decisions. But outcome bias does its worst work when we judge others.
@@ -220,6 +250,8 @@ plain:
   - "Expected value: multiply how good it would be by how likely it is, then take away the cost."
   - "Never take a bet that could finish you, however good the average looks."
   - "Before you commit, imagine that it has already failed, and ask what happened."
+  - "Too little sleep makes you worse day after day, and you stop feeling it. Go by the hours you slept, not by how you feel."
+  - "Make rules on a calm day for the person you'll be on a bad one."
 terms:
   - { term: Outcome bias, meaning: "Judging a decision by how it turned out, and not by what could be known when it was made." }
   - { term: Expected value, meaning: "What a choice would bring in on average if you could repeat it many times." }
@@ -234,6 +266,9 @@ questions:
     a: "Nobody wants to be the one who spoils the mood. When the failure is treated as a fact, raising a worry becomes helpful and not disloyal. People also give more detailed reasons for something certain than for something possible."
   - q: Someone has spent five years on a business that's losing money, and says, “I can't stop now.” What could you ask?
     a: "“If you weren't already in it, would you start it today?” The five years are gone whatever they decide. The only choice left is about the next year."
+  - q: "You've slept five hours a night for two weeks and feel quite used to it. Is it a good evening to sign a contract?"
+    a: "Wait, if you can. In the sleep study, people's results went on falling for two weeks while they said that they felt only a little sleepier. Feeling used to it doesn't show that you're all right. Go by the hours."
 recall:
   - { prompt: "What is outcome bias, and which box in the table is the most dangerous?", answer: "Judging a decision by its result. The most dangerous box is a bad decision that turned out well, because it feels like skill and you'll do it again." }
   - { prompt: "How do you hold a pre-mortem?", answer: "Before you begin, imagine that it's a year from now and the plan has failed completely. Then explain what happened." }
+  - { prompt: "In the two-week sleep study, what happened to people's results, and to how sleepy they felt?", answer: "With four or six hours, their results got worse every day. Their feeling of sleepiness rose at first and then nearly stopped rising, so they didn't notice how far they'd fallen." }

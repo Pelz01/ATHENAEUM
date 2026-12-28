@@ -1,0 +1,285 @@
+id: st-experiment
+week: 3
+day: 3
+title: "A coin and a sealed envelope"
+question: "How do you find out what really works?"
+why: "You can’t go back and live the same week twice, once with the medicine and once without. So people had to invent something that comes close. It’s a very simple idea, it’s saved millions of lives, and it’s shown again and again that good, clever, well-meaning people were wrong."
+minutes: 23
+sources: [art-of-statistics-book, meier-polio, polio-vaccine, cast-1991, scared-straight, scared-straight-review, streptomycin-trial, cohen-dupas, kremer, deworming-debate, tuskegee, kano-trial, open-placebo]
+parts:
+  - title: "The summer that nobody went swimming"
+    body: |
+      In the early 1950s, American parents were afraid of the summer. That was when polio came. One day, a child had a temperature and a stiff neck, and a week later, it couldn’t move its legs. Some couldn’t breathe any more and lay in an iron tube that did it for them. Swimming pools were closed. Mothers kept their children indoors in the heat.
+
+      In 1952 alone, there were more than 50,000 cases in the country.
+
+      Then a doctor called Jonas Salk had a vaccine. It looked good in the laboratory. It had looked good in a few thousand children.
+
+      *So why not simply give it to everybody at once?* Just imagine that you’re the father of a five-year-old. It’s April, and summer’s coming.
+
+      Because nobody knew if it worked. Nearly twenty years earlier, there’d been two other vaccines against polio. They’d been given to thousands of children. They didn’t help, and some of the children had caught the illness **from the vaccine**.
+
+      “We think so” wasn’t enough. “It makes sense” wasn’t enough. But how do you find out? Today, we’ll go through how they did it, since it’s one of the best things that human beings have ever come up with.
+  - title: "Just giving it and looking"
+    body: |
+      The first idea that everyone has goes like this. “Let’s vaccinate the children and see whether there’s less polio afterwards.”
+
+      What’s wrong with it? Polio went up and down by itself. There’d been over 50,000 cases in 1952, and in 1953, there were only about 35,000. *Nobody had done anything.* If they’d begun to vaccinate that spring, then people would’ve put up a statue to a vaccine that might have been water.
+
+      You know this one. **Before and after isn’t enough.** The world goes on turning in between.
+
+      “Then let’s vaccinate New York and compare it with Chicago!” But one city can be hit badly in the same summer in which another’s spared.
+
+      “Then we’ll vaccinate everyone who wants it, and compare them with those who don’t!” That sounds fair. And here comes something that surprises everybody. *Who says yes?* Mostly the parents with more money and more education. And polio, oddly enough, hit **exactly those children harder**. Poor children had usually met the virus as babies, while they were still protected by their mother’s blood. The clean children met it later, and it threw them to the ground.
+
+      So the ones who were vaccinated would’ve been in *greater* danger to begin with. A vaccine that worked could have looked useless.
+  - title: "The coin"
+    body: |
+      What do you do, then? You need a second group that’s like the first in **everything**. In money, age, cleanliness, district, courage, and in a thousand things that you haven’t even thought of.
+
+      You can’t pick it. You’d forget something. You’d put the pale child, without noticing it, into the group that you had more hope for.
+
+      So *don’t pick*. Throw a coin.
+
+      For each child whose parents have said yes: heads or tails. Heads gets the vaccine. Tails gets the same little injection, in the same bottle, with nothing in it but salt water.
+
+      Do you see how clever that is? The coin doesn’t know who’s rich. It doesn’t know who’s sickly. It doesn’t know about the thing in the blood that’ll only be discovered in fifty years’ time. So it shares *all* of it out about equally, **even what nobody knows about**. No calculation in the world can do that. You remember last Sunday but one: “You can only hold still what you’ve thought of.” The coin holds everything still.
+
+      If there’s a difference after that, then there are only two explanations left. Either it was the vaccine. Or it was chance. And with chance, you know your way around by now. You ask the boring lawyer.
+  - title: "The envelope"
+    body: |
+      The second idea’s just as important. **Nobody may know what it was.**
+
+      Not the child, not the parents. Otherwise, one mother says, “We’ve been vaccinated, off you go to the pool!”, and the other keeps her child at home.
+
+      *Not the doctor, either.* That’s what people forget. Polio wasn’t always easy to recognise. A child has a fever and a weak leg. Is it polio, or the flu? If the doctor knows that it’s been vaccinated, then he says, “It’s probably flu.” If he knows that it hasn’t been, he says, “That’s polio.” He isn’t lying. He’s just human. You saw that in the hospital in The Hague.
+
+      So there was only a number on every bottle. The key was locked away. That’s called **double-blind**: neither side knows.
+
+      It’s an odd kind of honesty, isn’t it? People hide something from themselves, on purpose, so that they can’t fool themselves. You’ll hardly find a more modest idea in all of science. *We’re so clever that we know that we mustn’t be allowed to know it.*
+  - title: "Nearly two million children"
+    body: |
+      In the spring of 1954, it began. It was the largest medical experiment that there’d ever been. Around 1.8 million children took part, in 44 states. They were called the *Polio Pioneers*, and each of them got a badge.
+
+      They’d quarrelled about it beforehand. In many places, they didn’t want to throw a coin. “You can’t give children salt water!” So there, only the second class was vaccinated, and they were compared with the first and the third. In the other places, it was done with the coin and the envelope.
+
+      Then it was summer, and people waited.
+
+      Here’s what came out in the places with the coin:
+    table:
+      columns: ["Group", "Children", "Cases for every 100,000"]
+      rows:
+        - ["Vaccinated", "200,745", "28"]
+        - ["Salt water", "201,229", "71"]
+        - ["Didn’t want to take part", "338,778", "46"]
+    after: |
+      *28 against 71.* When it was announced on 12 April 1955, church bells were rung. People wept in the street.
+
+      And now look at the third line. It’s the prettiest thing in the table. The children who’d said **no** had fewer cases than the ones with salt water, 46 against 71! That’s not because salt water makes you ill. It’s what I told you earlier. *Those who say yes are different from those who say no.*
+
+      If they’d simply compared the vaccinated with the ones who’d refused, it would’ve been 28 against 46. It would’ve seemed only half as good as it was.
+  - title: "What happened next"
+    body: |
+      I’d like to leave it there, with the bells. But a lesson about honesty can’t leave out the next page.
+
+      Only two weeks later, reports came in. Children were getting polio *just after the vaccination*, and it began in the arm that they’d been injected in. One of the companies, Cutter, had made a mistake in production. In some of the bottles, the virus was still alive. It caused **260 cases, and 11 people died**.
+
+      The experiment had been right. The vaccine worked. But the experiment had tested *those* bottles, from *that* time. What came out of a factory later was another question.
+
+      They stopped everything, found the mistake and tightened the rules. Then they went on. A few years after that, polio had nearly vanished from the country.
+
+      And today? In August 2020, Africa was declared free of the wild virus. **Nigeria had been the last country.** It took a gigantic amount of work. Women went from house to house, year after year, and some of them were killed while they were doing it.
+
+      A coin in 1954 is in that story, too. Without it, nobody would’ve known if it was worth walking up to that door.
+  - title: "The pills that made such good sense"
+    body: |
+      “But if you *understand* how something works, then you surely don’t need to test it any more!” I’d like to tell you why that’s one of the most dangerous sentences there is.
+
+      After a heart attack, some people have extra beats, a stumbling of the heart. It was known that people who stumble like that die more often. And there were pills that stopped the stumbling. *So: give them the pills.* It’s completely logical. You could even see on the monitor how it got better. Doctors prescribed it hundreds of thousands of times.
+
+      In the late 1980s, some of them wanted to have proof, and they threw the coin. Some doctors were furious. “You can’t withhold this from people! It’d be unethical!”
+
+      There were 1,498 patients. After ten months, they had to stop. Of those with the dummy pill, 26 had died. Of those with the real one, **63**.
+
+      *The monitor had got better, and the people had died.*
+
+      The doctors who’d prescribed it weren’t bad doctors. They’d understood how it worked, and they’d seen it getting better with their own eyes. They were lacking only one thing: the other group. There’s nobody lying next to each patient who’s had the other pill. **You can only see what you’ve done. You can’t see what would’ve been.**
+  - title: "Scaring children straight"
+    body: |
+      It isn’t only about medicine. In the 1970s, somebody in America had an idea that everyone found convincing. *You take young people who are getting into trouble to a prison.* Men with life sentences shout at them. “Do you want to end up like me? Do you know what they’ll do to you in here?” The youngsters cry. There was a film about it, and it won an Oscar.
+
+      People were enthusiastic. It cost almost nothing. Afterwards, most of the teenagers behaved well. *Of course it works!*
+
+      Then some people did it with a coin. Some of the youngsters went to the prison, and some, chosen by lot, didn’t. The experiments were put together later on. The result: those who’d been there committed **more** crimes afterwards than the ones that they’d done *nothing at all* with.
+
+      Think about the film. It wasn’t faked. Most of those teenagers really did stop. But most teenagers *stop by themselves*. You can’t see that if you’ve only got a camera and no second group.
+
+      Nobody knows exactly why it did harm. Perhaps they’d found the men impressive. Whatever it was, there were people with good hearts who drove children to prison in buses for years, and it’d have been better if they’d bought them an ice cream.
+
+      **Meaning well isn’t a measurement.**
+  - title: "Why the other group gets better, too"
+    body: |
+      When you give people a pill with nothing in it, a lot of them feel better. That’s called the *placebo effect*, and there’s a great deal of nonsense talked about it. So let’s take it apart.
+
+      Suppose that 40 out of 100 with a dummy pill get better. “The mind heals 40 per cent!” No. For most of the 40, there are far more boring reasons.
+
+      *They’d have got better anyway.* Most things pass.
+      *They came on their worst day.* You know it from the first course: after the worst day, there usually comes a better one.
+      *They’re being polite.* “Oh yes, doctor, much better, thank you!”
+      *They’re being looked after.* Somebody’s asking them every week how they are.
+
+      And then there’s a rest, and it’s real. With pain, nausea and tiredness, expecting something changes what you feel. In one study, patients with bowel trouble were told quite openly, “These pills are made of sugar.” They felt better than those who’d got nothing at all! (It was a small study with 80 people, and they knew what they’d been given, so be careful with it.) A tumour, on the other hand, or a broken leg, or malaria doesn’t care what you’re expecting.
+
+      That’s exactly why there’s salt water in the other bottle. The question’s never, “Do people feel better after it?” They nearly always do. **It’s, “Do they feel better than with nothing that looks like something?”**
+  - title: "The first envelope"
+    body: |
+      Who was the first to do it like that? You already know him. It was Austin Bradford Hill, the man with the cigarettes.
+
+      After the war, there was a new medicine against tuberculosis, streptomycin. Britain had hardly any money, so there was only a little of it. It wasn’t enough for everybody. *Who should get it?*
+
+      Hill saw that the shortage was also a chance. If it isn’t enough for everyone anyhow, then the fairest thing is to draw lots. **And if you’re drawing lots already, then you can find out if it works.** He had the letters S and C written on cards, and put them in sealed envelopes. As soon as a patient had been accepted, the envelope was opened. Not before! For if the doctor had known beforehand, “The next one won’t get anything”, then he might’ve sent the nice young mother home again and told her to come back on Thursday.
+
+      The results came out in 1948. After six months, 4 out of 55 with streptomycin had died, and 14 out of 52 without it. It worked. But it also came out that after a while, many of the germs no longer took any notice of the medicine. It was one of the first times that people had seen that so clearly.
+
+      Since then, hundreds of thousands of studies have been done like that. Nearly every tablet that you’ve ever swallowed has been through an envelope.
+  - title: "“Free things aren’t valued”"
+    body: |
+      Let’s go to Kenya, for one of the best uses of it has nothing to do with pills.
+
+      *Mosquito nets.* There was a big quarrel about them. One side said, “You’ve got to give them away. The poorest can’t pay.” The other said, “People don’t value what’s free. They’ll use them for fishing! They ought to pay at least a small amount, and then they’ll look after them.”
+
+      Both sound sensible. People had been arguing about it for years, with stories. “In my village, I once saw…”
+
+      Two economists, Jessica Cohen and Pascaline Dupas, threw a coin. In some clinics for pregnant women, the nets were free. In others, they cost a bit, up to 60 cents.
+
+      At 60 cents, the number of women who took one fell by **60 percentage points**. For sixty cents!
+
+      And did those who’d paid use the net more often? No. *There was no difference.* Those who’d been given it slept under it just as much.
+
+      One experiment, and a quarrel that had lasted for years was much clearer than before. It isn’t settled for everything. It was nets, in one part of Kenya, for pregnant women. But look at what had been missing the whole time. It wasn’t goodwill. It wasn’t intelligence. **Nobody had simply looked.**
+  - title: "Schools, worms and a big argument"
+    body: |
+      Michael Kremer began to do that in Kenya in the 1990s. He was a young economist who’d been a teacher there. He wanted to know what helps children to learn, and he started in a way that nobody had before: with a lottery between schools.
+
+      *New textbooks?* Hardly any difference, except for the best pupils. The books were in English, and for most of the children, that was their third language.
+
+      *Pills against worms?* There, something happened. In the schools with the pills, the children missed fewer days. And in the schools **nearby**, too, because fewer worms were being passed on. It was one of the cheapest ways of getting children into school that anybody had ever found.
+
+      In 2019, he was given the Nobel Prize, along with Esther Duflo and Abhijit Banerjee, for this way of working.
+
+      But now comes the part that I like. Years later, other researchers got hold of the data and calculated everything again. They found mistakes. The effect on the days in school became smaller or bigger, *depending on how you calculated it*. There was a fight that went on for months. It was called the “worm wars”. It still isn’t completely settled how much the pills do for school. That they get rid of worms is.
+
+      That’s how it ought to look. **Nobody’s too famous to be checked.** Not even someone who’s got the prize for checking.
+  - title: "Half and half, one after the other"
+    body: |
+      Sometimes people say, “We can’t draw lots. In the end, *everybody’s* got to have it!” There’s a lovely way out of that, and it was used with the pills against worms.
+
+      You haven’t got enough money, staff or lorries to begin everywhere on the same day anyhow. Something or other has to come first. So let the lot decide **the order**. This year, 25 schools. Next year, another 25. The year after that, the rest. In the end, everybody’s got it, and nobody’s been left out for ever.
+
+      And in the first year, you’ve got what you need: schools with it and schools *still without* it, and it was only chance that made the difference.
+
+      It isn’t even less fair than usual. Quite the reverse. Normally, the ones to go first are the schools where the minister’s cousin is the head, or those near a tarred road. The lot hasn’t got a cousin.
+
+      You can use it everywhere where something new’s being brought in bit by bit. A new till in twelve branches. A new timetable. A training course for forty members of staff. You’d have done it one after the other in any case. **It costs you nothing but a hat with slips of paper in it, and in return, you’ll know in the end whether it was worth it.** I’ve hardly ever heard of anybody doing it. Most people begin with the branch that they like best, and then they’re pleased that it’s going so well there.
+  - title: "What a coin can’t do"
+    body: |
+      I don’t want to sell you a new religion. The coin’s got its limits, and you should know them.
+
+      **You can’t toss a coin for everything.** Smoking. Wars. Divorce. The climate. We’ve only got one earth, and there isn’t a second with salt water in it.
+
+      **What works there needn’t work here.** The nets were in Kenya. Would it be the same in Kano? Probably, for mosquitoes and mothers are alike in many ways. But “probably” is a judgement. It isn’t a result.
+
+      **It tells you *that*, and not *why*.** You know that the prison visits did harm. You don’t know what it was.
+
+      **It only sees what you measured.** If nobody asked if the children had nightmares afterwards, then it isn’t in the table.
+
+      **It’s often too short.** Six months. And after ten years?
+
+      **It gives you the average.** “On the whole, it helps.” Perhaps it helps half of them a lot and harms the other half.
+
+      An old joke among researchers goes like this. Has anybody ever shown with a coin that *parachutes* help when you’re jumping out of a plane? No. So there’s no proof! The answer: if an effect’s so huge that you can see it from the ground, then you don’t need a coin. **You need it for everything that’s in between**, and that’s nearly everything we quarrel about.
+  - title: "When people were used"
+    body: |
+      And now for the dark side. An experiment gives power to people who know something over people who don’t.
+
+      From 1932, American health officials observed about four hundred black men in Tuskegee, Alabama, who had syphilis. They didn’t tell them what they had. They said, “You’ve got bad blood.” From the 1940s on, there was penicillin, and it cured the illness. *They didn’t get any.* The officials wanted to see how it went on. It lasted **forty years**, until somebody took it to the newspapers in 1972. By then, a number of them had died of it, and some of their wives and children had it, too.
+
+      And closer to home. In 1996, there was a terrible epidemic of meningitis in the north of Nigeria. An American company, Pfizer, came to Kano and tested a new medicine on about 200 children. Some of them died, and some were left with lasting damage. Families said later that nobody had explained to them that it was *an experiment*. The company denied having done anything wrong. In 2009, it agreed to pay 75 million dollars in a settlement with the state of Kano.
+
+      When health workers came with the polio vaccine a few years later, many people in the north said no. *“We remember.”* It was one of several reasons why it took so long there.
+
+      You see what gets broken by something like that. **It isn’t only the children who were hurt. It’s every honest coin that comes afterwards.**
+  - title: "The rules that came of it"
+    body: |
+      Out of these stories, rules have come, and you can demand them if anybody ever asks you or your child to take part in a study.
+
+      *You’ve got to be told that it’s a study.* In your language, in words that you understand.
+      *You’re allowed to say no*, and you’ll be treated just as well.
+      *You’re allowed to stop at any time.*
+      *The coin’s only allowed if nobody knows which is better.* If it’s already clear that the one helps, then you mustn’t withhold it from the others. The other group then gets the best thing that there’s been up to now, and not nothing.
+      *Somebody from outside keeps an eye on it*, and stops it if one side’s doing much worse. (That’s how it was with the heart pills.)
+      *The results have to be published*, even if they’re disappointing.
+
+      When you know these rules, taking part in a study is a good thing. You may get something new early. You may not. But you’ll be doing what the Polio Pioneers did. *You’re answering a question that somebody else’s child will need the answer to.*
+
+      And if somebody says to you, “Just sign here, it’s only a formality”, then get up and go.
+  - title: "Your phone does it all day"
+    body: |
+      You take part in experiments, by the way. All the time. Nobody asks you.
+
+      A shop on the internet wants to know if a green button sells more than a blue one. It doesn’t ask any experts. It shows green to half of the visitors and blue to the other half, *by lot*. After a day, it knows. It’s called an **A/B test**. Big companies have thousands of them going on at once. Every colour, every word and every red dot on your screen has won against another one.
+
+      It’s the same tool as in 1954. With that, people ended an illness. With this, they’re finding out what keeps you scrolling for four more minutes.
+
+      *A tool doesn’t ask what it’s for.* The question that they toss the coin about is always “What gets people to stay longer?”, and hardly ever, “How do they feel afterwards?” It’s not in the table because nobody measured it.
+
+      But you can take the tool back. You’ve got a shop, a stall, a page. Which picture brings in more people? Don’t argue about it. Show one on the even days and the other on the odd ones. Which opening line gets more replies? Send twenty of the one and twenty of the other, by lot. You learned on Monday how big the cloud is, so don’t get carried away over 6 against 4.
+  - title: "You, as an experiment of one"
+    body: |
+      You can even do it on yourself, and it’s the only way of finding out what’s true for **you** and not only on average.
+
+      “I sleep worse when I’ve had coffee in the afternoon.” Do you? You *believe* it. And on the days when you’ve drunk it, you lie there and wait for it.
+
+      So get somebody to help you. Have two packets of coffee, one with and one without caffeine, marked A and B. Only your friend knows which is which. For four weeks, a coin decides each day. In the morning, you give your sleep a mark in your head, or your watch does it for you. *Only at the end* does your friend tell you.
+
+      It’s a bit mad. But it works for a surprising number of things: caffeine, a certain food, a cream, a pillow, a tablet that you’ve been taking for years without knowing if it does any good. (With medicines that a doctor’s prescribed, only do it with them!) Doctors do this, too. It’s called an *N-of-1 trial*.
+
+      It works for things that come back quickly and pass quickly. It doesn’t work for things that take years.
+
+      Most people will never do it. But even the thought helps. When you say, “That does me good”, ask yourself, “*Would I notice it with my eyes closed?*“
+  - title: "The question for everything"
+    body: |
+      I’d like to give you one single question from today. You can put it to any success story, whether it’s a school, a diet, a prayer, a boss or a government.
+
+      “**What happened to the ones who didn’t get it?**“
+
+      “Ninety per cent of our graduates find a job!” *And those who weren’t accepted?*
+      “After our training, turnover rose by 12 per cent!” *And in the branches without the training?*
+      “Since we’ve been beating them, they’ve been behaving.” *And the ones who aren’t beaten?*
+      “I took it, and after a week, I was well!” *And those who had nothing but a week?*
+
+      Nobody’s prepared for it. You ask it in a friendly way, and it goes quiet. Not because they’re cheating. They’ve simply never looked over there. There’s no photo of the other group. They didn’t come to the party. They haven’t got a badge.
+
+      In 1954, there were 201,229 children who were given salt water. They didn’t get any protection. A hundred and forty-two of them got polio, *and they’d held out their arms for it*. Without them, we wouldn’t know anything. When people talk about that vaccine, they talk about Salk. I think of the ones with the wrong bottle.
+
+      Tomorrow, we’ll look at a thing that sounds like a swindle and isn’t. A treatment’s better for women. It’s better for men. *And it’s worse for people.*
+plain:
+  - "To know whether something works, you need a second group that’s alike in everything but that one thing."
+  - "A coin shares out even what nobody knows about. That’s why drawing lots beats every clever choice."
+  - "Neither the patients nor the doctors should know who’s got what, because expecting something changes what we see."
+  - "Something can make perfect sense, look better on the monitor, and still do harm."
+  - "For any success story, ask what happened to the ones who didn’t get it."
+terms:
+  - { term: "Randomised trial", meaning: "An experiment in which chance decides who gets the treatment and who doesn’t." }
+  - { term: "Control group", meaning: "The people who don’t get the new thing, so that you can see what would’ve happened without it." }
+  - { term: "Double-blind", meaning: "Neither those who take part nor those who judge the result know who got what." }
+  - { term: "Placebo", meaning: "Something that looks like the treatment but has nothing in it." }
+questions:
+  - { q: "Why wasn’t it enough to compare the vaccinated children with those whose parents had said no?", a: "Because the two groups were different from the start. Children whose parents said yes were at greater risk of polio, so the vaccine would’ve looked weaker than it was." }
+  - { q: "What can a coin do that a careful researcher choosing the groups can’t?", a: "It shares out everything about equally, including things that nobody’s thought of or can measure." }
+  - { q: "The extra heartbeats got fewer with the pills. Why did they do harm all the same?", a: "The extra beats were only a sign that stood in for what mattered. The pills improved the sign, and more people died." }
+  - { q: "Some teenagers visited a prison and then stopped getting into trouble. Why doesn’t that show that it works?", a: "Most teenagers stop by themselves. Compared with a group chosen by lot who hadn’t gone, the visitors committed more crimes." }
+  - { q: "When is it wrong to toss a coin over a treatment?", a: "When it’s already known which is better, or when people haven’t been told and haven’t agreed." }
+recall:
+  - { prompt: "What were the numbers in the places with the coin in 1954?", answer: "28 cases for every 100,000 vaccinated children and 71 for every 100,000 with salt water." }
+  - { prompt: "What happened to the price experiment with mosquito nets in Kenya?", answer: "At 60 cents, far fewer women took one, down by 60 percentage points. Those who’d paid didn’t use it any more than those who’d got it free." }

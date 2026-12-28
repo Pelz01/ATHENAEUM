@@ -1,0 +1,15 @@
+id: linguistics
+version: 1
+title: Linguistics
+question: Does the language I think in change what I notice?
+about: "You've been able to do it since you were three, and nobody can fully explain how. Week one takes language apart: sounds, words, grammar, meaning, what's left unsaid, and how children get in. Week two goes out into the world: five hundred languages in Nigeria, how languages change and split, Pidgin, writing, power, and the last person who speaks one. Week three asks the big question, colour by colour and direction by direction: does your language change what you notice? Some famous answers don't survive. On the last day, you take apart one sentence said in a danfo."
+book:
+  source: language-glass-book
+  plan:
+    - "Week 1: read the introduction and the first chapters, on Homer and colour."
+    - "Week 2: finish the first part, on how colour words and grammar differ."
+    - "Week 3: read the second part, on direction, gender and the Russian blues, and compare it with the lessons."
+weeks:
+  - { week: 1, title: Inside a sentence, question: "What do you know that nobody ever taught you?", faculty: Science and Technology, connects: "biology, music and computing" }
+  - { week: 2, title: Languages in the world, question: "How does a language live, change and die?", faculty: Science and Technology, connects: "history, politics and school" }
+  - { week: 3, title: Language and thought, question: "Does your language change what you notice?", faculty: Philosophy, connects: "psychology, law and the news" }

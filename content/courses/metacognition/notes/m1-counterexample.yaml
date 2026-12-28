@@ -4,8 +4,8 @@ day: 3
 title: The counterexample
 question: What would break my explanation?
 why: "One case that doesn't fit can teach you more than a hundred that do. Today is about how to look for that case, and what to do when you find it."
-minutes: 22
-sources: [confirmation-bias, neptune-vulcan, popper-sep, semmelweis]
+minutes: 28
+sources: [confirmation-bias, neptune-vulcan, popper-sep, semmelweis, wason-task, moshman-geil-1998]
 parts:
   - title: The sharp runner
     body: |
@@ -156,6 +156,59 @@ parts:
       Test the new rule on the old cases. When a customer says, “Our buyers are older people,” listen, because that's about the need. When a customer says, “Make the logo bigger,” ask what they're worried about. Maybe they fear that nobody will remember the name. *That* is the need, and a bigger logo is only one way to meet it.
 
       The deeper rule explains why the old one usually worked, why it failed this time and what to do next time. It came from asking one question, and it's the most useful question in this lesson: **what is different about the case that broke the rule?**
+  - title: Four cards on a table
+    body: |
+      Peter Wason, who made the game with three numbers, invented another puzzle a few years later, in 1966. It's become one of the most studied puzzles in psychology. It looks as though a child could do it.
+
+      There are four cards on a table. Each of them has a number on one side and a colour on the other. You can see one side of each:
+
+      > 3, 8, blue, red
+
+      Somebody tells you a rule about these cards: **“If a card has an even number on one side, then it's blue on the other side.”**
+
+      Which cards would you have to turn over to find out whether the rule is broken? Turn over as few as you can. Choose before you read on.
+
+      Most people say, “8, and blue.” Or only “8”.
+
+      The 8 is right. It's an even number, so its other side should be blue. If it's red, the rule is dead.
+
+      But what about the blue card? Turn it over in your mind. If there's an even number behind it, the rule is fine. And if there's an *odd* number behind it? The rule is still fine. It never said that odd numbers can't be blue. **Whatever is behind the blue card, it can't break the rule.** So there's no point in looking.
+
+      Now the red one. Suppose that there's a 6 behind it. Then we have an even number that isn't blue, and the rule is broken. So the red card has to be turned. It's one of only two cards that can tell you anything.
+
+      The answer is **8 and red**. When Wason tried it, fewer than one person in ten got it.
+  - title: Why the red card is so hard to see
+    body: |
+      Look at what our eyes do. The rule talks about *even* and *blue*. So we go to the even card and the blue card. We look for the things that the rule mentions, and we hope to see them together. The red card isn't in the rule at all, and nobody invites it.
+
+      But a rule is broken by the thing that it says *can't happen*. “If it's even, it's blue” forbids exactly one thing, which is an even card that isn't blue. So there are only two sensible places to search: among the evens, and among the not-blues.
+
+      Now watch what happens if we change the story and keep the puzzle. You're helping at a party where the rule is, **“If you're drinking beer, you must be over 18.”** You see four people. You know the age of two of them and the drink of the other two:
+
+      > Someone aged 25, someone aged 16, someone drinking beer, someone drinking a soft drink
+
+      Whom do you check? You'd walk straight past the 25-year-old. They can drink what they like. You'd ignore the soft drink. You'd ask the beer drinker's age, and you'd look into the 16-year-old's glass. Most people get this right at once.
+
+      It's *the same puzzle*. Beer is the 8, and the 16-year-old is the red card. With people and rules, we know where to look for someone who's cheating. With letters, numbers and ideas, we forget. (Researchers have argued for years about why. Some think that our minds are specially tuned for catching cheats. Others think it's simply more familiar.)
+
+      It gives you a very practical trick. **When you're testing an idea, imagine that it's a rule and that you're the guard at the door.** Who would you stop?
+
+      Take “If a business is good, it survives.” You'd naturally look at good businesses that survived. The guard would go to the other door, to the businesses that *closed*, and ask, “Were any of you good?” Or take “People who love you will call.” Don't look only at the ones who call. Look at the ones who didn't, and ask whether any of them loves you. Half of the sad stories that people tell themselves would end at this door.
+  - title: Five heads and one puzzle
+    body: |
+      There's a second surprise, and I find it more hopeful than the first.
+
+      In 1998, David Moshman and Molly Geil gave Wason's kind of puzzle to 143 university students in America. Some of them worked alone. The others were put into 20 groups of five or six, and were asked to talk about it until they agreed.
+
+      Of those who worked alone, **9 in every 100** chose the right cards. Of the groups, it was **75 in every 100**.
+
+      You might think that each group simply had one clever person in it, and that the rest followed. That could explain part of it. But the researchers listened to what was said, and they didn't think that it was a matter of copying or pressure. People gave *reasons*. “Why would you turn that one?” “Because it's blue.” “But what if it's odd?” “Then… oh.” Together, they built an argument that hardly any of them had built alone.
+
+      Why should this be? Think of how you treat your own ideas and those of others. When *I* say, “Turn the blue card,” it feels obviously right to me, so I don't examine it. When *you* say it, I ask why. Each of us is a poor inspector of our own goods and quite a good inspector of everyone else's. Put five of us around a table, and every idea gets inspected.
+
+      It doesn't work automatically. If everybody already agrees, there's nobody to ask why. If the boss speaks first, nobody dares to. If the talk is about who's right and not about the cards, you'll get five people defending themselves. You need two things: **people who see it differently, and permission to say so.**
+
+      So the hunt for the case that breaks your idea has a shortcut. Don't only ask yourself where it would fail. You're the worst-placed person in the world to see it. Tell it to somebody who doesn't believe it, and say, “Where would you look, if you wanted to prove me wrong?” They'll go to the red card in about four seconds. Then comes the hard part, which is to be grateful.
   - title: How to look for a case that breaks your rule
     body: |
       Waiting for counterexamples to find you is slow, and the lesson is often expensive when they arrive. It's better to go out and look. Here are four places where they tend to hide.
@@ -205,10 +258,13 @@ plain:
   - "When you find one, you can drop the rule, narrow it, deepen it, or protect it by blaming the case."
   - "Protecting a rule is fair only if you have a separate reason, and you're willing to be proved wrong."
   - "To find the deeper rule, ask what's different about the case that broke the old one."
+  - "A rule is broken by the thing it says can't happen. That's where to look, not among the cases that fit."
+  - "We inspect other people's ideas better than our own, so tell yours to someone who doubts it."
 terms:
   - { term: Counterexample, meaning: "One real case that a rule says should not happen." }
   - { term: Falsifiable, meaning: "Able to be shown wrong. A claim is falsifiable if something could happen that would count against it." }
   - { term: Ad hoc, meaning: "Made up on the spot to save an idea from one awkward fact, with no other support." }
+  - { term: Selection task, meaning: "Wason's puzzle with four cards. It shows that we look for what agrees with a rule and overlook what could break it." }
 questions:
   - q: You think the rule is “even numbers going up by two”. You've tried 8, 10, 12 and it fits. What would be a more useful thing to try next, and why?
     a: "Something your idea says should fail, such as 3, 5, 7 or 1, 2, 50. If it turns out to fit, you learn at once that your idea is too narrow. Another set that you expect to fit can't tell you that."
@@ -218,6 +274,10 @@ questions:
     a: "No. The claim about smoking is that it makes illness much more likely, not that every smoker dies young. One case can break an “always”, but it can't break a “more likely”."
   - q: What single question helps most in finding a deeper rule?
     a: "“What is different about the case that broke the old one?” The answer usually points to the thing that the old rule had left out."
+  - q: "Someone says, “If a phone is expensive, it lasts.” You can check four phones: an expensive one, a cheap one, one that lasted and one that broke. Which two can show that the rule is false?"
+    a: "The expensive one, since it might have broken, and the broken one, since it might have been expensive. A cheap phone can do anything without breaking the rule, and so can a phone that lasted."
 recall:
   - { prompt: "Name the four responses to a counterexample. Which one is dishonest unless you can support it separately?", answer: "Drop the rule, narrow it, deepen it, or protect it by blaming the evidence. Protecting needs its own separate support." }
   - { prompt: "In Wason's game with 2, 4, 6, what mistake did most people make?", answer: "They tried only sets of numbers that fitted their own idea. Every yes felt like proof, but it couldn't show them that the real rule (any three numbers that get bigger) was wider." }
+  - { prompt: "In Wason's puzzle with 3, 8, blue and red, which cards test “if it's even, it's blue”, and why?", answer: "The 8 and the red one. Only an even card that isn't blue can break the rule. The blue card can't tell you anything." }
+  - { prompt: "How did groups compare with single people on that sort of puzzle in 1998?", answer: "About 9 in 100 people got it alone, and 75 in 100 groups did. In a group, each idea has to be defended with reasons." }

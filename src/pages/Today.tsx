@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { EDITIONS, LESSONS, lessonTitle } from '../lib/curriculum'
+import { courseOf, EDITIONS, LESSONS, lessonTitle } from '../lib/curriculum'
 import type { EditionT } from '../lib/content'
 import { daysBetween, longDay } from '../lib/dates'
 import { newId, now, once, save } from '../lib/db'
@@ -26,12 +26,12 @@ export function Today() {
         {l ? <>
           <h1 className="question">{l.question}</h1>
           <p className="prompt">{l.why}</p>
-          <div className="row"><a className="button main" href={`#/lesson/${l.id}`}>{started ? 'Carry on reading' : 'Read today’s lesson'}</a><span className="soft">Week {l.week}, day {l.day}. About {l.minutes} minutes.</span></div>
+          <div className="row"><a className="button main" href={`#/lesson/${l.id}`}>{started ? 'Carry on reading' : 'Read today’s lesson'}</a><span className="soft">{courseOf(l.id).title}. Week {l.week}, day {l.day}. About {l.minutes} minutes.</span></div>
           {!done.size && !started && <p className="soft">There’s one lesson for each day. Everything is here to read, and there’s nothing to fill in.</p>}
         </> : <>
-          <h1 className="question">You’ve finished Metacognition</h1>
-          <p className="prompt">The next course hasn’t been written yet. Until then, open an old lesson, look only at its question, and see what comes back to you before you read.</p>
-          <div className="row"><a className="button main" href="#/lessons">See all the lessons</a></div>
+          <h1 className="question">You’ve read every lesson</h1>
+          <p className="prompt">The next subject hasn’t been written yet. Until then, open an old lesson, look only at its question, and see what comes back to you before you read.</p>
+          <div className="row"><a className="button main" href="#/courses">See all the courses</a></div>
         </>}
         <StartAgain progress={progress} />
       </section>

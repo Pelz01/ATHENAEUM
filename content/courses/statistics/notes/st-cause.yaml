@@ -1,0 +1,292 @@
+id: st-cause
+week: 1
+day: 7
+title: "What made it happen?"
+question: "How do you get from “together” to “because”?"
+why: "Two things rise and fall together. Is the one doing it to the other? You can’t tell by looking, and nothing leads to more expensive mistakes. But you mustn’t hide behind it either. The story of smoking shows how people found out all the same, without being able to do the decisive experiment."
+minutes: 24
+sources: [art-of-statistics-book, spurious-relationship, confounding, doll-hill-1950, british-doctors-study, bradford-hill, messerli-chocolate, correlation-causation, birth-weight-paradox, fisher-smoking]
+parts:
+  - title: "Storks and babies"
+    body: |
+      In places with many storks, more babies are born. It isn’t a joke. Somebody’s gone through it for the countries of Europe, and the two really do go together, quite clearly.
+
+      So storks do bring babies.
+
+      Or: large countries have more fields and meadows, and so more storks. Large countries also have more people, and so more babies. **There’s a third thing behind it**, and it’s pulling both strings.
+
+      You smile, because you know where babies come from. But that’s exactly the point. You didn’t work it out from the numbers. *The numbers looked excellent.* You knew it from somewhere else. What do you do if you *don’t* know?
+
+      “Children in homes with more books do better at school.” “People who eat breakfast are slimmer.” “Married men live longer.” “Firms with a mission statement make more profit.” “Whoever drinks a little wine has a healthier heart.”
+
+      They’ve all been found. All of them are true, as far as “going together” is concerned. *And which of them are storks?*
+
+      If two things go together, that’s called a **correlation**. Today’s lesson is about the gap between that word and the word “because”.
+  - title: "Five explanations, and not one"
+    body: |
+      Suppose that you’ve found that people who take a certain vitamin are healthier. What could be behind it? Take your time. There are more possibilities than you’d think.
+
+      1. **The vitamin makes them healthy.** (A causes B.) That’s what it says on the packet.
+
+      2. **It’s the other way round.** (B causes A.) Those who feel fit have the energy to look after themselves and buy vitamins.
+
+      3. **There’s something else behind both of them.** (C causes A *and* B.) Whoever’s got money buys vitamins, and also eats better, sleeps better and has a better doctor.
+
+      4. **It’s chance.** If you look through a thousand pairs of things, then some of them will dance together for no reason whatever.
+
+      5. **It’s the spoon.** Whoever’s been asked isn’t a mixture of everybody. Perhaps they only asked in a chemist’s.
+
+      The packet mentions the first one only. A curious person knows five. And the nice thing is that this list *always* works. Whenever you see, “Study shows a link between…”, then go through it on your fingers. It fits on one hand.
+
+      Mostly, the third one’s the culprit. It’s got a name that you should know. It’s called a **confounder**: something that’s mixed up in it, and makes it look as if the two others belonged together.
+  - title: "Which way does it run?"
+    body: |
+      Let’s stay for a moment with the second, because it’s so easily overlooked.
+
+      “Children who are beaten more often behave worse.” So beating makes them worse? It may well be so. But perhaps difficult children also get beaten more. It could be running *round in a circle*.
+
+      “Where there are many police, there’s a lot of crime.” So take away the police?
+
+      “People who often weigh themselves are heavier.” So throw out the scale?
+
+      “Companies that hire a consultant do badly afterwards.” Whoever’s doing well doesn’t call one.
+
+      “Depressed people spend more time on their phones.” Does the phone make them sad? Or do sad people reach for the phone? Or both?
+
+      There’s one simple aid: **which came first?** A cause has to be there before its effect. If the children had been difficult *before* the first slap, then that tells you something. That’s the reason why it’s so valuable to follow people over a long time, and not to ask them only once.
+
+      It isn’t infallible. The rooster crows *before* the sun comes up, every morning, without exception. He’s never failed yet.
+  - title: "Chocolate and Nobel Prizes"
+    body: |
+      In 2012, there was a little article in one of the most famous medical journals in the world. The author, a doctor, had put together two numbers for each of twenty-three countries: how much **chocolate** is eaten there, and how many **Nobel Prizes** they’ve won, for every ten million people.
+
+      The points lay on a line that you’d be proud of. Switzerland’s right at the top in both.
+
+      He worked it out in all seriousness. If each person ate about 400 grams more a year, there’d be one more prize for every ten million people. As far as he himself was concerned, he wrote at the end, he ate dark chocolate every day.
+
+      It was half a joke. But some newspapers printed it as news.
+
+      You can take it apart by yourself now. What’s behind both? *Money.* Rich countries buy chocolate, and they pay for laboratories. And there’s something else: he compared **countries**, and not people. We don’t know whether a single prizewinner ever ate a piece of chocolate. It’d be as if you concluded from “In towns with many churches, there’s a lot of theft” that churchgoers steal.
+
+      That’s its own trap. **What’s true of the heap needn’t be true of the single one.** We’ll come back to it in the third week, for it can even turn round completely.
+  - title: "A puzzling illness"
+    body: |
+      And now for the serious part.
+
+      Around 1900, lung cancer was so rare that a professor called his students together when there was one: “You may never see this again in your lives.” Fifty years later, it was an epidemic. In Britain, the number of deaths had gone up about *fifteenfold* within twenty-five years. Nobody knew why.
+
+      There were plenty of suspects. The new cars, with their exhaust fumes. The tar on the new roads. Factory smoke. Poison gas from the war. Better X-rays, so that it was simply being *found* more often.
+
+      And cigarettes? Hardly anybody thought of them. Four out of five men smoked. Doctors smoked, too. Some advertised for it. It’d be like someone telling you today that it comes from bread.
+
+      In 1947, two men in London were given the job of finding out: Austin Bradford Hill, a statistician, and Richard Doll, a young doctor. Doll had a favourite suspect himself. He’d have bet on the **tar on the roads**. He smoked.
+
+      Remember that. The man who found out had been expecting something else.
+  - title: "Seven hundred sick and seven hundred others"
+    body: |
+      How would *you* go about it?
+
+      They went into twenty hospitals. They took patients with lung cancer, in the end about 700, and for each of them, they looked for *another patient*, of the same sex, about the same age and in the same hospital, who was ill with something else. Then the same women put the same long list of questions to all of them. What do you eat? Where do you live? What do you heat with? What do you work at? Do you smoke, how much, since when?
+
+      Among the men with lung cancer, **nearly all** smoked: all but 2 of 649. But among the others, nearly all of them smoked as well: all but 27. *That was the difficulty.* Everyone smoked!
+
+      The difference was in **how much**. Among the sick ones, there were a great many who smoked twenty-five or more a day. The more cigarettes, the greater the risk. It rose like a flight of steps.
+
+      Doll hadn’t even finished working it out before he gave up smoking himself.
+
+      In 1950, it was published. They’d weighed up every other explanation. And in the end, they wrote a sentence that you hardly ever find in scientific papers, because it uses the forbidden word. They concluded that smoking was “a factor, and an important factor”, in producing the illness.
+  - title: "“That proves nothing!”"
+    body: |
+      Hardly anybody listened. And some of the objections were *good* ones. Let’s do them justice, for you’ve learned how.
+
+      “The sick ones have been thinking about why they’re ill, and so they **remember** their cigarettes more exactly.” That’s possible.
+
+      “You asked people **in hospital**. That isn’t the pot. That’s a corner of it.” That’s right.
+
+      “Perhaps it’s the other way round: the cancer that’s just starting irritates the throat, **and the smoke eases it.**“ A bold idea, but not impossible.
+
+      “Perhaps there’s **something in the blood**, some inherited thing, that makes people nervous so that they like to smoke, *and* makes them susceptible to cancer.” That’s the third explanation, the one with the storks.
+
+      The last one came from no less a person than Ronald Fisher. He was the greatest statistician in the world. (He’d thought up the experiment with the lady and her tea.) He smoked a pipe with devotion. He took money from the tobacco industry. And he was *right* in saying that a correlation alone proves nothing.
+
+      You see how difficult it is. **A person can use a completely correct sentence in order to defend something completely wrong.** The question isn’t, “Could it be something else?” It *always* could. The question is, “Is there anything that speaks for the other thing? And does it explain everything that we see?”
+  - title: "Forty thousand doctors"
+    body: |
+      There’s a kind of experiment that would settle it. We’ll have it next week but one. You draw lots: you smoke for twenty years, and you don’t. Nobody may do that. *You can’t turn people into smokers to see if they die of it.*
+
+      So Doll and Hill thought up something else. In 1951, they wrote to **all of the doctors in Britain**. “Do you smoke? How much?” About forty thousand answered. Then they did something that takes a lot of patience. *They waited.*
+
+      It was no longer about asking the sick what they remembered. They’d asked while everybody was still healthy. Whoever died from then on was put down, with the cause. And doctors are easy to find again.
+
+      After three years, the first pattern showed up. After five, it was clear. The more they smoked, the more often it was lung cancer. It couldn’t be the memory. It couldn’t be the hospital.
+
+      And then the strongest part of it. A lot of doctors read the results **and stopped**. That was a present for the researchers. For if it’s “something in the blood”, then stopping shouldn’t help, because you keep your blood! But it did help. *The longer it had been since they’d stopped, the closer their risk came to that of people who’d never smoked.*
+
+      The study ran for fifty years. In the end, it showed that those who go on smoking all their lives lose about ten years. If you stop at thirty, you get nearly all of them back. At fifty, about six of the ten.
+  - title: "Nine questions for a suspect"
+    body: |
+      In 1965, Bradford Hill gave a talk in which he put together what one ought to ask before saying “because”. There’s no magic in it, and he said that himself. It isn’t a list that you tick off. They’re nine ways of looking at a suspect. I’ll put the most important ones in my own words.
+
+      **How strong is it?** Heavy smokers had a risk about *twenty times* as high as non-smokers. A hidden third thing would have to be even stronger to bring that about, and then somebody would surely have noticed it.
+
+      **Does it always come out like that?** With other people, other countries, other researchers, other methods?
+
+      **What came first?** That’s the only one of them that’s absolutely necessary.
+
+      **Does more bring more?** The flight of steps.
+
+      **What happens when you take it away?**
+
+      **Does it make sense?** Could it work, from what we know otherwise? (With care. When something’s really new, it doesn’t fit at first.)
+
+      **Is there anything similar?** You could paint tar on the skin of mice, and they’d get tumours.
+
+      None of them decides it. But put them together, and they’re like seven witnesses who don’t know each other and who all describe the same man. *At some point, it’s no longer cautious to go on doubting. It’s only convenient.*
+  - title: "The industry of doubt"
+    body: |
+      In December 1953, the heads of the great American tobacco companies met in a hotel in New York. They knew what was coming. They weren’t planning to prove that cigarettes are healthy. They knew that they couldn’t. They had a better idea.
+
+      It was put into words in an internal paper from 1969, which came to light later on. **“Doubt is our product.”**
+
+      They founded institutes. They paid serious scientists for research on *all sorts of things*, as long as it wasn’t smoking. They put advertisements in the papers. “There’s no proof yet. We need more research. A correlation isn’t a cause!” Every one of these sentences was correct. And it went on like that for forty years. Nobody can say exactly how many people started, or didn’t stop, in that time. We’re talking about millions.
+
+      Why am I telling you this in a lesson on statistics? Because I’d like you to know that **today’s most important sentence can be used as a weapon.**
+
+      “Correlation isn’t causation!” You can say it because you want to know. Then the next thing that comes is a question: “What else could it be, and how do we find out?” Or you can say it because you *don’t* want to know. Then nothing comes after it. You’ll be able to tell the difference by that. **The honest doubter goes on looking. The bought one goes home.**
+  - title: "When you’ve got to act without being sure"
+    body: |
+      “But when may I say it, then?” It depends on what’s at stake.
+
+      Remember the first course, and the four boxes: how bad is it if I’m wrong, and can it be undone? It applies here, too.
+
+      If there’s a suspicion that a well is making people ill, then shut it *today*. If you were wrong, a few people will have carried water further than they needed to. If you wait until it’s been proved, some of them will be dead.
+
+      If there’s a suspicion that a medicine that’s been helping thousands of people has a rare side effect, then don’t take it away from everybody overnight on the strength of one small study. You remember the letter of 1995.
+
+      Bradford Hill said at the end of his talk, more or less, that all scientific work is incomplete. That doesn’t give us the freedom to ignore the knowledge that we already have, *or to put off the action that it seems to demand at a given time.*
+
+      So there are two different questions, and we usually throw them into one pot. **“What do we know?”** And: **“What should we do, as long as we don’t know any more than that?”** The second one can have a clear answer, even if the first doesn’t.
+  - title: "The hidden third one, in everyday life"
+    body: |
+      Now let’s look for confounders. It’s like a detective game, and with a little practice, you’ll get them quickly. For each of these, ask yourself: *what could be behind both?*
+
+      *“Children who are read to in the evening do better at school.”* It may be the reading. But who’s at home in the evening, has got books, and isn’t dead tired? It’s the parents who help with everything else as well.
+
+      *“In hospitals with the most famous surgeons, more patients die.”* Who’s sent to the famous ones? The hardest cases.
+
+      *“The more firefighters there are at a fire, the greater the damage.”* That one’s for beginners.
+
+      *“Since we’ve had the new app, people are buying more.”* Since when? Since *November*. What comes in December?
+
+      *“People who own a passport live longer.”*
+
+      *“Coffee drinkers have more lung cancer.”* For a long time, that was really found. Do you see it? Coffee drinkers smoked more. As soon as you compared coffee drinkers *who don’t smoke* with other people *who don’t smoke*, it was gone.
+
+      And there, by the way, you have the best remedy. **Compare like with like.** Non-smokers with non-smokers. Fifty-year-olds with fifty-year-olds. Whatever you hold still in that way can’t be the culprit any more.
+  - title: "The trouble with holding still"
+    body: |
+      “So hold everything still, and what’s left over is the cause!” It’d be nice. There are two snags.
+
+      First, you can only hold still **what you’ve thought of and measured.** With the vitamin, the researchers would tell you, “We’ve allowed for age, sex, weight and income.” Good. And for how much somebody *looks after themselves* in general? How’s one supposed to measure that? The industry’s got a phrase that sounds reassuring: “after adjusting for other factors”. Ask, *“Which ones? And which ones did you not have?”*
+
+      Secondly, you can also hold still **too much**. Here’s a real puzzle. Babies of mothers who smoke are on average lighter, and more of them die. But if you look *only at the light babies*, then the babies of the smokers survive **better** than those of the others! For years, people were puzzled. Is smoking good for tiny babies?
+
+      Think about it. Why’s a baby very light? One reason’s smoking. It isn’t good, but it’s survivable. The others are serious: an infection, a malformation. If you look at a light baby whose mother *doesn’t* smoke, then it’s got to be one of the others! You’ve compared a bad reason with worse ones.
+
+      You needn’t be able to do that by yourself. But you should know that calculating like this isn’t a machine into which you pour data at the top and causes come out at the bottom. **Somebody has to have thought about how the thing really hangs together.**
+  - title: "When nature does the experiment"
+    body: |
+      Sometimes you’re lucky, and the world shuffles the cards for you.
+
+      In 1840s London, two water companies laid their pipes along the same streets. In one house, the water came from the one, and next door, it came from the other. Rich and poor, large and small, all mixed up. Then one of the two moved its intake up the river, above the sewage. When cholera came back, it was as if somebody had drawn lots among three hundred thousand people. You met the doctor who saw that, John Snow, in the first course.
+
+      People who look for something like that call it a *natural experiment*. In some countries, a law comes into force in one state and not in the state next to it. A lottery decides who has to go into the army. A child’s birthday falls on 31 August or on 1 September, and because of that one day, she starts school a year earlier or later. **No one chose it. So those on both sides of the line ought to be alike in everything else.**
+
+      Three economists were given the Nobel Prize in 2021 for showing how much you can learn in that way. One of them, David Card, had compared hamburger restaurants on both sides of a state border after the minimum wage had gone up on one side only.
+
+      You can look for it, too. Whenever you hear “You can’t find that out by experiment!”, ask: *is there anywhere where chance, or a silly rule, has already done it for us?*
+  - title: "What doesn’t go together can be cause, too"
+    body: |
+      And finally, the reverse, and it’s nearly always forgotten. If two things *don’t* go together, is the one then not the cause of the other?
+
+      You’re driving uphill. You step on the accelerator, more and more. Your speed stays the same: 60. Somebody who’s sitting in the back and doesn’t know anything about cars makes a note, “Accelerator: rising. Speed: no change. **The accelerator has no effect.**“
+
+      It’s precisely *because* the driver’s making up for it that you don’t see anything.
+
+      It happens often. A good nurse gives more attention to the sicker patients. In the end, all of them do equally well. “So the attention makes no difference!” A central bank raises interest rates as soon as prices start moving. Prices stay calm. “So interest rates have no effect!” The mother who goes in to the child ten times a night, and the child’s fine. “You see, you needn’t have gone in!”
+
+      **Where somebody’s doing their job well, the effect becomes invisible.** It’s one of the saddest things about good work, by the way. Nobody ever gets a bunch of flowers for the bridge that *hasn’t* fallen down.
+  - title: "A whole newspaper full of storks"
+    body: |
+      Let’s look at one more kind, since it comes up at every breakfast table: food.
+
+      “Coffee’s good for the heart.” “Coffee’s bad for the heart.” “Red wine protects you.” “Not a drop!” “Eggs are deadly.” “Eggs are back!” People laugh and say, “They don’t know what they want.” Now you can see where it comes from.
+
+      Most of these studies work as follows. Many thousands of people are asked what they eat. (Do *you* know how many eggs you ate last month?) Then it’s put down who falls ill. And then comes the calculation. *But people don’t eat one thing.* Whoever eats a lot of salad also runs, doesn’t smoke and has a university degree. Whoever eats a lot of sausage has a different life altogether. It’s one big tangle, and out of it, they’re pulling a single thread.
+
+      With smoking, the risk was twentyfold. That can’t be hidden by any tangle. With a food, it’s typically 1.1 times or 1.2 times. **A tiny effect in a huge tangle can come from almost anything.** That’s why it changes with every study.
+
+      Two researchers once had fun with it. They took fifty ordinary ingredients out of a cookbook and looked up whether there’d been studies on cancer. For forty of them, there had been, and for many of those, there was one study in favour and one against.
+
+      So what’s left? What has come out *again and again*, in different countries, with different methods, and with real experiments to go with it: plants, not too much, little that comes out of a factory. Your grandmother knew it. For the rest, you may look at the headline with a smile, and go on eating your egg.
+  - title: "How you find out in your own life"
+    body: |
+      You haven’t got forty thousand doctors. But you can do quite a lot.
+
+      **Write the five on your hand**: this way, that way, something behind it, chance, the spoon.
+
+      **Ask what came first.** “Since I’ve been working at night, I’ve been feeling low.” Or had you been sleeping badly before that, and was that why you started?
+
+      **Look for the staircase.** Is it worse after three coffees than after one?
+
+      **Take it away, and put it back.** Two weeks without, two weeks with, two weeks without. If it comes and goes along with it, that’s a strong sign. For headaches, sleep, skin and stomach, it’s the best that you can do at home.
+
+      **Look for the exception.** Who does have A, and *doesn’t* have B? Who’s got B without A? You talk about those people far too little.
+
+      **Ask what else changed at the same time.** Nobody ever changes one thing only. Whoever starts jogging also buys fruit.
+
+      And at some point, *let it be good enough*. If you feel better without milk, then leave it out, even if you’ll never know if it was really the milk. The question, “Is it so?”, and the question, “Does it do me good, does it cost nothing and does it do no harm?”, aren’t the same.
+  - title: "What “because” really means"
+    body: |
+      There’s something that philosophers have been racking their brains over for a long time, and I’d like to give it to you in a simple form.
+
+      What do you *mean* when you say, “The cigarette caused it”? You weren’t there. You’ve never seen a “causing”. David Hume, a Scottish philosopher of the eighteenth century, was the first to notice it. We only ever see one thing and then another. The “because” isn’t in the picture.
+
+      Today, most people who work on it would say something like this. “A caused B” means that **if A hadn’t happened, then B wouldn’t have happened** (or would have been less likely). So it’s a sentence about a world that doesn’t exist. In that world, the same man lives the same life, without cigarettes. Is he alive at seventy?
+
+      You can’t ever go there and look. *For the single person, you’ll never know.* The man with lung cancer who smoked for forty years can always say, “Perhaps I’d have got it anyway.” It’s true of a few.
+
+      But if there are a thousand of them, you can build something that comes quite close to that other world. You take a second thousand who are **like them in everything** except for this one thing. That’s what everybody’s trying to do, all the time, in this entire subject: *to build a good stand-in for the world that didn’t happen.* Doll and Hill did it with matched patients. In the third week, we’ll do it with a coin.
+  - title: "The man who changed his mind"
+    body: |
+      Richard Doll lived to be ninety-two. The last results of the doctors’ study came out in 2004, exactly fifty years after the first ones. He was one of the authors. A year later, he died.
+
+      Think about what he did. He’d suspected the tar. He smoked himself. He asked a question to which he’d have liked a different answer. He looked, *and he stopped.* Then he spent half a century making sure, as thoroughly as possible, that he hadn’t fooled himself.
+
+      In Britain, four out of five men were smoking when he started. Today, it’s about one in eight. There are few people of whom one can say with some justice that they’ve saved millions of lives, and hardly anybody knows his name.
+
+      I’d like to put this picture at the end of the first week. This was about questions that you can ask a number: *who counted it, which average, how wide, per cent of what, where does the picture begin, who was asked, what’s behind it?* They sound suspicious. They sound as if all you wanted was to take something away from people.
+
+      But look at what they’re *for*. If you learn to doubt properly, then you’ll get to a point at which you can say something with your whole weight behind it. **It was the cigarettes.** Nobody could say that before.
+
+      Next week, we’ll leave solid ground, and look at chance itself.
+plain:
+  - "If two things go together, there are five possible reasons: this way, the other way, something behind both, chance, or a crooked sample."
+  - "A hidden third thing that influences both is called a confounder. Look for it first."
+  - "Without an experiment, many independent signs taken together can still make a strong case, as they did with smoking."
+  - "“Correlation isn’t causation” should be the beginning of a search, and not the end of one."
+  - "To say that something caused it is to say what would have happened without it, so you need a fair comparison."
+terms:
+  - { term: "Correlation", meaning: "Two things that tend to rise and fall together." }
+  - { term: "Confounder", meaning: "A third thing that influences both and so makes them look connected." }
+  - { term: "Case-control study", meaning: "One that compares people who have an illness with similar people who don’t, and looks back at what was different." }
+  - { term: "Cohort study", meaning: "One that follows a group of people over a long time and notes what becomes of them." }
+questions:
+  - { q: "“People who eat breakfast are slimmer.” Give three explanations other than that breakfast makes you slim.", a: "People who look after themselves may do both. Those who are trying to lose weight may skip breakfast, so it runs the other way. It could also be chance or an odd choice of people." }
+  - { q: "Why was it so convincing that doctors who gave up smoking had a lower risk?", a: "If the cause had been something inherited, then stopping wouldn’t have helped. The fact that the risk fell the longer they’d stopped spoke for the smoking itself." }
+  - { q: "Two people say, “Correlation isn’t causation.” How can you tell which of them really wants to know?", a: "The one who wants to know goes on to ask what else it could be and how to find out. The other one stops there." }
+  - { q: "In a hospital, the patients of the most experienced doctor die most often. What might be behind it?", a: "That doctor gets the hardest cases. How ill the patients are influences both who treats them and whether they survive." }
+  - { q: "Why can something have a strong effect although you can’t see any correlation?", a: "Because somebody’s making up for it, such as a driver who steps on the accelerator on a hill. The effect is there, and it’s being balanced by something else." }
+recall:
+  - { prompt: "Name the five possible reasons for two things going together.", answer: "A causes B, B causes A, something else causes both, it’s chance, or the people studied were chosen in a crooked way." }
+  - { prompt: "What did Richard Doll suspect at first, and what did he do when he saw the results?", answer: "He suspected the tar on the roads. When the figures pointed to cigarettes, he gave up smoking." }

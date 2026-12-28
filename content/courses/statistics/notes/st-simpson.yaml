@@ -1,0 +1,298 @@
+id: st-simpson
+week: 3
+day: 4
+title: "Better for each, worse for all"
+question: "How can the whole say the opposite of its parts?"
+why: "Put several groups together, and a result can turn round completely. It isn’t a mistake in the arithmetic. It happens in hospitals, in schools and in wage talks, and there’s no calculation that tells you which of the two results is the right one. You’ve got to understand what’s going on."
+minutes: 24
+sources: [art-of-statistics-book, simpsons-paradox, bickel-1975, charig-1986, ecological-fallacy, gelman-red-blue, von-kugelgen-2021, birth-weight-paradox]
+parts:
+  - title: "Two doctors"
+    body: |
+      An invented town with two doctors. You need an operation. You find out how many of their patients got well.
+
+      *Dr Ade*: 780 out of 1,000. **78 per cent.**
+      *Dr Bassey*: 830 out of 1,000. **83 per cent.**
+
+      So you go to Bassey. Of course you do. Anybody would.
+
+      A nurse whom you know leans over the counter. “Have a look at the easy cases and the difficult ones separately,” she says.
+
+      *Easy cases*: Ade 93 per cent. Bassey 87.
+      *Difficult cases*: Ade 73 per cent. Bassey 69.
+
+      You read it twice. Ade’s better with the easy ones. Ade’s *also* better with the difficult ones. And there isn’t anything else besides easy and difficult!
+
+      And yet overall, he’s worse.
+
+      “Somebody’s made a mistake there.” No. You can work it out yourself, and we’ll do that in a minute. All of the numbers are right. It’s called **Simpson’s paradox**, and when people see it for the first time, they usually react in one of two ways. Either they get angry, or they get a slight feeling of dizziness, as if the floor had moved.
+
+      The second reaction’s the right one. For you’ve just seen that you can hold two true tables in your hand that give *opposite advice*. So numbers don’t speak for themselves. Somebody’s got to know which question’s being asked.
+  - title: "How it’s done"
+    body: |
+      Let’s look into the engine. It’s quite simple.
+
+      Which patients do the two of them have? Ade’s got the better reputation. So he’s sent the difficult ones. Out of his 1,000, there are 750 difficult and 250 easy ones. With Bassey, it’s the reverse: 770 easy and 230 difficult.
+
+      *Ade*: 93 per cent of 250 are about 232. 73 per cent of 750 are about 548. Together: **780**.
+      *Bassey*: 87 per cent of 770 are about 670. 69 per cent of 230 are about 159. Together: **829**.
+
+      There you are. Bassey hasn’t got the better hands. *He’s got the easier patients.*
+
+      The overall figure mixes two things that have nothing to do with each other. How good the doctor is. And how ill the people were who came to him. If you look at the groups separately, then you’re comparing like with like. If you throw them together, you’re comparing two mixtures.
+
+      You’ve known the culprit since the first week. He’s the one with the storks: the third thing behind it. Here, it’s *how serious the case is*. It influences which doctor somebody goes to, and it influences if they get well. **Simpson’s paradox is a confounder that’s so strong that it turns the result right round.**
+  - title: "It really happened, with kidney stones"
+    body: |
+      The numbers with the two doctors aren’t quite invented. I borrowed them from a real study.
+
+      In 1986, doctors in London compared ways of removing *kidney stones*. One was a big operation, in which they cut the patient open. The other was a small one, through a little hole. The big one worked in 273 of 350 cases: 78 per cent. The small one worked in 289 of 350: **83 per cent**. And the patient got home sooner. So the small one was the winner!
+
+      Only later did somebody look at the size of the stones.
+
+      With **small stones**: big operation 93 per cent, small operation 87.
+      With **large stones**: big operation 73, small operation 69.
+
+      The big operation was better *each time*. But doctors had mostly used it for the large stones, which are difficult. That’s only sensible. *And precisely because they’d chosen sensibly, the better treatment looked worse.*
+
+      Do you notice something? It’s the opposite of what you’d expect. The more sensibly the doctors decide, the more the overall figure misleads you. That’s why hospitals that treat the most serious cases often look the worst in rankings, and why the best teacher, who’s always given the most difficult class, has the worst average.
+
+      You know what would’ve helped. *A coin.* It doesn’t look at how large the stone is.
+  - title: "The university in court"
+    body: |
+      The most famous case is from Berkeley, in California. In the autumn of 1973, more than 12,000 people had applied to do a higher degree there. Of the men, **44 per cent** were accepted. Of the women, **35**.
+
+      That’s a difference of nine points, with thousands of people. It can’t be chance. It looked like a clear case of discrimination, and the university was afraid of being sued.
+
+      So they looked for the guilty party. A statistician, Peter Bickel, went through all of the departments, one by one. *In which of them are women treated worse?*
+
+      He couldn’t find it. In most of the departments, there was hardly any difference. In a few, the men were a little better off, and in a few more, **the women**.
+
+      How can that be? The university turns down more women, and *no department does it*?
+
+      The answer was in the applications. Women applied more often to subjects that everybody wanted to get into and that had few places, such as English literature. There, nearly everyone’s turned down, men and women alike. Men applied more often to subjects that needed mathematics, and where there were more places.
+
+      It wasn’t that the door had been closed more often to women. *They were standing in larger numbers in front of the narrow doors.*
+  - title: "So was it fair, then?"
+    body: |
+      Many books stop at that point. “You see? No discrimination. The numbers had deceived us.” It’s too quick for me.
+
+      Within the departments, it looked fair. But go one step back. **Why were the women standing in front of the narrow doors?**
+
+      Who’d told them at the age of twelve that mathematics wasn’t for girls? Why does English literature have so few places and so little money, and engineering so many? The authors themselves saw that. They wrote that women were being steered, by their upbringing and their schooling, into fields that were more crowded and less well paid.
+
+      So the answer depends on *whom you’re asking about*. “Did the professors in the departments judge unfairly?” Mostly not. “Did women in this country have the same chances?” No.
+
+      They’re two different questions, and for each of them, a **different table** is the right one. If somebody only shows you one of them, then ask which question it’s answering. You’ll meet this in every quarrel about wages. “Women earn 20 per cent less!” “But in the same job, it’s hardly any difference!” *Both can be true.* The one’s asking if the boss is cheating. The other’s asking who gets to be boss.
+  - title: "Which one’s right?"
+    body: |
+      You’re now hoping for a rule. “Always look at the groups!” or, “Always look at the whole!” Unfortunately, there isn’t one. Let me show you why with two examples that have *the very same numbers*.
+
+      **First.** A medicine. Patients are divided into men and women. In each group, it helps. Overall, it seems to do harm. *What do you do?* Take the groups! Whether you’re a man or a woman was settled **before** the medicine, and it influenced who took it. So it’s a confounder. Hold it still.
+
+      **Second.** Another medicine. The patients are divided by whether their *blood pressure was high or low afterwards*. In each group, it seems to help. Overall, it does harm. *What do you do?* Take the whole! For the blood pressure comes **after** the medicine. Perhaps the medicine does harm precisely *by* sending the blood pressure up. If you hold that still, then you’re hiding the damage.
+
+      It’s the same table, and the opposite advice. There’s nothing in the figures that gives it away. You’ve got to know *what comes first and what comes from what*.
+
+      It took statisticians a very long time to say that out loud. Judea Pearl, a computer scientist, spent half his life on it. **There are questions that you can’t answer with more data. You can only answer them if you know how the thing works.**
+  - title: "A short test for which one to take"
+    body: |
+      Here’s something that you can use. When you’re standing in front of two tables, take the thing that they’ve been divided by and ask one single question about it:
+
+      *“Was it there **before**, or did it only come about **through** it?”*
+
+      Before the operation: how big the stone is, the age, the sex, how ill somebody is. Those are part of the starting line. **Divide by them.**
+
+      After the operation: how long somebody stayed in hospital, if they had a fever, what their blood looked like. Those are part of the race. *Don’t divide by them*, or you’ll be cutting off a piece of the effect.
+
+      An example from everyday life. “Does going to a good school help you to earn more later on?” Somebody says, “I’ve compared people with *the same job*, and the school makes no difference.” Of course not! Getting the better job is the very thing that the school does for you. He’s divided by something that comes afterwards.
+
+      Or: “Does it help children if their mother can read?” “If you allow for the children being healthier, there’s nothing left.” *The health was the help!*
+
+      You see how easily you can make something disappear with a correct calculation. It’s called “adjusting for”. Whenever you hear it, ask: “for something from before, or for something from after?”
+  - title: "What’s true of the heap"
+    body: |
+      Now for a relative of it, and it’s just as sly. Do you remember the chocolate and the Nobel Prizes? I said we’d come back to it.
+
+      In the United States, there’s the following. **Rich states vote for one party** (the Democrats), and **poor states for the other** (the Republicans). So it’s the rich who vote Democrat!
+
+      But when you ask *people*, for a long time it was the other way round. The **richer** a person was, the *more often* they voted Republican. In every state!
+
+      Both were true. It’s just that a rich state isn’t a rich person. In the rich states, everybody, rich and poor, voted Democrat more often, for reasons that had to do with the place.
+
+      That’s called the **ecological fallacy**. You’ve got numbers about *places* and you draw a conclusion about *people*. “In areas with many immigrants, there’s more X.” So the immigrants do X? It may just as well be the locals who live there who do it. You can’t tell from the map.
+
+      It’s tempting because maps are so easy to get. There are figures for every state and every district. About individuals, you’d have to ask, and that’s expensive. So people take the map and act as if they’d asked.
+
+      So whenever there’s a coloured map, take a moment. *Is this sentence about areas, or about people?*
+  - title: "And the other way round"
+    body: |
+      You can also fall into it from the other direction. What’s true of each single person needn’t be true of all of them together.
+
+      *At the football match, one person stands up in order to see better.* It works. So everybody ought to stand up! Now they’re all standing, nobody sees any better, and everybody’s got aching feet.
+
+      *One trader lowers his prices and sells more.* All of them lower their prices. Nobody sells any more, and they’re all poorer.
+
+      *One family saves in a crisis.* That’s wise. *All* of the families save. The shops are empty, the shops dismiss people, and now the families have less than before. (It’s called the paradox of thrift. Economists argue about how far it goes.)
+
+      *One child gets private lessons and overtakes the others.* All of them get private lessons. The order’s the same as before, only the children are more tired, and the parents have less money.
+
+      In all of these cases, it was about the **place in the queue**, and not about the thing itself. The advice was right for one, and it’s worthless for everybody.
+
+      So there are two directions that you’re not allowed to slide in without thinking: from the heap to the single one, and from the single one to the heap. **The step from one to many isn’t an enlargement. It’s a different question.**
+  - title: "When everybody gets better, and the average drops"
+    body: |
+      You can see Simpson at work over time, too. This is the version that you’ll meet most often in the newspaper.
+
+      “*Shocking: average marks in the country have been falling for ten years!*“
+
+      Then somebody looks at it group by group. The children from rich families: better. The children from poor families: better, too. In the city: better. In the villages: better.
+
+      **All of them have got better, and the average has fallen.** How?
+
+      Ten years ago, many poor children weren’t in school at all. They weren’t in the average. *Now they are.* They’re still behind the others, because they’ve only just started. The more of them come, the more they pull down the average.
+
+      That’s a triumph! And in the newspaper, it’s called a disaster. A minister who wants to have a nice average has a very simple way of getting it: *send the weakest home before the exam*. Some schools really do that.
+
+      It’s just the same with wages. In the spring of 2020, average wages in America shot *up*, in the middle of the biggest wave of dismissals for ninety years. Nobody had got a rise. The people with the lowest wages had lost their jobs, and so they no longer counted.
+
+      So for any average over time, ask this first. **“Are they still the same people?”** You know it from the first week. You can see now how much hangs on it.
+  - title: "In the epidemic"
+    body: |
+      In the spring of 2020, there was a puzzle that nobody could make sense of at first.
+
+      Of the people who’d been infected with Covid in *Italy*, a far larger share had died than in *China*. So was the virus more dangerous in Italy? Were the hospitals worse?
+
+      Researchers put the two countries next to each other, **age by age**. Under 10, 10 to 19, 20 to 29, and so on up to over 80. In *every single* age group, the share of the dead was *lower* in Italy than in China. And overall, it was higher.
+
+      You can say it yourself by now. What was different? *How old the people were who’d been infected.* In Italy, it had hit a great many old people. In China, at that time, it was more those in middle age.
+
+      (And you also know what else could be behind it. “Infected” means “*tested*“. If a country only tests the seriously ill, then it looks as if the illness were more deadly. Who’s in the denominator?)
+
+      At that time, in every newspaper in the world, there were lists that ranked countries, with one number for each. People drew conclusions from them about which government was good. *There were hardly any more misleading tables in our lifetime.* Not because the numbers had been faked. But because one figure for each country swallows the one thing that you’d need to know.
+  - title: "At work, on a Friday"
+    body: |
+      Let’s do one that could happen to you. All of it’s invented.
+
+      You’re running two shops. At the end of the month, you look at how many of the people who come in buy something.
+
+      *Shop in Ikeja*: 30 per cent. *Shop in Surulere*: 36 per cent. So the staff in Surulere are better. You’re already planning to send the manager from there to Ikeja for a week, so that she can show them how it’s done.
+
+      Then you remember this lesson. *What could be different?* You think about it. Mornings and evenings. In the morning, people look around. In the evening, they buy, because they’re on their way home.
+
+      You look it up. *Morning*: Ikeja 24, Surulere 20. *Evening*: Ikeja 45, Surulere 41. Ikeja’s better in the morning **and** in the evening.
+
+      But Ikeja’s next to a bus stop and is full of people looking around in the morning. Surulere’s by an office building and has nearly all of its customers in the evening.
+
+      If you’d gone by the total, you’d have sent the *worse* team to teach the better one. They’d have been insulted. Two good people would’ve resigned. And you’d have said, “The staff in Ikeja just won’t listen.”
+
+      You see what it takes. It wasn’t a formula. **It was that you stopped for a moment and thought about what your two shops are really like.** No one from outside with a spreadsheet would’ve come up with the bus stop.
+  - title: "When someone wants you to see the wrong one"
+    body: |
+      Up to now, everybody in this lesson has meant well. But now that you know how it works, you’ve also seen what can be *done* with it.
+
+      A school wants to look good in the ranking. It doesn’t have to teach any better. It only has to **change the mixture**. It advises the weak pupils to sit the exam somewhere else. The average rises. Every single child has learned exactly as much as before.
+
+      A hospital wants to have a lower death rate. It passes on the hopeless cases to the next one. There’s even a name for that among doctors. In New York, when the results for each heart surgeon began to be published, some of them admitted in surveys that they’d become more careful about taking on the most serious cases.
+
+      A company wants to show that it pays women just as much. It moves all the cleaning work to an outside firm. The badly paid women no longer appear in its table. *Nobody’s earning a naira more.*
+
+      You don’t have to lie for any of that. You only push people from one drawer to the other. So when a number suddenly gets better, there’s a question that takes a little courage to ask: “**Have you got better, or have you got rid of somebody?**“
+
+      You’ll get a wry smile, or a very long answer. Both of them are an answer.
+  - title: "How often does it happen?"
+    body: |
+      You could get the impression from today that every number’s the opposite of the truth. No. It’s rare for a result to turn round *completely*. The confounder has to be stronger than the effect itself for that.
+
+      But the little brother of it is everywhere. The result doesn’t turn round. It only gets **bigger or smaller** than it really is. That’s true of practically every comparison of two groups in which nobody tossed a coin.
+
+      “Private schools get 15 points more.” If you compare children from equally well-off homes, then in many studies, not much of that is left.
+      “Hospital A has twice as many deaths.” If you allow for how ill they were when they came in, it’s still a bit more, but not twice.
+
+      So here’s a useful habit. When you see a difference between two groups, guess what else is different about them, and **say to yourself in which direction it’s pushing**. “Private schools have richer children. Richer children do better anyway. So the real advantage is *smaller* than 15.” You haven’t calculated anything, and you already know more than the brochure.
+
+      Sometimes it’s pushing in the other direction, and then it gets really interesting. “This hospital has the most serious cases, *and still* it’s only a little worse. So it’s probably **excellent**.”
+  - title: "The man who was named after it"
+    body: |
+      It’s named after Edward Simpson. During the war, he was one of the young people who broke codes in Bletchley Park (you’ve been there, on the Wednesday with Bayes). In 1951, he wrote a short paper about it. After that, he left mathematics and became a civil servant.
+
+      It wasn’t he who’d discovered it. A statistician called Udny Yule had described it nearly fifty years earlier, and somebody else had even before that. *Things are hardly ever named after the person who found them.* There’s a rule about that, Stigler’s law. Stigler himself said that it wasn’t his.
+
+      What I like about Simpson’s paper is an example in it. Imagine a baby that’s been playing with a pack of cards, and some of them are now dirty. He divided the cards up into red and black, and into picture cards and ordinary ones. With the *same numbers*, he then told a second story, in which they weren’t cards but patients, and it wasn’t dirt but a treatment. **In the first story, the total was the sensible answer. In the second, it was the parts.**
+
+      It was the same table! That was his whole point, and it was already there in 1951. People then spent sixty years looking for a rule within the numbers. He’d already said that it isn’t *in* them.
+  - title: "What you’re really comparing"
+    body: |
+      Let’s take a step back, for there’s something underneath today’s lesson that runs through the entire course.
+
+      Every number that says something about people is made by putting them in a drawer. “Women.” “Private patients.” “Nigerians.” “Customers in Surulere.” As soon as they’re in there, we treat them as if they were all the same, and then we compare the drawers.
+
+      But the drawer isn’t a thing in the world. **Somebody’s made it.** You could’ve made others. Divided by age. By money. By the distance to the hospital. With each division, you’d see something different, and with a few of them, the opposite.
+
+      So “What do the numbers say?” isn’t quite the right question. They only answer after you’ve sorted them. The question is, “*Who sorted them, by what, and what would I see if they’d been sorted differently?*“
+
+      You needn’t try out all the drawers. (You learned on Tuesday what happens if you do that. With a thousand divisions, you’ll always find one that suits you.) But you ought to try out *one* more, the one that suggests itself when you’ve really thought about the people. The nurse at the counter didn’t have a formula, either. She knew what was going on in the waiting room.
+  - title: "The friend who’s better at everything"
+    body: |
+      Let’s do one with sport, because there you can’t suspect anybody of anything.
+
+      Two basketball players, both invented. In the first half of the season, Tunde hits 40 per cent of his shots, and Chidi hits 38. In the second half, Tunde hits 60 per cent and Chidi 57. So Tunde was better in the first half and better in the second. *Who was better over the whole season?*
+
+      Chidi was. He’d hardly played in the first half, when everybody was still bad because the ball was new. He’d only taken 50 shots there. In the second half, he’d taken 450. With Tunde, it was the reverse: 450 and 50. Altogether, that’s 55 per cent for Chidi and 42 for Tunde.
+
+      It’s really happened. In American baseball, there were two well-known players of whom the one had the better average three years in a row, and the *other* had the better average for the three years put together. People argued about it in bars.
+
+      And which of the two would you hire now? Here, too, you’ve got to understand it first. The new ball made it easier for everybody. That was there **before** the shot. So divide by it: *Tunde*. But if Chidi had hit more in the second half because he’d **practised** in the meantime, then it’d look different.
+
+      You see that I can’t tell you from the numbers. And whoever says that they can is trying to sell you a player.
+  - title: "Six sentences for the pocket"
+    body: |
+      Here’s what you can take with you from today:
+
+      1. **Whole and parts can say the opposite, and both can be calculated correctly.**
+      2. **Before you compare two totals, ask if the mixtures are the same.** Easy and difficult cases, old and young, morning and evening.
+      3. **Divide by what was there before.** Never by what came of it.
+      4. **What’s true of areas needn’t be true of people.** And what’s good for one needn’t be good for everybody.
+      5. **If an average changes over time, first ask whether they’re still the same people.**
+      6. **Ask in which direction the difference is pushing.** Then you’ll know if the truth is larger or smaller.
+
+      If you remember only one, then take the second. It comes up every week.
+
+      And if somebody at a meeting puts a table with two numbers on the wall and everybody’s already nodding, you could say, quite calmly, “*Do they have the same kind of customers?*“ You’ll be amazed how often it goes quiet, and how often someone at the back then says, “Well, actually…”
+  - title: "The nurse at the counter"
+    body: |
+      Let’s go back to the two doctors, one last time.
+
+      You’ve had the operation with Dr Ade, in the end. It went well. (That doesn’t prove anything. You know that. It was *one* throw.) You’re sitting in the corridor with a plaster on your side, and next to you there’s a man with the newspaper. In it, there’s a list. “*The best doctors in town.*“ Bassey’s in first place. Ade’s near the bottom.
+
+      “I’d never go to him,” the man says, and taps on the name with his finger. “Look at that. Seventy-eight per cent.”
+
+      What do you say? You could explain it to him. Easy ones, difficult ones, two hundred and fifty, seven hundred and seventy. His eyes would glaze over.
+
+      Perhaps you’d say, “*He’s the one that they send the difficult ones to.*“
+
+      He thinks about it. He looks at the list again. “Oh,” he says.
+
+      That’s the entire paradox, in ten words. If you’ve understood something, then you can say it so that a man with a newspaper says “Oh”. I believe that that’s what all of these numbers are for. They ought to lead to a sentence in the end that you can say in a corridor.
+
+      Tomorrow, we’ll be looking ahead. How well can you tell what’s coming? Why do we know what the weather will be like on Thursday, but not where the economy will be next year? And why does everything that you turn into a target stop telling you the truth?
+plain:
+  - "A result can be true in every group and turn round when you put the groups together."
+  - "It happens when the mixtures are different, such as one doctor getting the difficult cases."
+  - "No calculation tells you which table is right. You’ve got to know what came before and what came of it."
+  - "What’s true of places isn’t necessarily true of the people who live there."
+  - "When an average changes over time, first ask if it’s still about the same people."
+terms:
+  - { term: "Simpson’s paradox", meaning: "When something’s true in every group and the opposite is true for all of them together." }
+  - { term: "Ecological fallacy", meaning: "Concluding something about individual people from numbers about places or groups." }
+  - { term: "Adjusting for", meaning: "Comparing only like with like, for instance people of the same age, so that this difference can’t mislead you." }
+  - { term: "Fallacy of composition", meaning: "Believing that what’s good or true for one must also be good or true for everybody together." }
+questions:
+  - { q: "How can a doctor be better with easy and with difficult cases and still have the worse overall figure?", a: "Because that doctor’s given far more of the difficult cases. The overall figure mixes how good the doctor is with how ill the patients were." }
+  - { q: "What was behind the figures at Berkeley?", a: "Women applied more often to subjects with few places, where nearly everybody’s turned down. Within the departments, there was hardly any difference." }
+  - { q: "Should you divide the patients by how long they stayed in hospital after the treatment?", a: "Usually not. That only came about through the treatment. If you divide by it, you hide a part of the effect." }
+  - { q: "Average marks are falling, although every group of children is getting better. How?", a: "More children from groups that are still behind are now at school. The mixture has changed." }
+  - { q: "“In states with a high average income, more people vote for party X. So the rich vote for X.” What’s wrong?", a: "The sentence is about states, and not about people. Within each state, the rich may vote the other way." }
+recall:
+  - { prompt: "What single question helps you to decide if you should divide by something?", answer: "Was it there before, or did it only come about through what you’re looking at?" }
+  - { prompt: "What did the study on kidney stones show?", answer: "The big operation was better for small stones and for large ones, but worse overall, because it was mostly used for the large ones." }

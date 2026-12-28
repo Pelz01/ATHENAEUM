@@ -1,0 +1,285 @@
+id: st-margin
+week: 3
+day: 1
+title: "Plus or minus"
+question: "How sure can a number be?"
+why: "Every number that comes from a sample has a cloud round it. Usually, nobody shows you the cloud. Today you’ll learn to see it: with one rule of thumb that you can do in your head, with a careful look at what it leaves out, and with the question of when a difference is really a difference."
+minutes: 24
+sources: [art-of-statistics-book, margin-of-error, confidence-interval, shirani-mehr-2018, bootstrapping, aapor-2016, small-schools, grand-forks-1997]
+parts:
+  - title: "Two points ahead"
+    body: |
+      It’s the evening news. “In the latest poll, Adaeze Obi’s ahead with 48 per cent. Musa Danjuma has 46.” (Both of them are invented.) In one camp, they’re opening bottles. In the other, somebody’s being fired.
+
+      At the bottom of the screen, there’s a line in tiny letters. “*1,000 people asked. Margin of error plus or minus 3 percentage points.*“
+
+      What does it say?
+
+      It says that those 48 per cent might just as well be 45. Or 51. And the 46 might be 43, or 49. The two clouds are lying almost completely on top of one another. **The poll says that nobody knows who’s ahead.** That’s the correct headline. But who’d stay up for it?
+
+      A week later: Obi 46, Danjuma 48. “*Dramatic turnaround!* What did Obi do wrong?” Experts explain it for an hour. It was the thing with the tie. It was the debate.
+
+      Perhaps not a single person in the entire country had changed their mind. They’d only dipped the spoon in again.
+
+      You could fill whole libraries with explanations of movements that never took place. After today, you won’t be buying any more of them.
+  - title: "Where the cloud comes from"
+    body: |
+      Let’s go back to the pot of soup from the first week. If it’s well stirred, then one spoonful tells you a good deal. But no two spoonfuls are exactly alike.
+
+      Try it in your head. In a large basket, there are red and white beans, exactly half and half. You close your eyes and take out 100. You’ll hardly ever get exactly 50 red ones. You’ll get 47. You put them back and stir. 53. Again: 50. Again: 44. Again: 52.
+
+      If you did that a thousand times and drew a picture of it, you’d get a hill. The top’s at 50. In 95 cases out of 100, you’d land between 40 and 60.
+
+      *Nothing’s wrong with the basket. Nothing’s wrong with your hand.* The beans simply come as they come.
+
+      Now turn it round. In real life, you don’t know the basket. You’ve taken out one handful, and it’s got 47 red ones in it. What do you know about the basket? You know that a handful normally lies within about 10 of the truth. So the truth normally lies **within about 10 of your handful**. Somewhere between 37 and 57.
+
+      That’s the entire idea. The cloud isn’t round the truth. The truth stands quite still. *The cloud’s around your handful.*
+  - title: "The rule that you can do in your head"
+    body: |
+      How wide is it, then? There’s a rule of thumb that’s so handy that I’d tattoo it on my arm if I had one.
+
+      **Take 1 and divide it by the square root of the number of people.**
+
+      100 people. The root’s 10. 1 divided by 10 is a tenth: *plus or minus 10 per cent*.
+      400 people. The root’s 20: *plus or minus 5*.
+      1,000 people. The root’s about 32: *plus or minus 3*.
+      10,000 people. The root’s 100: *plus or minus 1*.
+
+      It’s meant for shares, so for “how many per cent say yes”. It’s a tiny bit on the generous side, and for shares near 0 or 100, it’s too wide. But for the evening news, it’s all you need.
+
+      Look at how the thing behaves. From 100 to 400 people, it’s halved. For the next half, you need *1,600*. Then 6,400. **To be twice as exact, you have to ask four times as many.** That’s why hardly anybody asks more than one or two thousand. You’d be paying four times as much to get from 3 to 1.5, and nobody would see it on the screen.
+
+      And look at the lower end, too, for that’s where most of us live. You’ve asked 25 customers, “Would you buy it again?” 80 per cent said yes. The root of 25 is 5. *Plus or minus 20!* It could be 60, and it could be nearly all of them. You’ve found out something. But don’t buy a second lorry yet.
+  - title: "When it isn’t about shares"
+    body: |
+      “Plus or minus” exists for other things as well: for average rents, waiting times, weights. There, a second thing comes in, and it’s one that you know from the first week: **how different are they among themselves?**
+
+      Imagine that you’d like to know how much a sachet of water weighs. They all come from the same machine. You weigh *three*, and you know it pretty well. They’re nearly alike.
+
+      Now you’d like to know how much people in your street earn. You ask three. You know *nothing*. One’s a professor, one’s a student and one has just won something.
+
+      So the cloud depends on two things. The more different the things are, the wider it is. The more of them you’ve got, the narrower. The formula’s really short: take the standard deviation and divide it by the root of the number. That’s called the **standard error**. Double it, and you’ve got your 95 per cent.
+
+      An example. The bus takes 40 minutes on average, and it varies by about 12. You’ve timed it 36 times. The root of 36 is 6. 12 divided by 6 is 2. Doubled: 4. So the true average’s most likely between 36 and 44 minutes.
+
+      But careful! That’s how well you know **the average**. It isn’t how long the bus takes tomorrow. Tomorrow it’ll take 40, plus or minus *twenty-four*. People mix the two up all the time. *The one’s about how much you know. The other’s about how the world is.* You can get the first as small as you like. The second stays as it is, no matter how often you ride.
+  - title: "What 95 per cent means"
+    body: |
+      On closer inspection, there’s something strange there. “In 95 cases out of 100.” And in the other five?
+
+      In those, you’re **outside**. The truth’s not in the cloud at all. And you *don’t notice*. The five bad handfuls look exactly like the ninety-five good ones. There’s no lamp that lights up.
+
+      So a margin of error isn’t a wall. It’s a promise about the *method*: “If we do it like this, then we’ll be right nineteen times out of twenty.” About the poll that’s lying in front of you, it only says that it’s *probably* one of the nineteen.
+
+      If there are twenty polls before an election, then you’d expect that one of them’s completely off, for no reason whatever. And which one gets the biggest headline? The *one that doesn’t fit the others*. “Shock poll!”
+
+      So here’s a rule. **When one poll says something quite different from the other nine, then that’s most likely not news. It’s number twenty.** Take the average of all of them. It’s not exciting, and it’s nearly always better.
+
+      You can make the range as sure as you want, by the way. 99 per cent? Then it gets wider. 100 per cent? “Somewhere between 0 and 100.” It’s right, and it’s no use to anyone. *You can be exact, or you can be sure. For both together, you’ve got to work.*
+  - title: "The gap has a cloud of its own"
+    body: |
+      Back to Obi and Danjuma. 48 to 46. Each of them has a margin of 3. So how sure is the **gap** of 2?
+
+      You might think, “Plus or minus 3 as well.” It’s nearly *twice as much*: about 6.
+
+      Why? When Obi’s too high by chance, then Danjuma’s usually too low at the same time. It’s the same handful, after all! Somebody who’s been counted for the one is missing for the other. The two mistakes don’t cancel each other out. They pull in opposite directions.
+
+      So it’s a lead of 2, plus or minus 6. Somewhere between 4 behind and 8 ahead.
+
+      And for the *change* from one week to the next, you’ve got two handfuls. Each has its own cloud. Obi “loses” 2 points, plus or minus about 4.
+
+      You can remember it like this. **A difference is always foggier than the two things that it’s made from.** That holds everywhere, not only for elections. The sales in January, compared with February. The marks of class A, compared with class B. Before you explain a difference, ask if it’s bigger than its fog.
+  - title: "What the small print keeps quiet about"
+    body: |
+      And now I’ve got to take back half of it. For the “plus or minus 3” is honest only about *one* kind of mistake: the one that comes from the luck of the draw. It assumes that the soup was perfectly stirred.
+
+      You know from last week but one what that’s worth. *Who picked up the phone? Who hung up? How was the question put? Who lied? Who’ll really go and vote?* None of that is in the 3.
+
+      Four researchers went and checked. They took more than 4,200 American polls, from the last three weeks before 608 different elections, and compared them with what came out in the end. How big was the real cloud? **About twice as large as the one in the small print.** So not plus or minus 3 or so, but more like 6 or 7.
+
+      And something worse: the mistakes were *related*. If one poll was wrong in a certain direction, then the others were usually wrong in the same direction. For they’d all missed the same people. (You remember the two pumps in the cellar.) So it doesn’t even help much to take the average of all of them, if they’ve all got the same hole.
+
+      In 2016, that happened in a few American states that decided everything. People who hadn’t been to university had answered less often, and many of the pollsters hadn’t put that right. *Nearly every state poll there was leaning to the same side.*
+
+      **So double the small print.** That’s crude, and it’s better than believing it.
+  - title: "A hundred thousand, and still wrong"
+    body: |
+      There’s something here that I’d like you to turn over slowly, because it goes against every instinct.
+
+      More people make the cloud *smaller*. But they don’t move it *to the right place*.
+
+      Think of a rifle whose sight has been bent. With ten shots, the holes are spread all over the place. With ten thousand, you see a wonderful, sharp, tight cluster. *Two hands’ breadths next to the target.*
+
+      You’ve known somebody like that since the first week: the *Literary Digest*, with 2.4 million ballots and 19 points off. By our rule of thumb, it’d have had a margin of error of *less than a tenth of a per cent*. It was wrong with incredible precision.
+
+      So there are two completely different things, and people throw them into one pot.
+
+      **Precise** means that the shots are close together. For that, you need *many*.
+      **Correct** means that they’re round the middle. For that, you need *the right ones*.
+
+      An online survey with 80,000 people who happened to come past, “margin of error plus or minus 0.35 per cent”, is an insult to the word. And with the huge piles of data that companies collect today, it’s the usual case. *They’ve got a very, very sharp picture of the wrong place.*
+  - title: "The cloud in a bag of rice"
+    body: |
+      Let’s look at a place where you wouldn’t expect any of this. At the market.
+
+      Somebody’s selling you ten bags of rice. “Fifty kilos each!” You haven’t got the time to weigh all of them. So you pick *three*, and it isn’t he who picks them. (You know why: otherwise you’d get the three from the front.) You weigh them. 48, 47, 49.
+
+      Is he cheating? If the bags are honestly filled, then they’ll fluctuate a bit, some over, some under. But here, **all three of them are under**. If it were only fluctuation, then each would have a chance of a half of being under. Three times in a row: one in eight. That’s suspicious, but it’s no proof. So you weigh two more. 48, 47. Five out of five: *one in thirty-two*. Now you’ve got something to talk about.
+
+      Do you notice that you haven’t needed any formula? You asked the boring question, “Could that also happen if everything were in order?” And you noticed something else as well: it isn’t about whether *one* of them’s too light. That happens. **It’s about whether the mistakes all lean to the same side.**
+
+      Honest mistakes fall to the left and to the right. If somebody makes a mistake with your change ten times, and it’s been in *his* favour ten times, then he hasn’t got a problem with arithmetic.
+  - title: "Small villages at the top of the list"
+    body: |
+      Now for something nice, in which even experts have got stuck.
+
+      Somebody looks into which areas of America have the lowest rates of a certain cancer. They’re small, rural, thinly populated places. “Of course!” you say. “Clean air. Fresh food. No stress.”
+
+      Then he looks at which areas have the *highest* rates. They’re small, rural, thinly populated places. “Of course,” you say. “Poverty. No doctor.”
+
+      You see that there’s something wrong. It can’t be both!
+
+      The answer’s in the cloud. In a place with 300 people, *one* case is enough, and the rate shoots up to the sky. If there’s none, it’s zero. In a city of a million, it hardly moves. **Small groups land at both ends of every list, quite by themselves.** Large groups are always in the middle.
+
+      It cost somebody a lot of money. When it turned out that a surprising number of the *best* schools in the country were small ones, some big foundations paid millions of dollars in order to split up large schools. Hardly anybody had looked at the other end. Among the **worst** ones, there were also a surprising number of small ones.
+
+      You remember the hospital with the fifteen babies a day. It was the same thing. So whenever you see a list of the best and the worst, look first at how big they are. *Then* look for reasons.
+  - title: "Pulling yourself up by your own bootstraps"
+    body: |
+      How do you work out the cloud if it isn’t about shares? If it’s about an average rent, or the middle one, or something quite strange that there’s no formula for?
+
+      In 1979, Bradley Efron had an idea that was so simple that it seemed like cheating. It’s called the *bootstrap*, after the man who pulls himself out of the swamp by his own boots.
+
+      You’ve asked 50 people about their rent. That’s all you’ve got. You’d like to know how much the result would fluctuate if you asked another 50, and then another. But you haven’t got another 50!
+
+      So write the 50 rents on slips of paper and throw them into a hat. Take one out, note it, **and put it back**. Do that 50 times. You’ll get some twice or three times, and others not at all. Work out the average. That’s a “new” survey. And then do it again. *Ten thousand times.* (It takes a computer a second.)
+
+      Now you’ve got ten thousand averages, and you look at how far they’re spread. That’s your cloud. Cut off the lowest and the highest two and a half per cent, and what’s left is your 95 per cent.
+
+      It’s magic, and it works. It works because your handful’s the best picture of the basket that you have. **You can’t ask the world again. But you can ask how much your answer depends on who happened to be there.**
+
+      If the result changes completely as soon as one single slip’s missing, then you know what it was standing on.
+  - title: "The forecast that was right to be unsure"
+    body: |
+      You can have clouds for the future as well.
+
+      In April 1997, the river near Grand Forks, a town in the north of the United States, was rising. The weather service said, “It’ll reach **49 feet**.” The dykes had been built to hold about three feet more than that. People breathed a sigh of relief.
+
+      It rose to 54. The dykes gave way. Three quarters of the houses in the town were damaged, and most of the people had to leave their homes.
+
+      The writer Nate Silver tells the story in a book about forecasting. Going by how far out earlier forecasts had been, he says, it should have been “49, plus or minus 9”. Then everybody would’ve understood at once that *there was a good chance that it’d go over the top*.
+
+      Why hadn’t anybody said so loudly and clearly? By his account, the forecasters had been worried that people would *lose confidence in the forecast*. (The weather service itself said afterwards that it had never claimed to be certain. But what had stuck in people’s heads was a single number.)
+
+      That’s one of the saddest sentences that I know in this field. **An uncertainty that you keep to yourself isn’t gone. You’ve only hidden it from the people who could’ve done something about it.**
+  - title: "“I’m not sure” as a sign of quality"
+    body: |
+      Look at how upside down it is in our world.
+
+      One expert says, “It’ll be 4.2 per cent growth.” The other one says, “Somewhere between 2 and 6, most likely around 4.” Who gets invited back on television?
+
+      The first *sounds* as if he knew more. But think of what you’ve learned. Nobody can know the 4.2. The “.2” is made of air. He’s either fooling you or himself.
+
+      The second’s given you three pieces of information: a middle, a bottom and a top. You can do something with that. “Even at 2, we could pay the loan back. Good, then we’ll do it.”
+
+      So turn it round for yourself. **If somebody gives you a number for the future or from a sample and has no cloud with it, then they know less, not more.** And ask for it, quite kindly. “What’s the lowest that it could be? And the highest?” If they’ve thought about it, they’ll be pleased. If they get angry, you’ve learned something as well.
+
+      And do it yourself! “How long will it take?” Not “Three weeks.” But “Probably three. If everything goes well, two. If the parts don’t come, six.” You’ll seem less certain at that moment. And a month later, you’ll seem like someone whose word you can rely on.
+  - title: "The fan and the funnel"
+    body: |
+      There’s a good way of drawing uncertainty, and you should ask for it whenever somebody shows you a curve that goes on into the future.
+
+      Some central banks draw their forecast as a **fan**. Up to today, it’s a line. From today on, it opens up. In the middle, it’s dark: here it’s most likely. Towards the edges, it gets paler and paler. After three years, the fan’s so wide that there’s room for nearly everything inside it. *That’s embarrassing, and it’s honest.*
+
+      With hurricanes, there’s a similar thing. On the map, you see a funnel that gets broader the further it goes. But it’s got a trap. Many people think that it shows *how big the storm’s getting*. Or that they’re safe if their house is just next to it. In reality, the funnel shows where the **middle of the storm** will probably go. In about one case out of three, it goes outside! And its wind reaches a good way beyond it anyhow. Studies have shown that a lot of people, even in places where there’s a storm every year, read it wrongly.
+
+      So it isn’t enough to draw a cloud. *Somebody has to understand it.* If you’re showing yours to others, then say it in a sentence as well, one with people or days in it. “In three out of ten years like this, it’d come as far as our door.”
+  - title: "How exact does it need to be?"
+    body: |
+      Being more exact costs something. So the question isn’t, “How exact can I get it?” but, “*What do I need it for?*“
+
+      You’re cooking for a wedding. Will there be 280 or 310 guests? It makes no difference. You’re cooking for 350.
+      You’re cooking for four. Will it be 4 or 7? *Now it matters.*
+
+      A trader wants to know whether at least one in five customers would like a delivery service, because it starts to pay at one in five. She asks 100 people. 45 say yes. Plus or minus 10. So at least 35. **Finished!** She doesn’t have to ask 5,000 people in order to find out if it’s 44 or 46. The answer is in the green everywhere in the cloud.
+
+      If 22 had said yes, it’d be somewhere between 12 and 32. *The line goes right through the middle of the cloud.* Only then’s it worth asking more people.
+
+      You can remember it as a picture. Draw the line at which you’d decide differently. Then look to see whether the cloud’s touching it. **If it’s not touching it, act. If it is, find out more.** It’ll save you a great deal of time, because most of the clouds that you worry about aren’t anywhere near a line.
+  - title: "When you can count them all"
+    body: |
+      “But if I’ve asked *everybody*? Then there isn’t a cloud any more!”
+
+      Your school has 12 teachers, and you know the marks of each of their classes. It’s all of them. It isn’t a sample. This year, Mrs Bello’s class was 4 points better than Mr Eze’s. That’s a fact. Plus or minus *nothing*.
+
+      It depends on what you want to know.
+
+      If you want to know what *was*: yes, that’s how it was. Period.
+
+      But hardly anybody ever wants to know that. You want to know if Mrs Bello’s a **better teacher**. You’d like to know what’ll come out *next year*. And for that, this year’s only one handful. There were thirty particular children in the class. Two of them had flu during the exam. One had a father who’d just lost his job. If you’d shuffled the children differently in September, something else would’ve come out.
+
+      So the cloud’s still there. It isn’t the cloud of “whom did I ask?” It’s the cloud of “**how else could it have gone?**“
+
+      Leagues, rankings, sales figures, crime statistics: it’s always the complete list, and it’s always *one* year out of all of the years that there might have been. That’s why a team that’s “statistically proven” to have been two points better this season may well be the worse one.
+  - title: "Rounding, and the honesty of zeros"
+    body: |
+      A small tool for every day. You can see from a number how exact it *wants to seem*.
+
+      “About 200 people were there.” That’s honest. It might’ve been 180.
+      “There were 213 people there.” Then you’ve counted. Or you’re showing off.
+      “The project will cost ₦47,318,250.” *That’s a fairy tale.* Nobody can know a project to within 250 naira.
+
+      Every digit that you write down is a promise: “This far, I’m sure.” If you ask 40 people and 27 of them say yes, then your calculator says 67.5 per cent. With a cloud of plus or minus 16! The “.5” is a joke. Say “about two in three”. It’s *more correct* than 67.5.
+
+      Salespeople know this trick, too. A price of 197,430 is haggled over less than one of 200,000, for it sounds as if somebody had calculated it. When you read a study in which “78.36 per cent” of 55 people were happy, then you know that whoever wrote it either wasn’t thinking or was hoping that you weren’t.
+
+      And it works the other way round, too. If all of the numbers in a table end in 0 or 5, then nobody’s measured. They’ve *guessed*. Census officials use that to test how well people know their own ages. In some places, there are suddenly far too many people of exactly 40, 50 and 60, and hardly anybody who’s 41.
+  - title: "Fog, but not dark"
+    body: |
+      I’m a bit worried now that you’ll go out of here and say, “So you can’t know anything. It’s all plus or minus.”
+
+      No! That’d be just as wrong as the evening news. A cloud isn’t darkness. It’s got an inside and an outside, and *outside it is very, very much*.
+
+      A thousand people, 48 per cent, plus or minus 3. (Let’s double it: 6.) Then it’s *not* 60. It’s *not* 35. Whoever claims that “nobody but a tiny minority wants her” is wrong, and you can prove it. With a thousand people out of a hundred million! I still think that’s marvellous.
+
+      “It’s uncertain whether the earth will be 2.5 or 4 degrees warmer.” Yes. *It isn’t uncertain whether it’s zero.* People like to use the width of a cloud as proof that there’s nothing inside. It’s the old trick with the doubt from the cigarettes. “The scientists don’t agree on it themselves!” On what? On the second place after the decimal point.
+
+      So for each cloud, ask two questions, and always both. **What does it leave open? And what does it rule out?** The first keeps you modest, and the second one makes you able to act.
+  - title: "The six o’clock news, once more"
+    body: |
+      Let’s watch it again.
+
+      “In the latest poll, Obi’s ahead with 48 per cent. Danjuma has 46.”
+
+      You’re sitting on the sofa, with a plate on your knees. You’re thinking: *a thousand people, so 3. Doubled, because the small print’s always too kind: 6. For the gap, it’s more still.* **They’re level.** You go on eating.
+
+      “Among young women, on the other hand, she’s shot ahead by 11 points!” *How many young women are there in a thousand? The root of eighty’s about nine. So plus or minus 11, for each of the two.* You take some more stew.
+
+      “Three other polls also have her ahead by one to three points.” Now you put down your fork for a moment. *Four, all in the same direction. That’s more than one.* You remember that they could all have the same hole. But it’s something. “She may be a bit ahead. Say, 60 per cent.”
+
+      Your uncle next to you shouts, “She’s won it! It’s in the bag!”
+
+      You could say something. You could also pass him the plantain.
+
+      Tomorrow, it’ll be about a number that’s even more powerful than these. It’s decided which medicines you get, which studies are printed and who becomes a professor. It’s called *p*, and hardly anybody who uses it can say correctly what it means.
+plain:
+  - "Every number from a sample has a cloud. For shares, it’s about 1 divided by the square root of the number of people."
+  - "To be twice as exact, you’ve got to ask four times as many people."
+  - "The gap between two numbers is foggier than either of them."
+  - "The small print covers only the luck of the draw. In real polls, the true error was about twice as large."
+  - "Ask what the cloud leaves open and what it rules out. If the line where you’d decide differently is outside it, act."
+terms:
+  - { term: "Margin of error", meaning: "How far the result of a sample can easily be from the truth by the luck of the draw." }
+  - { term: "Confidence interval", meaning: "The range from a sample made by a method that catches the truth in, for example, 95 cases out of 100." }
+  - { term: "Precision and accuracy", meaning: "Precise means that repeated results lie close together. Accurate means that they lie round the truth." }
+  - { term: "Bootstrap", meaning: "Drawing again and again from your own data, putting each one back, to see how much the result fluctuates." }
+questions:
+  - { q: "You ask 400 people, and 30 per cent say yes. What’s a sensible range?", a: "The root of 400 is 20, so about plus or minus 5. That’s 25 to 35 per cent, provided that the 400 were well chosen." }
+  - { q: "One poll out of ten shows something totally different. What’s the best explanation?", a: "Most likely it’s one of those that lie outside by chance. The average of all ten tells you more." }
+  - { q: "Why are the best and the worst schools on a list often small ones?", a: "With few pupils, a couple of very good or very bad ones move the average a lot. Small groups end up at both ends by chance." }
+  - { q: "Why doesn’t a huge number of answers help if the wrong people were asked?", a: "It makes the result precise, but not correct. The cloud gets small in the wrong place." }
+  - { q: "You know all of your shop’s sales figures. Why is there still uncertainty in comparing two months?", a: "Because you usually want to know if something’s changed, and each month is only one way in which it could have gone." }
+recall:
+  - { prompt: "What’s the rule of thumb for the margin of error of a share?", answer: "1 divided by the square root of the number of people asked. For 1,000 people, it’s about 3 per cent." }
+  - { prompt: "What went wrong with the forecast at Grand Forks?", answer: "People had only heard one number, 49 feet, and not how uncertain it was. The river rose to 54, higher than the dykes could hold." }

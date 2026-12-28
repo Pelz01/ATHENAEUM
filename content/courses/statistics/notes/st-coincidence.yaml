@@ -1,0 +1,279 @@
+id: st-coincidence
+week: 2
+day: 6
+title: "That can’t be a coincidence"
+question: "How do you tell a pattern from an accident?"
+why: "Our brain’s a machine for finding patterns, and it would rather find one too many than one too few. Usually that’s a blessing. But a nurse was sent to prison for life because of it, although there hadn’t been a single murder. Today you’ll learn what to ask before you say, “There’s something behind it.”"
+minutes: 23
+sources: [art-of-statistics-book, lucia-de-berk, gill-lucia, clustering-illusion, clarke-1946, hot-hand, miller-sanjurjo, texas-sharpshooter, diaconis-mosteller, littlewood, lyme-1977]
+parts:
+  - title: "The nurse who was always there"
+    body: |
+      On 4 September 2001, a baby died in a children’s hospital in The Hague. A nurse called Lucia de Berk had been on duty.
+
+      Somebody said, “Hasn’t she been there rather *often* when something happened?” They began to look. They went back through the files. Resuscitations, sudden deaths, unexplained crises. And lo and behold, she’d been there. Again and again.
+
+      It went to court. An expert calculated how likely it was that a nurse would be on duty at so many incidents by pure chance. **One in 342 million.**
+
+      In 2003, she was sentenced to life imprisonment, for several murders. In the newspapers, she was the “Angel of Death”. They’d found a few books about crime at her home, and in her diary, she’d written of a “compulsion”. She later said that it was about laying tarot cards for patients. In prison, she had a stroke.
+
+      In 2010, after more than six years behind bars, she was acquitted. When experts looked at the cases once more without that number in their heads, it turned out that *there hadn’t been any murders*. They were sick children and old people who’d died of their illnesses.
+
+      So the number had been wrong. But how can you be wrong by 342 million? She’d *really been there*! You could count it! It’s worth taking this machine apart screw by screw. For it’s standing in every office and in every family.
+  - title: "Screw number one: looking where you already suspect"
+    body: |
+      How was the list of incidents made?
+
+      They began with *her*. They already suspected her. Then they went through the files and asked, of each death, “Was that suspicious?” And who was asking? People who knew **when she’d been on duty**.
+
+      If a child died on her shift: “Hm. That was strange, wasn’t it?” On the list. If a child died on someone else’s shift: “It had been very ill, of course.” *Not* on the list.
+
+      Nobody was lying. Nobody even noticed. But you see what comes out of it. She was present at every suspicious death, because **a death became suspicious through her being present**.
+
+      It’s just like the exam paper that’s marked by someone who’s already seen the name on it.
+
+      How should it be done? Somebody who knows *nothing* about the shifts goes through all of the deaths and says which of them are odd. Only then does somebody else put the two lists on top of one another. It’s a small thing. It costs an afternoon.
+
+      Remember it for every accusation, at home or in the firm. “It’s *always* when he’s been in the kitchen that something’s missing!” Did you also write it down when something was missing and he **hadn’t** been there?
+  - title: "Screw number two: somebody has to be the unluckiest"
+    body: |
+      Imagine that all of the nurses in a country are completely innocent. There are hundreds of thousands of them. Each of them has been on duty at a different number of deaths, purely by chance.
+
+      One of them’s at the top of the list.
+
+      *There’s always somebody at the top.* That’s no proof of anything. It’s what a list is. If a million people throw a coin twenty times, then about one of them will have twenty heads. You could take that person to court. “The chance that you’d do that is one in a million! **How do you explain it?**“
+
+      You see the mistake. It’s Wednesday’s, in different clothes. They’d asked, “How likely is it that *this* nurse has such bad luck?” They should have asked, “How likely is it that *some* nurse somewhere does?”
+
+      And nurses aren’t coins. One works nights, when more people die. One works full-time and another only two days. One’s assigned to the most seriously ill, because she’s good. When statisticians calculated it again later on, with sensible assumptions, the 342 million turned into numbers like **1 in 44, or 1 in 25**, depending on how you did it.
+
+      One in 25! In a big hospital, there’s a nurse like that on every floor.
+  - title: "What you’ve already got"
+    body: |
+      You know a good many of the tools for today. Let me lay them out side by side.
+
+      From Monday: **real chance is lumpy.** A run of five isn’t anything special.
+
+      From Tuesday: **many people and many days make the most unlikely things ordinary.** What matters is how many chances there were, not how small the single one was.
+
+      From Wednesday: **how rare is the other explanation?** Nurses who murder are extremely rare. Nurses who have bad shifts aren’t.
+
+      If somebody had had those three sentences in the courtroom, then a woman would’ve been spared six years.
+
+      Today, we’ll add something to that. We’ll look at *how the lump gets made in our own heads*. For the numbers are only the second half. The first half is that we go looking for something, find it, and don’t notice what we’ve done on the way there.
+  - title: "The bombs on London"
+    body: |
+      In 1944, Germany fired flying bombs at London. They came without a pilot, and nobody could really aim them. The people in the city got hold of maps and stuck in pins. And they *saw* something. There were clusters. This part of town was hit again and again, and that one never. There had to be spies living there! People moved house because of it.
+
+      After the war, R. D. Clarke, a man from an insurance company, took a look at it. He divided the south of London into 576 little squares, each of the same size, and counted: how many hits in each? There were 537 hits in all.
+
+      If they’d fallen purely by chance, then how many squares would’ve had none at all? About 227. In fact, there were **229**. With exactly one hit, you’d expect 211, and there were **211**. With two, 98, and there were 93. With three, 31, and there were 35.
+
+      It fits so well that it gives you goose pimples. *There was no pattern.* The bombs had fallen like rain on a tiled floor.
+
+      And still, there was one square with more hits than anywhere else, and the people who lived there would’ve sworn that somebody was after them. You can understand it. **If you’re standing underneath, a lump doesn’t look like chance.** But somebody’s always standing underneath it.
+  - title: "The marksman from Texas"
+    body: |
+      A man in Texas shoots at the wall of his barn, without aiming, twenty times. Then he goes up to it, finds the spot where the holes are closest together, **and paints a target round it**. “Look what a good shot I am!”
+
+      You laugh. But it’s one of the most common mistakes in the whole of science, and it’s named after him: the *Texas sharpshooter*.
+
+      In Sweden, researchers wanted to know if power lines make people ill. They looked at everybody who’d lived near one for twenty-five years. And they found something! Certain cases of leukaemia in children were more frequent. It was a big story in the 1990s.
+
+      But what had they looked for? For **more than 800 different illnesses**. If you look at 800, then some of them will stand out quite by chance. That’s the barn. After that, you paint the target.
+
+      How do you get out of it? There’s only one way. *Paint the target first.* Say beforehand what you’re looking for, and only then shoot. Or if you’ve found something by chance, then that isn’t a result. It’s an *idea*. Take it to a **new barn wall**, with new people, and see if the holes are in the same place there, too.
+
+      With the power lines, that was done. Nothing clear came of it. You’ll meet this again on Tuesday, for half of the third week is about people who paint targets.
+  - title: "Twice in the lottery"
+    body: |
+      In the 1980s, a woman in New Jersey won the lottery, and four months later, *she won again*. The newspapers wrote that the chance was one in 17 *trillion*.
+
+      You can say it along with me by now. For **her**, with exactly two tickets, yes. But who’d asked about her beforehand? Nobody had ever heard of her!
+
+      The real question is this. *There are millions of people who buy tickets every week, year in, year out, in dozens of lotteries. How likely is it that one of them, somewhere, sometime, wins twice?* Two statisticians, Persi Diaconis and Frederick Mosteller, passed on the calculation. Within four months, somewhere in America: about 1 in 30. Within seven years, it was more likely than not.
+
+      Since then, it’s happened many times. Each time, it was in the newspaper as a miracle.
+
+      There’s an old trick that works on the same principle. Somebody sends out 1,024 letters. In half of them, he writes, “Next week, the share will go up.” In the other half, “It’ll go down.” To those for whom he was right, he writes again, half and half. After five weeks, there are 32 people left who’ve received *five correct predictions in a row* from him. “Send me 100,000 now, and I’ll go on helping you.”
+
+      They think that he’s a genius. **They can’t see the 992 others.** Whenever somebody has an unbelievable record, ask how many people started.
+  - title: "The miracle of the month"
+    body: |
+      A Cambridge mathematician, John Littlewood, is supposed to have thought up a nice little calculation.
+
+      Let’s call something a miracle if it happens only once in a million times. How often do you see or hear something in the course of a day? A sentence, a face, a car, a song on the radio. Let’s say, about one thing per second while you’re awake and paying attention. Eight hours of that are around 30,000 things a day. After about 35 days, you’ve got your million.
+
+      So on average, you ought to experience **a miracle about once a month**.
+
+      You think of a song, and it’s playing in the shop. You’re reading the word “lighthouse”, and somebody next to you says “lighthouse”. You meet your neighbour from Ibadan at an airport in Istanbul. *It’d be odd if things like that didn’t happen.*
+
+      I don’t want to take them away from you. I collect mine, and I’m pleased with every one of them. There’s a difference between “How lovely that it happened!” and “It happened *because*…”. The first one makes life richer. The second one’s a claim, and claims have to pay at the door.
+
+      And there’s a second half to it. We only remember the ones that hit. The song that *wasn’t* playing in the shop leaves no trace.
+  - title: "Lincoln and Kennedy"
+    body: |
+      Perhaps you’ve come across this list. It’s been going round for sixty years.
+
+      Lincoln was elected in 1860, and Kennedy in 1960. Both were shot, on a Friday, in the head, next to their wives. Lincoln was shot in Ford’s Theatre. Kennedy was shot in a Lincoln, *made by Ford*. Both of them were succeeded by a man called Johnson. The one was born in 1808, the other in 1908. Both names have seven letters!
+
+      It runs down your spine. It’s really all true.
+
+      And now count what *isn’t* on the list. The year that they were born: 1809 and 1917. The day. The month. The names of the mothers. Their jobs. The number of brothers and sisters. The age at which they died, their height, the first name, the number of children, the religion… You could compare **thousands** of things about two people. Somebody went through them all and only wrote down the ones that match.
+
+      It works with any two people. Take your uncle and Napoleon, and give me an afternoon.
+
+      Now you see what the number of *comparisons* does. It’s the same as with the birthdays. You see twelve hits, and you don’t see the five thousand questions. **A coincidence is only astonishing if somebody asked the question first.**
+  - title: "Someone who’s on fire"
+    body: |
+      And now for a story in which the clever ones were wrong. I like it especially, because it warns us about ourselves.
+
+      Every basketball player knows it. There are days on which you’re *on fire*. Everything goes in. Your teammates give you the ball because you’re hot at the moment.
+
+      In 1985, three psychologists checked it. Amos Tversky was one of them. They counted the shots of a professional team. After three hits, does the next one go in more often? **No.** The “hot hand” is an illusion, they wrote. It’s just that chance is lumpy, and people see something in it. For thirty years, that was in every textbook. When a famous coach heard about it, he said, “Who is this guy? So he makes a study. I couldn’t care less.”
+
+      And then, in 2015, two economists, Joshua Miller and Adam Sanjurjo, noticed that there’d been a tiny, very sly mistake in the calculation. *If you choose from a short series only the throws that come after hits, then you’ve got slightly fewer hits than you’d think, even with a perfectly fair coin.* So “no difference” didn’t mean “no hot hand”. If you did it correctly, then the old data showed that **there was something there after all**.
+
+      It’s probably smaller than the fans believe. But the coach hadn’t been stupid.
+
+      So here’s the other ditch at the side of the road. **You can also shout “chance!” too soon.** Anybody who’s just learned that people see patterns that aren’t there is in danger of overlooking those that are.
+  - title: "When there really is something behind it"
+    body: |
+      How do you tell, then? Let’s look at one that was real.
+
+      In the 1970s, a mother in the small town of Lyme, in Connecticut, rang the authorities. In her street, so many children had *arthritis in the knee*. That’s an old people’s complaint! Another mother had called as well. “It’s probably chance,” some said.
+
+      A doctor took it seriously, and counted. In that place, it was about a **hundred times** as common as normal. It came mostly in the summer. It was in houses near the woods. Many of the children remembered a strange red ring on the skin beforehand. In the end, it was ticks, with bacteria in them. Today it’s called Lyme disease.
+
+      Why was that a real pattern? Not because the mothers had felt it so strongly. The people in London had felt it, too.
+
+      *It was very large*: not twice, but a hundred times. *It had several edges that fitted together*: time of year, woods, ring. *There was a route*: something could go from the woods into the knee. *And above all, it could predict something.* “If that’s right, then we should find it wherever there are these ticks.” They did.
+
+      **Chance never knows what it’s going to do next. A real pattern does.** That’s the best test there is. Let it say something about tomorrow.
+  - title: "The question about the number of tries"
+    body: |
+      If you want to take only one question away with you from today, then let it be this. “**How many tries were there?**“
+
+      *“This investor’s beaten the market eight years running!”* How many investors are there? If there are a thousand of them, all throwing coins, then after eight years, about four of them will have been right every time.
+
+      *“This octopus predicted eight football matches correctly!”* (That really happened, in 2010. His name was Paul.) How many animals had been asked that summer? There was a parakeet in Singapore, a hippo, a number of pigs. We know the octopus because *he was the one that it worked with*.
+
+      *“In this photo of a cloud, you can see a face!”* How many clouds have been photographed?
+
+      *“I took this powder, and the next day I was well.”* How many people take something, and how many of them tell you about it?
+
+      *“This password was guessed on the third try!”* Now that’s different. There were only three. **That’s a sign of something.**
+
+      You see that the question can go both ways. If there were a great many tries, then even a wonder’s no wonder. If there were few, and somebody had said beforehand what was going to happen, *then listen carefully*.
+  - title: "Say it beforehand"
+    body: |
+      There’s a man who says that he can feel water under the ground with a forked stick. He’s done it a hundred times. Every time, they found water!
+
+      What do you ask? *“And how often would they have found water if they’d dug somewhere else?”* In a lot of places, water’s nearly everywhere if you go deep enough.
+
+      So make it a fair test, and be polite about it. Bury ten pipes. Water flows through one of them. He doesn’t know which. Nor does the one who’s standing next to him. *He says beforehand:* “It’s number four.” You do that thirty times. By chance, he’d have it right about three times.
+
+      Tests like that have been done, a big one in Germany, with more than five hundred people who believed that they could do it. The best ones were looked at particularly closely. What came out was what you’d have expected by chance. (The organisers thought they saw something in a handful of them. Others looked at it again and found the marksman with his paintbrush.)
+
+      What I like about it is that most of them were *completely honest*. They were astonished themselves. They’d always remembered the hits.
+
+      **So the kindest thing that you can do for a belief is give it a date, a number and a chance to be wrong.** It holds for your own ones, too. “On Mondays, I always sell badly.” Really? Then have a look at the next ten.
+  - title: "Three deaths in one street"
+    body: |
+      Now it gets difficult, for this is about people, and you can’t just say, “It’s chance.”
+
+      In a street with forty houses, three people have fallen ill with cancer within two years. They’re frightened. There’s a mast for mobile phones at the corner. There’s an old factory. “**That’s not normal!**“
+
+      What should somebody who’s responsible for it do?
+
+      First of all, *take them seriously*. It was mothers who found Lyme disease. Then look at the facts. Cancer’s sadly common. About two people in five get it at some time in rich countries. In a big country, there are hundreds of thousands of streets. In some of them, three people will fall ill, quite simply because of the lumps. Then: *is it the same kind of cancer?* Three different kinds suggest chance. Three times the same rare one: look! *Did they live there for long?* Most kinds take many years to develop. *Is there a route?*
+
+      When authorities have looked into cases like this, a cause was found only in very few of them. That’s a bitter thing to have to tell somebody. For “It was the factory” hurts, but then there’s someone who’s to blame. “It was chance” leaves you standing there with empty hands.
+
+      I believe that that’s the deepest reason why we don’t like chance. It isn’t that we can’t calculate. **It’s that nobody’s to blame, and nobody meant us.**
+  - title: "Why the brain does it"
+    body: |
+      You could get the impression from all this that our head’s a badly built machine. It isn’t.
+
+      Imagine two people in the high grass, a hundred thousand years ago. There’s a rustling. The first one says, “That’s probably the wind. How many tries were there?” The second one runs.
+
+      Ninety-nine times, it *was* the wind, and the second one’s run for nothing. He’s out of breath, and he’s looked foolish. The hundredth time, it was a leopard. **You’re descended from the second one.**
+
+      You know that calculation from Thursday. One mistake costs a little, and the other costs everything. So a brain that sees too many patterns is a good bet, as long as it’s about leopards.
+
+      It only becomes a bad one where a false alarm’s *expensive for someone else*. In court. On a hospital ward. In a village in which three children have died and there’s an old woman living alone on the edge of it. In quite a few countries, also in ours, people have been driven out or killed because somebody had said, “*That can’t be a coincidence.*“ It was usually a woman, and she was usually poor.
+
+      Remember what this is about, then, when you ask for the number of tries. You aren’t being cold. **You’re standing between the lump and the one that they’re going to blame for it.**
+  - title: "In the firm, on a Monday"
+    body: |
+      Let’s take the whole thing out of the courtroom for a moment and put it into an ordinary office. An invented one.
+
+      A company has twelve branches. Every month, the boss gets a table. The branch in Aba is at the bottom in January. He rings them up and shouts. In February, it’s better. “You see, shouting helps.” In March, the branch in Jos is at the bottom. He shouts at Jos.
+
+      You know since the first course what’s going on with the shouting. But now look at the *list*. If all twelve branches were equally good, and only chance decided, then every month, **one of them would be last**. It’d be a different one each time. A boss like that would have every single branch on the phone within two years, and he’d be convinced that he’d got a difficult firm with trouble popping up all over the place.
+
+      What should he look at instead? Not at *who’s* last, but at whether it’s **the same one again and again**. If Aba has been at the bottom in nine months out of twelve, then that isn’t chance. The chance of being last in any one month is one in twelve. For nine out of twelve, there’s no lottery that’s as improbable. *Then* go there. And not to shout, but to look. Perhaps they’ve been building a road outside the door since January.
+
+      A list always has a last place. **What you want to know is whether somebody lives there, or whether they’re only passing through.**
+  - title: "What chance can do better than we can"
+    body: |
+      Finally, something friendly. Chance can also be *used* in order to find out whether there’s something there.
+
+      You suspect that the new teacher marks girls more strictly. In his class, the average for the girls is 6 points lower. Is that a lot? You don’t know. You’ve got only this one class.
+
+      So let chance say what it can do by itself. Write each mark on a slip of paper. *Mix them up.* Now deal out the slips at random, so many to “girls”, so many to “boys”, and work out the difference. 2 points. Again: 3 the other way round. Again: 1. Do that a thousand times. (A computer does it in a second.)
+
+      And then you look. How often did pure chance, with nothing behind it, get a difference of 6 or more? If it’s 300 times out of 1,000, then forget it. If it’s *twice*, then you’d better have a word with the headmaster.
+
+      You don’t need any formula for that, and no bell curve. All you need is slips of paper. It’s called a *permutation test*, and in my opinion, it’s the most honest idea in the whole of statistics. **You ask chance itself, “Could you have done that?”** And it answers.
+
+      On Tuesday, you’ll see that nearly all of the famous tests in science are doing just that. They only hide it behind Greek letters.
+  - title: "Before you say it"
+    body: |
+      “That can’t be a coincidence.” You’ll say it another thousand times in your life. So shall I. Let’s agree on something to go with it. Whenever we hear ourselves saying it, we’ll go through this first:
+
+      1. **How many tries were there?** How many people, days, things that would have amazed me just as much?
+      2. **Who painted the target, and when?** Did I know beforehand what I was looking for?
+      3. **Who made the list?** Did they already have a suspicion?
+      4. **What doesn’t fit?** Have I also counted the misses?
+      5. **Is there a route?** How would it work?
+      6. **What would it predict?** And then wait and see.
+
+      If there’s still something left after that, then it’s worth getting up for. Then ring the doctor in Connecticut.
+
+      And if there’s nothing left? Then you’ve still got a good story. *You just can’t hang anybody with it.*
+  - title: "The ward at night"
+    body: |
+      Let’s go back once more to the hospital in The Hague, before anything’s happened. It’s night. There’s a light on in the corridor. A woman in white shoes goes from bed to bed.
+
+      She’s got a bad month behind her. Three times, something went wrong on her shift. She’s tired. She asks herself what she did wrong. *She hadn’t done anything wrong.* Somebody has to have the bad month. This time, it’s her.
+
+      In the staff room, someone’s sitting with the roster. They’re moving a finger down it. They mean well. They’re thinking of the children.
+
+      At this second, everything’s still open. If that person now says to themselves, “I’ll give the files to somebody who doesn’t know who was on duty”, *then nothing’ll happen*. The woman will go home in the morning, have a bath and sleep. Nobody will ever hear of her.
+
+      I think about that sometimes. The biggest achievements of this subject are things that **didn’t** happen. There’s no monument to them.
+
+      Afterwards, it took a doctor called Metta de Noo, her brother, who’s a philosopher, several statisticians, Richard Gill among them, and years of letters and petitions to put right what one afternoon would’ve prevented.
+
+      Tomorrow, on Sunday, we’ll finish the week with the question that all of this leads to: *what should I really be afraid of?*
+plain:
+  - "There’s always somebody at the top of the list. The question isn’t how unlikely it is for one person, but how likely it is that it happens to somebody."
+  - "If you look for something and paint the target round it afterwards, you’ll always hit it."
+  - "Ask how many tries there were, and whether anyone had said beforehand what was going to happen."
+  - "A real pattern can predict something. Chance can’t."
+  - "You can also shout “chance” too soon. The hot hand was laughed at for thirty years, and there was something in it."
+terms:
+  - { term: "Clustering illusion", meaning: "Seeing a pattern in lumps that chance makes by itself." }
+  - { term: "Texas sharpshooter fallacy", meaning: "Choosing afterwards what you were aiming at, and then being amazed that you hit it." }
+  - { term: "Permutation test", meaning: "Shuffling the data many times to see how often chance alone would give a difference that large." }
+  - { term: "Blind assessment", meaning: "Judging cases without knowing whom they belong to, so that suspicion can’t colour the judgement." }
+questions:
+  - { q: "What was wrong with how the list of suspicious deaths was drawn up in Lucia de Berk’s case?", a: "The people judging knew who’d been on duty. A death counted as suspicious more easily if she’d been there. So her presence helped to make the list." }
+  - { q: "An investor has beaten the market eight years in a row. What do you want to know first?", a: "How many investors there were. Out of a thousand who only toss coins, about four would manage it." }
+  - { q: "How can you tell a real cluster of illnesses from chance?", a: "It’s very large, it’s the same illness, the details fit together, there’s a possible route, and it predicts where more cases will turn up." }
+  - { q: "What was the mistake in the famous study on the hot hand?", a: "In short series, a throw picked because it comes after hits is slightly less often a hit, even with a fair coin. So “no difference” was in fact a sign of an effect." }
+  - { q: "Why do we see too many patterns rather than too few?", a: "Because for most of our history, missing a leopard cost far more than running away from the wind." }
+recall:
+  - { prompt: "How do you ask chance whether it could have produced a difference?", answer: "You shuffle the data many times at random and count how often a difference at least as large comes out." }
+  - { prompt: "What did Clarke find when he counted the flying bombs on London?", answer: "That the number of squares with none, one, two or more hits was almost exactly what pure chance would give." }

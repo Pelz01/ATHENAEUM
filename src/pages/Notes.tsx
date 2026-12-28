@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react'
-import { LESSONS } from '../lib/curriculum'
+import { useEffect, useRef, useState } from 'react'
+import { courseOf, LESSONS, readLesson } from '../lib/curriculum'
 import type { LessonT } from '../lib/content'
 import { addDays } from '../lib/dates'
 import { get, now, once, save, type Progress } from '../lib/db'
@@ -11,9 +11,12 @@ import { Sources, Words } from '../ui/bits'
 const blank = (id: string): Progress => ({ id, step: 0, done: [], revealed: [], readingMode: false, startedAt: now(), updatedAt: now() })
 
 export function Lesson({ id }: { id: string }) {
-  const l = LESSONS.find((x) => x.id === id), progress = useAll('progress')
-  if (!l) return <div className="narrow stack"><h1>That lesson isn’t here</h1><p><a href="#/lessons">See all the lessons</a></p></div>
-  if (!progress) return null
+  const head = LESSONS.find((x) => x.id === id), progress = useAll('progress')
+  const [l, setLesson] = useState<LessonT | 'failed'>()
+  useEffect(() => { if (head) readLesson(head.id).then(setLesson, () => setLesson('failed')) }, [head])
+  if (!head) return <div className="narrow stack"><h1>That lesson isn’t here</h1><p><a href="#/courses">See all the courses</a></p></div>
+  if (l === 'failed') return <div className="narrow stack"><h1>{head.question}</h1><p>This lesson couldn’t be fetched. Check your connection, then try again.</p><p><button type="button" className="main" onClick={() => location.reload()}>Try again</button></p></div>
+  if (!progress || !l) return <div className="narrow stack"><h1>{head.question}</h1><p className="soft">Opening the lesson…</p></div>
   return <Notes key={l.id} l={l} p={progress.find((x) => x.id === l.id) ?? blank(l.id)} />
 }
 
@@ -41,7 +44,7 @@ function Notes({ l, p }: { l: LessonT; p: Progress }) {
   }, [l.id, !!p.completedAt])
   const jump = (i: number) => { const h = page.current?.querySelectorAll<HTMLElement>('.part h2')[i]; h?.scrollIntoView(); h?.focus({ preventScroll: true }) }
 
-  const next = LESSONS[LESSONS.indexOf(l) + 1]
+  const course = courseOf(l.id), next = course.lessons[course.lessons.findIndex((x) => x.id === l.id) + 1]
   const finish = () => once(async () => {
     if (!p.completedAt) {
       for (const [i, r] of l.recall.entries()) {
@@ -55,7 +58,8 @@ function Notes({ l, p }: { l: LessonT; p: Progress }) {
   return (
     <article className="notes" ref={page}>
       <header>
-        <p className="soft">Week {l.week}, day {l.day}. About {l.minutes} minutes to read.</p>
+        <nav className="trail soft" aria-label="Where this lesson belongs"><ol><li>{course.group}</li><li><a href="#/courses">{course.title}</a></li><li>Week {l.week}</li><li aria-current="page">Lesson {l.day}</li></ol></nav>
+        <p className="soft">About {l.minutes} minutes to read.</p>
         <h1 ref={head} tabIndex={-1}>{l.question}</h1>
         <Prose text={l.why} />
         {left > 0 && <p className="resume"><button type="button" onClick={() => jump(left)}>Go back to where you stopped</button> <span className="soft">{l.parts[left].title}</span></p>}
@@ -85,7 +89,7 @@ function Notes({ l, p }: { l: LessonT; p: Progress }) {
 }
 
 /** On a phone, a table with a lot to read turns each row into a small block. Small tables keep their columns. */
-const wordy = (t: { columns: string[]; rows: string[][] }) => t.columns.length > 3 || (t.columns.length === 3 && t.rows.flat().some((c) => c.length > 45))
+const wordy = (t: { columns: string[]; rows: string[][] }) => t.columns.length > 3 || (t.columns.length === 3 && t.rows.flat().some((c) => c.length > 28))
 const Table = ({ t }: { t: NonNullable<LessonT['parts'][number]['table']> }) => (
   <figure><table className={wordy(t) ? 'fold' : undefined}>
     <thead><tr>{t.columns.map((c, i) => (c ? <th key={i} scope="col">{inline(c)}</th> : <td key={i} />))}</tr></thead>

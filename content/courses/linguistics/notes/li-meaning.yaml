@@ -1,0 +1,276 @@
+id: li-meaning
+week: 1
+day: 5
+title: "The morning star"
+question: "Where does the meaning of a word sit?"
+why: "You use the word “mean” every day, and nobody can tell you straight off what it means. Today we’ll go looking for it: in the thing, in the head, in the dictionary, in how we use it. Each place is a bit right. On the way, you’ll meet two stars that are one, a bald king who doesn’t exist, and find out why no two people can quite agree on what a cup is."
+minutes: 24
+sources: [language-glass-book, frege, sense-reference, polysemy, wittgenstein, family-resemblance, prototype, labov-cups, definite-descriptions, presupposition, vagueness, distributional]
+parts:
+  - title: "The star with two names"
+    body: |
+      In the evening, when the sun’s just gone, there’s often one single bright point in the west. *The evening star.* People have sung about it for thousands of years.
+
+      In the morning, just before the sun comes up, there’s sometimes a bright point in the east. *The morning star.* They’ve sung about that, too.
+
+      It took a while until somebody worked it out. **It’s the same one.** And it isn’t even a star. It’s a planet, Venus.
+
+      So “the morning star” and “the evening star” mean the same thing. Do they? In 1892, the German mathematician Gottlob Frege sat down and was puzzled.
+
+      “The morning star is the morning star.” *Well, yes.* Nobody needs a telescope for that.
+
+      “The morning star is the evening star.” *That’s a discovery!*
+
+      If both words mean the same thing, then both sentences should say the same thing. But one of them’s boring, and the other one’s news. What’s the difference? It can’t be in the sky. There’s only one Venus.
+
+      So a word’s got to have **two** things that belong to it. The one’s what it’s pointing at: the lump of rock up there. The other’s *the way in which it points*: “the bright thing in the evening, where the sun’s gone down”. Frege called the one its *reference* and the other its *sense*. Two paths, and at the end of both, there’s the same house.
+  - title: "Two paths to one house"
+    body: |
+      You think that’s hair-splitting? It’s running all through your life.
+
+      “Your mother-in-law” and “my mum”. *The same woman.* Say the first in the wrong tone, and there’s trouble.
+
+      “The man who mended our roof” and “the man who’s standing in court for fraud”. The same man. You only knew about the first one. If somebody asks you, “Would you give the man who mended your roof your key?”, you’ll say yes. “And the swindler?” “Never!” You aren’t contradicting yourself. *You only didn’t know that the two paths meet.*
+
+      In all detective stories, that’s precisely what happens on the last page: “**The gardener is the murderer.**“ It’s an evening-star sentence.
+
+      And the great tragedies! Oedipus is looking for the man who killed the old king. He curses him. He swears to drive him out. It takes a whole evening until he sees that “the one who killed the king” and “I” are the same house.
+
+      So if somebody asks, “What does this word mean?”, you’ve always got to answer two questions. *What’s it pointing at?* And, *from which side?* Politicians live on the second one. “Freedom fighters” or “terrorists”, “a tax” or “a contribution”: they’re all pointing at the same thing. Not one of them’s telling you anything false. They’re only coming from different sides.
+  - title: "Is it the thing?"
+    body: |
+      Let’s try the simplest answer all the same. **The meaning’s the thing.** “Lagos” means Lagos. You go there, you point. Done.
+
+      With names, it works quite well. But what does “dragon” mean? There’s nothing there to point to. So it’d have to be without any meaning. But you know perfectly well what a dragon is! You’d notice at once if somebody drew it with a trunk.
+
+      What does “nobody” mean? In *Alice*, the king asks who’s coming along the road. “I see nobody,” says Alice. “I only wish *I* had such eyes,” says the king. “To be able to see Nobody! And at that distance, too!”
+
+      What does “and” mean? “Not”? “Tomorrow”? “Justice”? Go out and point at a tomorrow.
+
+      And if the meaning of “my grandfather” were the man himself, *then the words would’ve died along with him*. On the day after, nobody would’ve understood the sentence “My grandfather is dead.” It’s just the opposite. It’s never meant so much as on that day.
+
+      So the thing can’t be all of it. It’s at the end of the path, mostly. But the word’s still got a meaning when there isn’t anybody at home. **That’s just the trick from Monday**: you can talk about what isn’t there. If the meaning were the thing, then we’d be back with the monkey who only says “Leopard” when one’s coming.
+  - title: "Is it a picture in your head?"
+    body: |
+      So then it’s **the picture**. I say “dog”, and a dog appears in your head. That was how John Locke imagined it over three hundred years ago.
+
+      What does your dog look like, then? Mine’s brown and medium-sized. Yours is perhaps small and white, because there used to be one next door. *So we don’t mean the same thing.* But we understand each other perfectly well.
+
+      What’s your picture of “animal”? With how many legs? What’s the picture for “although”? For “seven thousand four hundred and twelve”? And how’s it different from the one for “seven thousand four hundred and thirteen”?
+
+      And there are people who’ve got **no pictures at all**. It’s got a name, aphantasia. If you say to them, “Imagine a beach”, it stays dark in there. They’d always thought that it was only a manner of speaking when others talked of “seeing something in front of them”. They make up perhaps one to four in a hundred. *And they understand every word.* Some of them are novelists!
+
+      So the picture’s something that some people get with it for free, like the smell with coffee. It isn’t the meaning.
+
+      We’re now standing here with empty hands. It isn’t in the thing. It isn’t in the picture. “**Then look in the dictionary!**“ All right. Let’s look.
+  - title: "The dictionary’s running in circles"
+    body: |
+      “*Large*: big.” Aha. “*Big*: large.” Thank you very much.
+
+      You may laugh, but every dictionary has to do that. It explains words with words. If you look up every word in the explanation, and then every word in *that* explanation, then at some point, you come back to where you were. Imagine that somebody gave you a Chinese dictionary, all of it in Chinese. You could learn it by heart, from cover to cover. **You wouldn’t know what a single word meant.** Some of them have got to be tied on outside somewhere, to a hand, a nose, a hot stove.
+
+      And it isn’t even right. *“Bachelor: an unmarried man.”* Good. Is the Pope a bachelor? Is a boy of fourteen? A man who’s been living with a woman for twenty years without a paper? A widower? Hm. You wouldn’t call any of them that. So there’s more in the word than in the book. It’s got a man in it who *could* marry, who’s expected to, and who hasn’t yet.
+
+      People who make dictionaries know that very well. They don’t sit down and decide what a word has to mean. *They collect how it’s used*, millions of sentences, and then they write a short report about it. A dictionary isn’t a law. It’s a photograph, and a few years old by the time it’s printed.
+  - title: "What’s a game?"
+    body: |
+      Let’s take a word that everybody can do. **Game.**
+
+      Football’s a game. Ayò is. Hide-and-seek, patience, a video game, throwing a ball at the wall on your own on a Sunday afternoon.
+
+      What do they all have in common? That there’s a winner? *Not with the ball at the wall.* That there are several people? Not with patience. That it’s fun? You’ve never seen chess professionals. That it’s not serious? Say that to somebody whose club’s just been relegated.
+
+      An Austrian called Ludwig Wittgenstein thought about that. He’d been a millionaire’s son who gave everything away, a primary school teacher and a gardener, and then became one of the most important philosophers of the century. He said, “Don’t think. **Look!**“ And if you look, then there’s *nothing* that they’ve all got in common. There’s only a net. This one resembles that one in this way, and that one resembles the next in another.
+
+      It’s like in your family. You’ve got your father’s nose. Your sister’s got his walk, and Mum’s laugh. The cousin’s got the laugh and Grandpa’s ears. There isn’t any one feature that you’ve all got. *And still, everybody at a wedding sees that you belong together.*
+
+      He called it **family resemblance**. And with that, a search that had been going on since Socrates was suddenly in a new light. “What is courage? What do all courageous acts have in common?” Perhaps nothing at all! Perhaps it’s a family.
+  - title: "It’s in the use"
+    body: |
+      So where’s the meaning, Mr Wittgenstein?
+
+      *It’s nowhere.* You’ve been looking for a thing. It isn’t one. It’s like asking where in the bishop his moving along the diagonal is. You can cut him open. There’s only wood inside. The bishop is what you’re allowed to **do** with him.
+
+      “The meaning of a word is its use in the language.” That’s roughly how he put it, for many cases.
+
+      A man on a building site calls out, “Block!” The other one brings him a block. What does “Block!” mean here? Not “There’s a block.” It means, “*Bring me one!*“ In another place, from another person, the same shout means, “Look out, it’s falling!” It’s what they *do* with it that decides.
+
+      Think of “**well**“. “Well, I don’t know.” “Well!” “Well, well, well…” What does the dictionary say to that? But you can do all three. And “**sorry**“ in Nigeria! Somebody trips on the pavement, and a woman on the other side calls out, “Sorry o!” An Englishman wonders, “Why’s she apologising? She was over there!” She isn’t apologising. *She’s saying, “I saw it. I’m sad about it with you.”* It’s the same word. It gets used for something else here. So here, it means something else.
+
+      You don’t learn a word by looking it up. You learn it by watching what people do when it’s spoken.
+  - title: "What the machine knows about words"
+    body: |
+      It’s strange, but this philosopher’s idea was turned into a machine.
+
+      In 1957, the British linguist J. R. Firth wrote, “You shall know a word by the company it keeps.” Do you know what *“tezgüino”* is? No. Then read this:
+
+      “There was a bottle of tezgüino on the table. Everybody likes tezgüino. If you’ve had too much tezgüino, you’ll be singing on the way home. Tezgüino’s made from corn.”
+
+      *Now you know.* Nobody’s explained it to you. You’ve seen what’s standing around it.
+
+      A computer does just that. It goes through billions of sentences and notes for each word what other words are in its neighbourhood. Then it gives each word a **place**, on a kind of enormous map. “Dog” ends up close to “cat”. “Lagos” close to “Abuja”. And on this map, you can do sums! From “king”, go in the direction in which “man” leads to “woman”, and you’ll land near **“queen”**. From “Paris”, as France is to Nigeria, and you’re near “Abuja”.
+
+      Nobody’s told it what a king is. *It’s all in the company.*
+
+      And of course, it’s learned everything else along with it. In the old maps, “doctor” was next to “man” and “nurse” was next to “woman”. Certain first names were close to nasty words. It isn’t wicked. **It’s kept the company that we keep.**
+  - title: "Does it understand, then?"
+    body: |
+      And there we are again at a question that you know from the course on the mind. The man in the room with the Chinese cards, do you remember? Answers come out, and nobody in there understands a word.
+
+      The program’s never smelled anything. It’s never been drunk. It knows that “lemon” is often found next to “sour”, and it can write you a poem on it. *Its mouth doesn’t water.* Yours did just now, didn’t it, a little?
+
+      “So it’s got only half of it”, say the ones. “All it’s got is the dictionary that runs in circles, only a huge one. Nothing’s tied to a stove.”
+
+      “But what about somebody who was born blind?” ask the others. “She knows what ‘red’ means! That it’s the colour of tomatoes and blood, that it’s got something to do with stopping and with love, that it’s closer to orange than to blue.” It’s been tested. Blind people know astonishingly much about how colours are related to each other. *They’ve got it from the company that the words keep, as well.* Would you say that she doesn’t understand “red”? Only half?
+
+      I don’t think that there’s one yes or no there. Perhaps “to understand” is itself such a family word. The blind woman, you, the program, the child of two, the expert on wine: **each has got a piece of it**. And we quarrel about who’s got the nose.
+  - title: "The bird that’s more of a bird"
+    body: |
+      Say quickly: a bird! What do you see?
+
+      I’ll bet that it wasn’t a **penguin**. Nor an ostrich. In America, it’s a robin. For you, it may be a weaver bird or a pigeon. In any case, something that’s small and flies and sits in a tree.
+
+      In the 1970s, the American Eleanor Rosch showed that words don’t have a fence. *They’ve got a middle.* There are birds that are “more bird” than others! That sounds silly. A penguin’s one hundred per cent bird, ask any biologist. But it takes you longer to say “yes” to “A penguin is a bird” than to “A pigeon is a bird”. A child learns the pigeon first.
+
+      It’s like that everywhere. Is a chair furniture? Of course. A lamp? Well… A fridge? A carpet? *At some point, you begin to laugh.* Even with “even number” it’s been found. People say that 4 is a better even number than 106. That’s quite mad. And everybody does it.
+
+      What’s that good for? You’ve got to decide thousands of times a day what something is, and you haven’t time to go through a list. So you ask, “What’s it most like?” That’s quick, and mostly, it’s right.
+
+      And you’ll also know by now where it goes wrong. *What does a doctor look like? What does a thief look like?* You’ve got a middle for that, too.
+  - title: "When’s a cup a bowl?"
+    body: |
+      Here’s my favourite among all of the experiments in this subject.
+
+      In the early 1970s, William Labov drew cups. (You’ll be hearing more of him on Saturday week.) A quite ordinary one. Then the same one a bit wider. Then wider still. Then still wider, flat, till it was a bowl. “What’s this?” he asked.
+
+      At the ends, everybody agreed. *In the middle, it got wobbly.* One said cup, another said bowl. The same person said this today and that tomorrow. There wasn’t any line. There was a **slope**.
+
+      And now it comes. He said, “*Imagine that there’s mashed potato in it.*“ The very same drawing! And suddenly, it was a bowl for far more people. “Imagine there are flowers in it.” A vase. “Coffee.” A cup again.
+
+      So what’s in the drawing isn’t what decides on its own. What’s *in* it does, and what you want to do with it. The edge of a word isn’t drawn on the thing. **We push it back and forth, according to what’s for lunch.**
+
+      You can do this experiment at any time without drawings. When’s a “village” a “town”? When’s “borrowed” “stolen”? When’s “friendly” “flirting”? For each of them, there’s a middle where everybody nods. And there’s an edge, and *that’s where all of the quarrels are*. Hardly anybody ever goes to court about a cup in the middle.
+  - title: "The heap"
+    body: |
+      And this wobbling is older than Labov. The Greeks nearly went mad over it.
+
+      Here’s a **heap** of sand. I take away one grain. Is it still a heap? Of course. One more. Still. *One grain never makes the difference between a heap and no heap.* Everybody would sign that. I go on. In the end, there’s one grain lying there. It’s still a heap, then, according to the rules. You signed.
+
+      Something’s gone wrong there, and philosophers are still quarrelling about what.
+
+      It’s the same with “bald”. With “rich”. With “old”. With “tall”. *Hardly any of the words that you use has got an edge.* “Come at about eight”: how much is that? If you wanted to know exactly, then we’d never get to dinner.
+
+      Is that a mistake? Should somebody finally define it all? The law has to. “Of age” is from midnight on the eighteenth birthday. A minute earlier, you’re a child. Everybody knows that it’s silly, *and everybody’s glad that there’s a line*. And then somebody’s standing there who was born twenty minutes too late.
+
+      For everyday life, wobbly words are better. “A bit more salt” would be no use at all if I had to say how many grams. **It’s precisely because words are vague that they fit so many things.** A key that’s a little loose opens more doors. A lock that’s exact opens for only one.
+  - title: "One word, seventeen jobs"
+    body: |
+      “**Run.**“ You can run. A nose can run. So can a tap, an engine, a shop, for office, a fever, out of money. A film runs for two hours. There’s a run on the bank, and there’s a hen run. In the big Oxford dictionary, “run” alone has *over six hundred* meanings, and somebody spent about nine months on it.
+
+      And have you ever been confused by it? Never. “The tap’s running” doesn’t make you think of legs.
+
+      There are two kinds, and it’s worth separating them. **Bank** by the river and **bank** with money have nothing to do with each other. It’s chance. Two strangers with the same name. But the **mouth** of a person and the **mouth** of a river, the **leg** of a goat and of a table: they’re relatives. *Somebody once looked at the one and thought of the other.*
+
+      This second kind is the rule. Nearly every frequent word’s got a family. And it nearly always goes in the same direction: from what you can touch to what you can’t. You *grasp* a stone, and then an idea. You *see* a tree, and then what I mean. In Yoruba, you “hear” a smell, *mo gbọ́ òórùn*, and you hear a language.
+
+      You had a whole lesson about that in the course on the mind. Here, I’m only adding: it’s not a decoration on the language. **It’s how it grows.**
+  - title: "A small elephant"
+    body: |
+      “That’s easy”, you say. “Word for word. You take the meaning of the first, you take the meaning of the second, and you add them.”
+
+      A *red car*: it’s red, and it’s a car. Fine.
+
+      A *small elephant*. It’s an elephant. Is it small? It weighs two tonnes! And a *big mouse* fits into your pocket. So “small” doesn’t mean anything on its own. It means, “small **for one of those**“.
+
+      A *good knife*: it cuts. A *good friend*: he’d better not. A *fast road*: the road isn’t moving at all. A *fast food*. A *toy gun*: is it a gun? A *former president*: is he a president? An *alleged thief*?
+
+      *A child’s shoe* is for children. *Crocodile shoes* aren’t for crocodiles. *Olive oil’s* made from olives. *Baby oil*…
+
+      You never stumbled over any of it. In a hundredth of a second, you’d worked out that baby oil isn’t pressed out of babies. **You can do that because you know the world**, not because you know the words. And that’s what makes it so hard for a machine or for somebody who’s learning the language. “I bought an umbrella *because of the rain*“ and “I bought an umbrella *because of my wife*.” It’s built in the same way. Behind each of them, there’s a different story, and *you put it there yourself*.
+  - title: "The bald king"
+    body: |
+      “**The present king of France is bald.**“
+
+      True or false? France doesn’t have a king. If you say “false”, then it sounds as though he had hair. If you say “true”, that’s nonsense. In 1905, Bertrand Russell racked his brains over it, and he’s got famous for the answer.
+
+      He said that there are secretly *two* claims in this sentence. “There’s a king of France.” And, “He’s bald.” The first one’s false. So the whole thing’s false.
+
+      Others said, “No, it isn’t false. It doesn’t even get as far as that!” The sentence **takes something for granted**. If that isn’t right, then it falls through the floor, before you can check it.
+
+      I like the second one better, and you’ll see straight away why it’s important. “*Have you stopped beating your wife?*“ Yes or no? If you say yes: so you used to. If you say no: so you still do. The mean part isn’t in the question. **It’s in the floor under it.**
+
+      Now listen to the radio. “How much longer will the minister go on being silent about the scandal?” “Why’s the youth of today so lazy?” “When are we finally going to get our country back?” Each of these takes something for granted, slips it in under the door, and asks you about something else.
+
+      *Don’t answer. First look at what you’re standing on.*
+  - title: "Three words that aren’t harmless"
+    body: |
+      There’s a kind of little word that takes something for granted without anybody noticing. Here are three. You’ll never be able to stop hearing them.
+
+      **“Even.”** “*Even* Tunde passed.” You’ve said that Tunde passed. And that he’s the last person from whom you’d have expected it. If you ever say this in front of Tunde, he won’t thank you for the congratulations.
+
+      **“But.”** “She’s a woman, *but* she drives well.” “He’s from there, *but* he’s honest.” The sentence consists of two pieces of praise. The insult’s in the three letters. *And you can’t get hold of it.* If you say, “What do you mean by that?”, he says, “What? I said that he’s honest!”
+
+      **“Still” and “already”.** “Are you *still* living with your parents?” “Is she married *already*?” There’s a timetable in it. You’ve been told where you ought to be by now.
+
+      None of these is a lie. They aren’t in any dictionary as “insult”. Take them out: “Tunde passed.” “She drives well.” “He’s honest.” *It’s gone.*
+
+      It’s a good way of testing yourself. If you’re writing something about a group of people and there’s a “but” in it, take it out for a moment, and look at the two halves next to each other. **What did it think that you’d be surprised at?**
+  - title: "“It depends on what you mean by…”"
+    body: |
+      Now you’ll be tempted to say after every sentence, “It depends on what you mean by that!” *Please don’t.* You’ll be eating lunch alone.
+
+      When does it help, and when doesn’t it?
+
+      It doesn’t help where everybody’s in the middle of the slope anyway. “Pass me the cup.” “What do you mean by ‘cup’?” No.
+
+      It helps with **words that everybody nods at**. “We need more discipline.” “It’s about fairness.” “She’s not committed.” Everybody’s in favour. And then you ask, quite kindly, “*What would we see if we had it?* What would be different on Monday?” And it turns out that one’s thinking of punctuality and another of a kind of slavery.
+
+      And it helps where two people have been going at each other for half an hour. There’s an old story by William James. A man’s walking round a tree with a squirrel on it. The squirrel keeps moving, so that the trunk’s always between the two. *Is the man going round the squirrel?* Half the camping party said yes, the other half no. James said, “It depends on what you mean by ‘going round’. If it’s: north, east, south, west of it, then yes. If it’s: in front, beside, behind it, then no.” And with that, it was over.
+
+      **Half of all arguments are about the squirrel.** The other half aren’t. You’ve got to find out which one you’ve got.
+  - title: "Where it is, then"
+    body: |
+      We’ve looked for the meaning everywhere. What have we found?
+
+      *In the thing?* At the end of the path, there’s often a thing. But the word goes on working without it.
+      *In the picture?* It comes along with it, for some people.
+      *In the dictionary?* That’s a photo of it.
+      *In the head?* Partly. But if everybody had their own, nobody would understand anybody.
+      *In the use?* That’s the closest. It sits **between** us, in what we do with it, day after day, in thousands of kitchens.
+
+      That’s got an odd consequence. *Nobody’s the boss of a word.* You can’t decide on your own what it means. I can’t. The academy in Paris can’t, although it’s been trying since 1635. When enough people use “literally” for “not literally”, then it means that. You can be annoyed. It’ll be in the dictionary soon. (It already is.)
+
+      But the opposite’s true as well. Everybody’s got a very small vote. Every time that you use “lazy”, “success”, “real man”, “our people”, you’re nudging it a tiny bit in one direction. **You’re voting, without a ballot box.** Millions do, every day. And after fifty years, somebody comes with a camera and writes down who won.
+  - title: "Tomorrow, what you didn’t say"
+    body: |
+      So far, we’ve been acting as though people said what they mean. *Do they?*
+
+      “Could you pass the salt?” If somebody says “Yes” and goes on eating, then he’s understood every word, and still nothing at all.
+
+      “Are you coming to my party?” “I’ve got to work on Sunday.” That was a no! But where was it? *There’s no “no” in it.*
+
+      “How do I look?” “The shoes are nice.” Oh dear.
+
+      We hardly ever say what we mean. And in spite of that, it nearly always gets there. That’s perhaps the most amazing thing about the whole machine. Tomorrow, you’ll find out how it works: by what rule you can hear something that nobody’s said, why one can get married with a sentence and declare a war with one, and why your grandmother preferred to say it with a proverb.
+
+      *A wise person’s told half a word*, says a Yoruba one, *and when it gets inside them, it becomes a whole.*
+plain:
+  - "A word points at something, and it does so from a particular side. “Morning star” and “evening star” take different paths to the same thing."
+  - "Most words don’t have a fence. They’ve got a clear middle and a wobbly edge. That’s where people quarrel."
+  - "What a word means is mostly shown by how people use it. A dictionary’s a report on that, not a law."
+  - "Many sentences take something for granted that nobody’s said. Look at that before you answer."
+  - "If an argument goes round in circles, check whether you both mean the same thing by the word. Sometimes it’s only the squirrel."
+terms:
+  - { term: "Reference", meaning: "What a word’s pointing at." }
+  - { term: "Sense", meaning: "The way in which a word points at something. Two words can have the same reference and a different sense." }
+  - { term: "Family resemblance", meaning: "Wittgenstein’s idea that things with the same name often have no single feature in common, only many overlapping likenesses." }
+  - { term: "Presupposition", meaning: "What a sentence takes for granted without saying so." }
+questions:
+  - { q: "Why’s “The morning star is the evening star” more than “The morning star is the morning star”?", a: "Because it tells you that two different descriptions lead to the same thing. You had to find that out." }
+  - { q: "What did Labov’s experiment with the cups show?", a: "That there’s no sharp line between cup and bowl, and that it shifts according to what’s in it." }
+  - { q: "What’s the trap in “Have you stopped cheating?”", a: "The question takes for granted that you used to. You confirm it with a yes and with a no." }
+  - { q: "Why does “She’s a woman, but she drives well” insult somebody, although both halves are kind or neutral?", a: "The “but” says that the second is surprising after the first." }
+  - { q: "Why does a dictionary on its own not explain any meaning?", a: "It explains words with other words. Some of them have to be tied to something outside it: things, feelings, what people do." }
+recall:
+  - { prompt: "What did Wittgenstein say about the word “game”?", answer: "That there’s nothing that all games have in common, only overlapping likenesses, as in a family." }
+  - { prompt: "What did J. R. Firth say about how you get to know a word?", answer: "By the company it keeps, that is, by the words around it." }

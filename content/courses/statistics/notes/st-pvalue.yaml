@@ -1,0 +1,308 @@
+id: st-pvalue
+week: 3
+day: 2
+title: "Could that have been luck?"
+question: "When has something really been shown to work?"
+why: "“Scientifically proven.” Behind these words, there’s nearly always the same little number. It answers a useful question, only not the one that everybody thinks. Today it’s about what it says, how to get any result you like with it, and how science found out that it had been fooling itself."
+minutes: 24
+sources: [art-of-statistics-book, p-value, asa-pvalues, bohannon-chocolate, simmons-2011, osc-2015, ioannidis-2005, turner-2008, publication-bias, data-dredging]
+parts:
+  - title: "Slim through chocolate"
+    body: |
+      In 2015, it was in newspapers all over the world. “*Chocolate helps you to lose weight!*“ There’d been a real study. Real people, drawn by lot into groups. Those who’d eaten a bar of dark chocolate every day along with their diet had lost weight ten per cent faster. The result was “statistically significant”.
+
+      A few weeks later, the author wrote an article. “I fooled millions of people into thinking chocolate helps weight loss.”
+
+      He was a journalist called John Bohannon. He’d really done the study. *He hadn’t faked a single number.* The people were real, the scales were real, and the calculation was correct. He’d only made use of something that’s possible with the ordinary rules.
+
+      What had he done? There were 15 people. And in each of them, he’d measured **eighteen different things**. Weight, cholesterol, sodium, protein in the blood, how well they slept, how they felt…
+
+      You already know what that is. It’s the barn in Texas. He’d fired eighteen shots, and then painted a target round the best hole. *It was pure luck that it was weight.* It could just as well have been, “Chocolate gives you better sleep!”
+
+      He’d known beforehand that something would come out. By the end of this lesson, you’ll be able to work out how likely it was.
+  - title: "The advocate of boredom"
+    body: |
+      How does somebody find out if a new thing works? Let’s begin quite small.
+
+      Your friend says that she can tell by the taste if the water’s from a certain borehole. You give her ten glasses, mixed up. She gets 8 out of 10 right.
+
+      *Can she do it? Or was that luck?*
+
+      Statistics has a peculiar way of dealing with it. It sets up somebody who’s got the most boring opinion possible. “**There’s nothing there.** She’s guessing.” It’s called the *null hypothesis*. Think of it as a lawyer who always says the same thing: “Nothing’s happened here. Move along.”
+
+      Now you ask the lawyer, “All right. Let’s suppose you’re right, and she’s only guessing. How often would somebody who’s guessing get *8 or more* right?”
+
+      You can calculate that. It’s like throwing a coin ten times. The answer: in about **5.5 cases out of 100**.
+
+      That’s it. That’s the famous **p-value**. p is 0.055.
+
+      It’s a measure of how embarrassing the thing is for the lawyer. If it’s large, he leans back. “You see? That happens all the time.” If it’s tiny, he starts to sweat. “Well, it’s a *remarkable* coincidence, but…”
+
+      With 10 out of 10, it’d be one in a thousand. He’d hardly dare to open his mouth.
+  - title: "What it isn’t"
+    body: |
+      Now please read slowly, for here nearly everybody falls down the stairs, including people with a professorship.
+
+      p is 0.05. So what’s that?
+
+      “There’s only a 5 per cent chance that it was luck.” **No.**
+      “It’s 95 per cent certain that it works.” **No.**
+
+      You know the mistake. You met it with Sally Clark. It’s the sentence that’s been turned round!
+
+      p says: *if there’s nothing there*, how often would I see something like this?
+      What you want to know is: *I’ve seen something like this*. How likely is it that there’s **nothing** there?
+
+      To answer the second question, you need what’s missing here: **how likely was it beforehand?**
+
+      Let’s take two studies, both with p equal to 0.04. In the first, a painkiller was tested that’s closely related to one that works. In the second, somebody tested if you can get rid of a headache by *drawing a circle on a photo of your head*. It’s the same p. Do you believe them both equally? Of course not. You’d be mad to.
+
+      In 2016, the American Statistical Association put out an official statement about it, because the confusion had become so great. In it, there’s the plain sentence that p-values don’t measure how likely it is that the hypothesis is true.
+  - title: "Where the magic line comes from"
+    body: |
+      Why does everybody say “significant” if p is under **0.05**? Is there some deep reason for it?
+
+      There isn’t one. Ronald Fisher (the one with the tea, and with the pipe) once wrote in the 1920s that it was “convenient” to take one in twenty as a limit. *Convenient.* He meant it as a rough guide: “Here, it might be worth another look.”
+
+      It turned into a customs barrier. 0.049: “We’ve made a discovery!” 0.051: “Unfortunately, nothing came of it.” Between those two, there’s nothing at all. It’s as though you said to someone who’s 1.799 metres tall that they’re short.
+
+      And the word **significant** did the rest. In everyday language, it means “important”. Here, it only means “it’d be a little embarrassing for the boring lawyer”. The two have *nothing* to do with each other.
+
+      With a million people, you can prove “highly significantly” that a pill lowers blood pressure by a tenth of a point. It’s true. It’s certain. **And it doesn’t matter to anybody.** With twelve people, a pill that really saves lives may come out as “not significant”, because there were too few of them.
+
+      So whenever you read “significant”, ask at once: “*And how big is the effect?*“ It’s the question that the word’s hiding.
+  - title: "Nothing found isn’t nothing there"
+    body: |
+      Let’s stay with that for a moment, for it does a great deal of harm.
+
+      “The study found *no significant difference*.” In the newspaper, that becomes, “**It makes no difference.**“
+
+      I shone a small torch round a dark barn for three seconds and didn’t see a mouse. *So there’s no mouse in the barn.* You see what’s missing. How good was the torch? How long did I look for? Would I have seen one if there’d been one?
+
+      How well a study can find something that’s really there is called its **power**. With 40 people, it’s a pocket torch with a flat battery.
+
+      I promised you in the first course that I’d explain why 40 people are too few. Here it is. Suppose that a medicine really helps: without it, 50 in 100 get well, and with it, it’s 65. That’s a lot! You’d want that medicine! But if you test it with 40 people, 20 in each group, then you’d expect 10 and 13. *Three people’s difference.* That happens constantly by chance. In more than eight cases out of ten, a study like that would say, “Nothing significant.”
+
+      You’d have needed around **170 people in each group** to find it reliably.
+
+      So there are two questions for “They didn’t find anything”. *How hard did they look? And what’s the largest effect that they could’ve missed?*
+  - title: "If you ask twenty times"
+    body: |
+      Now for the chocolate. Let’s say that there’s nothing there, really nothing at all. And we do *one* test. The chance that it gives a false alarm all the same is 5 per cent. That’s what we’ve agreed on.
+
+      And with **eighteen** different measurements? Take the trick from last Tuesday. No false alarm in eighteen: 0.95 times itself eighteen times is 0.40. So *at least one* false alarm: **60 per cent**.
+
+      (In truth, it’s a bit different, because weight and cholesterol have something to do with each other. But that’s the order of magnitude.)
+
+      He’d put his money on a coin that comes up heads in six cases out of ten. And if it hadn’t worked with the first eighteen? Then he’d have split them up into men and women. Thirty-six. Then into over and under forty…
+
+      There’s a well-known cartoon about it. Do jelly beans cause spots? No. “But I heard that it was only a certain colour!” So they test twenty colours. Purple: no. Brown: no. Pink: no… **Green: yes! p under 0.05!** The next day, it’s in the newspaper: “*Green jelly beans linked to spots! Only 5% chance of coincidence!*“
+
+      It’s the funniest and shortest explanation of the thing that I know. So: “**How many colours did you try?**“ You’ll be asking that for the rest of your life.
+  - title: "Without meaning any harm"
+    body: |
+      You’re thinking of cheats now. But the more serious part of the story’s about *honest people*.
+
+      Imagine a young researcher. She’s worked on it for a year. She looks at the data: p is 0.09. *Damn.* But look, there’s one person there who scored 3. They clearly hadn’t understood the question. That’s only sensible, isn’t it, to leave them out? 0.07. And the people who took less than a minute can’t have read it properly. 0.06. Perhaps she should test another ten people? 0.052. And if you take age into account, as others do as well… **0.048!** Yes! *I knew it!*
+
+      Every single step can be defended. She hasn’t lied once. She only stopped looking **as soon as she’d found what she was looking for**. If it had been 0.03 at the beginning, she’d never have thought of looking at the person with the 3.
+
+      In 2011, three psychologists showed how far you can get that way. They did it with real people and permitted tricks. In the end, they had a “significant” proof that listening to a certain song by the Beatles **makes you younger**. Not that you *feel* younger. That you were born later!
+
+      With four such little liberties, they calculated, the 5 per cent false alarms turn into about *60*.
+
+      They called it “researcher degrees of freedom”. Others call it a garden of forking paths. *You’ve only gone down one of them, and you believe that there was only that one.*
+  - title: "The drawer"
+    body: |
+      And even if everyone works perfectly cleanly, there’s still another hole.
+
+      Twenty groups all over the world test the same useless medicine. Nineteen find nothing. One of them gets lucky: p under 0.05.
+
+      Which one gets printed? *The one.* Who wants to read about something that doesn’t work? The nineteen others put their results in a drawer. They don’t tell anybody. And you read the only study that there is, and it says, “It works!”
+
+      You remember the letters from the man with the share tips.
+
+      That isn’t a theory. In 2008, a group round the doctor Erick Turner looked into what had become of **74 studies on antidepressants**. All of them had to be registered with the authorities. According to the authorities, 38 had come out well, and 36 hadn’t. *And in the journals?* Of the 38 good ones, 37 had been printed. Of the 36 others, 22 had never appeared. Another 11 had been written in such a way that they sounded good.
+
+      Anyone who read the journals saw: *94 per cent successes*. Anyone who looked into the drawer: *51*.
+
+      It doesn’t mean that the medicines don’t work. When you put all of them together, they still did something. But it was about a third less than doctors had believed. **The doctors hadn’t been stupid. They’d read everything that there was to read.**
+  - title: "The other ninety-five"
+    body: |
+      Let’s look at the famous five per cent from the other side, for there’s a comfort in it that people forget.
+
+      If there’s really nothing there, then a clean test will say so in **95 out of 100 cases**. That’s not a small thing! It means that the machine works, *as long as you only use it once and don’t look at it sideways*.
+
+      All of the trouble in this lesson comes from someone having broken the rules of the machine. Tried eighteen things. Stopped as soon as it looked good. Thrown away the ones that didn’t fit. Put nineteen into a drawer. And then written, “p under 0.05”, as if none of it had happened.
+
+      It’s like a pair of scales at a goldsmith’s. The scales are fine. But if you put your thumb on them, it isn’t the scales that have lied.
+
+      I’m saying that because there are people who conclude, “So statistics is all rubbish. I’d rather go by my feeling.” But your feeling’s got *all* of these problems, too, only without a register, without colleagues who check, and without a drawer that somebody could open at some point. **It’s been trying eighteen things at once since you were born, and it’s never told you.**
+  - title: "The day of reckoning"
+    body: |
+      At some point, a few people wanted to know for certain. Under Brian Nosek, 270 researchers got together. They took **100 studies** from three respected psychology journals and did them *again*. As exactly as possible, usually with more people, and with the help of the original authors.
+
+      In the originals, 97 out of 100 had been “significant”.
+
+      The second time: **36**.
+
+      And in those that did show something, the effect was on average only *half* as large.
+
+      It was in 2015, and it went off like a bomb. It isn’t only psychology. When people looked in cancer research and in economics, it was better in some places and worse in others.
+
+      I’ve told you about it several times without giving you the reason: with the power poses, with the smile and the pencil. *Now you know the machine behind it.* Too few people. Too many paths through the garden. Only the pretty ones are printed. And a line at 0.05 that everybody’s trying to get over.
+
+      You could despair of it. I see it differently. **Name me another profession in which people check a hundred of their colleagues’ most successful pieces of work, find that more than half of them don’t hold, and then print it on the front page.** Politics? Business? The church?
+  - title: "The base rate of ideas"
+    body: |
+      There’s a famous essay from 2005 with a terrible title: “*Why Most Published Research Findings Are False*.” Its author, John Ioannidis, needed hardly any data for it. It only took Wednesday’s calculation. You can do it, too.
+
+      Let’s suppose that a thousand ideas are tested in some field. Most ideas are wrong. That’s normal, and that’s why you test them. Let’s say that **100 of them are right**.
+
+      Of the 100 right ones, the studies find 80 if they’re good.
+      Of the 900 wrong ones, 5 per cent set off a false alarm: 45.
+
+      So altogether, 125 “discoveries”. Of these, 45 are false: *more than a third*. And that’s when everything’s done perfectly.
+
+      If the studies are small and only find 30 of the right ones: 30 real, 45 false. **Now most of them are wrong.** And that’s before anybody’s taken a single step into the garden.
+
+      You see that the fields differ. Where people test ideas that they’ve got good reasons for, there’s a lot that’s right. Where people test *thousands* of things at random and shout “Hooray!” at the first hit, there’s hardly anything.
+
+      So the more surprising a result is, the more you should ask for. “*A new study shows something that nobody would ever have thought!*“ There’s nearly always a reason why nobody would’ve thought it.
+  - title: "How they’ve repaired it"
+    body: |
+      A lot has happened since then, and it’s a good story, though it gets into the newspapers less often.
+
+      **Say it beforehand.** Before they begin, researchers put down in a public register what they’re going to measure, with how many people, and how they’ll calculate it. *Paint the target first.* When that was made compulsory for big studies on the heart in America, the share that found a benefit fell from more than half to under a tenth. (The medicine hadn’t got worse.)
+
+      **Accept it beforehand.** Some journals now decide *before* the results are there. If the question’s good and the plan’s good, then it’ll be printed, whatever comes out. That empties the drawer.
+
+      **Show everything.** The data, the calculation, the questionnaires. Anybody can look over it.
+
+      **Bigger and together.** Not thirty laboratories with 40 people each, but one study with 1,200.
+
+      **Do it again.** That used to be thought of as boring, and now there are prizes for it.
+
+      Not all of it’s got around yet. But look at what it is. There’s nothing complicated in it. It’s all *promises that you make to yourself in the morning*, so that you can’t talk your way out of them in the evening.
+
+      You could do that as well. “I’m going to try this for four weeks, and I’ll say it’s worked if X.” Then put the note away. Don’t move the target.
+  - title: "One against a thousand papers"
+    body: |
+      A real story, so that you can see what it looks like when it all comes together.
+
+      In 2006, a group at an American university published that you could tell from a patient’s *genes* which cancer medicine would help them. It was sensational. It appeared in the best journals. Hospitals began to choose the treatment for real patients in that way.
+
+      Two statisticians in Texas wanted to use it as well. They couldn’t get the same numbers. So they went through it, line by line. It took them a very long time. In the table, **everything had slipped down by one row**. “Responds” and “doesn’t respond” were swapped in some places. Some of the patients were in it twice.
+
+      They wrote to the authors. They wrote to the journals. For years, they were told that it was a matter of opinion. Only when it came out that one of the researchers had also made something up in his CV did people take a closer look. The papers were withdrawn, one after the other.
+
+      It’s not the slip that I find so frightening. Everybody slips. It’s that the wrong numbers had *looked wonderful*. They’d have been checked at once if they’d been disappointing. **We check what we don’t like, and we wave through what pleases us.** So check the pretty ones first.
+  - title: "Better than a yes or no"
+    body: |
+      If p isn’t good for much, then what should you look at instead?
+
+      At three things, and you know all of them by now.
+
+      **How big is it?** Not “Does it work?” but “How much?” In something that you can touch: kilos, days, naira, people out of 100.
+
+      **How wide’s the cloud?** “You lose between 0.1 and 6 kilos.” So it could be hardly anything, or a lot. *That’s far more honest than “significant”.* “You lose between 1.8 and 2.2 kilos.” Now you know where you are.
+
+      **What did we know before?** Does it fit in with the rest? Are there others who’ve found it, too?
+
+      Let’s use it on two invented headlines.
+
+      *“New app improves pupils’ marks significantly (p = 0.03)!”* You look it up: 0.4 points out of 100, 9,000 pupils. It’s real, and it doesn’t matter.
+
+      *“Pill against migraine: no significant effect (p = 0.08).”* You look it up: 31 people. On average four days fewer with a headache every month, somewhere between half a day *more* and nine fewer. **That’s not nothing!** It’s a lamp that someone should hold a bigger torch to.
+
+      A yes or no throws away nearly everything that you wanted to know.
+  - title: "The price of an extra nought"
+    body: |
+      There’s an uncomfortable thought in all this. You can’t avoid mistakes. *You can only choose which ones you’d rather make.*
+
+      There are two kinds. The **false alarm**: you say that there’s something there, and there’s nothing. And the **miss**: you say that there’s nothing there, and there was something. The smoke detector that goes off when you’re frying plantain is the first. The one that sleeps through the fire’s the second.
+
+      If you make the barrier higher, 0.005 instead of 0.05, then you get fewer false alarms. But you’ll overlook more real things, unless you take a lot more people. If you make it lower, it’s the other way round. *There isn’t any setting at which both of them vanish.*
+
+      So where should it be? It depends on what each of them costs. With a new kind of herbal tea, a false alarm isn’t a tragedy. With a medicine that’s got serious side effects, it is. In physics, when they were looking for the Higgs particle, they wanted a barrier of about *one in three and a half million*, since they were searching in so many places at the same time, and because a false alarm would have cost them their reputation. In an epidemic, when people are dying, you can’t wait for that.
+
+      That there’s one and the same number for all of these questions, for tea and for tumours, isn’t rigour. **It’s only convenient.** He’d said so himself.
+  - title: "When it’s enough for you"
+    body: |
+      “Then should I just not believe any studies at all?” No. You need a ladder. It needn’t be exact. It just has to have more than two rungs.
+
+      *Bottom rung*: **one** small study, with a surprising result, by somebody who earns money from it. That’s a rumour with a table in it.
+
+      *A bit higher*: one large one, with the plan laid down beforehand. That’s a proper clue.
+
+      *Higher still*: several, by different people, in different countries, and they point in the same direction.
+
+      *Nearly at the top*: somebody’s gathered up all the studies that there are, including those in the drawer, and weighed them up together. It’s called a **meta-analysis**, or a systematic review. The best place for those in medicine is called *Cochrane*, and the summaries there are written in plain language and free.
+
+      *Right at the top*: all that, and in addition people understand **why** it works, and there’s a world that depends on it and that hasn’t collapsed.
+
+      (But careful with meta-analyses. If you stir twenty bad soups together, you don’t get a good one.)
+
+      Then the question’s no longer, “True or false?” but, “**Which rung’s it on, and what am I planning to do with it?**“ For a cup of green tea, the bottom one’s enough for me. For an operation, I’d like to see the upper ones.
+  - title: "The question at the kitchen table"
+    body: |
+      Let’s bring it down to normal life. You’ll never calculate a p-value. But you’ll have the question every week: *has it worked, or was it luck?*
+
+      You’ve hung up a new sign. This week, you’ve had 52 customers instead of the usual 45. *Did the sign do it?*
+
+      Ask the boring lawyer. “How many customers do you have in a perfectly normal week?” You look in the book: 38, 51, 44, 47, 40, 55, 43. “Look,” he says. “You had 55 once without any sign.” You’ve got to admit that he’s right.
+
+      After the second week: 57. Third: 54. Fourth: 58. The lawyer’s becoming quiet. **He can explain one good week. He can’t explain four.**
+
+      And then ask the other question, for he’s paid to forget it. *How many things did I change at the same time?* The sign, and the new prices, and it’s the end of the month.
+
+      You can do that with everything: the new tablet, the new teacher, the new way of getting the child to sleep. *“What would it look like if it did nothing at all?”* Most people have never once asked themselves that. They try something, wait until it looks good, and call it proof.
+  - title: "Reading a study in five minutes"
+    body: |
+      You needn’t be a scientist to look inside a study. Many of them are free on the internet, and nearly all have a short summary at the top. Here’s the way I’d go through one.
+
+      **First, who?** How many people, and what kind? Students? Mice? (A remarkable number of headlines leave out the words “in mice”.)
+
+      **Second, compared with what?** Did the others get nothing, a fake pill, or the best thing that there’s been up to now? It’s easy to be better than nothing.
+
+      **Third, what was measured?** Something that matters to people, such as living longer or being without pain? Or something that stands in for it, such as a figure in the blood? *You can improve the figure and lose the patient.* Tomorrow you’ll see how that happened.
+
+      **Fourth, how big?** Look for the numbers with people in them. How many out of a hundred with, and how many without? If you find only per cent of per cent, then put on your glasses.
+
+      **Fifth, was it laid down beforehand, and who paid?** That’s usually at the very bottom, in small print.
+
+      You don’t have to understand the middle part with the Greek letters. Honestly, most of those who quote the study haven’t read it, either. After five minutes, you know more about it than the newspaper, *and in most cases, more than the person who’s just sent it to you.*
+  - title: "In praise of the boring lawyer"
+    body: |
+      He’s not a likeable figure. He comes into every party and says, “Probably nothing’s happened.”
+
+      But I’ve grown fond of him. He’s the only one in the room who doesn’t want anything. The inventor wants it to work. The patient wants it to work. The newspaper wants it to work. *So do you.* You remember from the first course who’s the easiest person to fool.
+
+      He doesn’t say, “You’re lying.” He says, “Show me that I’m wrong. I’ll wait.” And if you can really do it, if the 57, the 54 and the 58 come, then he gets up, picks up his hat and goes. *He doesn’t hold it against you.* I know hardly any people who can do that.
+
+      A good researcher’s got him sitting on her shoulder the whole time. Not in order to stop her, but so that she’ll *know* something in the end, and not just hope it.
+
+      Only don’t make the mistake that science made for fifty years. It turned the lawyer into a machine. Below 0.05 he goes, above it he stays, and nobody listened any longer to what he was actually saying. **It’s not his job to say what’s true. It’s his job to ask whether you’d also have seen it if there’d been nothing there.**
+
+      Tomorrow, it’s about the best thing that people have ever thought up in order to answer him. It needs no higher mathematics. It needs a coin, a sealed envelope, and, in the spring of 1954, almost two million children.
+plain:
+  - "A p-value says how often you’d see something like this if there were nothing there. It doesn’t say how likely it is that there’s nothing there."
+  - "“Significant” doesn’t mean important. Always ask how big the effect is."
+  - "If you test many things, then something will come out by chance. Ask how many were tried."
+  - "Not finding anything isn’t proof that there’s nothing. Ask how hard they looked."
+  - "What appears in print is only part of what was done. Trust results that others have found, too."
+terms:
+  - { term: "p-value", meaning: "How often you’d get a result at least as striking as this one if there were really nothing there." }
+  - { term: "Null hypothesis", meaning: "The boring assumption that nothing’s happening and that everything you see is chance." }
+  - { term: "Power", meaning: "How well a study can find an effect of a certain size if it’s really there." }
+  - { term: "p-hacking", meaning: "Trying one way of analysing the data after another until the result counts as significant." }
+  - { term: "Meta-analysis", meaning: "Bringing all of the studies on a question together and weighing them up." }
+questions:
+  - { q: "What’s wrong with “p is 0.03, so there’s a 97 per cent chance that it works”?", a: "It turns the sentence round. p assumes that there’s nothing there. How likely it is that it works also depends on how believable it was beforehand." }
+  - { q: "How did a study with correct numbers “prove” that chocolate makes you slim?", a: "He measured eighteen things in 15 people. The chance that at least one of them looks significant by luck is about 60 per cent." }
+  - { q: "“Twelve patients, no significant effect.” Has it been shown that the medicine’s useless?", a: "No. With so few people, even a large effect would mostly be missed. All it shows is that they couldn’t have seen much." }
+  - { q: "Why does it help if researchers say beforehand what they’re going to measure?", a: "Because then they can’t choose the target afterwards. Without that, the same data can be turned round until something comes out." }
+  - { q: "Your new method has gone well in one week. How would you find out if it was luck?", a: "Look at how much normal weeks vary. If they’re often just as good, one week says little. Several good ones in a row, with nothing else changed, say more." }
+recall:
+  - { prompt: "What happened when 100 psychology studies were repeated?", answer: "Of the originals, 97 had been significant. In the repetitions, it was 36, and the effects were on average half as large." }
+  - { prompt: "What’s the file drawer problem?", answer: "Studies that find nothing often aren’t published. So what you read looks better than the truth." }

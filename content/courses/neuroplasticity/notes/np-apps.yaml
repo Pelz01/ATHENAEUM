@@ -1,0 +1,293 @@
+id: np-apps
+week: 3
+day: 3
+title: "Games that make you clever"
+question: "Can you train your brain like a muscle?"
+why: "Two hundred adverts have promised you that. You’ll meet a student who could remember eighty digits and failed with seven letters, eleven thousand people who trained for six weeks, and a poster that proved everything by accident. There’s one surprising exception as well, and it came out only this year."
+minutes: 24
+sources: [livewired-book, brain-training, lumosity, simons-2016, nature-films-2013, sf-digits, owen-2010, far-transfer-2016, placebo-training-2016, active-2026, transfer-learning]
+parts:
+  - title: "The eighty digits"
+    body: |
+      In 1978, Anders Ericsson (you know him from the ten thousand hours) and a colleague were looking for a quite ordinary student. They found one, and called him S. F. He was in the cross-country team. He was no maths genius, had normal marks, a normal memory.
+
+      He came three to five times a week. Somebody read out digits to him, one a second. He repeated them. *Seven.* Like you and me.
+
+      After a few weeks, he was at ten. Then at fifteen. He’d come up with something: 3-4-9-2, that’s a time for a mile! “Three minutes, forty-nine point two, nearly the world record.” He was a runner, after all, and he knew hundreds of times by heart.
+
+      After 230 hours, over a year and a half, somebody read out to him “7, 3, 9, 0, 4, 1, 8…”, and he said **79 digits** back, without a mistake.
+
+      What a memory! He’d trained it like a muscle! At the beginning, seven, and now eighty!
+
+      Then somebody had an idea. *“Let’s try it with letters.”*
+
+      “K, F, M, R, B, Q, T, W…”
+
+      He managed **six**.
+  - title: "What had grown there?"
+    body: |
+      Take a moment for that. If memory were a muscle, then he’d have the strongest one in the world. He’d be able to lift letters with it as well as digits. Whoever can carry two bags of cement can carry two bags of rice, too.
+
+      It hadn’t been the memory that had grown. *It was a cupboard for digits.* With drawers for running times, for ages, for dates. Within that cupboard, he was a giant. One step to the side, and he was a student with six letters.
+
+      It’s the same with all of the record holders. There’s a man who knew over 70,000 places of pi by heart. He forgets where he’s left his car keys. There are people who can remember the order of a pack of cards in fifteen seconds. Ask them the names of the neighbours.
+
+      With that, you know everything that today’s about, really. The question’s always the same. “He’s got better at the game. Fine. *Has he got better at anything else?*“
+
+      You had that on the last Sunday of the first week: transfer. Thorndike’s rectangles, music and arithmetic. Things carry over if they’re alike. The question that a hundred million people have paid money for is this. **Is there an exercise that’s like everything?**
+  - title: "A very good idea"
+    body: |
+      It would’ve been such a good idea.
+
+      There’s something that you need for nearly all thinking: *holding several things in your head for a moment and doing something with them*. You’re doing sums, and you’ve got to remember what you’re carrying over. You’re listening to a long sentence, and at the end, you still have to know how it began. Psychologists call it **working memory**. It’s like a table: whoever’s got a big one can spread out more on it.
+
+      People with a big table do better, on average, in nearly everything. At school, in reading, in intelligence tests.
+
+      So make the table bigger! Then everything ought to get easier.
+
+      In 2008, a study came out that seemed to show exactly that. People practised a nasty little game. You see squares light up, and you hear letters, and you’ve got to say, “Was it the same two goes ago? *Three* goes ago?” Both at once. It makes your head smoke. After four weeks, they were better at it. *And better in an intelligence test, too, for which they hadn’t practised.*
+
+      The longer they’d trained, the more. That made waves! For a hundred years, people had said that you couldn’t do anything about that number. And now: four weeks with squares.
+
+      What followed was one of the biggest gold rushes in psychology.
+  - title: "What became of the gold"
+    body: |
+      Others tried it out. Some found it, too. Many found nothing. After eight years, there were enough studies for somebody to throw them all into one pot.
+
+      In 2016, three researchers from Oslo and London did that. 87 publications, 145 comparisons. It came out like this.
+
+      **At the game itself:** better, very clearly so.
+      **In things that are very like the game**, such as other tests with “hold and turn”: better for a while. A few months later, nearly gone.
+      **In intelligence, in reading, in arithmetic:** *nothing*. At least when the other group had been doing something interesting as well.
+
+      And here’s the interesting point. In those studies in which the second group had done *nothing at all*, there was a small effect. In those in which the second group had also trained, on some different, harmless game, there wasn’t.
+
+      So what had been measured in the lovely old studies? That people try harder in a test if they’ve just spent four weeks in a laboratory, are fond of the student there, and believe that they’ve got cleverer.
+
+      The table doesn’t get any bigger. **You only get better at stacking those particular plates.**
+  - title: "The experiment on television"
+    body: |
+      In 2009, a British programme on science wanted to know for certain. “Brain training: does it work or not?” Together with a brain researcher in Cambridge, Adrian Owen, they called on viewers to take part.
+
+      **11,430 people** kept at it for six weeks. At least ten minutes a day, three times a week.
+
+      They were divided into three. The first group practised thinking: planning, solving puzzles. The second practised memory, attention, seeing, sums, just like in the apps that you can buy. And the third? They weren’t allowed to train at all. *They had to look up answers on the internet to questions like “What year did Henry VIII die?”*
+
+      After six weeks, everybody was better at what they’d practised. Nobody was surprised by that.
+
+      And in the big test before and after, with things that nobody had practised? All three had got a tiny bit better. Because they were doing the test for the second time! **All three about equally.** Those who’d been clicking about on the internet as well.
+
+      Then the makers of the apps said, “Six weeks is too short. They were too young. Ten minutes isn’t enough.” It’s possible! But notice what’s going on. *Before you buy, ten minutes a day are plenty. After a study, they’re suddenly far too few.*
+  - title: "The poster"
+    body: |
+      My favourite experiment on this subject was done with two posters. They were hanging in a university in America.
+
+      On the one, it said, “**Brain training & cognitive enhancement!** Numerous studies have shown that working memory training can increase fluid intelligence. Take part in a study!” On the other one, it only said, “Take part in a study. Get credit points. E-mail us.”
+
+      Fifty people came, half of them because of the one, half because of the other. *All of them did exactly the same thing*: one hour of a brain game. Once! On the next day, there was an intelligence test.
+
+      Those from the boring poster: as before.
+      Those from the exciting poster: **5 to 10 points better in the IQ test.** After one hour!
+
+      Nobody gets cleverer in an hour. So what happened there? They’d come because they believed in it. They’d been told that they’d be better. So they pulled themselves together.
+
+      And now think back. Nearly all of the studies in which brain training had *worked* had looked for people with posters like the first.
+
+      It’s one of the cheapest and wickedest experiments that I know. It says to a whole field of research, “You’ve been measuring your own advertisement.” (It was only 50 people. But since then, nobody can say any more that they hadn’t thought of it.)
+  - title: "Seventy million customers"
+    body: |
+      While the researchers were quarrelling, others were earning money.
+
+      *Lumosity* was the biggest. In 2015, it had 70 million members. Little games in lovely colours. You catch fish, sort birds, steer trains. After every game, a graph goes up: “Your brain is 12 per cent fitter!” The advertisements were everywhere. When somebody typed “memory”, “dementia” or “Alzheimer’s” into Google, *there was Lumosity*.
+
+      In January 2016, the American consumer protection authority intervened. They said that the firm had “**preyed on consumers’ fears about age-related cognitive decline**“. It had suggested that the games could keep away forgetfulness, dementia, even Alzheimer’s. “*But Lumosity simply did not have the science to back up its ads.*“
+
+      Fifty million dollars was the penalty. Because they couldn’t pay that, it became two.
+
+      Two million, for seventy million members. That’s three cents each. In the same year, there were others: a firm that wanted to cure ADHD and autism with exercises, a maker of tablets for the memory.
+
+      The firm’s still there. The games are still there. They only have to be a bit more careful about what they write next to them. And perhaps you’ve got one of those apps on your phone at this moment. *Has it ever told you what the other group did?*
+  - title: "“But there are studies!”"
+    body: |
+      Of course there are. In 2014, over 70 researchers signed a letter: “There’s no solid evidence for it. Please stop making promises!” A few months later, 127 others signed a letter back: “There is evidence!”
+
+      What do you do when 70 professors say no and 127 say yes? *You don’t count heads.* You’ve known that since the very first course.
+
+      Seven psychologists sat down and read all of it. Every study that the firms themselves had named as proof. In 2016, there were over eighty pages of it. This is how it can be put together.
+
+      The exercises make you better at **the exercises**. There’s a great deal of evidence for that.
+      They make you better at **things that are very like them**. There’s a bit of evidence for that.
+      They make you better at **everyday life**, at work, driving, remembering where the keys are. *There’s hardly any evidence for that.*
+
+      And most of the studies had the same mistakes that you know by heart by now: too few people. No proper comparison group. Thirty things measured and only the three good ones reported. Paid for by the firm.
+
+      It wasn’t “it’s been proved that it doesn’t work”. It was, “After fifteen years and all that money, **you still can’t show us that it does**.” Whoever sells something owes the proof. You don’t.
+  - title: "The one with the animal films"
+    body: |
+      Do you remember the study in the Australian office? I mentioned it once in passing.
+
+      135 employees. For 16 weeks, three times a week, 20 minutes of their working hours. Half of them did brain training on the computer, quite professional. The other half were the comparison group. They were supposed to have something that took up time and didn’t do anything. *So they were shown short films about nature*, and had to answer a few questions about them.
+
+      What came out? In thinking, there was practically no difference. The training had done nothing.
+
+      But then somebody looked at the rest. Six months later, the people with the *animal films* had less stress. They were more content with their life. They said that they were getting more done at work.
+
+      **The comparison group had won.**
+
+      One mustn’t make too much of that. It was one study, it’s what people say about themselves, and nobody had expected it. (So the target was painted round the hole.) But I do like the idea that in some Australian office, there were people who were doing better half a year later *because somebody had shown them, say, penguins for twenty minutes at half past ten*.
+
+      And it’s a good warning. If you leave out something pleasant in order to train your brain for twenty minutes a day, then the training’s got a price. It costs you the penguins.
+  - title: "What about chess?"
+    body: |
+      “Chess makes you clever.” It says so in schools all over the world, and there are countries in which it’s compulsory.
+
+      People who play chess well are, on average, a bit more intelligent than others. That’s true. But you smell it, don’t you? *Perhaps clever people like playing chess.*
+
+      In 2016, somebody tested it properly in England. A hundred schools, over 3,000 ten-year-olds, drawn by lot. Half of them had an hour of chess a week from a proper trainer, for 30 weeks. The others had their normal lessons. A year later, they all took the big national exam.
+
+      In maths: no difference. In reading: none. In science: none. *Nought point nothing.*
+
+      But the children had **liked** chess! Over half of them wanted to go on.
+
+      So what do you do with that? I’d say: play chess with children because it’s a wonderful game. You sit opposite somebody, you’ve got to imagine what they’re thinking, you lose and shake hands. That’s good enough. **You don’t have to put on a tie and pretend that it’s maths.**
+
+      It’s the same as with music, on the Sunday before last. We’ve got into the habit of defending beautiful things with false reasons. *And then they go under when the reasons do.*
+  - title: "Shooting games"
+    body: |
+      There’s one kind of game with which it’s a bit more complicated, and of all things, it’s the one that parents hate the most.
+
+      In the early 2000s, a student in New York noticed something odd while he was building an experiment about seeing. He and his friends were far better in the test than they should have been. They checked the program. No mistake. Then it dawned on them: *they all played shooting games. For hours.*
+
+      He and his professor, Daphne Bavelier, looked into it. Such players could see more things at the same time, noticed something small in the corner sooner, and switched more quickly from one thing to another. And then they had people who’d never played learn to do it. Fifty hours. **They got better, too, in tests which had nothing to do with shooting.**
+
+      Why should that work of all things? Perhaps because in there, nothing’s ever quite the same. You’ve got to look everywhere, decide quickly, and you don’t know what’s coming. Whereas in the brain app, the same fish comes every time.
+
+      Since then, there’ve been dozens of studies. Some confirm it. In others, it shrinks a lot when you allow for the drawer. It’s still being disputed. And even the fans say, “It helps with *seeing and attention*. Nobody gets a better character from it, or better marks.”
+
+      But it’s a nice reminder. If something transfers, then it’s rather something **varied, difficult and exciting** than something that’s been labelled “training”.
+  - title: "The exception"
+    body: |
+      And now it’s getting interesting. I promised you a surprise.
+
+      At the end of the nineties, there began in America one of the biggest and cleanest studies on this. It’s called ACTIVE. Nearly **2,800 people, 65 and older**. By lot, there were four groups: memory tricks, logical thinking, *speed*, and one with nothing. Ten sessions, each about an hour. That was all. Some of them got a few top-up sessions one and three years later.
+
+      The speed exercise goes like this. On the screen, there’s a car or a lorry in the middle for a split second, and at the same time, something at the edge. *What was in the middle? Where was the other thing?* If you’ve got it right, it’ll go faster next time. It’s always at the edge of what you can do.
+
+      In early 2026, they looked at who’d been given a diagnosis of dementia over the **twenty years** after that. For memory tricks: no difference. For logic: no difference. For speed *without* top-ups: no difference. For speed **with top-ups: 25 per cent fewer**.
+
+      Twenty-five per cent. After about twenty hours of practice, more than twenty years ago!
+
+      The newspapers went mad, naturally. What do you say?
+  - title: "Reading the exception"
+    body: |
+      You take a deep breath, and go through the list.
+
+      *By lot?* Yes. *Large?* Yes. *A long time?* Twenty years, incredible. That’s a lot better than anything I’ve shown you so far today.
+
+      *But.* There were four groups, and one of them was split up again. So five or six comparisons, and in one of them, there was something. With six throws at the target, one of them’s more likely to hit by chance.
+      And **who got the top-ups?** Only those who’d kept at it well in the first round. Those are perhaps the ones who also take their tablets and go for walks. (The lot had decided who was *offered* it. But you had to turn up, too.)
+      And why should it do *nothing* without top-ups? Is that plausible, or is it a sign that something’s not right?
+      And the diagnosis was taken from the health insurance bills. Not everybody with dementia goes to the doctor.
+
+      On the other hand, there’s something to be said for it. It’s the only one of the four that adapts itself and that you do *without thinking*, more like riding a bicycle. Perhaps it does get deeper in.
+
+      So where does that leave us? With **a serious maybe**. It’s the best “perhaps” in the whole field. Somebody has to do it again. And until then? Nobody’ll be harmed by twenty hours of it. But if I had twenty hours and was 70, *I’d have my blood pressure checked first, and then I’d go dancing*.
+  - title: "Dr Kawashima’s face"
+    body: |
+      Perhaps you remember the first one of these. In 2005, a game came out for a little folding console. In it, there was the head of a Japanese professor, made of a few corners, who smiled at you and said, “Your brain age is **sixty-three**.” You were twenty-nine.
+
+      It was a terrible fright, and very clever. Everybody wanted to get down to twenty! You did sums as fast as you could, you read aloud, you counted people running into a house. After two weeks, you were thirty-one. You showed it to the whole family. *Over thirty million of them* were sold in the various versions.
+
+      What was measured there? How quickly you can do twenty sums on a tiny screen with a pen. And on the first day, you’d never held the thing in your hand before. Of course you were sixty-three! After two weeks, you knew where to write the seven so that it could read it.
+
+      So your “brain” had got thirty years younger **because you’d learned to operate the console**.
+
+      Ryuta Kawashima himself, the man behind the head, is a real brain researcher. He’d seen on his pictures that when you do simple sums fast, a lot lights up. From “a lot lights up” somebody made “it’s good for you”. You know that step. *With somebody who’s in a rage, a lot lights up, too.*
+
+      He’s supposed to have given nearly all of the money that he earned with it to his university. I just wanted to say that as well.
+  - title: "Why it feels so good"
+    body: |
+      Why do we fall for it, even when we know better? What are the apps so good at?
+
+      **They show you that you’re getting better.** A curve that goes up! When do you ever get that in real life? Nobody shows you a graph of how patient you’ve become with your daughter.
+      **It’s finished after ten minutes.** A tick. A little tune.
+      **It feels like effort.** Your head’s smoking. So something must be happening there!
+      **It’s clean.** Nobody sees you fail. No teacher, no partner, no wrong note in front of everybody.
+
+      Look at the list once more. It’s exactly what’s *missing* when you learn something real. There, you don’t see for weeks that you’re making progress. There, nothing’s ever finished. There, somebody sees you.
+
+      So the app isn’t rubbish because it’s fun. **It gives you the feeling of learning without the learning.** It’s like a photo of food. Your mouth waters.
+
+      And think about how many other things work like that. The summary of a book in twelve minutes. The third video on “How to be productive”. The new notebook. *Even a university on the internet with 21 lessons a subject.* Don’t laugh. Whenever you’ve closed the page and have the feeling, “Today I’ve learned something!”, then test it: what were the four groups in ACTIVE? If nothing comes, then it was a photo.
+  - title: "What it did for one person"
+    body: |
+      I don’t want to pretend that everything about this was a swindle. So here’s one case where such an exercise is worth its money.
+
+      After a stroke or a car accident, somebody can no longer pay attention to one side. If a cup’s standing on the left, then it isn’t there for them. They shave half their face. For this, there are programs in clinics, with lights on the left-hand edge, a little further out every day. They do exactly that: they train *looking to the left*. And after that, people are better at looking to the left.
+
+      It works because nobody’s promising anything else. The goal’s small, it’s named, and it’s the same as the exercise.
+
+      It’s similar with a child who mixes up letters and practises letters on a tablet. With a pilot in a flight simulator. With somebody who’s learning the Highway Code by means of little cards.
+
+      So the question to ask of any exercise, on paper, on a screen or from a guru on a mountain, is quite simply this: “**What exactly will I be able to do afterwards, and how will I notice?**“ If the answer’s “read the bus timetable without my finger”, then have a go. If the answer’s “It strengthens your cognitive performance”, then keep your purse shut. *Nobody’s ever been able to buy anything with a cognitive performance.*
+  - title: "So what does train you?"
+    body: |
+      Put everything together that you’ve had in the last few weeks. Then the answer’s nearly boring.
+
+      **If you want to be good at X, do X.** Not “something for the brain”. Do you want to remember names? Then practise names. Do you want to read better? Read. Do you want to be able to argue? Argue with somebody who’s good at it. There’s no detour that’s shorter than the road.
+
+      **If you want it to be of use in many places, then learn something that *is* of use in many places.** Reading. Writing clearly. Dealing with numbers. Another language. Listening. These aren’t exercises *for* something. They’re keys, and there are an awful lot of doors with that lock. S. F. had learned a cupboard for digits. If he’d spent the 230 hours on Spanish, then he’d have been able to talk to 500 million people.
+
+      **And if you want to stay awake, then learn something that’s really new**, with people, and a bit too difficult.
+
+      Do you know what the most effective brain training is that’s ever been found? It’s been tested on hundreds of thousands of people. For every year of it, the IQ goes up by about one to five points, *and that lasts for decades*.
+
+      It’s called **school**.
+
+      No app does that. A room, a teacher, others of the same age, and one subject after another, for years. It’s so ordinary that nobody thinks of it.
+  - title: "What you say to your aunt"
+    body: |
+      Your aunt’s 71. She’s forgotten a couple of names lately, and she’s scared. She’s found something: 9,000 naira a month, “developed by neuroscientists”. She’d like to know what you think of it.
+
+      You could give her a lecture. She’d feel stupid, and buy it all the same.
+
+      Try it like this. “Aunty, may I see? Oh, that’s pretty! If you enjoy it, then play it. *It isn’t bad for you.*“ (That’s true.) “But it only makes you better at this game. If it’s about your memory, then I know what’s better.” And then, one after the other: “When did you last have your blood pressure taken? — Can you hear me well when I’m in the kitchen? — How are you sleeping? — Who did you talk to this week?”
+
+      You’ve looked at the four biggest things in two minutes, and you’ve asked her how she is.
+
+      And then you say, “For the 9,000 naira, let’s go and eat together once a month. You tell me who everybody in the old photos is. *I haven’t got any of the names, and I ought to have them.*“
+
+      I can’t prove that this does more for her brain than catching fish on a screen. But look at who’s got something out of it in the end. **She’s needed. And you’ve got the names.**
+  - title: "What’s left of the muscle"
+    body: |
+      Is the brain a muscle?
+
+      It’s a picture, and it’s got something right about it: *what you use gets stronger, and what you don’t use fades*. For that, it was a good picture. It got people moving who’d thought they’d been born stupid.
+
+      But it’s got a wrong bit in it, and seventy million people paid for that. A muscle’s a muscle. Whoever trains it with stones can lift sacks with it. **There’s no muscle called “memory”, or “concentration”, or “thinking”.** There are paths. This one and that one. You can only trample down the ones you’re walking on.
+
+      I’d rather use another picture. *It’s like a town with people in it.* If you give work to the bakers for twenty years, then you’ll have wonderful bread. It doesn’t make the plumbers any better. But if the baker and the plumber know each other, because one day they were at the same party, then one of them can ring up when something’s leaking.
+
+      It isn’t about training harder. It’s about **which people live there and who knows whom**. And you decide that a little every day by what you spend your time on.
+
+      And that’s exactly the difficulty, isn’t it? *You know it.* You’ve known for years what you’d have to do. And in the evening, you’re lying there with your thumb on the glass, and you’re going down, and down, and down. Why’s that? Tomorrow, it’s about habits, about 66 days that weren’t 66, and about a substance that everybody’s talking about, and that nearly everybody gets wrong.
+plain:
+  - "You get better at what you practise and at things that are very like it. There’s hardly any evidence that brain games make you better at everyday life."
+  - "The student with 79 digits could remember only six letters."
+  - "Working memory gets no “bigger” from training. In good studies, nothing of it was left for intelligence, reading or sums."
+  - "One exercise for speed, with top-ups, went together with less dementia over twenty years. It’s a serious maybe, and it needs to be repeated."
+  - "School’s the best brain training that’s ever been measured. If you want to be good at something, do that thing."
+terms:
+  - { term: "Transfer", meaning: "When learning one thing helps with another. Near transfer’s common, far transfer’s rare." }
+  - { term: "Working memory", meaning: "What you can hold in your head for a moment and work with, like a small table." }
+  - { term: "Active control group", meaning: "A comparison group that gets something as well, so that hope and company are the same in both." }
+  - { term: "Placebo effect", meaning: "When something works because you expect it to." }
+questions:
+  - { q: "What does the student with the digits show about memory?", a: "That it isn’t a muscle. He’d built up a system for digits, and with letters, he was as good as anybody else." }
+  - { q: "Why does it matter so much what the second group does in a training study?", a: "If they do nothing, then you’re also measuring hope, attention and effort. If they do something different and just as interesting, you see what the training itself does." }
+  - { q: "What was so clever about the two posters?", a: "Everybody did the same thing. Only those who’d been promised that they’d become cleverer got better. So the promise can explain the effect." }
+  - { q: "What speaks in favour of the ACTIVE study, and what makes you careful?", a: "It was large, drawn by lot, and ran for twenty years. But only one of several comparisons showed something, and the top-ups went only to those who’d kept at it well." }
+  - { q: "What would you tell somebody who’s looking for an app because they forget names?", a: "To practise names, with real people. And to have their blood pressure, hearing and sleep checked." }
+recall:
+  - { prompt: "How many letters could the man with the 79 digits remember?", answer: "Six." }
+  - { prompt: "What did the comparison group in the Australian office do, and what came of it?", answer: "They watched short films about nature. Six months later, they had less stress and felt better than the ones who’d trained." }

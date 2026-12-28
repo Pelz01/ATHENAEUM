@@ -1,0 +1,303 @@
+id: st-bayes
+week: 2
+day: 3
+title: "The mother and the expert"
+question: "How much should one piece of evidence change my mind?"
+why: "A test’s 99 per cent reliable, and it’s positive. Are you ill? Probably not, and most doctors get that wrong. Today’s lesson is about the most useful calculation there is for thinking, and about a woman who went to prison because nobody in the courtroom could do it."
+minutes: 23
+sources: [art-of-statistics-book, sally-clark, hill-2004, prosecutors-fallacy, bayes-theorem, base-rate, natural-frequencies, bletchley-bayes]
+parts:
+  - title: "One in seventy-three million"
+    body: |
+      In December 1996, in England, a baby died in his bed, eleven weeks old. His name was Christopher. The doctors said that it had been a natural death. His parents, Sally and Stephen Clark, were both lawyers.
+
+      A year later, they had a second son, Harry. In January 1998, when he was eight weeks old, he died as well.
+
+      This time, the mother was arrested. She was charged with having murdered both of her children.
+
+      There was hardly any clear evidence. But there was an expert, a famous children’s doctor. He told the jury how rare it is for a child to die suddenly in its cot in a family like this one: 1 in 8,543. Twice in the same family? He multiplied it by itself. **1 in 73 million.** It was, he said, like backing an outsider at 80 to 1 in the Grand National, *four years running*, and winning every time.
+
+      You can imagine how quiet it was in the room.
+
+      In November 1999, Sally Clark was sentenced to life imprisonment. In the newspapers, she was a monster. In prison, the others attacked her, because she was the woman who’d killed her babies.
+
+      She hadn’t killed anyone.
+
+      There were *two* mistakes in that number. You can already find the first one by yourself. The second is so sly that the whole court overlooked it. By the end of this lesson, you won’t be able to.
+  - title: "The first mistake"
+    body: |
+      You know it from yesterday. He’d **multiplied**, and you can only simply do that if the two things have nothing to do with each other.
+
+      Two children of the same parents. The same genes. The same flat, the same air, the same mattress. If there’s something hidden that makes a child susceptible, then its brother may well have it, too. *One wave, two pumps in the cellar.* A second death of that kind in a family in which there’s already been one isn’t as unlikely as 1 in 8,543. It’s many times more likely. A mathematician who went through the data later on estimated that it was several times as likely, perhaps as much as ten.
+
+      The Royal Statistical Society wrote a public letter in 2001, and that hardly ever happens. The number had “no statistical basis”.
+
+      But let’s be generous. Let’s suppose that the number had been right! Let’s suppose it really were one in seventy-three million.
+
+      *Would she be guilty then?*
+
+      Your gut says, “Of course! With a chance like that, it’s as good as impossible that she’s innocent.” That’s the second mistake. It’s got a name of its own, because it happens so often in courts of law: the **prosecutor’s fallacy**. It’s the sentence that’s been turned round. You met it last Thursday.
+  - title: "Rare compared with what?"
+    body: |
+      Let’s go slowly.
+
+      What was the number about? “If the mother’s **innocent**, then how likely is it that two children die in this way?” Very unlikely. Good.
+
+      What did the jury want to know? “If two children have died, how likely is it that the mother’s **innocent**?” *That’s another question.*
+
+      What’s missing is the other side of the scales. For there’s a second explanation, and you’ve got to ask the very same thing about it. **How likely is it that a mother murders two of her babies, one after the other?**
+
+      That’s *also* incredibly rare! There are hundreds of thousands of births a year in Britain, and a double murder like that hardly ever comes up.
+
+      So on the table, there are two explanations. Both are extremely unlikely. But *something* has happened, for the children are dead. **It isn’t a question of whether the one’s unlikely. It’s which of the two is LESS unlikely.**
+
+      The mathematician Ray Hill worked it out. By his estimate, for two deaths like that in one family, the natural explanation was several times *more* likely than murder.
+
+      The number that had sent her to prison spoke, if one read it correctly, for her innocence.
+  - title: "What became of her"
+    body: |
+      In 2003, she was set free. In fact, it wasn’t mainly because of the statistics. Her husband hadn’t given up. In the hospital’s files, he’d found a laboratory report that nobody had shown the defence. In Harry’s body, there’d been bacteria that pointed to a natural death. The pathologist had known about it for years.
+
+      After that, hundreds of other cases were looked at again. More women who’d been convicted of the same thing were released.
+
+      Sally Clark had spent more than three years in prison. She never got over it. In 2007, she died. She was forty-two.
+
+      I’m telling you this in such detail because statistics so easily sounds like something for people with squared paper. There were judges there, lawyers, a professor, and twelve jurors with common sense. *Not one of them stood up and said, “How rare is the other one?”* It’s six words. It isn’t mathematics. It’s a habit.
+
+      I’d like you to have it by this evening.
+  - title: "The test that’s 99 per cent sure"
+    body: |
+      Now let’s build up the same thing in peace, with something that could happen to you.
+
+      There’s an illness that **one person in a thousand** has. There’s a test for it. It’s very good. If you’ve got the illness, then it’ll find it nearly always. If you haven’t, it’s right in 99 out of 100 cases. Only one per cent get a false alarm.
+
+      You have it done, just like that, at a check-up. *It’s positive.*
+
+      How likely is it that you’ve got the illness?
+
+      Say a number before you read on.
+
+      Most people say, “99 per cent.” Many doctors say it, too. Let’s do it as we’ve learned to, not with per cent, but with **people**.
+
+      Let’s take 1,000 people, and all of them have the test.
+      One of them has the illness. The test finds it: **1** positive.
+      999 are healthy. One per cent of them get a false alarm: about **10** positives.
+
+      So there are *eleven* people sitting in the waiting room with a positive result and a pale face. How many of them are ill? **One.**
+
+      So the chance is about 1 in 11: **9 per cent**. With a test that’s “99 per cent sure”!
+
+      Read it once more, in peace. It isn’t a trick. It’s one of the most important things in this whole course.
+  - title: "Where the ten come from"
+    body: |
+      Why’s it so hard to believe?
+
+      Because the test’s really good, and we’re looking at the *test*. We don’t look at **how many healthy people there are**. There’s a huge crowd of them, and even a tiny mistake in a huge crowd makes a lot of people. The one sick person is drowned out by the ten healthy ones who were unlucky.
+
+      How many there were to begin with is called the **base rate**. It’s the piece of information that’s nearly always missing. “The test’s 99 per cent sure” says nothing about you as long as you don’t know how rare the thing is.
+
+      You see it straight away if you change it. The same test, but now you’ve got a cough, a fever, and you’ve been looking after somebody who’s got it. In people like *that*, let’s say, 1 in 5 have it. Out of 1,000 people, 200 are ill, and the test finds nearly all of them: about 200. 800 are healthy, and 8 of them get a false alarm. So out of 208 positives, 200 are ill: **96 per cent**.
+
+      It’s the same test, and the same result on the piece of paper. In the one case, it’s 9 per cent. In the other, 96.
+
+      **What a piece of evidence means depends on what you knew before.** That isn’t a weakness. That’s how it has to be.
+  - title: "Doctors in a lecture hall"
+    body: |
+      In the late 1990s, Gerd Gigerenzer and Ulrich Hoffrage gave a question of that kind to experienced doctors. It was about breast cancer. The numbers were given in per cent, as in a textbook.
+
+      *Most of them were way off.* Their answers ran from 1 per cent right up to 90. The same woman, with the same result, would have been told by one doctor, “It’s probably nothing,” and by another, “You’ve almost certainly got cancer.”
+
+      Then they gave other doctors the same thing in **people**. “Out of 1,000 women, 10 have it. Of these 10, 8 have a positive test. Of the other 990, about 95 also have a positive test. *Out of the ones with a positive test, how many are ill?*“
+
+      8 out of 103. About 8 per cent. Now nearly half of them got it exactly right, and most of the others came close.
+
+      You’re not stupid if you find it hard. You were only given the wrong tool. **Per cent of per cent of per cent doesn’t fit into any human head. A room full of people does.**
+
+      So here’s what you say the next time a doctor puts a result in front of you. “If a thousand people like me had this test, how many of them would get this result? *And how many of those really have it?*“ It’s quite possible that they’ll have to look it up. That doesn’t matter. It’s worth waiting for.
+  - title: "Mr Bayes"
+    body: |
+      This calculation has a name. It’s named after an English clergyman, Thomas Bayes. He’d left behind a few pages in his desk. After his death in 1761, a friend found them and sent them to the Royal Society. The Frenchman Laplace discovered it again, on his own, and made something great out of it.
+
+      You can write it as a formula. I’d rather give it to you in one sentence.
+
+      **Start from how likely it was before. Then ask how much better the new evidence fits the one explanation than the other. Shift it by that much, and no more.**
+
+      There are three pieces in it.
+
+      - *Before*: how common is that sort of thing in the first place?
+      - *The ratio*: how often would I see this if it were true? And how often would I see it if it **weren’t**?
+      - *After*: your new number. And it’s the “before” for the next piece of evidence.
+
+      The second is the heart of it, and nearly everyone forgets the other half of it. “She’s been avoiding my eyes all day. *She’s hiding something!*“ How often do people avoid somebody’s eyes if they’re hiding something? Often. And how often if they’re **not** hiding something, but are tired, sad or shy? Also often! *Then it doesn’t tell you anything.* Evidence is only evidence if it would look different otherwise.
+  - title: "How to do it with odds"
+    body: |
+      There’s a way of calculating it that’s so simple that you can do it in the street. You need odds for it, as on Monday.
+
+      Let’s take the test with one in a thousand.
+
+      *Before*: 1 to 999. (One’s ill, for 999 who aren’t.)
+      *The ratio*: a sick person gets a positive result almost always, let’s say 100 in 100. A healthy one gets it in 1 of 100. So it fits “ill” **100 times** as well.
+      *After*: 1 times 100, to 999. So 100 to 999, about **1 to 10**.
+
+      Finished! You only have to multiply once.
+
+      And if you have the test done *again*, and it’s positive again (and it’s an independent test, of a different kind)? Times 100 again. From 1 to 10, it goes to 100 to 10. That’s *10 to 1 in favour*. Now it’s serious: about 91 per cent.
+
+      You see how **evidence piles up**. It isn’t one thing that convinces you. It’s several, one after the other, and each one multiplies what’s there already. That’s just how it was with smoking.
+
+      It works backwards, too. If something fits “innocent” ten times better, then you divide by ten. It’s a scale, on which you put a little stone, first on the one side and then on the other.
+  - title: "Someone’s knocking at night"
+    body: |
+      Let’s put it into a story, so that it stays with you.
+
+      It’s two in the morning. There’s a noise at the back door. *A burglar!*
+
+      **Before.** How many nights have you lived here? Two thousand. How many burglars? None, or one. So let’s say, 1 to 2,000.
+
+      **The ratio.** If it were a burglar, how likely would a noise like that be? Let’s say 50 per cent. And if it weren’t? How often does it make a noise like that at night anyway: the wind, the cat, the neighbour, the fridge? Let’s say on one night in twenty: 5 per cent. So it fits “burglar” ten times as well.
+
+      **After.** 10 to 2,000. That’s *1 to 200*. Turn over and go back to sleep.
+
+      Now there’s a **second** sound. The handle’s being pushed down, slowly. How often does the wind do that? Hardly ever, let’s say one night in ten thousand. And a burglar? Nearly always. So times several thousand. *Now* get up.
+
+      You did all of that without any mathematics, of course. Your body does it by itself. But you see where it goes wrong when it does. Some people begin with the wrong “before”, because they were watching a crime film until midnight. And some forget the *cat*.
+  - title: "When you’ve got a one-hundred-per-cent door"
+    body: |
+      Do you remember what I said on Monday about zero and a hundred? Here’s the reason.
+
+      Suppose that your brother’s stealing from the till, and you say beforehand, “Impossible. **Zero.**“
+
+      Now some evidence comes along. It fits “he’s stealing” a hundred times better. *Zero times a hundred is zero.* More evidence. Times a thousand. Zero. He’s caught on camera. Zero!
+
+      Whoever starts at zero can never get away from it. The calculation simply doesn’t allow it. And it’s exactly the same with people. You’ve met some like that. Whatever happens is somehow evidence *for* them. “The camera’s been faked!”
+
+      And the reverse: whoever’s a hundred per cent sure *for* something can’t ever get down.
+
+      So here’s what you can do for yourself, today. Take one of your firmest beliefs, and ask, “*What would I have to see in order for it to drop from 99 to 90?*“ If nothing comes to mind, nothing at all, then you haven’t got a strong belief there. **You’ve got a locked door.**
+
+      (It can be right to have a few of them. “I’ll never hit my child” isn’t a probability. But things that are about how the world *is* ought to have a handle on the inside.)
+  - title: "Both of us have seen the same thing"
+    body: |
+      And now you’ll also understand something that’s caused quarrels in every family.
+
+      Two people see the same thing, and *afterwards, they’re further apart than before.* How’s that possible? They’ve got the same facts!
+
+      They had a different **before**.
+
+      An invented case. A minister’s accused of having taken money. There’s a document. Uncle Femi has been thinking for years that this man’s a crook: 80 per cent. Aunt Bisi thinks that he’s honest: 5 per cent. The document fits “guilty” four times better.
+
+      *Femi*: 80 to 20, times 4, is 320 to 20. That’s 94 per cent. “There you are! It’s proved!”
+      *Bisi*: 5 to 95, times 4, is 20 to 95. That’s 17 per cent. “One piece of paper. It’s a bit odd. It doesn’t prove anything.”
+
+      **Both of them have calculated correctly.** Neither of them’s stupid, and neither’s dishonest. They’d come from different places.
+
+      What helps, then? *More evidence.* If a second and a third piece come, all pointing in the same direction, then the two of them will come closer and closer together, however far apart they were at the beginning. That’s a beautiful property of this way of calculating. It only stops working for whoever had put down a zero.
+
+      And while you’re waiting, there’s a better question than, “How can you *not see* that?” It’s, **“What were you at before?”**
+  - title: "The word “consistent”"
+    body: |
+      There’s a phrase that you should prick up your ears at. “The injuries are *consistent* with a fall.” “The symptoms are *consistent* with malaria.” “That’s *exactly what you’d expect* if he were guilty.”
+
+      It sounds like evidence. But it’s only given you *one half* of the ratio. How often do you see it if it’s true? Often. Fine. **And how often if it isn’t true?**
+
+      “Tired, headache, feeling hot. That’s consistent with malaria.” It’s also consistent with flu, too little sleep, dehydration, typhoid fever and a broken heart. As long as you don’t know how much *better* it fits malaria than the others, you’ve learned almost nothing.
+
+      Horoscopes live on it. “You’re sociable, but at times you need to be alone.” It fits you exactly! It fits *everybody*.
+
+      And so do a good many conversations about relationships. “He didn’t call. *That’s just what you’d expect from someone who doesn’t love you.*“ Yes. It’s also just what you’d expect from someone whose battery’s dead.
+
+      A good clue isn’t one that fits your theory. **A good clue is one that would be strange if your theory were wrong.** Look for those. Pay for those. You can leave the others lying about.
+  - title: "The dog that didn’t bark"
+    body: |
+      We’ve only talked about things that you *do* see. But what about what you **don’t** see?
+
+      In one of the Sherlock Holmes stories, a valuable racehorse has disappeared from its stable in the night. Holmes draws the inspector’s attention to “the curious incident of the dog in the night-time”. “The dog did nothing in the night-time!” says the inspector. “That,” says Holmes, “was the curious incident.” The dog hadn’t barked. *So it must have known whoever it was.*
+
+      It’s the same calculation. How likely is it that it stays quiet if it’s a stranger? Hardly at all. And if it’s somebody from the house? Very. **So the silence shifts the scales.**
+
+      People say, “Absence of evidence isn’t evidence of absence.” It sounds wise, and it’s only half right. It depends on whether you’d have been *bound to notice something*. If I look into the fridge and don’t see any milk, then that’s excellent evidence that there’s no milk. If I look into the ocean and don’t see a certain fish, it’s no evidence at all.
+
+      So ask, “**If it were true, what would I have to see? And have I looked?**“ If he’d really been in love with you for two years, there’d be a trace of it somewhere. If this product were really so dangerous, then with ten million users, somebody would have fallen ill. Silence speaks, too. You’ve only got to know how loud it ought to have been.
+  - title: "Machines that look for bad people"
+    body: |
+      Let’s go on to something large, where it’s not one person in court but millions.
+
+      A government wants to buy a system. It looks at faces on the streets and recognises wanted criminals, “with 99 per cent accuracy”. That’s good, isn’t it?
+
+      Let’s count. In a city, there are a million people walking about. A hundred of them are wanted. The machine finds 99 of them. Wonderful.
+
+      And the other 999,900? One per cent false alarm. That’s **9,999 innocent people.** So for every real one, there are a *hundred* wrong ones. A hundred doors knocked on, a hundred people with their hands against the wall. After a week, the policeman won’t look up any more when it beeps.
+
+      You see that it’s got nothing to do with whether the machine’s good. If something’s **rare**, then nearly every alarm’s a false alarm. It’s the same for terrorists, for people who cheat on benefits, for fake transactions at the bank, and for pupils who’ve had their essay written by a machine. “The program’s 98 per cent sure that *you didn’t write that yourself*.” Of course, it also depends on how many of the pupils do that!
+
+      It doesn’t follow that you mustn’t use such things. It follows that **an alarm’s a reason to take a closer look, and never a verdict**. And it follows that somebody ought to say beforehand *what happens to the hundred.*
+  - title: "Doctors know it by heart"
+    body: |
+      Good doctors, by the way, learned this without any formula. In medical school, they get a sentence to take with them. *“If you hear hoofbeats, think of horses, not zebras.”*
+
+      You’ve had a headache for three days. You put it into the search engine. Brain tumour! It fits: people with a brain tumour do have headaches. But how many people with a headache have a brain tumour? You turned it round. One in many thousands. The others have slept badly, drunk too little, or stared at a screen.
+
+      An experienced doctor asks you three or four questions first, and they seem quite incidental. “How old are you? Has it been like that before? Does it wake you up at night?” You think that she’s making conversation. **She’s shifting the “before”.** Only then does she decide whether a test’s worth it at all.
+
+      For there’s something else that you now understand as well. *Why not simply test everybody for everything?* Because for something that’s rare, you’d have a waiting room full of healthy people who’ve been told that they might be ill. They get further examinations, needles, sleepless nights, sometimes even operations. A good test, used on the wrong people, does harm.
+
+      It’s all right to ask for a test. But first ask, “What are you looking for, and *how likely did you think it was before?*“
+  - title: "Breaking a code"
+    body: |
+      So that you don’t think it’s all about illness and prison: the same calculation helped to win a war.
+
+      During the Second World War, the German navy encoded its radio messages with a machine that had more possible settings than one could ever try out. In England, at a country house called Bletchley Park, Alan Turing sat with his people. (He’s the one with the imitation game.) How do you find the right one among billions?
+
+      They collected *hints*. No single one proved anything. “If this setting were right, then this pattern would turn up a little more often than by chance.” Turing invented a unit for it, a sort of weight for evidence. He named it after the town in which the sheets of paper were printed: the *ban*. A tenth of it was, he reckoned, about the smallest change in the weight of evidence that a human being can feel.
+
+      They added up the little weights. When enough of them had come together, they let the machine try out that one setting.
+
+      For decades, nobody was allowed to know about it. And because statisticians at the time were quarrelling about whether Bayes was allowed at all, it’s a nice joke of history that he’d long since been hard at work in secret, and had been sinking submarines.
+  - title: "Where the numbers come from"
+    body: |
+      You might object, and quite rightly. “In real life, I don’t know the numbers! How likely was it *before*? How often does that noise come otherwise? You’ve simply made that up.”
+
+      I have. And that’s the honest criticism of the whole thing, and serious people hold it. If the “before” is only a feeling, then the “after” is a feeling with a calculation on top of it.
+
+      I’d say three things in reply.
+
+      *First*: rough is enough. Whether it’s 1 to 1,000 or 1 to 3,000 hardly ever changes what you should do. Whether it’s 1 to 1,000 or 1 to 2 does. And that much you usually know.
+
+      *Secondly*: you’re doing it anyway. When you say, “I don’t believe that”, you’ve already put in a “before”, only without saying so. **It’s better to have it lying on the table, where somebody can say, “Why so low?”**
+
+      *Thirdly*: the greatest benefit isn’t in the number at all. It’s in the three questions. *How common is that sort of thing? Would I also see this if it weren’t so? How far should it shift me?* You could go through your entire life without calculating once and only ask those three. You’d be better than that court.
+  - title: "Six words"
+    body: |
+      Let’s go back into that courtroom, in the autumn of 1999.
+
+      The expert’s just said it. One in seventy-three million. The woman’s sitting there with her hands in her lap. It’s quiet. The jurors are writing down the number.
+
+      Imagine that you’re sitting there, on the third chair from the left. You aren’t a doctor. You’re not a lawyer. You’d have liked to be at home. But three weeks ago, you read something, and now it won’t leave you in peace. You raise your hand, you clear your throat, and you ask, a bit too softly, so that you’ve got to say it again:
+
+      **“How rare is the other one?”**
+
+      I don’t know if it would have helped. There’s a lot of pride in a room like that. But I know that it’s the right question, and that it was missing. It’s missing in most rooms.
+
+      You can take it with you wherever you go. Whenever someone says, “That *can’t* be chance,” “That’s *impossible*,” “There’s no *other* explanation.” It doesn’t make you a clever-clogs. It’s a kindness. Somewhere at the front, someone’s sitting with their hands in their lap.
+
+      Tomorrow, it’ll be lighter. We’ll go to the lottery, the bank and the insurance company, and ask what a chance is *worth*.
+plain:
+  - "That something is very unlikely if someone’s innocent doesn’t mean that they’re guilty. You’ve got to ask how unlikely the other explanation is."
+  - "If something’s rare, then most positive tests are false alarms, even with a good test."
+  - "Start from how common it is, and then ask how much better the evidence fits one explanation than the other."
+  - "“It fits my theory” is only half. Would you also see it if the theory were wrong?"
+  - "Use real people and not per cent: out of a thousand, how many would get this result, and how many of those have it?"
+terms:
+  - { term: "Base rate", meaning: "How common something is before you’ve looked at the particular case." }
+  - { term: "Bayes’ theorem", meaning: "The rule for working out how far new evidence should shift what you thought before." }
+  - { term: "False positive", meaning: "An alarm although there’s nothing there." }
+  - { term: "Prosecutor’s fallacy", meaning: "Mixing up how unlikely the evidence would be if somebody were innocent with how unlikely it is that they’re innocent." }
+questions:
+  - { q: "What were the two mistakes in the number “1 in 73 million”?", a: "It was multiplied although two deaths in the same family aren’t independent. And it was taken as the chance of innocence, without asking how rare a double murder is." }
+  - { q: "An illness affects one person in a thousand. The test gives a false alarm in one per cent of healthy people. You’re positive. How worried should you be?", a: "Out of 1,000 people, about one real case and ten false alarms test positive. So it’s about one in eleven. It calls for a second test, and not for despair." }
+  - { q: "Why is the same test result worth more if you’ve got symptoms?", a: "Because among people with symptoms, the illness is far more common to begin with. There are fewer healthy people who could give a false alarm." }
+  - { q: "Two honest people see the same evidence and still disagree. How’s that possible?", a: "They thought different things beforehand. The same evidence shifts both of them, but they end up in different places. More evidence brings them closer together." }
+  - { q: "“Her behaviour is consistent with guilt.” What do you ask?", a: "How often do innocent people behave like that? If it’s nearly as often, then it isn’t evidence of anything." }
+recall:
+  - { prompt: "What six-word question was missing in the courtroom?", answer: "“How rare is the other one?” Double murder by a mother is also extremely rare." }
+  - { prompt: "What are the three steps in thinking the way Bayes did?", answer: "How likely was it before? How much better does the evidence fit if it’s true than if it isn’t? Shift by that much." }

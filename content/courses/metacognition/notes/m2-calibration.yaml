@@ -4,8 +4,8 @@ day: 1
 title: How sure are you, really?
 question: When I say “I'm 90% sure”, am I right nine times out of ten?
 why: "Your confidence is a kind of instrument, like a scale or a fuel gauge. Today you'll learn what it means for that instrument to be accurate, and how to find out whether yours is."
-minutes: 22
-sources: [overconfidence, bickel-kim-2008, fleming-lau-2014, planning-fallacy, good-judgment]
+minutes: 26
+sources: [overconfidence, bickel-kim-2008, fleming-lau-2014, planning-fallacy, good-judgment, fermi-problem]
 parts:
   - title: What does “70% chance of rain” mean?
     body: |
@@ -211,6 +211,44 @@ parts:
       **Then stay ready to move.** After six months, it's full every Friday. Move up. Move a bit at a time. A single good week shouldn't take you from 50 to 95.
 
       Most of us do this the wrong way round. We begin inside, with our friend's shining face and wonderful pepper soup, and we never get outside at all.
+  - title: How to guess something that you can't possibly know
+    body: |
+      Here's a question. **How many tailors work in a city of three million people?**
+
+      The honest answer seems to be, “How should I know?” And if I pressed you, you'd say some number out of the air. A thousand? A hundred thousand? You wouldn't feel sure at all.
+
+      The physicist Enrico Fermi was famous for questions like this one. He used to answer them without looking anything up, and he'd come surprisingly close. His method can be learned in five minutes. **Break the thing that you can't guess into smaller things that you can.**
+
+      Let's try it. All of these numbers are my own guesses, and you should argue with them.
+
+      1. There are 3,000,000 people.
+      2. How many pieces of clothing does each of them have sewn in a year? Some have ten, for weddings and festivals. Many have none. Say **2 on average**. That's 6,000,000 pieces a year.
+      3. How many pieces can a tailor finish in a day? A simple one takes a few hours, and a difficult one takes days. Say **2 a day**.
+      4. How many days a year do tailors work? Say **300**. So one tailor makes about 600 pieces a year.
+      5. 6,000,000 ÷ 600 = **10,000 tailors**.
+
+      I don't know whether it's right. It could be 5,000 or 20,000. But I'd be astonished if it were 300, or half a million. Five minutes ago I couldn't have said even that.
+
+      Why does it work? Each of the small guesses is wrong, but they aren't all wrong *in the same direction*. If I put too many pieces per person and too many pieces per day, the two mistakes partly cancel each other out. A single big guess has nothing to cancel it.
+
+      There's a second benefit, and it's a bigger one. **You can now see where your ignorance is.** I'm fairly happy with 300 days. I'm very unsure about 2 pieces per person. So if this mattered to me, I wouldn't go and count tailors. I'd ask thirty people what they had sewn last year. A guess in one lump gives you nowhere to dig. A guess in pieces tells you which piece to dig under.
+
+      It works just as well in business. “Can this shop make money?” is one big lump of hope. How many people walk past in a day? How many of a hundred would come in? How many of those would buy, and how much would they spend? You'll be wrong about each of them. But you may find out in three minutes that you'd need every single person in the street to buy two cakes, daily, for ever.
+  - title: Say it as a range
+    body: |
+      I said 10,000 tailors, and then I said between 5,000 and 20,000. The second is more honest, and in many cases it's more useful.
+
+      A single number pretends to more than you have. “It'll cost ₦400,000.” Then it costs ₦520,000, and everybody's upset. If you'd said, “Somewhere between ₦350,000 and ₦550,000, and most likely around ₦400,000,” then nobody would have been surprised, and somebody might have put a little more aside.
+
+      How wide should a range be? You already know the answer. If you say that you're 90% sure, then the truth should land inside it nine times in ten. That's calibration again, with a pair of numbers in place of one.
+
+      When researchers test this, people do badly at it, and always in the same way. *Their ranges are too narrow.* We feel that a wide range makes us look ignorant. So we give a neat, narrow one, and then the truth walks past outside it.
+
+      Here's a way to get it wider, and more honest. **Don't start from your best guess.** If you start in the middle and stretch a little to each side, you'll never go far enough. Start from the *outside*. For the low end, ask, “What's a number so low that I'd be really shocked?” Then for the high end, “What's so high that I'd be shocked?” Come inwards from there until you'd be only surprised, and stop.
+
+      Then do one more check. Imagine that somebody tells you, “The truth was outside your range.” Does a reason come to mind at once? “Oh, of course, *the strike*.” If one comes as quickly as that, you knew it all along, and your range should have had room for it.
+
+      And a narrow range isn't a sign of courage, by the way. If you're told, “It'll take between 6 and 7 weeks,” by one builder, and, “Between 6 and 12, depending on the rain and on the tiles,” by another, which of them has built more houses?
   - title: How to improve, and how not to
     body: |
       Now you know what the instrument is and how to read it. Here is how to make it better.
@@ -229,11 +267,14 @@ plain:
   - "People are most overconfident on hard questions in unfamiliar areas, and it feels no different."
   - "Ten things that are 90% likely have only a 35% chance of all going right."
   - "You get better by giving numbers and getting quick, clear answers. Lowering everything doesn't help."
+  - "To guess something big, break it into small guesses. Their mistakes partly cancel, and you see which piece you know least about."
+  - "Give a range, not a single number, and set it from the outside in. Most people's ranges are far too narrow."
 terms:
   - { term: Calibration, meaning: "How well your confidence matches how often you're right." }
   - { term: Overconfidence, meaning: "Being surer than your results justify. A quiet person can have it too." }
   - { term: Bias, meaning: "Here: confidence that's too high or too low overall, like a scale that always adds 300 grams." }
   - { term: Sensitivity, meaning: "Whether your confidence rises when you're right and falls when you're wrong." }
+  - { term: Fermi estimate, meaning: "A rough answer to a hard question, made by breaking it into smaller guesses. It's named after the physicist Enrico Fermi." }
 questions:
   - q: The app said 70% chance of rain, and it stayed dry. How would you find out whether the app is any good?
     a: "Gather all the days when it said 70% and see how often it rained. It should be about 70 days in every 100. One day can't tell you."
@@ -243,6 +284,9 @@ questions:
     a: "They have to give a number, and they get a clear answer the next day, every day. An adviser who says “great potential” and hears the result three years later has nothing to learn from."
   - q: A plan has eight steps, and each is 80% likely to work. About how likely is the whole plan?
     a: "About 17%, because you multiply 0.8 by itself eight times. Each step can be “very likely” while the whole is unlikely."
+  - q: "Roughly how many loaves of bread does a town of 200,000 people eat in a day? How would you begin?"
+    a: "Break it up. If half the people eat bread on a given day, that's 100,000. If each has a fifth of a loaf, that's about 20,000 loaves. Argue with either number. The point is that you now know what to argue about."
 recall:
   - { prompt: "What does it mean to be well calibrated?", answer: "Your confidence matches your results. Of all the things you say you're 90% sure of, about nine in ten turn out to be right." }
   - { prompt: "What's the difference between bias and sensitivity in confidence?", answer: "Bias is being too sure or not sure enough overall. Sensitivity is whether your confidence goes up when you're right and down when you're wrong." }
+  - { prompt: "How do you estimate something that you can't look up?", answer: "Break it into smaller things you can guess, and multiply. The mistakes partly cancel, and you can see which piece is weakest." }

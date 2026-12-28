@@ -4,7 +4,7 @@ day: 7
 title: What you can do now
 question: How has my way of thinking changed?
 why: "This is the last day. We'll walk back through the three weeks, see how the pieces fit together into one habit, hear the best objections to the whole thing, and talk about how to keep it."
-minutes: 21
+minutes: 26
 sources: [dunlosky-2013, fleming-know-thyself, feynman-cargo, plato-apology, spacing-effect]
 parts:
   - title: A person at a table
@@ -15,7 +15,7 @@ parts:
 
       What you have now is different. You know *where* the gaps usually are, *why* you can't feel them, and *what to do* in order to find them. That's a set of skills and not an opinion about yourself.
 
-      Today there's nothing new to learn. We'll go back over the whole road from a little higher up, so that you can see its shape. And we'll ask the hard question that any honest course should ask about itself: **does this work, and what's wrong with it?**
+      There's hardly anything new to learn today. We'll go back over the whole road from a little higher up, so that you can see its shape. And we'll ask the hard question that any honest course should ask about itself: **does this work, and what's wrong with it?**
   - title: The first week, finding the gaps
     body: |
       The first week was about *knowing whether you understand something*.
@@ -29,6 +29,8 @@ parts:
       You saw how hard it is to **carry an idea from one place to another**. People read about the general and the fortress and then didn't think of it when they needed it a few minutes later. What helps is comparing two examples and finding the shape that they share.
 
       And you met the idea that there are two sorts of knowledge, one that can be said and one that's **in the hands**. A tailor can't always tell you what he knows. That doesn't mean that he doesn't know it, and it doesn't mean that he understands why.
+
+      Around these came some smaller things. When you're stuck on a page, ask what's missing: a word, a step, the background or an example. When you're new to something, study a finished example before you struggle. And make your own guess before you ask a machine, so that there's something in you that can object.
 
       If you had to put the whole week into one sentence, it might be: *Don't ask yourself whether you know. Ask yourself to show it.*
   - title: The second week, being the right amount of sure
@@ -45,6 +47,8 @@ parts:
 
       You learned to **say how sure you are** in ordinary words, without shouting and without hiding. And you learned **when a quick feeling can be trusted**: when the world is regular enough to learn from, and you've had plenty of practice with honest and fast feedback. The fire commander, yes. The person who tells you where the price of a share will be next year, no.
 
+      You also learned to break an impossible guess into possible ones, to mix up what you practise, to *leave* a website in order to judge it, and to try first and ask the machine second. You saw what it takes to be the only one in the room who says “B”, and how one other voice makes it bearable.
+
       In one sentence: *Let your confidence follow your evidence, and say it out loud.*
   - title: The third week, when it matters
     body: |
@@ -60,12 +64,14 @@ parts:
 
       You told **one idea to three people**, and saw that whatever refuses to change is the idea.
 
-      And yesterday you learned to design **a test that you could lose**.
+      And yesterday you learned to design **a test that you could lose**, and you saw what became of a very good idea about frightening teenagers.
+
+      On the way, you watched a whole science check a hundred of its own results. You stood on a doorstep in Florida for ten minutes. And you found out that a tired mind is the last to know that it's tired.
 
       In one sentence: *Go and look in the place where you'd least like to find something.*
   - title: One habit underneath
     body: |
-      It looks like a long list. Twenty lessons, thirty tools, a lot of names. If you tried to remember all of them while you were talking to someone, you'd never get to the end of a sentence.
+      It looks like a long list. Twenty lessons, forty tools, a lot of names. If you tried to remember all of them while you were talking to someone, you'd never get to the end of a sentence.
 
       But there's something underneath, and it's always the same. Look at these side by side.
     table:
@@ -146,6 +152,26 @@ parts:
       **And some of it is uncertain.** Do people who learn these ideas go on using them years later, in their own lives, when they're tired and angry? That's hard to study, and I can't point to anything that settles it. You'll remember how badly ideas travel from one situation to another. It would be odd if this course were the one exception.
 
       So what can I say? That the tools are sensible, that many of them have been tested one at a time, and that nobody can promise what they'll do *for you*. You'd have to try them, and look. It would be a little embarrassing if a course about not fooling yourself ended by asking you to take it on trust.
+  - title: The findings that shrank
+    body: |
+      There's one more thing to say about evidence, and I'd like to put it openly on the table. During these three weeks, I've told you several times that a famous result turned out to be smaller than people had thought. If you collect them, it's quite a list.
+    table:
+      columns: ["What was said", "What was left after checking"]
+      rows:
+        - ["Describing a face ruins your memory of it", "It does, but less than reported, and it depends on the timing"]
+        - ["Facts only make people believe the wrong thing more", "That's rare. Corrections usually help a bit"]
+        - ["Stupid people are the surest", "Partly an effect of the way the graph is made"]
+        - ["Hours of practice explain who's best", "They explain a part, and much less than was claimed"]
+        - ["A growth mindset transforms schools", "Small gains, mostly for students who are struggling"]
+        - ["Frightening teenagers keeps them out of prison", "No benefit, and possibly harm"]
+    after: |
+      You could look at this and lose heart. If so many of them shrink, why believe any?
+
+      I see it differently. Look at which way they moved. Hardly any of them turned round completely. Most of them were *something*, and the something was smaller and had more conditions attached. **That's what learning looks like from the inside.** The first version of an idea is nearly always too big. Then people test it, and it's cut to its real size. A thing that's been cut to its real size is worth more than it was before, because now you can build with it.
+
+      It also gives you a good guess to begin with, whenever you hear about an exciting new discovery. *It's probably true to some degree, probably smaller than it sounds, and it probably works better for some people than for others.* You'll be right far more often than the headline.
+
+      And think about your own ideas in the same way. When you've tested something that you believe and it comes back smaller, you haven't lost it. You've found out what size it is.
   - title: Objection three, “Some things can't be thought about like this”
     body: |
       The third: *“You can't live by weighing evidence. Love, faith, loyalty, music. Put them under a microscope, and they die.”*
@@ -166,6 +192,27 @@ parts:
       Remember the politician in Athens. He thought that he was wise, and that was the whole of his problem. It would be a sad thing to spend three weeks on this and turn into him.
 
       So here's a simple rule. **Use the names on yourself, and the questions on others.** To yourself, you may say, “That's confirmation bias.” To someone else, say, “That's interesting. How did you find that out?” And mean it.
+  - title: Which tool, and when
+    body: |
+      It might help to see everything sorted in another way, by the moment at which you'd need it. You could come back to this part when you're in the middle of something.
+
+      **You're trying to learn something hard.** First find out what it's about. Look at a finished example, and ask what each step is for. Then cover the last step, and do it yourself. Close the book, and see what's left. Mix it with other things. Come back in a few days. If you ask a machine, try first and ask second.
+
+      **Somebody tells you something surprising.** Did they see it, or did they receive it? Leave the page, and see what others say about who's speaking. Ask whether you've heard it often or heard it from somebody who looked. Would you have believed the opposite?
+
+      **You have to guess a number.** Break it into pieces. Ask how it went the last few times. Give a range, and set the ends from the outside.
+
+      **You disagree with somebody.** What's the best thing that can be said for their side? Is one word doing two jobs? How did they come to see it like that? What would we both accept as an answer?
+
+      **You're one of many, and everybody agrees.** Did anybody say what they thought before the first person spoke? Could they all be waiting for somebody else? You don't have to be right. You only have to be first.
+
+      **You're about to decide something big.** How did you sleep? Can it be undone? What does the outside view say? It's a year from now and it's gone wrong. What happened?
+
+      **You're told how you did.** What is it about, me or the work? What's the one thing in it that I can use?
+
+      **It's over, and you want to learn from it.** What did I expect? What did I know then? What would luck have looked like? Compared with what?
+
+      There's no need to learn it by heart. If you look closely, you'll see that it's the same small question each time, in different clothes: *what am I not seeing, and how could I find out?*
   - title: How to keep it
     body: |
       You know what happens to things that you've read. You saw the curve. In a week, most of the details will have gone, and in a month you may have a warm memory of having once learned something about bicycles.
@@ -174,7 +221,7 @@ parts:
 
       **Come back to it, with gaps.** Not tomorrow. Try a few days from now, then in two weeks, then in two months. Open a lesson, look only at the title and the question, and see what comes back to you *before* you read. What doesn't come is what you should read.
 
-      **Keep one tool at a time.** Nobody can carry thirty. Choose a single question for a week. “How do I know that?” would be a good one to begin with. Use it until it comes by itself, and then pick another.
+      **Keep one tool at a time.** Nobody can carry forty. Choose a single question for a week. “How do I know that?” would be a good one to begin with. Use it until it comes by itself, and then pick another.
 
       **Tie it to a moment.** “I'll think more carefully” will be gone by lunchtime. “Whenever I say *obviously*, I'll ask myself how I know” has a chance, because there's something that sets it off. You can use a word, a place or a feeling. The small glow when you read something that agrees with you is a perfect one.
 
@@ -222,6 +269,7 @@ plain:
   - "Week 3: look in the place where you'd least like to find something."
   - "Underneath is one habit: notice when your mind has shut a door, and try the handle."
   - "Use the names of mistakes on yourself, and the questions on others."
+  - "The first version of an idea is usually too big. When testing makes it smaller, you've found its real size."
 terms:
   - { term: Metacognition, meaning: "Noticing and steering your own thinking: knowing what you know, how sure to be, and when to look again." }
   - { term: Calibrated, meaning: "Being as sure as your evidence allows, no more and no less." }
@@ -234,6 +282,9 @@ questions:
     a: "That remembering beats rereading, and that spreading out practice helps, have been tested many times. Whether people go on using all of these tools in their own lives for years is much less certain."
   - q: Why is “That's just your confirmation bias” a poor thing to say to a friend?
     a: "It won't change their mind, and it's easy to see mistakes in others that you miss in yourself. Use the name on yourself, and ask your friend a real question."
+  - q: "You read about an exciting new discovery about the mind. What's a sensible first guess about it?"
+    a: "That it's probably true to some degree, smaller than it sounds, and stronger for some people than for others. Most of the famous findings in this course shrank when they were tested again, and few vanished."
 recall:
   - { prompt: "What is the one habit underneath the whole course?", answer: "Noticing the feeling of being finished, “I've got it, it's settled”, and asking one small question that opens it again." }
   - { prompt: "How can you keep what you've learned?", answer: "Come back to it after growing gaps and try to remember before you read. Use one tool at a time, tied to a moment. Talk about it with somebody." }
+  - { prompt: "Name two famous findings from this course that turned out smaller than first reported.", answer: "For example: practice hours explaining who's best, growth mindset, describing a face harming your memory of it, or facts backfiring." }

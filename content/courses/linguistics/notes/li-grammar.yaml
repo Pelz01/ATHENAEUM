@@ -1,0 +1,286 @@
+id: li-grammar
+week: 1
+day: 4
+title: "The rules nobody taught you"
+question: "Where does a child get rules from that no grown-up can explain?"
+why: "You think that grammar’s what you got wrong at school. It’s nearly the opposite. It’s what every child of five can do perfectly. Today you’ll find out how much you know without knowing it, why you sometimes fall over a sentence, and what the biggest quarrel in the whole subject has been about for sixty years."
+minutes: 24
+sources: [language-glass-book, chomsky, universal-grammar, garden-path, recursion, word-order, piraha, adjective-order, colorless, prescription, language-diversity-2009, surprisal, grammar, language-models-2024]
+parts:
+  - title: "The green old big car"
+    body: |
+      “A big old green car.”
+
+      “A green old big car.”
+
+      What’s wrong with the second one? *Everything’s there.* You know what’s meant. But something in you’s pulled a face.
+
+      And now tell me the rule. Go on, you’re the one who can do it! You’ve been speaking this language for years, and you’ve never got it wrong.
+
+      You can’t. Hardly anybody can. The rule in English goes more or less like this: first what you think of it, then the size, then the age, then the shape, then the colour, then where it’s from, then what it’s made of. “A lovely little old round green French silver spoon.” If you change two of them round, you sound like somebody from a dream.
+
+      **No teacher ever told you that.** Your mother doesn’t know it. If you’d asked her, she’d have said, “You just don’t say it like that!”
+
+      So you know a rule that you’ve never learned, that you can’t say, that nobody taught you *and that nobody around you knows that they know*. And it isn’t the only one. There are thousands.
+
+      That’s grammar. It isn’t what’s in the red book. The red book’s a small, slightly dusty attempt to write down what a girl selling groundnuts does without thinking.
+  - title: "Two kinds of rules"
+    body: |
+      We’ve got to clear something up here, or we’ll be quarrelling for the rest of the lesson.
+
+      “Never end a sentence with a preposition!” “It’s ‘whom’, not ‘who’!” “Don’t say ‘ain’t’!” Those are rules like *“Don’t put your elbows on the table.”* They’re manners. Somebody thought them up, often in the 18th century, often because it’s like that in Latin. They show who’s been to a good school. That can be important. But they aren’t laws of nature.
+
+      And then there are the others. “*Table the on elbows your put don’t.*“ Nobody’s ever forbidden you to say that! There’s no book with a warning in it. It’s never been necessary.
+
+      Linguists are interested in the second kind. If somebody in Lagos says, “I dey go”, a teacher says, “Wrong!” A linguist says, “Interesting. When exactly do you say ‘dey’? Can you say ‘I dey know’?” “No! Nobody says that!” *“Aha. So there’s a rule.”*
+
+      **Wherever somebody says, “Nobody says that!”, there’s grammar.** Pidgin has got it. The slang on your street’s got it. The way your little brother talks has got it.
+
+      It’s like the difference between a traffic policeman and a biologist. The one blows a whistle. The other one kneels down in the grass and looks to see how the thing with the six legs actually manages to walk.
+  - title: "The sentence without sense"
+    body: |
+      In 1957, there was a thin book by a young man of 28. He was called Noam Chomsky, and this is in it:
+
+      “**Colorless green ideas sleep furiously.**“
+
+      Read it. It’s nonsense from the first word to the last. Green things can’t be colourless. Ideas aren’t green. They don’t sleep, and if they did, then not furiously.
+
+      And now turn it round. “*Furiously sleep ideas green colorless.*“
+
+      It’s nonsense, too. But it’s a different kind of nonsense! The first one’s a sentence. It’s got a tune to it. You could put it on a poster. The second one’s a heap.
+
+      So there’s something in your head that says, “That’s correctly built”, and it doesn’t look at the sense for that at all. **It checks the house and not who lives in it.**
+
+      And one more thing. Nobody had ever said the first sentence before. (By now, of course, every student has.) So you can’t know from experience that it’s right. You haven’t heard “colorless green” any more often than “ideas green”.
+
+      That was the shot from the starting pistol. Up to then, people in America had thought that a child learns to talk like a rat learns with a lever. It says something, gets a biscuit, and says it again. Chomsky said, *“That can’t be it. A child’s got a machine in there.”*
+  - title: "Boxes inside boxes"
+    body: |
+      What kind of machine is it? Let’s have a look inside.
+
+      “The girl laughs.” Right. Now make “the girl” longer. “*The girl with the basket* laughs.” “*The girl with the basket that my uncle made in Ilorin* laughs.” You can put in as much as you like! It all goes into the same place. So it isn’t a string of words. It’s **a box**, and there are boxes inside it.
+
+      You know that without ever having heard of it. Watch. Turn this into a question: “The girl who is laughing is tired.”
+
+      “Is the girl who is laughing tired?” Exactly. Which “is” did you take to the front? *The second!* Why not the first one? “Is the girl who laughing is tired?” No child in the world says that. But the simplest rule would be, “Take the first ‘is’ that comes along”! It’d be right in nine sentences out of ten.
+
+      You don’t count words. You see boxes: [The girl who is laughing] is tired. And you take the “is” that isn’t in any box.
+
+      Chomsky thought that that was the proof. Children hardly ever hear sentences of this kind. *And yet, they never try out the simple wrong rule.* So how do they know that they’ve got to look for boxes? He said that somebody must have told them before they were born.
+  - title: "The house that Jack built"
+    body: |
+      And what if you put a box into a box *of the same kind*?
+
+      “This is the dog that worried the cat that killed the rat that ate the malt that lay in the house that Jack built.” Every child knows this. You could go on until tomorrow morning. **There’s no longest sentence.** If somebody comes to you with the longest one in the world, you say, “Kunle thinks that…”, and put it in front.
+
+      “I know that you know that I know that you were there.” That’s still possible. “*Ada believes that Musa suspects that Tola hopes that nobody’s told her mother.*“ You’ve got four people’s heads inside each other there! That’s a small part of what makes novels, court cases and marriages possible.
+
+      Linguists call it **recursion**. A thing that contains a smaller copy of itself. It’s like the woman on the tin who’s holding a tin with a woman on it.
+
+      But it’s got limits, and they’re strange. “The rat died.” Fine. “The rat the cat chased died.” It’s all right. “*The rat the cat the dog bit chased died.*“
+
+      Bump. You’ve fallen off. And yet, it’s built according to the same rule! It isn’t the grammar that can’t do it. It’s the desk that’s too small. You had to keep three animals in the air until they got their verbs. In German, people do that at breakfast.
+  - title: "Falling over a sentence"
+    body: |
+      Read this once, at normal speed.
+
+      “**The old man the boat.**“
+
+      Stop! There’s something missing. No, there isn’t. Read it again. *The old* (people) *man* (= sail) *the boat.* The old ones are the crew.
+
+      Or this one: “The horse raced past the barn fell.” It’s correct as well. The horse *that was raced* past the barn fell over.
+
+      They’re called **garden path sentences**, because somebody leads you along a pretty path, and suddenly, you’re standing in front of a wall. They’re the best window that we’ve got into the machine. For they show that you **don’t wait** until the sentence is finished. You begin to build at the first word! “The old man” – aha, a gentleman. The roof’s going on already. And then along comes “the boat”, and you’ve got to pull it all down again.
+
+      You can see it in people’s eyes. They stop at the place and jump back. You can see it in the brain waves: half a second after the word that doesn’t fit, there’s a wave.
+
+      So while you’re listening to somebody, you’re always half a sentence *ahead*. You’re guessing what’s coming. Mostly, you’re right, and then you don’t notice anything. **That’s why you can finish other people’s sentences**, and why married couples no longer have to.
+  - title: "Who bit whom?"
+    body: |
+      Every language has to solve one problem. There’s been some biting. *Who did it?*
+
+      English does it with the order. Whoever’s in front bites. “Dog bites man.”
+
+      Latin did it with labels. *Canis hominem mordet.* You can shake up the three words as you please. The “-em” is stuck to the man, and it says: he’s the poor fellow. In Igbo and Yoruba, it goes by order, as in English. In Hausa, too, and there, a little word in front tells you about time and person along with it.
+
+      If you go by order, then there are six possibilities. Subject, object, verb: S, O, V.
+    table:
+      columns: ["Order", "Like this", "Share of languages, roughly"]
+      rows:
+        - ["S O V", "Dog man bites (Japanese, Turkish, Hindi)", "nearly half"]
+        - ["S V O", "Dog bites man (English, Yoruba, Hausa, Chinese)", "about two in five"]
+        - ["V S O", "Bites dog man (Arabic, Irish)", "about one in ten"]
+        - ["the other three", "The victim comes earlier", "a few in a hundred"]
+    after: |
+      Isn’t that odd? If it were chance, each would have a sixth. But in nearly nine out of ten languages, **the one who does it stands in front of the one it’s done to**. And even deaf children who’ve never been shown a language mostly put it that way round with their hands.
+
+      It seems that we *see* things like that. First somebody who wants something. Then the rest.
+  - title: "Why Japanese is back to front"
+    body: |
+      And it goes on. Once you know where a language puts its verb, you can guess a great deal of the rest. *It’s as if somebody had turned over one switch, and a dozen others had turned along with it.*
+
+      English: verb first, then the thing. “*Eat* rice.” So it’s also “*in* the house”, with the little word at the front. So it’s also “the man *who came yesterday*“, with the long tail at the back.
+
+      Japanese: the thing first, then the verb. “Rice *eat*.” So it’s “house *in*“. So it’s “*yesterday came* man”.
+
+      You could nearly say that everything’s back to front. A Japanese sentence is like an English one that you’re reading in a mirror. Neither’s more difficult. The Japanese ask themselves how we stand it to say “in” before anybody knows in what.
+
+      It isn’t a law. There are exceptions all over the place. Yoruba goes along with English: verb first, “*nínú* ilé”, in the house. Amharic goes nearly along with Japanese.
+
+      But why should those things have anything to do with each other? A **box** has got a head: the verb, the “in”. And it seems that a language likes to have the head *always on the same side*. That way, you know which way to look when you’re building. It’s like in a kitchen. It doesn’t matter where the knives are, as long as they’re always there.
+  - title: "What you’d have to be told"
+    body: |
+      Now to the big quarrel. Get yourself something to drink. It’s been going on for sixty years, and very clever people have stopped saying hello to each other because of it.
+
+      **Chomsky says:** *it’s inborn.* Think of what a child gets to hear. Half-sentences, slips, “um”, “Shut the, no, the other one!” Nobody explains anything to it. Nobody corrects its grammar. If a child says, “Daddy goed work”, the mother says, “Yes, sweetheart, he did!” (It’s been looked at. We correct lies, not grammar.) And in spite of that, all children in the world can do it by four or five, the bright and the slow. *Out of so little, you can’t get so much. So most of it must have been in there.*
+
+      He called it **universal grammar**. All languages are at bottom one, with a few switches. A Martian, he said, would think that everybody on Earth was speaking the same one, with small local differences.
+
+      It was a bombshell. It meant that by looking at sentences, you can see *how a human being’s made*. The subject was turned from collecting butterflies into brain research. If you’ve ever heard anybody say that we’ve got an “instinct” for language, then you’ve heard Chomsky’s echo.
+  - title: "What the others say"
+    body: |
+      **The others say:** *show us.*
+
+      What’s in it, then, in this universal grammar? Over the decades, the list got shorter and shorter. In 2009, two researchers, Nicholas Evans and Stephen Levinson, put the languages of the world side by side: “**The myth of language universals.**“ For nearly every “all languages have…”, there was one that hasn’t. There are languages without adjectives. Without tenses. Without fixed order. Some don’t even separate nouns from verbs clearly.
+
+      And is it true that children hear so little? A child of four has heard *many millions* of words. And they aren’t left alone with it. If it says, “Daddy goed work”, then the mother says, “Yes, he *went* to work!” No red pen, but the right version, at once.
+
+      And children don’t begin with rules at all, says the American Michael Tomasello. They begin with little frames that they’ve picked up. “*More* juice.” “*Where’s* Daddy?” “*Gimme* the…” First by heart. Then they exchange a part. Then they notice that several frames look alike. **The rule comes at the end and not at the beginning.** What they’ve got from birth isn’t grammar. It’s something else: that they want to find out what you mean, and that they’re terribly good at spotting patterns.
+
+      You remember the babies with *bidaku*. Two minutes.
+  - title: "The people who don’t put boxes in boxes"
+    body: |
+      In the middle of this quarrel, a man came out of the jungle.
+
+      Daniel Everett had gone to the Amazon in the 1970s as a missionary, with his wife and three small children, to translate the Bible for the **Pirahã**. A few hundred people live there on a river. Hardly anybody from outside had ever learned their language. It’s got only about ten sounds. You can whistle it. You can hum it.
+
+      In 2005, he wrote about what he hadn’t found there. No numbers. No words for colours. No stories about the creation of the world. **And no sentence inside a sentence.** They don’t say, “The man who’s tall came.” They say, “The man came. The man’s tall.”
+
+      If that was right, then a language was missing just what Chomsky and others had shortly before called *the* core of human language!
+
+      It got ugly. Three colleagues took his own examples apart and said that there were boxes in boxes after all. Chomsky called him a charlatan. Others tried to get into the region and weren’t given a permit. And then, he’d also lost his faith there. They’d asked him, “This Jesus, *have you met him yourself?*“ “No.” “Then why are you telling us about him?”
+
+      It’s open to this day. There aren’t many people who can check it. I’d like to say to you how it was. *But I’d have to be able to speak Pirahã.*
+  - title: "The machine that’s never been a child"
+    body: |
+      And then, a few years ago, somebody new came into the room, and nobody had been expecting it.
+
+      You know these programs. You type something in, and out come sentences: smooth, correct, in dozens of languages. **Nobody ever put a grammar in there.** No switches, no rules, no “noun”. It’s only ever had one task: *guess the next word*. Over and over, on nearly everything that anybody’s ever put on the internet.
+
+      And it puts the right “is” to the front. It knows where the green goes with the big car. It gets lost in the garden and in the house with the rat in about the same places as you.
+
+      “There you are!” shout the ones. “*You can get grammar out of patterns alone.* There needn’t be anything inborn.”
+
+      “Wait!” shout the others. “How much has it read? A few **thousand billion** words. A child of five has heard perhaps 30 million. If you need a hundred thousand times as much food for it, then it isn’t the same animal.” There are competitions now in which people try it with as many words as a child gets. The machines are getting better at it. But they aren’t children yet.
+
+      I find it exciting that we’re there at the moment when an old question’s got a new experiment. *I wouldn’t bet on anything.* Nor should you believe anybody who says it’s been settled.
+  - title: "What nobody disputes"
+    body: |
+      When people are quarrelling, you easily overlook how much they agree on.
+
+      *Nobody* says that a child’s an empty bucket. Your cat’s been living with you for ten years. She’s heard precisely as much English as your son. She says “meow”. So there’s **something** inborn. The quarrel’s only about whether it’s a grammar, or something more general: a good ear, a good memory, the wish to share.
+
+      *Nobody* says that a particular language is inborn. If you give a Yoruba baby to a couple in Seoul, then it’ll speak Korean, without any accent. It’ll have no harder a time with it than the neighbours’ child.
+
+      *Nobody* says that some languages are “without grammar”. “Pidgin has no grammar.” “Chinese has no grammar.” People say that when they mean endings. Chinese says “yesterday I go”. The time’s in the “yesterday”. Why put it on the verb as well? And there, a hundred little words are busy whose rules drive learners to despair.
+
+      And *nobody* says that children do it by copying alone. “Goed”, “mouses”, “I falled”: **no grown-up’s ever said that to them**. They made it themselves. They’d found a rule, and it was a good one. It’s only that English doesn’t keep to it.
+  - title: "The mistakes that give it away"
+    body: |
+      Let’s stay with “goed” for a moment. For every parent, it’s a small cold shower, since a few months ago, the child had been getting it *right*!
+
+      It goes like this. At two: “Daddy **went**.” Perfect. (It’s learned it by heart, like a tune.) At three: “Daddy **goed**.” What’s wrong with the child? At five: “Daddy went.” There you are.
+
+      First right, then wrong, then right again. It looks like a step back. **It’s the greatest leap in the whole story.** Between the first and the second, it discovered a rule: *if it’s over, put “-ed” on the end!* Nobody told it. It took it out of “walked” and “played” and “opened”, and now it’s putting it on everything that isn’t nailed down.
+
+      A child that says “goed” has understood English better than one that says “went”.
+
+      Then, one at a time, the exceptions have to be hammered in. Go–went, take–took, bring–brought. There are about 200 of them. And which ones are they? *The most frequent ones!* Be, have, go, come, say, see. If they were rare, they’d have been made regular long ago, because nobody can remember an exception that you need once a year. You could say that they’re preserved by being used.
+
+      It’s the same with “help”. The past of that was once “holp”. *Do you miss it?*
+  - title: "What a sentence does with you"
+    body: |
+      Here’s something practical. If you know that listeners build as they go along, then you know what makes a text difficult.
+
+      Take this: “*The proposal which the committee that the governor had set up in March after the flood had put forward was rejected.*“
+
+      Uff. What did you have to do there? “The proposal…”, and then you held it in the air with one arm for sixteen words until “was rejected” finally came. In the meantime, you’d been handed a committee, a governor and a flood.
+
+      And this: “*After the flood in March, the governor set up a committee. It put forward a proposal. The proposal was rejected.*“ The same thing. Nothing’s been left out. And you’ve got both hands free.
+
+      The rule behind it’s simple. **Bring the one who does it and what he does close together.** Whatever’s long goes at the end. Don’t let anybody carry anything that they can’t put down.
+
+      People who write “The implementation of the above-mentioned measures shall be undertaken…” aren’t cleverer. They’ve only got more boxes. Perhaps they want you to notice that you’re having trouble. *It’s not you.* Your desk is as big as everybody’s: about four things. If you’ve got to read a sentence three times, then it’s nearly always the sentence.
+  - title: "When everything’s in one ending"
+    body: |
+      You’ll now be thinking, “English is difficult, with all these exceptions.” Would you like to see something else?
+
+      In Yoruba, a verb looks the same whoever’s doing it. *Mo lọ, o lọ, ó lọ*: I went, you went, he went. “Lọ” stays “lọ”.
+
+      In Spanish, there are around fifty forms for one verb. In Finnish, a noun has got 15 cases: in the house, out of the house, into the house, off the house, all of them endings. In a language in the Caucasus called Archi, there’s said to be a verb with, counted strictly, **one and a half million** possible forms. Archi’s spoken by about a thousand shepherds. *Their children can do it at five.*
+
+      “So the simple peoples have got the complicated languages?” There’s something in that! A few researchers have compared 2,000 languages. On average, those with very many speakers have fewer endings. Why? Perhaps because a big language is always being learned by *grown-ups* as well: traders, soldiers, immigrants. And grown-ups drop the endings. We’re the ones who can’t do it. The children could learn anything.
+
+      English was once full of endings. Then the Vikings came to stay, and then the French. After that, there wasn’t much left of them. **What’s “simple” about English is the marks that foreigners’ boots have left on it.**
+  - title: "Thinking in a line"
+    body: |
+      There’s something that I find beautiful in it, and hardly anybody talks about it.
+
+      A thought isn’t a line. When you remember yesterday’s accident, then it’s all there at the same time: the bang, the red car, the woman who was crying, the smell. *A picture.* It hasn’t got a beginning.
+
+      And now you want to give it to me. Between you and me, there’s only a thin pipe. One sound after another goes through it. So you’ve got to take your picture apart, turn it into a **string**, and push it through. And at my end, I’ve got to put it together again, until there’s a picture standing there.
+
+      *Grammar’s the packing instructions.* It tells me how to put it together. “The woman whose car was red” isn’t “the red woman whose car…”. Without them, I’d get a bag of parts from you.
+
+      That’s why you have a hard time with somebody who’s upset. “And then he, no, first, the car, the red one, she, oh God, and he just drove on!” All the parts are there. The instructions got lost on the way.
+
+      And that’s why it does you good to tell somebody about something that’s lying on your chest. *You’ve got to make a line out of it.* It wasn’t one. It was a heap. And after that, it’s got a beginning and, with luck, an end.
+  - title: "What you’ve got there"
+    body: |
+      So let’s take stock of what’s sitting in your head.
+
+      There’s a machine that makes *endlessly many* sentences out of finitely many words. It works with boxes, not with strings. It doesn’t ask about the sense. It begins building with the first word, and it’s always a little ahead. Its rules are so good that hardly anybody notices that they exist. If you want to see them, you’ve got to break them: “A green old big car.”
+
+      Everybody’s got it. *Everybody.* The professor hasn’t got a better one than the man who can’t read. He’s just got other words in it.
+
+      **Where it comes from is open.** Some say that it was put in your cradle. Others say that you built it yourself, with your ears and your love for patterns and because you so badly wanted to know what they were all talking about. I suspect that at the end, there’ll be a boring answer: a bit of each, and different from what both had thought.
+
+      But if anybody ever says to you again, “You can’t speak proper grammar”, then you can smile. You’ve broken a rule of *manners*, perhaps. You’ve never in your life broken a rule of grammar in your own language, apart from slips. You can’t. *You are it.*
+  - title: "Try it on your own language"
+    body: |
+      If you’d like to do some research, you don’t need a laboratory. You need a language that you can speak, and five minutes on the bus. Pidgin’s particularly good for it, since nobody ever gave you a lesson in it.
+
+      “He **dey** chop.” He’s eating at the moment, or he does it often. “He **don** chop.” He’s eaten, it’s done. “He **bin** chop.” He ate, some time ago. “He **go** chop.” He’s going to.
+
+      Now play about. Can you say, “He don dey chop”? Yes! He’s already started. “He dey don chop”? *No!* Nobody says that. “He go don chop”? Yes: by then, he’ll have eaten. “He don go chop”? That’s possible, but it means something else: he’s gone off to eat.
+
+      Do you see what you’ve just done? You’ve found out that these little words have a fixed order, and that something new comes out when you swap them. **That’s precisely what linguists do for a living.** They ask, “Can you say that?”, and they look at your face.
+
+      And you were never in doubt! You knew it before you’d thought about it. English needs three words and an ending for “he’ll have been eating”. Pidgin puts little bricks in a row, neatly, one after another. *Whoever says that it has no grammar has never tried to put them in the wrong order.*
+  - title: "Tomorrow, the sense"
+    body: |
+      Today, we were looking at a machine that doesn’t care about sense. “Colorless green ideas”: no problem. But we don’t talk to each other in order to build houses that nobody lives in.
+
+      So tomorrow, we’ll ask what it’s all for. *What does a sentence mean, and where does the meaning sit?* It sounds simple. “In the dictionary.” Then tell me what “**bank**“ means. And why “the morning star” and “the evening star” aren’t the same, although it’s the same star. And what “a small elephant” is: small?
+
+      And then there’s a sentence that’s kept philosophers busy for over a hundred years. “The present king of France is bald.” Is that true? Is it false? *He doesn’t exist.* You can’t check the hair.
+plain:
+  - "Every child can do the grammar of its language, long before school. What’s taught at school is mostly manners."
+  - "Sentences are boxes inside boxes, not strings. That’s why there’s no longest one."
+  - "You start to build a sentence at the first word. That’s why you sometimes fall into a trap."
+  - "How much of it’s inborn has been disputed for sixty years. Nobody disputes that a child brings something with it and makes a lot itself."
+  - "Write so that nobody has to hold anything in the air for long. Bring the doer and the deed close together."
+terms:
+  - { term: "Grammar", meaning: "The rules by which people build words and sentences. Mostly, they don’t know that they’re keeping them." }
+  - { term: "Recursion", meaning: "When something contains a smaller thing of the same kind, such as a sentence in a sentence." }
+  - { term: "Universal grammar", meaning: "Chomsky’s idea that all people are born with the same basic grammar." }
+  - { term: "Garden path sentence", meaning: "A sentence that leads you to a wrong reading at first, such as “The old man the boat”." }
+questions:
+  - { q: "What did Chomsky want to show with “Colorless green ideas sleep furiously”?", a: "That we know whether a sentence is correctly built even if it makes no sense and we’ve never heard it before." }
+  - { q: "Why’s “goed” a sign of progress in a child?", a: "It shows that the child’s found the rule itself. Nobody ever said “goed” to it." }
+  - { q: "What do Chomsky’s opponents say about his argument that children hear too little?", a: "That they hear millions of words, that parents often repeat their sentences in the right form, and that children are very good at finding patterns." }
+  - { q: "“Pidgin has no grammar.” How do you show that this is wrong?", a: "There are things in it that nobody would say, such as “I dey know”. Where there’s a “Nobody says that”, there’s a rule." }
+  - { q: "How do you make a difficult sentence easier?", a: "Put the doer and the deed close together, put whatever’s long at the end, and make several sentences of it." }
+recall:
+  - { prompt: "Which two orders do most languages have?", answer: "SOV (Japanese, Turkish) and SVO (English, Yoruba). In nearly all of them, the doer comes before the one it’s done to." }
+  - { prompt: "What does “The girl who is laughing is tired” show when you turn it into a question?", answer: "That you’re going by boxes and not simply taking the first “is”." }

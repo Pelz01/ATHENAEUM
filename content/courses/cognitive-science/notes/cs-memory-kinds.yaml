@@ -1,0 +1,228 @@
+id: cs-memory-kinds
+week: 1
+day: 5
+title: "Five kinds of remembering"
+question: "What does it mean to remember, if a man with no memory can still learn?"
+why: "We talk about “my memory” as if it were one thing, good or bad. It isn’t. Today you’ll meet two men who lost one kind of memory and kept the others, and you’ll see why you can know how to ride a bicycle and not know how you do it."
+minutes: 24
+sources: [hm-patient, clive-wearing, procedural-memory, hyperthymesia, working-memory-model]
+parts:
+  - title: "The man who was always meeting his doctor for the first time"
+    body: |
+      On the first of September 1953, a young American called Henry Molaison had an operation on his brain. He was twenty-seven. He’d suffered for years from terrible epileptic fits, and nothing had helped. The surgeon, William Scoville, removed a piece from the inner side of his brain, on the left and on the right: about where you’d get to if you could go straight in from your ears.
+
+      The fits got better. And something else had happened, which nobody had expected.
+
+      Henry could talk. He was polite, and he had a sense of humour. His intelligence hadn’t suffered at all. He knew who he was, he knew his parents, and he remembered his childhood. But **he couldn’t keep anything new**. You could talk to him for an hour. If you left the room and came back some minutes later, he’d greet you as a stranger. He read the same magazines over and over. When he was told that somebody he’d loved had died, he grieved, and then he didn’t know it any more.
+
+      A young psychologist, Brenda Milner, went to see him, and she went on for decades. She had to introduce herself each time.
+
+      In the science books he was called only “H.M.”, to protect his privacy. When he died in December 2008, aged eighty-two, his name was made public. He’d been studied for about fifty years, and he may have taught us more about memory than any other person who ever lived. He never knew it. He used to say, when he was asked, that he hoped it would help others.
+  - title: "The star in the mirror"
+    body: |
+      Here’s the afternoon that changed everything.
+
+      Milner gave Henry a drawing of a star with a double outline, and asked him to draw a line in between the two outlines, all the way round. That’s easy. But he wasn’t allowed to look at his hand. He could see it only *in a mirror*. If you’ve ever tried to cut your own hair, you’ll know what that’s like. Your hand goes the wrong way each time. On the first day he was as bad at it as anyone.
+
+      He tried again and again, and he got better. He did it on the next day as well, and the next. By the third day, he was drawing round the star beautifully.
+
+      And each day, **he said that he’d never seen the thing before in his life.** On one of the later tries, he’s supposed to have remarked that it was strange. He’d thought that this would be difficult, and he seemed to have done it rather well.
+
+      Stop here for a moment. It’s one of the great moments in this subject. *His hand had learned, and he hadn’t been told.* So “having learned something” and “remembering that you learned it” can’t be the same thing. They must be kept in different places, and you can lose one of them completely while the other is as good as new.
+
+      Until then, most people had thought of memory as one great store which could be better or worse. From then on, the question was: how many are there?
+  - title: "Knowing that and knowing how"
+    body: |
+      The first cut is the one that Henry showed us.
+
+      There’s **knowing that**. You know that Abuja became the capital in 1991. You know that your friend’s name is Sade. You can say it, and you can tell somebody else. It’s called *declarative* memory, because you can declare it.
+
+      And there’s **knowing how**. You know how to ride a bicycle, tie a knot, type without looking, or tell from the sound that the oil is hot enough. It’s called *procedural* memory. You can’t say it. You can only *do* it.
+
+      Try for yourself. When you’re riding a bicycle and begin to fall to the left, which way do you turn the handlebars? Most people think about it and say, “To the right, of course.” They’re wrong. You turn it to the left, *into* the fall, and that brings the wheels back underneath you. If you’ve ever ridden, you’ve done it thousands of times. Your hands know it. **You don’t.**
+
+      These two are learned in different ways, too. “Knowing that” can come in a flash: someone tells you once, and you have it. “Knowing how” hardly ever does. Nobody has learned to swim from a lecture. It comes with repeating, slowly, in small steps, with mistakes in between. And it’s lost differently. You can forget a phone number in an hour. But get on a bicycle after twenty years, and after three shaky metres you’re riding.
+
+      That’s why so much good advice has no effect. “Relax when you speak in public.” It goes into the first store. It’s perfectly true, and you can repeat it word for word. And then you stand up, and it’s the *second* store that’s holding the microphone.
+  - title: "Facts and evenings"
+    body: |
+      Let’s cut again. Look at these two:
+
+      - *Paris is the capital of France.*
+      - *The evening when the lights went out at my cousin’s wedding, and everybody sang.*
+
+      You know both of them. But they’re quite different to have. The first one’s bare. You’ve no idea when you learned it, who told you, or what the weather was like. It isn’t *yours* in any way. The second has a place, a smell, a feeling. When you call it up, you’re partly *back there*.
+
+      A Canadian psychologist, Endel Tulving, suggested in 1972 that we should have two names. The first is **semantic memory**: your knowledge of the world. The second is **episodic memory**: your own past, scene by scene. He called the second one a sort of travelling in time.
+
+      Most of your facts began as evenings. There was once a particular day when somebody told you that fire burns. The evening was lost, and the fact stayed. If you hear the same thing in ten different places, then what’s *common* to all ten becomes solid, and the ten places blur. It’s quite a good arrangement. You don’t want to be told about the ten kitchens every time you see a flame.
+
+      And it explains a feeling that you surely know. You meet somebody in the street, and you’re certain that you know the face. *But from where?* The fact is there, and the evening’s missing. “Knowing” and “remembering” have come apart in front of you. Later, on the bus, it comes: the pharmacy! And at once you can see the white coat, the counter, the queue.
+  - title: "Clive’s diary"
+    body: |
+      In March 1985, an English musician called Clive Wearing fell ill with what looked like flu and a bad headache. It was a virus that usually gives people cold sores. In very rare cases, it gets into the brain, and it had got into his. He was forty-six, a conductor, a singer, an expert on early music. He survived. But his memory was gone, much more completely than Henry’s. He’s been left with a stretch of time that lasts somewhere between seven seconds and half a minute.
+
+      Again and again, he has the feeling that he’s *just woken up*, that he’s conscious this minute for the very first time. He kept a diary. It’s filled with lines like “I am now awake, for the first time,” with the time beside it. Then the line’s crossed out, and there’s another one a few minutes later: *now* I’m *really* awake. He could see that the earlier lines were in his own handwriting. He couldn’t believe that he’d been conscious when they were put there.
+
+      But two things were left.
+
+      **He knew his wife.** He couldn’t have told you when he’d last seen her, or what she’d said a minute ago. But when Deborah came in, he’d run to her, full of joy, as if she’d come back after years. And if she went out and came back again, it was the same.
+
+      **And he could play.** If you put him in front of a piano, he played, with feeling, from beginning to end. He could conduct a choir. He could read a piece of music, and turn round at the repeats. When the piece ended, he fell out of it, and he was lost again.
+
+      His wife said something about this that I find very beautiful. While he’s in the music, he’s himself. The music itself carries him, from one bar to the next. *Each moment leads to the one after it*, and he doesn’t need to remember where he is.
+  - title: "The kinds, side by side"
+    body: |
+      Let’s put them in a row, so that you can see what you’ve got. We had one of them yesterday.
+    table:
+      columns: ["Kind", "What it holds", "An example", "How it feels"]
+      rows:
+        - ["Working memory", "What you’re using just now", "The figure you’re carrying in a sum", "You hold it, and it slips"]
+        - ["Episodic", "Scenes from your own past", "The night the lights went out", "You go back there"]
+        - ["Semantic", "What you know about the world", "Fire burns, and Sade is a nurse", "You simply know"]
+        - ["Procedural", "How to do things", "Riding, typing, tying a knot", "You just do it"]
+        - ["Priming and habit", "Small traces that change what comes next", "A word that you saw this morning comes more easily", "You don’t feel anything"]
+    after: |
+      Perhaps the last one is new to you. If you read the word *mango* this morning, and somebody asks you tonight to name a fruit, you’re a little more likely to say “mango”. You won’t know why. Henry could do that, too. He’d be shown a word, forget that he’d been shown any, and still be quicker to complete it when he was given the first few letters.
+
+      It’s called **priming**, and a word of warning goes with it. That *simple* kind is solid. But some famous experiments went much further. They claimed, for example, that people who’d read words about old age then walked more slowly down the corridor. A number of these have failed when other people repeated them. A trace of a word is a small thing. It’ll nudge you towards a mango. It probably won’t change how you walk.
+  - title: "The house on the shore"
+    body: |
+      Why should there be several? Wouldn’t one good memory be simpler?
+
+      Think of what each of them is *for*, which is our first question from day 1.
+
+      To learn a skill, you need something that **changes slowly** and takes the average of many tries. If your hands took over each single attempt completely, then one lucky wild throw would ruin your game.
+
+      To remember where you left the car this morning, you need the very opposite. It has to be done **in one go**. And today mustn’t be mixed up with yesterday. An average of all the places where you’ve ever parked would be useless. It would send you to a spot in the middle of the road.
+
+      No single store could do both jobs well. One must be quick and keep things apart. The other must be slow and blend things together. Many researchers believe that the brain solved this by having both, and by letting the quick one *teach* the slow one, bit by bit, over days and years. The part that Henry had lost belongs to the quick one. That’s why his childhood was still there. It had been handed over long ago.
+
+      You’ll hear in the course on neuroplasticity that sleep seems to play a part in this. While you’re asleep, the quick store appears to go over the day again. So when you stay up all night before an exam, you’ve filled the quick store, and then you’ve sent the teacher home.
+  - title: "Where the feeling goes"
+    body: |
+      There’s a kind of remembering that I’ve left out so far, and an old story shows it best. About a hundred years ago, a Swiss doctor, Édouard Claparède, had a patient whose memory had been destroyed in much the same way as Henry’s. Each morning he had to introduce himself, and each morning she shook hands with him politely.
+
+      One day, he hid a pin in his hand. She shook it, got a prick, and pulled back. By the next day she’d forgotten the whole thing, and forgotten him as well.
+
+      But when he held out his hand again, she didn’t want to take it. He asked her why. She didn’t know. She looked for a reason, and said something like, “Well, sometimes people hide pins in their hands.”
+
+      It’s only one case, from long ago, and nobody would be allowed to do it today. But the same thing has been seen since in careful studies. **The event can be lost, and the fear can stay.** They’re learned in different parts of the brain.
+
+      Think of what it means for people whose memory is quite healthy. You meet someone, and you dislike them within a minute. You can’t say why. Perhaps they have the voice of a teacher who shamed you when you were six. The evening’s gone. The pin’s still there. Or you walk into a certain kind of building and feel your stomach tighten.
+
+      And notice what the woman did when she was asked. She didn’t say, “I’ve no idea.” *She made up a sensible reason*, and she believed it. We’ll meet that again in the third week, and it’ll be more disturbing then. For the moment, just keep hold of the thought that a strong feeling is evidence that something happened to you once. It isn’t evidence about the person in front of you.
+
+      There’s a gentler side as well. People who are losing their memory in old age may not know, an hour later, that you visited. Researchers have shown such patients sad films and happy films, and found that the *mood* went on well after the film had been forgotten. So when somebody says, “There’s no point in going to see her, she won’t remember,” they’re wrong. She won’t know that you came. She’ll have had a good afternoon.
+  - title: "The woman who couldn’t forget"
+    body: |
+      If forgetting is a weakness, then perfect memory should be a blessing. Is it?
+
+      There’s a small number of people who can tell you what they did on almost any day of their adult lives. The first to be studied was an American, Jill Price. Give her a date, say the 5th of October 1993, and she’d tell you what day of the week it was, what the weather was like, whom she’d met and what had been on television. She’d kept diaries, so that it could be checked.
+
+      It isn’t like having a wonderful brain for everything. She wasn’t especially good at learning lists, or at school. Asked what the interviewer had been wearing an hour before, she might not know. What she couldn’t do was to *leave her own past alone*. She described it as something that never stops and that she can’t control: one day calls up another, and every old hurt comes back as fresh as it had been. She found it exhausting.
+
+      So we ought to say something kind about forgetting. **It isn’t only a hole in the store. It’s part of how the store works.** If you change your password, it’s a good thing that the old one fades. If you quarrel with your sister and make it up, it’s a mercy that you can’t replay every sentence. A mind that kept everything would be like a house in which nobody has ever thrown away a newspaper. You could still live there. You just couldn’t find the door.
+  - title: "Every time you take it out, you change it"
+    body: |
+      In the first course, we met Elizabeth Loftus, who showed how easily a word in a question can change what somebody remembers. I won’t go through it again. But now that you know that episodic memory isn’t a recording, you can see *why* this has to be so.
+
+      A video is simply played. A scene from your past is **put together again** each time that you call it up. You’ve got a few real pieces: the darkness, the singing, your cousin’s face. In between, there’s nothing. So you fill it in with what’s *usually* there at weddings. And then, when you put it away, you put away what you’ve just built, filling and all.
+
+      It’s just like the blind spot, only in time. And as with the blind spot, nobody tells you.
+
+      You can sometimes catch it at work. Think of a scene from your childhood that you remember well. Do you see it through your own eyes? Or can you see *yourself* in it: a small child, on the steps, from outside? A great many people do, in their older memories. But you were never standing over there. No one was filming. That picture *can’t* be what your eyes took in.
+
+      It doesn’t mean that your memories are false. The wedding happened, and the lights went out. It only means that how *clear* it is won’t tell you how *true* it is. If something important hangs on it, look for something from outside: a photo, a message, or a person who was standing at a different spot.
+  - title: "How the store finds things"
+    body: |
+      We’ve talked about what’s kept. But most of the time, your trouble isn’t that something’s gone. It’s that you can’t *find* it.
+
+      You know the feeling. The name of that actor… it begins with a B… it’s quite short… You can feel the shape of the hole that it’ll fit. That’s called being on the **tip of the tongue**, and it proves something. You couldn’t know that it’s short if it weren’t in there somewhere.
+
+      So how is anything found? Not as in a library, where every book has a number. It’s much more like pulling on a net. One knot is tied to others. Pull on *wedding*, and up come the band, the cousin, the smell of the generator, the rain. You reach a memory through what was lying *next to it* when it was put away.
+
+      This gives you a set of keys that are really useful.
+
+      - **Go back to the place.** You went to the kitchen, and you’ve forgotten what for. Go back to the bedroom. There it is. The *bedroom* was tied to it.
+      - **Go back to the state you were in.** Things that were learned in a certain mood come up more easily in the same mood. That’s why, on a bad day, all of the other bad days come to visit.
+      - **Don’t push at a door that’s stuck.** If the wrong name keeps coming (“Brown… no, not Brown!”), it’s standing in the way. Think of something else. Five minutes later, the right one walks in by itself.
+      - **Tie more than one string when you put it away.** That’s the whole secret of learning names. “Ngozi” alone has one string. “Ngozi, who laughs like my aunt, sells tyres, and comes from Enugu” has four.
+
+      So a bad memory is often a store that’s in good order, with too few strings.
+  - title: "Remembering what hasn’t happened yet"
+    body: |
+      Here’s a surprise. When researchers asked people like Henry and Clive about the *past*, they found a hole. That was to be expected. Then somebody thought of asking them about the *future*. “What will you be doing tomorrow?” “Imagine that you’re lying on a beach. Tell me what you see.”
+
+      Many of them couldn’t do that either. One man, when he was asked what came to mind when he thought about tomorrow, said that it was a blank, the same sort of blank as yesterday. Others could say a few words about the beach, that there’d be sand and a blue sky, but they couldn’t make a *scene* of it.
+
+      Why should losing your past cost you your future? Because, it seems, you use the same workshop for both. To imagine next Saturday, you take pieces from old Saturdays and put them together in a new way. If the workshop’s shut, or if there are no pieces, then nothing can be built.
+
+      It throws a new light on what memory’s *for*. You could ask why nature would bother to give anyone a memory at all. What use is the past? It’s gone. Nobody ever escaped from a lion by recalling the lion of last year in rich detail. But if you can use last year’s lion in order to *picture what might be round the next bend*, that’s worth having.
+
+      Perhaps, then, it’s no fault that memory is always putting things together afresh. A perfect recording would be useless for imagining something new. A box of loose pieces is exactly what you need.
+  - title: "Why your family knows how, and can’t tell you"
+    body: |
+      Let me bring it back to ordinary life with an invented family.
+
+      Grandma makes the best *egusi* in the street. Her granddaughter, Ife, wants to learn. “How much salt, Grandma?” “Enough.” “How long do I fry it?” “Until it’s ready.” Ife goes off annoyed. She thinks that the old woman’s hiding something.
+
+      She isn’t. Ife’s asking the *first* store, and it’s the *second* one that cooks. In the place where Ife’s looking, there’s nothing written down. Grandma’s no more able to say how long it takes than you were able to say which way you turn the handlebars.
+
+      What could Ife do? She could stand beside her and watch. Better, she could put a bowl on a scale *before Grandma’s hand goes in the salt*, and again afterwards. Better still, she could cook it herself while Grandma watches, because though Grandma can’t tell her what’s right, she’ll shout at once when something’s **wrong**. “Not yet! Can’t you smell it?” And there it is. It was the smell. Neither of them had known that until it was missing.
+
+      A great deal of the world’s knowledge is kept like this, in hands and noses. When the last person who can do it dies, it’s gone, and it’s no use having asked them to write a book. If there’s somebody in your life who can do something wonderfully well, don’t ask them to explain it. *Ask if you may help.*
+  - title: "A small experiment for tonight"
+    body: |
+      You can watch some of these kinds working side by side, and it takes only a few minutes.
+
+      First, think of your last meal. Don’t think of *what* it was, but of the scene: where you sat, who spoke, what the light was like. That’s the episodic kind. Notice how it comes in patches, with nothing in between, and how you only find the patches missing when you look for them.
+
+      Next, say in your head what a meal *is*. That’s the semantic kind, and it has no light in it at all.
+
+      Then sign your name in the air with your finger. Now do it slowly, thinking about each letter. It goes wrong almost at once. That’s the procedural kind, and it doesn’t like being watched.
+  - title: "The wrong store"
+    body: |
+      Many everyday puzzles clear up when you ask **which memory is this about?** Here are four.
+
+      **“I know all this, but I couldn’t do it.”** You’ve read three books on negotiation, and you still gave way in the first minute. The books went into *knowing that*. What was needed was *knowing how*, and it only comes from doing it: with a friend, over small things, with mistakes.
+
+      **“I’ve done it for years, and I can’t pass it on.”** It’s the same thing from the other side. Don’t sit down to write out what you know. Do it slowly, with somebody watching, who asks, “Why did you do *that*?”
+
+      **“I’m sure that I told you!”** You’re remembering the evening. But you may be remembering the evening on which you *decided* to tell him. Those two feel very much alike afterwards.
+
+      **“I’ve got a terrible memory.”** For what? Somebody who forgets every name may know the words of four hundred songs. Another remembers every price since 1998 and forgets their own anniversary. Memory isn’t one muscle. If you know which of them is weak, you can help it where it needs help. Names want to be *used*, straight away, two or three times. Appointments want paper. Skills want repeating. Facts want to be called up again from time to time, as we saw in the first course.
+
+      So the next time someone tells you that you’ve a bad memory, you can answer, quite politely, “Which one?”
+  - title: "Who are you, if you can’t remember?"
+    body: |
+      I’ll leave you with the question that sits behind all of this.
+
+      We tend to think that we *are* our memories. “I’m the person who grew up there, who did this, who loved her.” Take all of that away, and what’s left? There’ve been philosophers who thought that nothing would be left at all.
+
+      Then look at Clive again, and take your time over it. He couldn’t tell you what he’d had for breakfast, or whether there’d been one. He didn’t have what we’d call a life story. And everyone who’d known him said the same thing: **it was still him.** He made the same jokes, and he had the same quick temper. He had his love of music and his love for one person. You can lose the evenings, it seems, and keep what the evenings have made of you.
+
+      Maybe that’s true of the rest of us as well. You’ve forgotten almost everything that has ever happened to you. Try to recall one ordinary week when you were nine. It’s gone. Yet that child’s weeks are in you: in how you talk, in what you’re afraid of, in how you hold a cup. You can’t remember being taught to be kind, or by whom. But somebody took a great deal of trouble over it.
+
+      Memory isn’t only a store that you *have*. For the most part, it’s a shape that you’ve been given. Be a little careful, then, about what you do every day. You’ll forget doing it. It won’t forget you.
+plain:
+  - "Memory is several systems, and an injury can destroy one of them and leave the others whole."
+  - "Knowing that something is so, and knowing how to do it, are learned, kept and lost in different ways."
+  - "Your own past is put together afresh each time, so a clear memory isn’t always a true one."
+  - "We seem to imagine the future with the same machinery that we use to recall the past."
+  - "When somebody can’t explain a skill, they aren’t hiding it. It’s kept in a place that has no words."
+terms:
+  - { term: "Declarative memory", meaning: "Knowledge that you can put into words. It includes facts about the world and scenes from your own life." }
+  - { term: "Procedural memory", meaning: "Knowing how to do something, kept in a form that shows in action and can’t easily be told." }
+  - { term: "Episodic memory", meaning: "Memory for scenes from your own past, with a time, a place and a feeling." }
+  - { term: "Semantic memory", meaning: "General knowledge about the world, without the occasion on which you learned it." }
+  - { term: "Priming", meaning: "When something you’ve met recently comes a little more easily, whether or not you remember meeting it." }
+questions:
+  - { q: "What did Henry Molaison’s star drawing prove?", a: "That a skill can be learned without any memory of learning it. So knowing how and remembering that must be separate, since one was gone and the other was working." }
+  - { q: "Why did Henry keep his childhood memories?", a: "They seem to have been handed over, over the years, from the quick store that he’d lost to a slower one that he still had." }
+  - { q: "Why isn’t Ife’s grandmother hiding her recipe?", a: "Her cooking is procedural. There’s no sentence stored that says how much salt. Ife will learn more by weighing, watching, and cooking while her grandmother corrects her." }
+  - { q: "You remember an event very vividly. What does it tell you about whether it happened that way?", a: "Less than you’d think. The scene is put together each time from some real pieces and some filling. If it matters, look for evidence from outside." }
+  - { q: "Why might memory be built from loose pieces and not from perfect recordings?", a: "Loose pieces can be put together in new ways, which lets us picture what hasn’t happened yet. People who lose their past often can’t imagine a future either." }
+recall:
+  - { prompt: "What’s the difference between episodic and semantic memory?", answer: "Episodic memory is for scenes from your own past, which you can go back to. Semantic memory is for facts about the world, which you just know, usually without knowing when you learned them." }
+  - { prompt: "Which way do you turn the handlebars when you begin to fall to the left, and what does it show?", answer: "To the left, into the fall. Most riders say “right”. Their hands know something that they can’t put into words." }

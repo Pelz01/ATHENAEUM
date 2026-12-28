@@ -44,22 +44,25 @@ const store = (page, name, rows) => page.evaluate(async ([n, add]) => {
   d.close(); return JSON.parse(JSON.stringify(all))
 }, [name, rows])
 const begin = async (page) => { await page.getByRole('link', { name: 'Read today’s lesson' }).click(); await page.locator('article.notes h1').waitFor() }
-const ids = {
-  1: ['baseline', 'familiar-word', 'counterexample', 'transfer', 'debate', 'field', 'defence'], 2: ['calibration', 'rereading', 'imo', 'trial', 'debate', 'field', 'second-reading'], 3: ['belief', 'socrates', 'opposite', 'decisions', 'three-listeners', 'field', 'final'],
-}
+/** Every written course with its lesson ids in reading order, taken from the content files. */
+const ids = Object.fromEntries([...readFileSync('content/programme.yaml', 'utf8').matchAll(/\{ id: ([a-z-]+), title/g)].map((m) => m[1]).filter((c) => existsSync(`content/courses/${c}`)).map((c) => {
+  const at = `content/courses/${c}/notes/`, num = (s, k) => Number(s.match(new RegExp(`^${k}: (\\d+)`, 'm'))[1])
+  return [c, readdirSync(at).map((f) => { const s = readFileSync(at + f, 'utf8'); return { id: f.replace('.yaml', ''), n: num(s, 'week') * 7 + num(s, 'day') } }).sort((a, b) => a.n - b.n).map((x) => x.id)]
+}))
+const total = Object.values(ids).flat().length
 async function backupText(page) { await to(page, 'settings'); const [d] = await Promise.all([page.waitForEvent('download'), btn(page, 'Download a backup').click()]); return readFileSync(await d.path(), 'utf8') }
 /** Reads a whole week in order, checking that every lesson teaches, folds its answers away and asks for nothing. */
-const week = (n) => async () => {
-  const page = await open(); let words = 0
-  await to(page, `lesson/m${n}-${ids[n][0]}`)
-  for (const x of ids[n]) {
-    await page.waitForFunction((h) => location.hash === h, `#/lesson/m${n}-${x}`); await page.locator('article.notes h1').waitFor()
+const week = (course, n) => async () => {
+  const page = await open(), list = ids[course].slice(n * 7 - 7, n * 7); let words = 0
+  await to(page, `lesson/${list[0]}`)
+  for (const x of list) {
+    await page.waitForFunction((h) => location.hash === h, `#/lesson/${x}`); await page.locator('article.notes h1').waitFor()
     const seen = await page.evaluate(() => ({ asks: document.querySelectorAll('main :is(textarea, input, select, audio)').length, stars: /\*/.test(document.querySelector('main').innerText), words: document.querySelector('main').innerText.split(/\s+/).length, empty: [...document.querySelectorAll('figure')].filter((f) => f.getBoundingClientRect().height < 40).length }))
-    ok(!seen.asks, `${x} asks for something`); ok(!seen.stars, `${x} shows a stray *`); ok(!seen.empty, `${x} has an empty drawing`); ok(x === 'baseline' || seen.words > 3600, `${x} is short: ${seen.words}`); words += seen.words
+    ok(!seen.asks, `${x} asks for something`); ok(!seen.stars, `${x} shows a stray *`); ok(!seen.empty, `${x} has an empty drawing`); ok(x === 'm1-baseline' || seen.words > 3600, `${x} is short: ${seen.words}`); words += seen.words
     for (const d of await page.locator('.asks details').all()) { ok(!(await d.locator('.prose').isVisible()), 'an answer is open before it is asked for'); await d.locator('summary').click(); await d.locator('.prose').waitFor() }
     await page.getByRole('button', { name: /^(Next lesson|Finish the course)$/ }).click()
   }
-  await page.waitForFunction((last) => !location.hash.endsWith(last), ids[n][6])
+  await page.waitForFunction((last) => !location.hash.endsWith(last), list[6])
   ok((await store(page, 'progress')).filter((p) => p.completedAt).length === 7, 'not all seven days finished')
   const cards = await store(page, 'cards'); ok(cards.length >= 14, 'questions to come back to were not created')
   clean(page); return `7 lessons, about ${words} words, ${cards.length} questions to come back to`
@@ -74,14 +77,14 @@ const tone = (page) => page.evaluate(async () => {
 })
 
 /** Opens every page at one width: nothing may be cut off, and no accessibility rule broken. */
-const layout = (width, theme) => async () => {
+const layout = (width, theme, lessons, others = []) => async () => {
     const axe = readFileSync('node_modules/axe-core/axe.min.js', 'utf8'); let n = 0; const bad = []
-    const lessons = Object.entries(ids).flatMap(([w, l]) => l.map((x) => `lesson/m${w}-${x}`)), routes = ['today', 'lessons', 'subjects', 'library', 'library/words', 'library/sources', 'library/edition/tones', 'search', 'settings', 'saved', 'nowhere', ...lessons]
+    const routes = [...others, ...lessons.map((x) => `lesson/${x}`)]
     const page = await open({ viewport: { width, height: 800 } })
     await to(page, 'settings'); await page.locator('input[name=theme]').nth(theme === 'dark' ? 1 : 0).check(); if (width === 360) await page.locator('input[name=size]').nth(3).check()
     await page.evaluate(axe)
     for (const r of routes) {
-      await to(page, r); await page.waitForTimeout(80); n++
+      await to(page, r); await page.locator(r.startsWith('lesson/') ? 'article.notes .part' : 'h1').first().waitFor(); await page.waitForTimeout(50); n++; await page.evaluate(() => document.querySelectorAll('.tree details').forEach((d) => { d.open = true }))
       const over = await page.evaluate(() => { const w = document.documentElement.scrollWidth - innerWidth, out = [...document.querySelectorAll('figure svg')].flatMap((s) => { const b = s.getBoundingClientRect(); return [...s.querySelectorAll('text')].filter((t) => { const q = t.getBoundingClientRect(); return q.left < b.left - 1 || q.right > b.right + 1 || q.bottom > b.bottom + 1 || q.top < b.top - 1 }).map((t) => t.textContent) }); return [w > 0 && `${w}px too wide`, out.length && `words cut off in a drawing: ${out}`].filter(Boolean).join(', ') }); if (over) bad.push(`${r} at ${width}: ${over}`)
       if (await page.locator('h1').count() !== 1) bad.push(`${r}: needs exactly one main heading`)
       const v = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa'] })).violations.map((x) => `${x.id}: ${x.nodes[0].html.slice(0, 110)}`)); for (const x of v) bad.push(`${r} at ${width}: ${x}`)
@@ -91,10 +94,11 @@ const layout = (width, theme) => async () => {
     ok(!bad.length, [...new Set(bad)].join('\n      ')); return `${n} page views: nothing cut off, no accessibility violations`
 }
 
+const PAGES = ['today', 'courses', 'library', 'library/words', 'library/sources', 'library/edition/tones', 'search', 'settings', 'saved', 'nowhere']
 const parts = {
   // The longest checks come first, so that the four queues finish at about the same time.
-  layoutPhone: layout(360, 'light'), layoutLaptop: layout(1280, 'light'), layoutTabletDark: layout(768, 'dark'),
-  week1: week(1), week2: week(2), week3: week(3),
+  ...Object.fromEntries([['phone', 360, 'light'], ['laptop', 1280, 'light'], ['tabletDark', 768, 'dark']].flatMap(([k, w, t]) => [[`layout-${k}-pages`, layout(w, t, [], PAGES)], ...Object.keys(ids).map((c) => [`layout-${k}-${c}`, layout(w, t, ids[c])])])),
+  ...Object.fromEntries(Object.keys(ids).flatMap((c) => [1, 2, 3].map((n) => [`read-${c}-${n}`, week(c, n)]))),
   async place() {
     const page = await open(); await begin(page); await to(page, 'lesson/m1-familiar-word'); await page.locator('article.notes h1').waitFor()
     ok(!(await btn(page, 'Go back to where you stopped').count()), 'offers a place before anything was read')
@@ -104,12 +108,22 @@ const parts = {
     ok((await page.locator('.resume').innerText()).includes(title), 'remembered the wrong section')
     await btn(page, 'Go back to where you stopped').click(); await page.waitForTimeout(200)
     const top = await page.locator('.part h2').nth(5).evaluate((h) => h.getBoundingClientRect().top); ok(top > -5 && top < 300, `landed ${top}px away`)
-    await to(page, 'lessons'); await page.getByText('Started').first().waitFor()
+    await to(page, 'courses'); await page.getByText('Started', { exact: true }).first().waitFor()
     // Finishing twice as fast as possible must still count once.
     await to(page, 'lesson/m1-baseline'); await page.locator('article.notes h1').waitFor(); await page.evaluate(() => { const b = [...document.querySelectorAll('button')].find((x) => x.textContent === 'Next lesson'); b.click(); b.click() })
     await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word')); ok((await store(page, 'cards')).length === 2, 'a double tap created extra questions')
     await to(page, 'today'); await page.getByRole('link', { name: 'Carry on reading' }).waitFor()
     clean(page); return 'a long lesson opens again at the section where the reader stopped'
+  },
+  async courses() {
+    const page = await open(); await begin(page); await btn(page, 'Next lesson').click(); await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word'))
+    const trail = await page.locator('.trail li').allInnerTexts(); ok(trail.join('/') === 'Thinking/Metacognition/Week 1/Lesson 2', `the trail says ${trail}`)
+    await page.locator('.trail a').click(); await page.getByText('1 of 21 read').waitFor(); await page.getByText('1 of 7').waitFor()
+    ok((await page.locator('.tree .tree a').count()) === total, 'not every lesson is listed'); ok((await page.getByText('Coming later').count()) === 20 - Object.keys(ids).length, 'subjects that are not written should say so')
+    const last = page.getByRole('link', { name: 'What you can do now' }); ok(!(await last.isVisible()), 'week 3 is open before it is needed')
+    await page.locator('summary', { hasText: 'Week 3.' }).first().focus(); await page.keyboard.press('Enter'); await last.click(); await page.locator('article.notes .trail', { hasText: 'Week 3' }).waitFor()
+    for (const old of ['lessons', 'subjects']) { await to(page, old); await page.locator('h1', { hasText: 'Courses' }).waitFor() }
+    clean(page); return 'subjects, weeks and lessons open in turn, each lesson says where it belongs, and old addresses still work'
   },
   async again() {
     const page = await open({ viewport: { width: 360, height: 740 } }), start = () => page.getByRole('button', { name: 'Start again from day 1' })
@@ -119,7 +133,7 @@ const parts = {
     // Pretend day 1 was read long ago, and that something from the earlier version is still kept.
     await store(page, 'progress', (await store(page, 'progress')).map((p) => ({ ...p, startedAt: '2026-01-05T09:00:00.000Z' })))
     await store(page, 'drafts', [{ id: 'm2-imo/two', text: 'half a thought', mediaIds: [], hintsSeen: 0, updatedAt: '2026-01-05T09:00:00.000Z' }])
-    await to(page, 'lessons'); await page.reload(); await page.getByText('You started on 5 January 2026.').waitFor(); await page.getByText('Finished').first().waitFor()
+    await to(page, 'courses'); await page.reload(); await page.getByText('You started on 5 January 2026.').waitFor(); await page.getByText('Read', { exact: true }).first().waitFor()
     await start().click(); ok(await page.evaluate(() => document.activeElement.textContent.startsWith('Start again from day 1?')), 'the question is not where the keyboard is')
     await page.evaluate(readFileSync('node_modules/axe-core/axe.min.js', 'utf8'))
     const v = await page.evaluate(async () => ({ over: document.documentElement.scrollWidth - innerWidth, axe: (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa'] })).violations.map((x) => x.id) })); ok(v.over <= 0 && !v.axe.length, `layout: ${JSON.stringify(v)}`)
@@ -167,7 +181,7 @@ const parts = {
   },
   async search() {
     const page = await open(); await to(page, 'search'); const find = async (q) => { await page.locator('#q').fill(q); await page.getByRole('status').waitFor(); return page.locator('main').innerText() }
-    ok(/survivorship|Turning the evidence round/i.test(await find('bombers')), 'words inside a lesson are not found'); ok(/imo/i.test(await find('imo')) , 'tone marks get in the way'); ok(/Nothing found/.test(await find('zzzz')), 'no message when nothing is found')
+    ok(/survivorship|Turning the evidence round/i.test(await find('bombers')), 'words inside a lesson are not found'); ok(/imo/i.test(await find('imo')) , 'tone marks get in the way'); ok(/The ant on your south-west leg/.test(await find('capsized')), 'a lesson that was never opened is not searched'); ok(/Nothing found/.test(await find('zzzz')), 'no message when nothing is found')
     clean(page); return 'finds words inside the lessons, with or without tone marks'
   },
   async publishing() {
@@ -200,10 +214,28 @@ const parts = {
     await page.reload(); await page.waitForFunction(() => !!navigator.serviceWorker.controller)
     await page.context().setOffline(true); await page.reload()
     await begin(page); await btn(page, 'Next lesson').click(); await page.waitForFunction(() => location.hash.endsWith('m1-familiar-word')); await page.reload(); await page.locator('article.notes h1').waitFor()
-    for (const h of ['lessons', 'subjects', 'library/sources', 'search', 'settings', 'lesson/m3-final']) { await to(page, h); ok((await page.locator('h1').count()) === 1, `${h} did not open offline`) }
+    for (const h of ['courses', 'library/sources', 'search', 'settings', 'lesson/m3-final', 'lesson/li-final']) { await to(page, h); await page.locator(h.startsWith('lesson/') ? 'article.notes .part' : 'h1').first().waitFor().catch(() => { throw new Error(`${h} did not open offline`) }) }
     ok((await store(page, 'progress')).some((p) => p.completedAt), 'progress was not saved offline')
     ok(await page.evaluate(async () => (await document.fonts.load('700 20px "Gentium Book Plus"', 'Ọkọ́ ṣ')).every((f) => f.status === 'loaded') && document.fonts.check('700 20px "Gentium Book Plus"', 'Ọkọ́ ṣ')), 'Yoruba letters missing from the offline font')
     ok(!page.outside.length, 'outside request'); ok(!page.problems.length, page.problems.join()); return 'reloads, saves and navigates with the network off'
+  },
+  async weakConnection() {
+    // The first visit stops working before a lesson has arrived: the page says so, and trying again helps.
+    const ctx = await browser.newContext({ serviceWorkers: 'block' }), page = await ctx.newPage(); page.setDefaultTimeout(8000)
+    await page.route(/assets\/li-bees/, (r) => r.abort()); await page.goto(base + '#/lesson/li-bees'); await page.getByText('This lesson couldn’t be fetched.').waitFor()
+    await page.unroute(/assets\/li-bees/); await btn(page, 'Try again').click(); await page.locator('article.notes .part').first().waitFor()
+    await ctx.close(); return 'a lesson that cannot be fetched says so, and opens on the next try'
+  },
+  async update() {
+    // A new version keeps the lessons it already has and fetches only what changed.
+    let asked = [], changed = false; const dist = process.env.DIST ?? 'dist'
+    const own = createServer((q, r) => { asked.push(q.url); if (changed && q.url.includes('sw.js')) return r.writeHead(200, { 'content-type': 'text/javascript', 'cache-control': 'no-cache' }).end(readFileSync(dist + '/sw.js', 'utf8').replace(/athenaeum-[0-9a-f]{12}/, 'athenaeum-nextversion2')); serve(q, r) }).listen(0)
+    const ctx = await browser.newContext(), page = await ctx.newPage(); page.setDefaultTimeout(8000)
+    await page.goto(`http://localhost:${own.address().port}/`); await page.waitForFunction(async () => (await caches.keys()).length > 0); await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(500)
+    asked = []; changed = true; await page.reload(); await btn(page, 'Load it now').click(); await page.waitForFunction(async () => (await caches.keys()).join() === 'athenaeum-nextversion2')
+    await page.locator('h1').waitFor(); const again = asked.filter((u) => u.includes('/assets/')); ok(!again.length, `fetched ${again.length} files again`)
+    await ctx.setOffline(true); await page.reload(); await page.evaluate(() => { location.hash = '/lesson/st-final' }); await page.locator('article.notes .part').first().waitFor()
+    await ctx.close(); own.close(); return 'an update keeps what is already saved and fetches only what is new'
   },
   async keyboard() {
     const page = await open(); await page.keyboard.press('Tab'); ok((await page.evaluate(() => document.activeElement.textContent)) === 'Skip to the page', 'no skip link')
@@ -214,7 +246,8 @@ const parts = {
     clean(page); return 'a lesson can be read and finished with the keyboard alone'
   },
 }
-const want = process.argv.slice(2), names = Object.keys(parts).filter((k) => !want.length || want.includes(k))
+// A name picks one part; the start of a name, such as read- or layout-phone, picks all that begin with it.
+const want = process.argv.slice(2), names = Object.keys(parts).filter((k) => !want.length || want.some((w) => k === w || (w.endsWith('-') && k.startsWith(w)) || k.startsWith(`${w}-`)))
 let failed = 0
 // Four at a time, so the computer is not overloaded and timings stay honest.
 const queue = [...names]

@@ -1,0 +1,261 @@
+id: st-graphs
+week: 1
+day: 5
+title: "The picture that argues"
+question: "How can a drawing lie without a word?"
+why: "You believe a graph faster than a sentence, since you see it before you’ve begun to think. That makes it the best tool for understanding numbers and the best one for bending them. Today you’ll learn both sides of it."
+minutes: 23
+sources: [art-of-statistics-book, misleading-graph, anscombe, nightingale, nightingale-diagram, snow-map-tufte, pie-chart, small-multiples]
+parts:
+  - title: "Four crowds with the same numbers"
+    body: |
+      In 1973, the statistician Francis Anscombe did something mischievous. He made up four small sets of data, each with eleven points. For each of them, he worked out what people normally work out: the average, the spread, how closely the two things are connected, and the line that fits best.
+
+      **All four came out the same**, down to the second decimal place. If someone had sent you the four tables of results, you’d have said that it’s the same thing four times.
+
+      Then he drew them.
+
+      The first is a cloud that climbs, more or less as you’d expect. The second is a clean *curve*, that goes up and comes down again. The third is a dead straight line, with a single point that’s out of place. In the fourth, all the points stand exactly on top of each other, but for one that’s far away on the right, and that one *alone* makes the line.
+
+      They’re four completely different stories. In the numbers, you can’t see any of it. In the picture, you can see it in half a second.
+
+      At that time, many experts thought that drawings were something for people who couldn’t calculate. Anscombe wanted to show them that it’s the other way round. **Whoever only calculates and doesn’t look is flying blind.** Since then, there’s a rule that every good analyst holds to, and you can too: *first look, then calculate.*
+  - title: "Why the eye’s so quick"
+    body: |
+      You’ve already learned the reason in the last course. A third of your brain, more or less, is busy with seeing. It works without asking you, all at once, over the whole picture. Reading numbers, on the other hand, goes over the small table, one after the other, four at a time.
+
+      Read this row: 3, 4, 3, 5, 4, 3, 19, 4, 5, 3, 4. You found the 19 after a while. If they’d been *sticks* of that length, you’d have had it before you’d known that you were looking.
+
+      So a graph’s a trick for getting numbers in through the big door. You turn an amount into something that the eye has been able to do for millions of years: longer, higher, further to the right, steeper, darker.
+
+      But the eye has its favourites. It’s *excellent* at comparing the positions of points on one line. It’s still good with the length of bars that stand on the same floor. It’s fairly poor with angles, and with areas it’s really bad. If you see a circle that’s twice as large as another one, you’ll usually guess far too low.
+
+      That gives us a whole craft. **Whoever wants you to see something takes length and position. Whoever wants to impress you takes area, colour and three dimensions.** Not always on purpose. But look out for it.
+  - title: "The floor that isn’t there"
+    body: |
+      Let’s begin with the oldest trick. It’s used every day, and you can do it yourself in ten seconds.
+
+      Two bars. The one on the left is small. The one on the right is *three times as high*. Above it says, “Customer satisfaction under our new management!”
+
+      Look down at the bottom left. What’s the number there? It isn’t 0. It’s **78**. The left bar stands for 80, and the right one for 84.
+
+      From 80 to 84, that’s an increase of 5 per cent. But since they’ve sawn off the bottom 78, only the tops are poking out, and there, 6 is three times as much as 2. *Your eye compares the bars. It doesn’t read what’s on the edge.*
+
+      For bars, there’s a firm rule. **They’ve got to begin at zero.** A bar says with its length, “I’m this much.” If you cut something off at the bottom, then it’s telling a lie, whatever may be written beside it.
+
+      With *lines*, it’s different. If a child’s got a temperature, then nobody wants a chart that begins at zero. The whole thing would be one flat line at the top, and you’d miss the fact that it’s gone from 37 to 40. With a line, it’s a matter of the *change*, and it’s allowed to look more closely.
+
+      So don’t ask, “Does it start at zero?”, as if it were a police check. Ask, **“Is this difference as big in the world as it is in the picture?”** For a fever, yes: three degrees are a lot. For satisfaction, no.
+  - title: "Stretch it, squash it"
+    body: |
+      The next one doesn’t even need scissors.
+
+      Take a line that goes up slowly over ten years. Now pull the picture *apart sideways*, until it’s long and flat. What does it say? “Hardly anything’s happening.” Now squash it together, so that it’s narrow and high. “It’s exploding!”
+
+      They’re the same numbers. You’ve only changed the shape of the paper.
+
+      How steep a line looks isn’t a property of the thing. It’s a decision made by the person who drew it. That’s why the word “steep” doesn’t mean anything if you haven’t looked at the edges. *Read both edges before you look at the line.* How far does it go up? How long a time is it?
+
+      It takes a bit of practice, for the line’s pulling at you. Try putting your hand over the middle of the picture, and look first only at what’s written on the left and at the bottom. **From where to where? Of what? In how many years?** Then take the hand away.
+
+      Someone who does that looks a bit odd on the bus. But they’re hardly ever fooled.
+  - title: "Where the picture begins"
+    body: |
+      And then there’s the question of which piece you’re being shown.
+
+      Imagine the price of rice over fifteen years. It goes up and down, in waves, and on the whole, it’s been climbing.
+
+      The minister shows you the last eight months. *It’s falling!* The opposition shows you the last three years. *It’s doubled!* The importer shows you the fifteen years, and says that it’s perfectly normal.
+
+      Three pictures, and one line. Each of them has cut out a different piece with the scissors. Nobody’s added anything.
+
+      This has got a name that you may know, *cherry-picking*. You go through the whole tree and only show the ripe ones. It’s easy to do with graphs, because a cut can’t be seen. A sentence that’s been torn off sounds torn off. A line that’s been cut looks *complete*.
+
+      So ask of every curve: **why does it start just there?** Is it a round number, like ten years? Is it the beginning of something? Or is it, by chance, the very highest point of the last twenty years, so that everything after it can only go down? If a curve begins at an odd place (why March 2019?), then there’s usually a reason, and it’s rarely boredom.
+  - title: "Two lines, two rulers"
+    body: |
+      Now for the trick that even clever people fall for.
+
+      In one picture, there are two lines. The red one’s the number of phones. The blue one’s the number of people with depression. Both of them climb, *in perfect step, side by side.* You don’t need any words. You’ve understood: the one’s causing the other!
+
+      Look at the edges. There’s one scale on the left and another on the right. The left one runs from 0 to 200 million. The right one runs from 4.1 to 4.9 per cent.
+
+      Whoever’s drawing it can move and stretch the second scale *as they like*. They can always do it so that the two lines lie on top of each other. With two rulers, you can make almost any two things dance together: the price of petrol and the number of twins, the consumption of cheese and the number of people who die tangled up in their bedsheets. (Somebody’s really done that one. It fits beautifully.)
+
+      It’s worth being strict about it. **If there are two scales, then the fact that the lines run together tells you nothing.** The artist did that. What you’re allowed to ask is only, “What’s the red one doing by itself? And what’s the blue one doing by itself?” Then you’ve got to go looking for a reason in some other way. We’ll begin on that the day after tomorrow.
+  - title: "The cake"
+    body: |
+      The pie chart. Everybody loves it, and nearly everyone who knows about these things sighs when they see it.
+
+      Remember that the eye’s bad at angles. If there are *two* pieces, one large and one small, then it’s all right. “Three quarters have electricity.” You can see that. But with seven pieces in seven colours, 14, 17, 13, 16, 12, 15 and 13 per cent? You can’t tell which is bigger. You’ve got to read the numbers. So what’s the picture for?
+
+      Lay the same seven down as bars, one under the other, the longest at the top. *You see it at once.*
+
+      If then they tip the cake over and make it three-dimensional, so that it looks like a real one, it gets properly wicked. The piece at the *front* suddenly looks far bigger, because you can see its edge too. There’s a famous photo of a presentation by a phone company in which the company’s own piece, with 19.5 per cent, looks larger than the piece for “all others” at the back, which has 21.2.
+
+      A last test for any cake: *do the pieces add up to 100?* In the year of an election, a TV station once showed one with 70, 63 and 60 per cent. People had been allowed to name more than one candidate.
+  - title: "Little men and money bags"
+    body: |
+      “Income in this country has *doubled*.” So the artist draws two money bags. The second one’s twice as high as the first.
+
+      But she can’t only make it higher, or it’d look like a sausage. So she makes it twice as *wide* as well. Now it takes up **four times** as much space on the paper. And your mind, which knows about bags, sees a bag that’s also twice as *deep*. It holds **eight times** as much.
+
+      Two has turned into eight. The number under it is right. The picture’s shouting something else.
+
+      An American journalist, Darrell Huff, described that in 1954 in a small, funny book, *How to Lie with Statistics*. It’s been sold more than any other book about statistics. (There’s a bitter footnote to it. Later, he let the tobacco industry pay him to write a similar book against the evidence on smoking. *Knowing how the trick’s done doesn’t make anybody honest.*)
+
+      If you want to show doubling, then take *two* bags of the same size, side by side. Children do it like that of their own accord. For a bigger number, you put down more. **More things, and not larger things.** The eye can count that.
+  - title: "A nurse with a drawing"
+    body: |
+      Now for the bright side. A graph has saved more lives than most medicines.
+
+      In 1854, England was at war in the Crimea. Florence Nightingale was sent to the military hospital at Scutari with thirty-eight nurses. What they found was beyond belief: rats, sewage under the floor, men in their own filth. Soldiers who’d come in with a wounded arm were dying of typhoid and cholera.
+
+      In the pictures, she’s the gentle lady with the lamp. It isn’t wrong. But the lamp wasn’t her sharpest weapon. **It was that she *counted*.** She’d loved mathematics as a girl. She had it put down who’d died of what and in which month.
+
+      After the war, she came home and wanted to change the army’s hospitals. Generals and ministers have no time. A table of numbers would’ve ended up in a drawer. So together with the statistician William Farr, she thought up a *picture*. It’s a kind of rose with twelve petals, one for each month. The blue stands for those who died of diseases that could have been prevented. The red’s for those who died of wounds.
+
+      You look at it, and you’re ashamed. *The blue swamps everything.* The enemy hadn’t killed most of them. The drains had.
+
+      She said that it was meant to affect “through the eyes” what couldn’t be brought home to the public through their “word-proof ears”. The hospitals were changed. In 1859, she became the first woman to be elected to the Statistical Society.
+  - title: "What she did, and what we can learn from it"
+    body: |
+      Let’s look over her shoulder once more, for the rose wasn’t only beautiful.
+
+      **She knew what she wanted to say.** *Most of it could have been prevented.* That’s one sentence, and the whole picture serves it.
+
+      **She showed the comparison**, and not only the horror. Blue *beside* red. Before the improvement *beside* after it. “Compared with what?”
+
+      **She chose her reader.** It wasn’t meant for scholars. She knew that a minister looks for five seconds.
+
+      **She’d looked for the truth first, and only then for the effect.** You can’t tell that by looking at it, but it’s the most important part.
+
+      And, to be fair, *her choice wasn’t perfect*, either. In the rose, the **area** of each petal shows the number, and the eye’s bad at that, as we know. She was honest and put a note underneath to say how it was to be read. Bars would’ve been clearer. But nobody would have hung bars on the wall. Even today, historians still argue about how much of the improvement was due to the clean drains and how much to other things, and when she herself had understood it. In the first months at Scutari, so it seems, she hadn’t yet seen it. *She understood it when she’d sat down with the numbers.* I find that the greatest thing about it.
+  - title: "What a good graph does"
+    body: |
+      There’s something that you can recognise a good graph by, just as you can recognise a good sentence.
+
+      **You understand after five seconds what it’s about.** After thirty, you’ve discovered something that you hadn’t known.
+
+      **It’s got a title that says something.** Not, “Sales 2015–2025”. Rather, “Since the second shop opened, the first one’s been selling less.”
+
+      **It shows as much as possible with as little as possible.** The American Edward Tufte, who’s thought about this more than anyone else, had a lovely test for it. Imagine that ink’s expensive. Take away everything that you can do without: the grey background, the thick frame, the shadow, half of the lines. *What’s left?* If you take away something and nothing’s missing, then it was only decoration.
+
+      **It writes the name next to the line**, and not in a box in the corner, where you’ve got to go back and forth between the colours.
+
+      **It doesn’t hide what’s awkward.** If the year 2020 is missing because everything collapsed, then it says so.
+
+      **And it tells you where it got it from.** At the bottom, small. If there’s nothing there, it doesn’t have to be wrong. But whoever’s got nothing to hide usually writes it down.
+  - title: "Many small ones instead of one large"
+    body: |
+      Sometimes, there’s simply too much. You want to compare twelve towns, over twenty years. That makes twelve lines in twelve colours on top of each other. It’s called *spaghetti*, and nobody’s ever learned anything from it.
+
+      What do you do? You draw twelve **tiny** pictures, all in the same size, all with the same edges, side by side like stamps. In each, there’s one line. Now your eye can do what it does best. It wanders over them. “Up, up, up, up, *down*, up… Wait a moment, what’s happened there?”
+
+      You could do that for your own life. Seven small boxes for seven days, and in each of them, when you slept and when you worked. Or twelve for the months, with your takings. You don’t need a computer for it. A sheet of squared paper’s quite enough.
+
+      It’s surprising how much you see when you put things next to each other **in the same size**. Really, it’s the oldest trick there is. A trader lays out her tomatoes in little piles of five. Nobody has to count. The one that isn’t right stands out by itself.
+  - title: "When the edge jumps"
+    body: |
+      There’s one kind of scale that you’ve got to know about, or you’ll misread some of the most important pictures of our time.
+
+      On a normal edge, each step’s the same distance: 0, 10, 20, 30. On the other kind, each step is *the same number of times as much*: 1, 10, 100, 1,000. It’s called *logarithmic*. What for?
+
+      Think of an illness that’s spreading. On day one, there are 10 sick people. After a week, it’s 100. After two, 1,000. After three, 10,000. On the normal scale, you see nothing at all for the first two weeks, a flat line. Then it shoots up like a wall. People look at the flat line and say, “What’s all the fuss about?”
+
+      On the jumping scale, it’s a **straight line from the very first day.** You can see at once that it’s multiplying by ten every week, and where that will lead.
+
+      That’s the good side. The dangerous side is that a line that goes *gently* upwards there can mean a catastrophe. In 2020, a lot of newspapers printed pictures of that sort. Researchers tested how well people understood them. Most of them read them as if they’d been ordinary ones, and they thought that things were calmer than they were.
+
+      You needn’t be able to calculate it. You only need to look at the edge. **If it says 1, 10, 100, 1,000, then each step’s an explosion.** With all other pictures, a straight line means “the same amount more each time”. Here, it means “the same number of *times* more”.
+  - title: "Maps"
+    body: |
+      There’s one sort of picture that people trust more than any other, and it’s one that they ought to be especially careful with: the *map*.
+
+      After an election, a country’s shown. Each district has the colour of the winner. *Almost the whole country’s red!* So red has won in a landslide? But the large, empty districts where only cows live fill half of the map, and the city with five million people is a tiny blue dot. **A map shows land. Land doesn’t vote.**
+
+      It’s the same with illnesses. “Look, everything’s dark up there!” Is it the number of sick people? Then of course the places are dark where many people live. A map like that is mostly just a map of *where people are*. You’ve got to divide by the number of people. And if you’ve done that, there are the tiny villages that swing, dark one year and pale the next.
+
+      And even without any numbers, the map of the world in your classroom was already bending things a little. To get a ball onto flat paper, something’s got to be stretched. On the usual one, Greenland looks about as large as Africa. In reality, Africa’s **fourteen times** larger. India, China, the United States and most of Europe would all fit into it together.
+
+      I don’t think that anybody did that out of malice. It was made for sailors, and for them, the angles are right. But whole generations of children in Lagos have been sitting in front of a picture in which their own continent had been shrunk.
+  - title: "The missing people in the chart"
+    body: |
+      Here’s something that a picture can never show you by itself: what *isn’t* on it.
+
+      “This graph shows the satisfaction of our patients. It’s been climbing for years.” The ones who died weren’t asked.
+
+      “Here you see the income of our graduates five years on.” Forty per cent answered the letter. Which ones, do you think? Would you write back if you were unemployed and living with your parents?
+
+      “Temperatures since 1960.” The station used to be in a field. Today, there’s a car park around it.
+
+      With words, you’d ask. “What about the others?” With a picture, you don’t get the idea, because it’s so *full*. There’s something everywhere you look, and so you think that everything’s there.
+
+      So after the five seconds and the thirty seconds, take five seconds more, for a third look. **What can’t I see here? Who isn’t on it?** In the first course, we talked about aeroplanes that hadn’t come back. It’s the same thing, only in colour.
+  - title: "A table’s also a picture"
+    body: |
+      We’ve spoken as though it were always the drawing that was the better one. Sometimes, a simple table beats everything. It just has to be made by somebody who’s thought about it.
+
+      Look at a normal one. “Lagos 14,862,111 – Kano 4,103,000 – Ibadan 3,649,000.52…” In what order? By the alphabet. How exact? Down to the last person. How wide are the columns? As wide as the machine happened to make them.
+
+      Now do three things. **Round** it: 14.9, 4.1, 3.6 million. **Sort** it by size and not by the alphabet. **Put what’s to be compared one below the other**, and not side by side, for the eye finds it easier to compare going down.
+
+      And all of a sudden, the table *speaks*. “Goodness, the first one’s bigger than the next three put together!” It had been in there the whole time.
+
+      It holds for every list that you hand to anyone: prices, results, a timetable, a menu. The person who’s reading it is comparing something. What is it? **Sort by that.** The alphabet’s good for finding a name. For anything else, it’s just a very tidy form of disorder.
+  - title: "Draw it by hand once"
+    body: |
+      You’ll get more out of today if you use it on something, not to hand it in, but only because it’s fun. You can also just do it in your head.
+
+      Think of something that you always say about your life. “I never get enough sleep.” “I spend too much on food.” “In the rainy season, business is poor.”
+
+      Now imagine it as a line. *What’s on the left? What’s at the bottom? Where does it begin?* You’ll already be stuck. How much is “enough”? Since when? Every month, or every day?
+
+      You’ll notice that the drawing asks you questions that the sentence hadn’t asked. **That’s the best thing about it.** Most people think that a graph is there for *showing* something once you know it. It’s mostly the other way round. You draw it in order to *find out*.
+
+      If a friend tells you that things are getting worse and worse between him and his wife, he may be right. But suppose that he put down a dot every evening for two months, high for good and low for bad. It might turn out that it’s actually nearly always good, and awful every fourth Sunday, *when her mother comes*. That’s another problem. It’s also one that can be solved.
+  - title: "Five seconds, hand over it"
+    body: |
+      Let’s put together what you do when a graph’s put in front of you:
+
+      1. **Cover up the middle.** Read the edges first. Of what, from where to where, in what time?
+      2. **Is it bars?** Then it’s got to begin at zero.
+      3. **Are there two scales?** Then forget that the lines run together.
+      4. **Why does it begin just there?**
+      5. **Areas, bags, three-dimensional cakes?** Don’t trust your eye. Read the numbers.
+      6. **Has it been divided by the number of people?**
+      7. **Who isn’t on it?**
+      8. **Where does it come from?**
+
+      And then ask the thing that matters most, and that has nothing to do with drawing: *what am I supposed to believe now?* Every graph’s an argument. Somebody has made it because they wanted you to think something. There’s nothing wrong with that. Nightingale wanted it as well! But say it to yourself in a sentence. “She wants me to believe that the drains were to blame.” And then ask, quite normally, as you would with any other sentence: **is it so?**
+  - title: "The honest picture"
+    body: |
+      I’ve shown you how to lie with pictures. I’d like to finish by telling you why I think so highly of them all the same.
+
+      A number convinces the people who already believe in numbers. A story convinces everybody, but it’s only a single one. A good graph’s something in between. It’s a story *in which everyone’s included*. All of those who died in that hospital are in the rose. Not one stands out, and not one’s been forgotten.
+
+      You remember that our feelings can’t count. A single sick child goes to our hearts, and a hundred thousand leave us cold. I sometimes think that a truthful picture is the best thing that people have found against that. It takes something that’s far too large for a heart, and makes it so small that you can look at it, *without making it untrue*.
+
+      That’s a responsibility, if you ever draw one yourself. The other person’s eye will believe you before their mind has been asked. Someone who opens a door like that ought to be careful about what they carry through it.
+
+      Tomorrow, we’ll ask about something that no picture can show you, however well it’s drawn. *Who was asked?* In 1936, a magazine asked more than two million people, and was wrong. A young man asked fifty thousand, and was right.
+plain:
+  - "Look at the data before you calculate. Quite different pictures can have the same average and the same spread."
+  - "Read the edges first: what’s being shown, from where to where, and over what time."
+  - "Bars have to begin at zero. Lines needn’t, as long as the difference looks as large as it is."
+  - "Two lines with two scales can always be made to run together, so it proves nothing."
+  - "A good graph has one thing to say, shows the comparison, and tells you where it comes from."
+terms:
+  - { term: "Anscombe’s quartet", meaning: "Four sets of points with the same averages, spreads and best line, which look completely different once they’re drawn." }
+  - { term: "Axis", meaning: "The edge of a graph with the scale on it. It tells you what’s being measured, and from where to where." }
+  - { term: "Polar area diagram", meaning: "Florence Nightingale’s rose, in which each month is a petal and its area shows the number of deaths." }
+  - { term: "Cherry-picking", meaning: "Choosing only the piece of the data that suits you." }
+questions:
+  - { q: "A bar chart shows one bar three times as high as the other. The scale starts at 78. What do you do?", a: "Read the values. If they’re 80 and 84, the real difference is only 5 per cent. Bars that don’t start at zero show the difference as far larger than it is." }
+  - { q: "Why isn’t it always wrong for a line graph to start somewhere other than zero?", a: "With a line, it’s the change that matters, and small changes can be important, as with a fever. The test is whether the difference is as big in the world as it looks in the picture." }
+  - { q: "Two curves run side by side for thirty years. What does it show if each has its own scale?", a: "Nothing about a connection. Whoever drew it could stretch and shift the second scale until they matched." }
+  - { q: "What made Nightingale’s drawing so effective?", a: "It had one clear message and showed a comparison: deaths that could have been prevented beside deaths from wounds. It was made for ministers who’d look for only a few seconds." }
+  - { q: "A map shows most cases of an illness in the big cities. What’s missing?", a: "The number of people who live there. Without cases per hundred thousand people, the map mostly shows where many people live." }
+recall:
+  - { prompt: "What did Anscombe want to show with his four sets of data?", answer: "That one has to look before calculating. The usual figures were the same for all four, though the pictures were completely different." }
+  - { prompt: "Why is it misleading to draw a doubled amount as a bag that’s twice as high?", answer: "Because the bag also gets twice as wide and seems twice as deep, so that it looks four or even eight times as large." }

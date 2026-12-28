@@ -4,8 +4,8 @@ day: 2
 title: How not to fool yourself
 question: What does it take to not fool myself?
 why: "Two people, more than two thousand years apart, gave nearly the same answer to this. One was on trial for his life. The other was talking to students at their graduation. You'll read some of the first one's own words."
-minutes: 21
-sources: [plato-apology, feynman-cargo, socrates-sep]
+minutes: 26
+sources: [plato-apology, feynman-cargo, socrates-sep, replication-2015]
 parts:
   - title: A strange defence
     body: |
@@ -196,6 +196,49 @@ parts:
       What a patient man. Each time he found something, he could have stopped, and said, “There, that must have been it.” He kept asking what *else* it could be, until there was nothing left.
 
       And the sad end to it, as Feynman tells it, is that nobody took any notice. Other people went on running rats through corridors in the old way, without sand, and publishing the results. Young hadn't discovered anything *about rats*, they thought. He'd only discovered everything that you have to do in order to discover something about rats.
+  - title: A whole science looks in the mirror
+    body: |
+      Can a *whole field* of people do what Feynman asked? It has happened, and not long ago. It's one of the bravest things that I know of in science, and it was rather painful.
+
+      Many people had begun to worry about psychology. Famous results didn't always come back when others tried them. So, in place of arguing about it, a large group of researchers calling themselves the Open Science Collaboration chose **100 studies** that had appeared in three respected journals, and did every one of them again. Where they could, they used the original materials, and they asked the original authors for advice.
+
+      In the originals, **97 out of 100** had reported a clear result. When they were repeated, it was **36 out of 100**. On average, the effects were about *half as large* as they'd been the first time.
+
+      It was published in 2015, and it was in newspapers all over the world. You can imagine the headlines. “Most of psychology is wrong!”
+
+      Well, let's be careful. Is that what it says?
+  - title: What a failed repeat does and doesn't mean
+    body: |
+      If a study doesn't come out the same way twice, there are several possible reasons.
+
+      - The first result was luck. Somebody tossed five heads in a row, and wrote a paper about it.
+      - The *second* result was luck. A real effect can hide, too, if you don't have enough people.
+      - Something was different: another country, another year, another sort of student.
+
+      One failure can't tell you which it was. That's why the researchers themselves didn't say, “These are false.” They said that the evidence for many of them was weaker than it had looked. They also found something useful. **The results that had been strong and clear the first time were the ones most likely to come back.** The ones that had only just managed it mostly didn't.
+
+      But why would so many weak results be in good journals in the first place? Nobody needs to have lied. Ask who isn't in the room. A study that finds something surprising is exciting, and it gets printed. A study that finds nothing goes into a drawer. So if twenty teams test an idea that's false, one of them will probably get a lucky result, and that's the one that you'll read about. *Everybody was honest, and the shelf is still crooked.*
+
+      Then there's the small bending that Feynman warned about. You try the sums one way, and there's nothing there. You leave out three strange cases, and it looks better. You tell yourself that there was a good reason to leave them out. There may have been. But would you have looked for a reason if it had come out well?
+  - title: What they did about it
+    body: |
+      This is my favourite part. They didn't close the shop. They changed the rules, so that it would be harder to fool themselves.
+
+      **They say what they expect before they start.** Many researchers now publish their plan, in public, before they collect anything: “This is our question, this is how we'll count, and this is what would prove us wrong.” Then nobody can move the goalposts afterwards, not even by accident.
+
+      **They show their working.** The data and the materials are put where others can check them.
+
+      **They repeat things on purpose,** with many teams at once. You've already met one of these. It was the robber's face, from the first week. The effect was real, and smaller than people had thought.
+
+      **Some journals decide before the result is known.** They look at the question and the plan, and they promise to print it *however it comes out*. The drawer stays empty.
+
+      You'll see that all four are the same idea. *Don't trust yourself to be honest at the moment when it's going to hurt. Tie your hands earlier, while it's still easy.*
+
+      You can borrow every one of them. Tell a friend what you expect *before* you try the new thing. Show somebody the numbers, and not only the story. Do it twice before you believe it.
+
+      It also gives you a way to read the news. **One study is a rumour. Several, done by different people, are the beginning of knowledge.** If the headline says, “A new study shows…”, put it gently on the shelf at strength 4 and see whether it's still there in five years.
+
+      And what should we think about psychology after this? Some people say, “See? You can't trust any of it.” I'd say the opposite. Which would you rather trust, a friend who tells you that he's never been wrong, or one who went through a hundred of his own claims, one by one, and told you which had failed? Socrates would have known which of them to spend the afternoon with.
   - title: What the two of them have in common
     body: |
       Put them side by side: an old man in Athens with no shoes, and a physicist in California with a drum.
@@ -221,10 +264,13 @@ plain:
   - "You can mislead people, and yourself, using nothing but true facts."
   - "Look for errors just as hard when you like the answer as when you don't."
   - "Ask yourself: what do I leave out when I tell this story?"
+  - "When 100 psychology studies were repeated, only 36 gave a clear result again. The strongest ones were the likeliest to come back."
+  - "Tie your hands early. Say what you expect, and what would prove you wrong, before you know the answer."
 terms:
   - { term: Oracle, meaning: "In ancient Greece, a holy place where people asked a god questions and a priest or priestess gave the answers." }
   - { term: Refutation, meaning: "Showing that something is false." }
   - { term: Cargo cult science, meaning: "Feynman's name for work that has the outward form of science but lacks its honesty." }
+  - { term: Replication, meaning: "Doing a study again, usually by other people, to see whether the result comes back." }
 questions:
   - q: What did Socrates mean when he said that he had “slightly the advantage” of the politician?
     a: "Neither of them knew much about the most important things. But the politician thought he did, and Socrates knew that he didn't. Not mistaking ignorance for knowledge was his only lead."
@@ -234,6 +280,9 @@ questions:
     a: "They checked hard when their result was far from his, and didn't look so hard when it was close. Checking only the answers you don't like pulls every result towards what you already believed."
   - q: “We've had no complaints.” How could this be true and still mislead you?
     a: "Perhaps only three were sold, or people had no way to complain, or they just never came back. It's true, but the thing it makes you believe, that customers are happy, may be false."
+  - q: "A headline says, “New study shows that people who whistle are more creative.” How should you treat it?"
+    a: "As something interesting that may not last. One study can be luck, and surprising results are the ones that get printed. Wait until other people have repeated it, and see whether they said beforehand what they expected."
 recall:
   - { prompt: "How did Socrates test the oracle's claim that nobody was wiser?", answer: "He looked for a counterexample. He questioned politicians, poets and craftsmen, hoping to find one person who was wiser than he was." }
   - { prompt: "What did Feynman mean by “leaning over backwards”?", answer: "Going beyond not lying. You tell people everything that might make your result wrong, and not only what makes it look right." }
+  - { prompt: "What happened when researchers repeated 100 psychology studies?", answer: "97 of the originals had a clear result, and 36 of the repeats did. The effects were about half as large on average." }

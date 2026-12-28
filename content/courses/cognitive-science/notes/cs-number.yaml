@@ -1,0 +1,221 @@
+id: cs-number
+week: 2
+day: 7
+title: "Where numbers come from"
+question: "Is counting something that we find, or something that we made?"
+why: "Numbers seem to be the one thing that’s the same for everybody, everywhere, for ever. But there are people who live good lives without a word for “seven”. What they can do without it, and what they can’t, shows us something about tools that you can carry in your head."
+minutes: 23
+sources: [subitizing, numerical-cognition, pica-2004, gordon-2004, frank-2008, yoruba-numerals, piraha-language]
+parts:
+  - title: "How many?"
+    body: |
+      Look at this for less than a second, and then look away:
+
+      > ● ● ●
+
+      Three. You didn’t count. You didn’t say, “One, two, three.” It was simply *there*, as red is there. Now this:
+
+      > ● ● ● ● ● ● ● ● ● ● ●
+
+      “Quite a few. Ten? Twelve?” You could count them, and then you’d know. (There are eleven.) But you can’t *see* it any more.
+
+      Between those two there’s an edge, and it’s surprisingly sharp. Up to three or four, you’re quick and never wrong. From five on, each further dot takes you some extra time, or you begin to guess.
+
+      The quick one’s called **subitizing**, from the Latin for “sudden”. It’s been measured in adults, in children, and in people who’ve never been to school. And it leaves its mark on the way we write. The Romans put I, II, III. After that, it gets too much, and there’s a new sign. Old Chinese signs do the same. So do the marks that people cut into a stick. So does anyone who keeps the score in a card game: four strokes, and then one across. They all ran into the *same edge*, independently, in different centuries.
+
+      It isn’t an edge in the world. Four isn’t any different from five out there. It’s an edge in **us**.
+  - title: "A feeling for how much"
+    body: |
+      And beyond the edge? There, you’ve got something else: a feeling for *about how many*.
+
+      You walk into a church and know at once that there are more people than last Sunday. You haven’t counted. If there are 100 on one side and 200 on the other, you’ll see it immediately. If it’s 100 and 105, you won’t. If it’s 10 and 15, that’s easy. So it doesn’t depend on how many *more* there are, but on the **proportion**. Five more is a lot when you’ve got ten, and it’s nothing at all when you’ve got a thousand.
+
+      You know that from other things. If you put a second candle beside the first one, the room gets brighter. Put one more beside a hundred, and nobody notices. It goes for weight, for loudness, and for money, too. Saving ₦1,000 on a pair of shoes makes you walk to the next street. Saving ₦1,000 on a car doesn’t make you walk to the end of the shop. *It’s the same thousand.*
+
+      This feeling for amounts is very old. Pigeons, monkeys, fish and even bees have it in some form. Lions listen to how many strangers are roaring before they decide whether to go out and meet them. Babies of six months can tell eight dots from sixteen, though not eight from twelve. In monkeys, single nerve cells have been found that respond most strongly to one particular number, “about four”, and a little less to three and five.
+
+      So we’ve got two things by nature: **a sharp eye for one, two, three, and a blurred feeling for the rest.** Neither of them knows what *eleven* is.
+  - title: "The people who count to five"
+    body: |
+      Now it gets interesting. What if you had only those two?
+
+      Deep in the Amazon, in Brazil, live the Mundurukú. In 2004, a team around the French linguist Pierre Pica reported on what they’d found. The language has got words for numbers up to about five, and even those are rather loose. The word for “four” is also used when there are five or three. “Five” is something like “a handful”. After that, there’s only “some” and “many”.
+
+      The researchers brought along a computer that ran on solar power, and showed them clouds of dots. “Which one has more?” Even with 20, 40 and 80 dots, the Mundurukú were **as good as a French control group**. So the feeling for amounts was in perfect order. You don’t need words for that.
+
+      Then they were shown some dots going into a tin. Then some of them were taken out again. “How many are left?” You could see six go in. Four came out. There ought to be two. But as soon as the *first* number went above three or four, they became unsure. They weren’t completely wrong. They were *about right*, just as you were with the eleven dots.
+
+      It isn’t that they were any less intelligent. They had a feeling for how much, just like you. What they lacked was something that you’ve had since you were four years old, that’s so familiar that you’ve never noticed it’s a **thing**.
+  - title: "The people who don’t count at all"
+    body: |
+      Further west live the Pirahã, a few hundred people beside a river. According to Daniel Everett, a linguist who lived with them for years, they have no number words at all. For a long time, it was believed that there were words for “one”, “two” and “many”. Then Everett’s colleagues did a simple experiment. They put things down one at a time, and asked what it was called. Then they did it the other way round, and took them away, from ten downwards. Going down, the word that had been “one” was used for amounts of up to six. **It just means “a few”.** The language hasn’t even got a word for exactly *one*.
+
+      What can one do without it? In 2004, Peter Gordon laid out a row of batteries, and asked them to lay out just as many. Up to three it went well, and after that, it got more and more approximate. It caused quite a stir: *people without words for numbers can’t think of exact numbers!*
+
+      Then others went, and looked more closely. In 2008, Michael Frank, Everett and colleagues repeated it. If you could see both rows, one next to the other, the Pirahã could do it, with almost no mistakes, up to eight, nine or ten. They put one opposite the other. So they understood perfectly well what *just as many* means. **It only went wrong when they had to remember it**: when the first row had been hidden, or when the things had been dropped into a tin one after another.
+
+      So it isn’t true that they “can’t think” of seven. They’ve got nothing to *carry* it in.
+  - title: "A pocket for seven"
+    body: |
+      The researchers had a good phrase for it. They called number words a **cognitive technology**. It’s a tool, like a bucket or a knife, only it’s for the head.
+
+      Think of how you’d go about it if you hadn’t got numbers. In the evening, you want to know whether all the sheep are there. You could put a stone in a bag for each sheep in the morning. In the evening, you take one out for each that comes home. If there’s one left over, you go and search. You don’t need to know *how many* there are. People really did that. The word “calculate” comes from *calculus*, which is a small stone.
+
+      Then somebody has a fantastic idea. You don’t need the bag! You just need a **row of words that are always said in the same order**: ba, be, bi, bo, bu… Now you walk along the sheep and say one for each. The last one that you say is your bag. “*Bo* sheep.” You can take that with you. You can shout it across the valley. You can still have it tomorrow.
+
+      That’s what counting is. It’s a bag with stones in it, made out of breath. It weighs nothing, and it fits on your table as *one* piece. **Seven things have become one thing.** You remember what that’s worth.
+  - title: "How a child gets to four"
+    body: |
+      If it’s a tool, then every child has to be given it. And you can watch it happen, for it’s slow, and it’s got a turning point.
+
+      A child of two can count! “One, two, three, four, five.” Grandma’s proud. Then you say, “Give me two buttons.” She takes a handful.
+
+      She knows the *song*. She doesn’t yet know what it’s for. For months, she’ll understand only “one”. If you want one, you get one. If you want anything else, you get a handful. Then, usually several months later, “two” joins it. Then “three”. Each takes about as long as learning to walk.
+
+      And then, at about three and a half or four, something happens. She doesn’t learn “four”, and then “five”, and then “six”. **She suddenly has all of them.** She’s got hold of the principle: *the last word that I say is how many there are, and one word further is always one more.* It can’t be seen from outside. But from that day on, you can ask for seventeen buttons, and she’ll sit down and do it.
+
+      It’s perhaps the first really abstract thought that a human being has. There are only three or four numbers that she can *see*. And from these, with a song that somebody taught her, she’s made a ladder that goes on for ever.
+
+      She’ll even notice that, quite soon. “What’s the biggest number?” “There isn’t one.” “But you can always add one more!” And then she lies awake.
+  - title: "Counting in twenties"
+    body: |
+      You could say, “All right, it’s an invention. But then it was invented the same way everywhere.” Not at all.
+
+      We’ve got ten fingers, so many peoples count in tens. But you can also take the toes along, and then you’ve got **twenties**. In French, eighty is “four twenties”. The Maya reckoned that way, and so do many languages in West Africa.
+
+      **Yoruba** has one of the most elegant systems in the world, and hardly any school tells its pupils so. The base is *ogún*, twenty. *Ogójì*, forty, is “twenty twice”. *Ọgọ́ta*, sixty, is “twenty three times”. And in between, you don’t only add. **You subtract.**
+
+      - 11 to 14: one, two, three, four *on top of* ten.
+      - 15 to 19: five, four, three, two, one *less than* twenty.
+      - 35: five less than forty.
+      - 45: five less than ten less than sixty.
+
+      You go up to the next big landmark and look back. If you’re used to it, it’s quick. We do it ourselves when we say “ten to six”. And a trader who’s working with bags of cowrie shells, at twenty strings, is using exactly the numbers that fall from her hands.
+
+      At the start of the last century, there were Europeans who found it terribly complicated and thought that Africans couldn’t count properly. They could have been brought up short by a thought: for a small child, “eleven” and “twelve” don’t make any sense either. Why aren’t they called “one-teen” and “two-teen”?
+  - title: "Words that help a little"
+    body: |
+      That leads to a real question. Does it make a difference *how* your language does it?
+
+      In Chinese, eleven is “ten-one”, twelve is “ten-two”, and twenty-three is “two-ten-three”. You can hear how it’s built. In English you’ve got *eleven, twelve, thirteen*, which you just have to learn. In German, 23 is “three-and-twenty”, with the small number in front.
+
+      There are studies in which children in China get from ten to twenty earlier than American ones. Up to ten, there’s no difference, and it begins just where English gets muddled. German-speaking children mix up 32 and 23 more often than others.
+
+      So yes, it does make a difference, but a **small** one, and most of it is gone after a few years. A child in Shanghai who’s better at arithmetic at fifteen isn’t better because of a word. She’s had more practice and other lessons.
+
+      I’m telling you this because it’ll help you in a few weeks’ time. In the course on linguistics, we’ll ask whether the language that you speak changes how you think. There’ll be people who say “completely!”, and others who say “not at all!” It’s useful if you’ve seen one case in detail. *Having number words or not having them* is a huge difference. *Which ones you’ve got* is a small one.
+  - title: "Fingers, bodies and knots"
+    body: |
+      Before we go on, take a quick walk round the world, since the inventions are so lovely.
+
+      In parts of **New Guinea**, people count on the body. You begin at the little finger of one hand, go along the fingers to the thumb, then to the wrist, the elbow, the shoulder, the ear, the eye, the nose, and down the other side. Among the Oksapmin, there are twenty-seven places. “How many pigs?” “*Left eye.*“ You can point to a number.
+
+      In the **Andes**, the Incas had an empire of millions, with taxes and armies, and no writing in our sense. They had cords with knots in them, the *quipu*. The kind of knot and how far down it’s tied tell you the number, in tens, hundreds and thousands. A runner could carry the accounts of a province over his arm.
+
+      In **Mesopotamia**, people reckoned in sixties. Nobody’s used that for shopping in two thousand years. But look at your watch: sixty seconds, sixty minutes. Look at a circle, with its 360 degrees. You use a Babylonian tool every day, and nobody ever told you.
+
+      In **Lagos**, a woman at the market reckons in her head faster than her son can type it into his phone. She doesn’t do it as he learned it at school. She breaks the amounts into heaps that she knows. In Brazil, researchers have studied children who sell sweets and coconuts in the street. At the stall, they worked out almost every sum correctly. When they were given *the same sums on paper*, as “35 times 10”, they got far more of them wrong.
+
+      You’ve come across that before: two stores. **They could do it. Only not on paper, where nobody was buying anything.**
+  - title: "The line in your head"
+    body: |
+      Where do numbers live? Say the numbers from 1 to 10 and watch whether you see anything.
+
+      For many people, there’s a *line*. The small ones are on the left, and the large ones are on the right. It’s more than just an impression. In the 1990s, the French researcher Stanislas Dehaene had people press a button to say whether a number was odd or even. If it was a *small* number, they were quicker with the left hand. If it was a *large* one, they were quicker with the right. The question had nothing to do with size, and nothing to do with left or right.
+
+      Does it come from nature? It seems to have a lot to do with *reading*. For people who read from right to left, as in Arabic or Persian, the effect is weaker, or it goes the other way. So the direction’s been learned, although hardly anybody has ever been taught it.
+
+      And there’s something else about the line. Give a child of five a line with 1 at one end and 100 at the other, and ask, “Where does 10 go?” She’ll put it nearly in the middle. The small numbers have lots of room, and the big ones are squashed together at the end. Mundurukú adults did the same with 1 to 10. It’s the feeling for *proportions* again. From one to two is a huge step. From 91 to 92 is nothing.
+
+      It’s only at school that the line’s pulled straight, with the same distance between all of them. And even then, not for long. A million, a billion, a trillion: how far apart are they on *your* line? A million seconds are about eleven and a half days. **A billion seconds are almost thirty-two years.** If you’ve just been startled, then you’re still sitting there with the five-year-old.
+  - title: "When numbers don’t come"
+    body: |
+      For some people, all this is hard from the very beginning. They’re bright in everything else, they read well, and they’re good with people. But at eleven, they’re still counting on their fingers. They can’t tell at a glance whether 7 or 9 is more. Prices, times and change remain a fog. It’s called **dyscalculia**. Estimates differ, but it may concern three to six in every hundred children.
+
+      Hardly anyone knows about it. If a child can’t read, people say that they’ve got a problem and look for help. If they can’t do sums, people say, “I was never any good at that either,” and laugh. Or they say, “You’re not trying.”
+
+      We don’t quite know where it comes from. Perhaps the blurred feeling for amounts is even more blurred than usual. Perhaps the trouble’s in tying the *words* to the *amounts*. There may be several kinds. What helps is known a bit better. Don’t practise faster and faster with bare figures. Go back to *things*: beads, steps, a line on the floor that you can walk along, and take as much time as it needs.
+
+      And then there are the many who don’t have a disorder at all, but simply **fear**. You remember the small table, and what happens when worry sits down at it. Arithmetic needs the table more than almost anything else does. So a frightened child does sums badly, sees that they do them badly, and gets more frightened. If you’re helping someone with their sums, then the first thing that you should bring along isn’t an explanation. It’s the feeling that nothing terrible will happen if it’s wrong.
+  - title: "How exact do you need to be?"
+    body: |
+      One more thing, before we get to zero. We’ve been speaking as if the exact number were always the better one. It isn’t.
+
+      “How many people were at the wedding?” “Four hundred and twelve.” You’d laugh. Nobody wants to know that. You wanted to know if it was more like 50 or more like 500. “About four hundred” is *better*, since it tells you at the same time how sure I am.
+
+      People who know what they’re doing choose how sharp a figure should be. The carpenter wants millimetres. The man who’s ordering sand wants lorry loads. An expert who says, “It’ll cost between two and three million,” knows more than the beginner who says, “₦2,347,500.” The second one’s added up what he’s thought of. The first has seen what one forgets.
+
+      So the two abilities that you brought along with you when you were born aren’t there merely to be replaced by the tool. **The blurred feeling checks the sharp figure.** If you’ve typed in one nought too many, the calculator won’t notice. You will, if you’ve still got a feeling for about how much it ought to be. Anyone who stops asking it will one day pay ten times too much, and be able to show you the receipt.
+  - title: "Zero, and other cheek"
+    body: |
+      If numbers are tools, then someone will have gone on improving them. The most daring improvement is **zero**.
+
+      How do you count *nothing*? The Romans had no sign for it. Try to multiply XLVII by XXXVI! It isn’t that you can’t do it. They used a board with stones for it. But you can’t do it *with the signs*.
+
+      The trick of having ten signs, and letting the *place* decide what they’re worth, so that the 2 in 27 means something else than the 2 in 72, needs something that says, “There’s nobody in this place.” In India, this was thought through to the end some fifteen hundred years ago. There, zero became a number like any other, that you can add and take away. From there, it travelled with Arab and Persian scholars to North Africa and Spain. In the 1200s, an Italian by the name of Fibonacci, who’d learned it as a merchant’s son in what’s now Algeria, wrote a book about it for Europe.
+
+      It was met with suspicion. In 1299, the city of Florence forbade its money-changers to use the new figures. You could so easily turn a 0 into a 6!
+
+      And **negative numbers**? As late as the 1700s, there were serious mathematicians in Europe who thought them absurd. “Less than nothing! How’s that supposed to look?” Any trader with debts could have explained it to them.
+
+      Remember that, when some child says to you, “I don’t understand that. How can there be less than nothing?” She isn’t being slow. She’s three hundred years old.
+  - title: "The first receipts"
+    body: |
+      You might suppose that writing was invented by poets. It seems to have been invented by accountants.
+
+      In what’s now Iraq, more than five thousand years ago, the keepers of the great storehouses pressed small signs into wet clay: so many jars, so many sheep. Most of the oldest tablets that we have aren’t prayers or stories. They’re *lists*. It was only centuries later that somebody had the idea of using the same signs for a poem.
+
+      I like to think about that when somebody tells me that figures are cold, and that words are warm. The first person who ever put anything down so that it would last wanted to know who still owed them barley.
+  - title: "What the tool does to its owner"
+    body: |
+      A tool makes you able to do something. It also changes what you notice.
+
+      Since there’ve been numbers, you can compare what can’t be compared. How many goats is a daughter worth? How many points does an essay get? How many *stars* does a doctor have? As soon as there’s a number, there’s a “more”, and as soon as there’s a “more”, somebody will want to have it.
+
+      There are things that you can count, and there are things that you can’t, and *the ones that can be counted get the upper hand.* The nurse is asked how many patients she’s seen, and not how she held somebody’s hand. You know how many followers you’ve got. You don’t know how many people would come if you rang them at three in the morning. The number isn’t wrong. It just talks more loudly than the rest.
+
+      The Pirahã, by the way, *asked* for lessons once. They were afraid that river traders were cheating them. Everett and his family tried, every evening for eight months. It was fun, and there was popcorn. At the end of it, not one of them had learned to count to ten, he reports. The children could do it, if they were taught early and with patience. For the adults, it seems to have been above all this: they didn’t see what they’d *want* it for. Then they decided themselves that they weren’t able to learn it, and stayed away.
+
+      We don’t know it any more precisely than that. But you might ask yourself what sort of life it is in which nobody ever needs to know how many. I don’t think that it’s only a poorer one.
+  - title: "Is mathematics out there?"
+    body: |
+      And here’s a question that we won’t get to the end of. Have we *invented* numbers, or *found* them?
+
+      **Invented!** You’ve seen it: a row of words, a song, a bag of stones made of breath. Some people have it and others don’t. It was built, bit by bit, and rebuilt.
+
+      **Found!** Before there was a single human being, there were three stones beside two stones, and that was five stones. Nobody can decide that seven should be divisible by three. If there are people on another star, then they may have other words, other signs and other fingers. But they’ll have the same prime numbers. And why should an *invention* be able to predict when the next eclipse is going to be?
+
+      I can only tell you how it looks to me, and you needn’t agree. **A map is invented.** You’ve got to decide on the colours, the scale and what to leave out. **The coast isn’t invented.** If you draw it wrong, you’ll run aground. There’s something out there that we don’t get to choose. But the only way to get at it is with something that we’ve made ourselves.
+
+      It’s a good example of something larger. “It’s made by people” and “it’s true” aren’t opposites. They’re two answers to two different questions.
+  - title: "The end of the second week"
+    body: |
+      We’ve watched the mind at work for a week. Let’s see what’s come together.
+
+      It **builds a small world** and runs it, and it forgets that there are others. When it gets stuck, it’s usually **a job that it’s given to a thing**, or a rule that nobody made. When it’s in a hurry, it **swaps the hard question for an easy one**. When it can’t take hold of something, it **borrows a picture**. It needs **feelings** in order to know what for. It **began very small**, with a few starter kits and somebody who smiled back.
+
+      And today, we came upon something new. All of that was *in* the mind. But a number isn’t quite. It was made by others, long ago. You were given it, one word at a time, by someone who had patience. Now it’s in your head and does things that your head couldn’t do by itself. **Whose is it, then? Is it part of you?**
+
+      The Pirahã have the same brain as you. If you’d grown up there, you wouldn’t be able to say how many dots there were at the top of this page. If they’d grown up where you did, they’d be doing your accounts. So a good part of what you call “my intelligence” isn’t in your brain in the sense that you brought it along with you. It’s been *lent* to you.
+
+      How far does that go? That’s what the third week’s about. We’ll go through the door now.
+plain:
+  - "We can see up to three or four things exactly and at once. Beyond that, we’ve got only a feeling for about how many."
+  - "That feeling goes by proportion, and we share it with babies and many animals."
+  - "Exact larger numbers need a tool, a row of words said in a fixed order, and children take years to get hold of it."
+  - "People who have no number words understand “just as many”, but can’t carry an exact amount in their memory."
+  - "That something was made by people doesn’t mean that it isn’t true."
+terms:
+  - { term: "Subitizing", meaning: "Seeing at a glance how many things there are, without counting, up to about four." }
+  - { term: "Approximate number sense", meaning: "The blurred feeling for how many, which depends on proportions and which animals have too." }
+  - { term: "Cognitive technology", meaning: "A tool for thinking, such as number words, writing or a calendar, that has been invented and must be learned." }
+  - { term: "Base", meaning: "The number at which a counting system starts again, such as ten in English or twenty in Yoruba." }
+questions:
+  - { q: "Why do so many systems of marks change after three or four strokes?", a: "Because people can take in only three or four things at a glance. The limit is in us, and different peoples have run into it independently." }
+  - { q: "A shopkeeper takes ₦1,000 off a car, and nobody cares. He takes ₦1,000 off a pair of shoes, and people queue. Why?", a: "We feel amounts as proportions. The same thousand is a large part of the price of the shoes and a tiny part of the price of the car." }
+  - { q: "What did the second study with the Pirahã add to the first?", a: "They could match rows almost perfectly when they saw both of them. The trouble came only when they had to remember the amount. So they understand exact sameness and lack a tool for storing it." }
+  - { q: "A two-year-old counts to five aloud, but gives you a handful when you ask for two. What does she have, and what’s missing?", a: "She has the row of words. She doesn’t yet know that the last word tells how many there are." }
+  - { q: "“Numbers were invented, so mathematics isn’t really true.” What would you answer?", a: "A map is invented as well, and you can still run aground if it’s wrong. The signs and words are ours, but we can’t choose whether seven can be divided by three." }
+recall:
+  - { prompt: "What two abilities for amounts do we seem to have without being taught?", answer: "A sharp, instant sense of up to three or four things, and a blurred sense of larger amounts that depends on proportion." }
+  - { prompt: "How does Yoruba build 35 and 45?", answer: "35 is five less than forty, and 45 is five less than ten less than sixty. The base is twenty, and the system subtracts from the next landmark." }

@@ -1,0 +1,340 @@
+id: st-final
+week: 3
+day: 7
+title: "One number, from beginning to end"
+question: "What do you do with a number, now that you know all this?"
+why: "There’s nothing new today. We’ll take a single headline and walk all the way round it, with everything from the past three weeks in our pockets. At the end, you’ll have a list of about twenty questions, and a short one for people who are in a hurry. And you’ll know what all of it was for."
+minutes: 23
+sources: [art-of-statistics-book, relative-risk, simpsons-paradox, meier-polio, sally-clark, lucia-de-berk, nightingale]
+parts:
+  - title: "The headline"
+    body: |
+      You’re sitting at breakfast. The radio’s on. Or it’s in the newspaper, or your sister’s sent it to you.
+
+      **“New programme halves malaria in schools! Cases down 50 per cent. The minister wants to bring it in all over the country for 40 billion naira.”**
+
+      (It’s all invented: the programme, the state, the minister and the billions. But you’ve heard dozens like it.)
+
+      There’s a picture with it. Children in uniform, laughing. A banner. A man in white is shaking hands with somebody.
+
+      How does it feel? Good, doesn’t it? You’d *like* it to be true. Malaria’s a terrible thing. Whoever’s got anything to say against it seems like a monster.
+
+      Three weeks ago, you’d have thought, “At last!” Or, if you were in a bad mood, “It’s all lies.” Those are the two answers that most people have. Believe it, or don’t believe it. It takes one second, and you’re done.
+
+      You’ve got a third one now. *“That’s interesting. Let me have a look.”* It takes a bit longer. Let’s see how far we get before the tea’s cold.
+  - title: "First: what’s been counted here?"
+    body: |
+      The first word. **“Cases.”**
+
+      What’s a case? Is it a child who had a fever? Or one who was tested, with a drop of blood, and it was positive? It makes a gigantic difference. In many places, “malaria” is what you say to anything hot.
+
+      Who counted it? The teachers? A nurse who came once a week? Or did they add up who was *missing*?
+
+      And was it counted in the same way **before and afterwards**? Let’s suppose that they’d brought in quick tests with the programme. Before that, every fever was a case. After that, only the ones with two lines on the test. The number would drop by half, *and not a single mosquito would’ve been any the worse for it*.
+
+      You remember the first day, with the birth of a number. It isn’t lying in the field like a stone. Somebody made it, with a definition, and on a certain afternoon.
+
+      You find out who it was. The report’s on the ministry’s website. (You’d be surprised how often it’s really there, and nobody’s opened it.) Page 11: “Confirmed by rapid test, before and after.” *Good.* First hurdle taken. That’s not something that you could take for granted.
+
+      Do you notice how it works? You’re not looking for a reason to throw it away. **You’re knocking on it, as you would on a melon.**
+  - title: "Fifty per cent of what?"
+    body: |
+      “Halved.” “Down 50 per cent.”
+
+      You know this one in your sleep by now. *From what to what?*
+
+      You turn to page 14. Before the programme, there were **8 cases in a month for every 100 pupils**. Afterwards, there were **4**.
+
+      That’s real. 4 children out of 100, every month! In a school with 500 pupils, that’s 20 children who aren’t lying at home with a temperature. It isn’t like the pill that halved the risk from 2 in 7,000 to 1.
+
+      But now you know how big it is, and you can *see* it. You’ve turned a percentage into people. If it had been “from 2 in 1,000 to 1 in 1,000”, then it’d have been the same headline and quite a different thing.
+
+      And you notice something else. **It says “50 per cent”, and not “4 in 100”.** Both are true. Somebody chose the larger one. That’s no crime. You’d probably have done it, too. But remember that it was chosen.
+  - title: "Which average, and how wide?"
+    body: |
+      8 on average, 4 on average. In how many schools? It says **24**.
+
+      And what did it look like in each of them? An average is one point. Behind it, there’s a whole cloud of schools.
+
+      There’s a table at the back. In most of them, it dropped a little: from 8 to 6, or from 7 to 5. In *three* schools, it plunged from around 20 to nearly nothing.
+
+      Ah.
+
+      So it isn’t “halves malaria in schools”. It’s more like, “**Helps a bit nearly everywhere, and enormously in three schools.**“ The three pull the average down. They’re the rich man in the restaurant.
+
+      What was different about those three? You turn the pages. They’re by the river. There’s a swamp behind them that was drained during the programme.
+
+      You see, it’s getting interesting! You’ve found out something that wasn’t in the headline, *and that the minister perhaps doesn’t know himself*. Maybe it isn’t the whole programme that helps so much. Maybe it’s one part of it, in one kind of place.
+
+      An average answers the question, “How much altogether?” You’d have asked, “Where, and how much, *and why there?*“
+  - title: "Look at the picture"
+    body: |
+      On page 15, there’s a graph. The line comes down like a waterfall.
+
+      Where does the axis begin? At zero. Good.
+      And where does the *time* begin? In **August**. It ends in **January**.
+
+      You put down your cup.
+
+      When’s malaria season? In the rains. In August and September, there’s water standing everywhere. In January, the harmattan’s blowing, and there’s hardly a mosquito left. **It would have gone down in any case.**
+
+      It’s the simplest, dirtiest and most common mistake of all. “Before and after.” In the summer of 1953, there was less polio, and nobody had vaccinated anyone.
+
+      Perhaps they did think of it. Perhaps they compared August with August. You look it up. No. *August with January.*
+
+      At this point, many people would say, “So it’s rubbish!”, and turn to the sport. Wait a minute. You don’t know that it doesn’t work. You only know that **this isn’t yet a proof that it does**. Those are two quite different sentences. You know from last Tuesday that a pocket torch with a flat battery doesn’t mean that there isn’t a mouse.
+  - title: "And the ones who didn’t get it?"
+    body: |
+      So you ask the best question of all. *What happened to the schools that didn’t have the programme?*
+
+      You find it on page 19, in a small table that nobody mentions. In the same district, there were 24 other schools without the programme. There, it also went down: from 8 to **5.5**.
+
+      *Now you know something.*
+
+      It would’ve gone from 8 to 5.5 anyway. With the programme, it went to 4. So the programme isn’t 4 children in 100. It’s about **one and a half**.
+
+      That’s no longer “halved”. It’s something like a quarter less than it would’ve been otherwise. It’s still something! A child and a half in every 100, every month. But it’s a different sentence.
+
+      And who decided which schools were in it? By lot? “*The schools were selected by the district offices according to their readiness.*“ Aha. So those with a keen headteacher, near the road, whose toilets were already in order. That’s just like the parents who said yes. **They were different before it began.**
+
+      So perhaps it’s less than one and a half. Perhaps a little of it comes from the keen headteacher, and not from the programme.
+  - title: "Could it have been luck?"
+    body: |
+      24 schools here, and 24 there. A difference of one and a half cases for every 100 children.
+
+      *How much do schools vary among themselves, even without any programme?* You’ve seen it in the table. A lot. From 3 up to 20.
+
+      So ask the boring lawyer. “Could that have happened if there were nothing in it?” He leans back. “With such different schools, and only 24 of them? Of course. If you’d put three others by the river in the other group, it’d look quite different.”
+
+      In the report, there’s nothing about it. No plus or minus, no cloud. You do it by eye. Something like *one and a half, plus or minus two*. So it might be nothing at all. And it might be three and a half, and that’d be **wonderful**.
+
+      What does it leave open? Whether it works at all. What does it rule out? *That it halves malaria.* That’s outside the cloud.
+
+      You take a piece of bread. It’s a pity, somehow. You’d grown fond of the laughing children.
+  - title: "Turning the question round"
+    body: |
+      And now think of Wednesday and of old Mr Bayes. How likely was it **beforehand** that something like this helps?
+
+      If the programme consisted of hanging up *posters* with a mosquito on them, then you’d say: hardly. A lot of posters have been hung up in this world. A weak result like this one wouldn’t shift you much.
+
+      But you read on page 3 what’s in it. Treated nets. Draining the water. A quick test at the school, and medicine on the same day.
+
+      *Those are things that are known to work.* From big experiments, with a coin, in many countries, over decades. So before you’d even opened this report, you’d have said: 80 or 90 per cent that it helps somewhat.
+
+      And then this report comes along. It’s weak, it’s badly made, and it points in the right direction. So now you’re at perhaps **85 or 92**.
+
+      Isn’t that strange? *The minister’s right, and his proof’s worth very little.* It happens all the time! People have got a good thing and prop it up with a rotten stick. Somebody comes along, breaks the stick, and says, “So the thing’s nonsense.”
+
+      You can do better than that. You can say, “**It probably helps. How much, we don’t know. And not because of what’s in the newspaper.**“
+  - title: "What you’d ask them to do"
+    body: |
+      “All right,” the minister might say. “You’re so clever. What should we have done instead?”
+
+      It’s a fair question, and you ought to have an answer to it. Anybody who only takes things apart is a nuisance.
+
+      You’d say something like this. “You want to begin with 48 schools anyway. *So draw lots.* 24 this year and the other 24 next year. In the end, all of them get it, and nobody’s cheated. Test every child with a fever in the same way in all 48, before and afterwards. Compare September with September. Write down **today** what you’re going to count, so that nobody can choose the prettiest thing afterwards. And give the counting to someone who isn’t paid by the people who sell the kits.”
+
+      How much would that have cost? Hardly anything more. The nets are the same nets. The tests are the same tests. *It’s only the order that’s different, and a hat with slips of paper in it.*
+
+      And in a year’s time, he’d have been able to stand up in front of the country and say a sentence that nobody could’ve taken away from him.
+
+      That’s what makes me sad about reports of this kind. It isn’t that they’re false. It’s that they were **so close**. All that work, all those schools, and in the end, nobody knows any more than they did before.
+  - title: "What’s it worth?"
+    body: |
+      Forty billion naira.
+
+      Is that a lot? You can’t feel it. The stomach’s got the same feeling for 40 billion as for 4. So make people out of it. There are, let’s say, *20 million* pupils who are to get it. That makes 2,000 naira for each child.
+
+      And what do you get for it? If it’s really one and a half cases in 100 children a month, for about six months of the season, then that’s 9 cases for every 100 children a year. For 100 children, you pay 200,000. So one case prevented costs about **22,000 naira**.
+
+      Is that dear? You can’t say, as long as you don’t know *what else you could buy with it*. Nets for the babies at home, for instance. (You remember who dies of malaria. Three out of four are under five. *They aren’t even at school yet!*)
+
+      And now you’ve got a really good question. It isn’t, “Does it work?” It’s, “**If we’ve got 40 billion against malaria, is this the best place for it?**“
+
+      You won’t find that in the newspaper. The minister didn’t mention it. Perhaps nobody’s asked him.
+  - title: "What isn’t in it"
+    body: |
+      You’ve got to the end of the report. Now for the hardest thing. *What’s not in there?*
+
+      It’s by the company that sells the test kits. It’s on the last page, in grey.
+
+      Were there any other districts in which it was tried, and *it didn’t work*? You can’t tell. Nobody mentions it. That’s the drawer.
+
+      What did they measure besides malaria? On page 7: “Data was collected on 14 health indicators.” **Fourteen.** In the newspaper, there’s one. What became of the other thirteen? *How many colours did you try?*
+
+      And what happened after January? Are the nets still hanging there? Is somebody still draining the water? Or was it like so many things, the banner, the photo and the handshake, and by March, nobody was in charge of it any more?
+
+      None of these is an accusation. The company may be perfectly honest. But a report’s like a person who’s telling you about themselves. *You learn a great deal from what they say. And you learn the rest from where they get a little quicker.*
+  - title: "What you’d say now"
+    body: |
+      The tea’s cold. How long did it take? Perhaps twenty minutes. Normally you won’t do that. Nobody can do it for every headline, and nobody has to.
+
+      But now your sister comes in. “Did you hear? They’ve halved malaria!”
+
+      And you could give her a lecture. August, January, 24 schools, plus or minus. She’d roll her eyes, and she’d be right.
+
+      Or you could say, “*It’s a good thing that they’re doing it. It helps, probably, only not that much. A lot of it was just the dry season. I’d like to know if it wouldn’t do more for the babies.*“
+
+      Four sentences. There isn’t a single number in them. And there are three weeks in it.
+
+      That’s what I’d wanted to get to. **You aren’t supposed to walk around with formulas. You’re supposed to be able to say a true sentence at breakfast.** One that’s exactly as sure as it’s entitled to be.
+
+      It’s harder than shouting “Lies!” It’s harder than shouting “Hooray!” And I’m convinced that a country in which one person in every kitchen could do that would be a different country.
+  - title: "When you’re the one with the number"
+    body: |
+      Up to now, you’ve always been the one at breakfast. But you’ll also be standing on the other side one day. You’ve got a number, and you want others to believe you. A customer. A bank. A meeting. Your family.
+
+      By now, you know every trick there is. *So what do you do with that?*
+
+      I’d suggest that you do the exact opposite of what the minister did, and see what happens.
+
+      Say **how many**: “Out of 60 customers, 45 came back.”
+      Say **what it was like before**: “Last year, it was 38 out of 60.”
+      Say **what else might have been behind it**: “We’d moved to the main road in the meantime. So part of it’s surely that.”
+      Say **what you don’t know**: “I haven’t asked those who didn’t come back.”
+
+      It feels as if you were taking off your clothes. You think, “Now they won’t believe me any more.”
+
+      In my experience, it’s the other way round. In a room in which everybody’s been exaggerating, the one person who says of their own accord “part of it’s surely that” is suddenly the only one whom people are listening to. **Honesty about what’s weak makes what’s strong believable.** Good customers notice it. Good investors do, too. And the others are the ones you wouldn’t have wanted.
+  - title: "The list"
+    body: |
+      I promised it to you on the very first day. Here it is. You needn’t learn it by heart. You’ve already got it.
+
+      **Where does it come from?**
+      1. Who counted it, and what did they call a “case”?
+      2. Who slipped through the net?
+      3. Who was asked, and who hung up?
+      4. Who wants me to believe it?
+
+      **What is it?**
+      5. Which average? And how different are they?
+      6. Per cent *of what*? From what to what?
+      7. How many out of 100 people?
+      8. How wide is the cloud?
+
+      **How’s it been shown?**
+      9. Where does the axis begin, and where does the time?
+      10. What did it look like before?
+
+      **What does it prove?**
+      11. What happened to those who didn’t get it?
+      12. What else could be behind it? Which came first?
+      13. Could it have been luck? How many tries were there?
+      14. Are the mixtures alike? Are they still the same people?
+      15. How likely was it before?
+      16. How rare is the other explanation?
+
+      **What do I do with it?**
+      17. How bad would it be if it were wrong?
+      18. Can it get much bigger than anything so far?
+      19. What are they being rewarded for?
+      20. What isn’t in it?
+  - title: "The short one"
+    body: |
+      And for when you’re standing in the doorway with your shoes on, here are three.
+
+      *“From what to what?”*
+      *“Compared with what?”*
+      *“Who says so?”*
+
+      If you only ever ask those three, you’ll be ahead of nearly everybody you’ll meet, including on television.
+
+      The first one turns every percentage back into something that you can touch. The second asks about the other group: last year’s, the neighbour’s, the one without the programme, the one who’d simply waited for a week. And the third asks about the hand that’s holding it out to you.
+
+      You could teach them to a ten-year-old. *Please do.* Not as a subject. Just when it crops up. “Nine out of ten dentists recommend it!” “Who says so?” “The toothpaste.” The child laughs. **It’ll never forget that.**
+  - title: "Practise it on something small"
+    body: |
+      How do you keep it? Things that you only read run out of you again, as you know. But you don’t need any exercises. The world hands you some every day.
+
+      Choose *one* thing for each day, as you’d pick up one shell on a beach. An advertisement on the bus: “Up to 70% cheaper.” (*Up to.* On how many of the things?) A sign in the pharmacy: “Trusted by thousands.” (Out of how many who’ve tried it?) A post from a friend: “I’ve been drinking this for a week, and I feel great!” (And what would the week have been like without it?) The football commentator: “He’s never missed from there.” (How many times has he shot from there? *Twice.*)
+
+      Don’t say it out loud. Nobody likes a person who does it at the table. Just do it for yourself, in your head, and let it go again. It takes three seconds.
+
+      After two weeks, you’ll notice that it’s begun to do it by itself. You’ll be reading something, and a little voice says, “Out of how many?” You won’t have called it. **That’s the moment at which a piece of knowledge has turned into a part of you.** And how that works, by the way, what exactly changes in your head when that happens, is something that you’ll learn in the very next course.
+  - title: "The two ditches"
+    body: |
+      Before we part, I’ve got to warn you about something, and I’m serious.
+
+      There’s a road, and there’s a ditch on either side of it.
+
+      In the first ditch are those who believe **everything** with a number on it. You’ve got out of there. It took you three weeks.
+
+      In the second ditch are those who believe **nothing** any more. “You can prove anything with statistics!” “They’re all lying.” “I trust my gut.” It looks clever. It’s got the same air of superiority as someone who’s seen through it all. *And it’s just as lazy.* You can lie in it just as comfortably, and you can be led just as easily. For whoever believes nothing believes the one who shouts loudest in the end.
+
+      I’ve handed you a lot of knives in these three weeks. You can use them to cut up anything, even things that are right. The tobacco industry had excellent statisticians. *“There’s no proof yet. A correlation isn’t a cause. We need more research.”* Every sentence could have come from this course!
+
+      So how do you know which side you’re on? Ask yourself this. **Do I also use the knife on what I like?** Did I look as closely at the report that suited me? If you’ve only ever refuted your opponents with it, then you haven’t learned statistics. You’ve only bought a weapon.
+  - title: "What a number can’t do"
+    body: |
+      And one more thing that isn’t in any formula.
+
+      Numbers are good at “how much” and “how many”. They’re bad at “what’s it like”.
+
+      9 in 100. Behind that, there’s a girl called, let’s say, Halima. She’s got a headache, and she’s cold although it’s 34 degrees. Her mother’s sitting beside her and has been counting breaths since three in the morning. The bus to the clinic costs what they’ve got for food for two days.
+
+      *None of that’s in it.* It can’t be. And whoever’s only got the numbers will at some point forget that it’s missing.
+
+      But the reverse is true as well. Whoever only knows Halima, whoever’s only got the one story, will do everything for her and *won’t see all the others*. Stories have a face. Numbers have the others.
+
+      You remember Florence Nightingale, who went with a lamp from bed to bed. And later on, she lay ill in her room for years and drew diagrams. People like to tell the first half, with the lamp. The second half saved more people. But I believe that **she could only do the second because she’d done the first**. She knew what one of these little blue wedges smelled like.
+
+      So never let go of either of them. *Count, and then go and sit down beside somebody.*
+  - title: "The people of these three weeks"
+    body: |
+      If you’d like to hold on to it in some other way than with a list, then hold on to the people.
+
+      *Abraham Wald*, who looked where there weren’t any holes, back in the first course. *Florence Nightingale*, who drew until they understood it. *The Literary Digest*, with 2.4 million wrong answers. *Richard Doll*, who bet on the tar and stopped smoking.
+
+      *The gamblers in Monte Carlo.* *Sally Clark*, and the six words that nobody said. *The three farmers*, who could calculate better than the adviser. *The turkey.* *Lucia de Berk*, who had a bad month.
+
+      *The forecaster on the river.* *The man with the chocolate.* *The 201,229 children with the wrong bottle.* *Dr Ade*, to whom they sent the difficult ones. *Richardson*, on his heap of hay. *Joy Buolamwini*, with a white mask in her hand.
+
+      Do you see that hardly any of them was a mathematician? What they had in common was something else. **They all asked a question at a moment when it would’ve been more pleasant to be quiet.** Or somebody ought to have asked one, and nobody did.
+
+      That’s what this subject’s about. The arithmetic only helps you with not getting it wrong.
+  - title: "A number of your own"
+    body: |
+      One suggestion for today, if you feel like it. It costs you nothing.
+
+      Think of a number that *rules your life*. Nearly everybody’s got one. What you earn. What you weigh. How old you are. How many people have seen your picture. A mark you were given at school, twenty years ago. “I’m an average pupil.” “At my age, you don’t do that any more.” “Only 3 per cent make it.”
+
+      And now walk round it once, as we did round the minister’s.
+
+      *Who counted it?* A teacher, on a Tuesday, with a headache. *Compared with what?* With people who’d had a desk of their own at home. *How wide’s the cloud?* You had one exam on one day. *What did it stand in for?* For something that they couldn’t measure. *And is it still the same person?*
+
+      I wouldn’t want to talk you out of it. Perhaps the number’s right. Then it’s good to know it. But I’ve seen people who’d questioned every statistic in the newspaper and **never the one that they’d been carrying about since they were fourteen**.
+
+      It isn’t a stone, either. Somebody made it.
+  - title: "What’s next"
+    body: |
+      You’ve now got three courses behind you. In the first, you learned to catch yourself. In the second, you saw how this thing inside your head works. In the third, you learned what the world looks like when you count it, and when you’d better not trust the counting.
+
+      Something’s still missing. All the time, we’ve acted as if the brain were simply *there*, like a house that you’ve moved into. You’ve got the one you’ve got.
+
+      *That isn’t so.* While you were reading these lessons, it’s been changing. Very slightly, but really, physically: there are connections in there now that weren’t there three weeks ago. When you’re asleep tonight, it’ll sort them out. There are people who’ve learned to see with their tongue. There was a man of 65 who learned to walk and to teach again after a stroke, although the damage in his brain was still there on the day he died. And there are also limits, *harder* ones than the people with the brain-training apps will tell you.
+
+      And that’s what comes next: **what can practice change, and what can’t it?** You’ve got the right tools for it now. For there’s hardly a field in which so much is promised, and so much sold.
+
+      When somebody tells you there, “It’s been scientifically proven that you can double your brain power!”, then you know what you’ll say.
+
+      *“From what to what?”*
+plain:
+  - "Don’t believe it and don’t dismiss it. Knock on it, as you would on a melon."
+  - "In a hurry, three questions are enough: from what to what, compared with what, and who says so?"
+  - "A good thing can have a bad proof. If the proof breaks, that doesn’t mean the thing’s wrong."
+  - "Use the knife on what you like as well. Otherwise, it’s only a weapon."
+  - "Numbers have those without a face, and stories have the one with a face. You need both."
+terms:
+  - { term: "Comparison group", meaning: "The people or places that didn’t get the new thing. Without them, you can’t tell what would’ve happened anyway." }
+  - { term: "Baseline", meaning: "What it was like before, or without it. Every change is measured from there." }
+  - { term: "Cost for each case prevented", meaning: "What it costs to spare one person the harm. With it, you can compare very different plans." }
+  - { term: "Scepticism", meaning: "Looking closely before you believe something. It isn’t the same as believing nothing." }
+questions:
+  - { q: "In the example, cases fell from 8 to 4 in the schools with the programme and from 8 to 5.5 in the others. How much came from the programme?", a: "At most about one and a half cases in 100 children. The rest would’ve happened anyway, because the dry season was coming." }
+  - { q: "Why was it not enough to compare August with January?", a: "Malaria’s more common in the rains. It’d have gone down without any programme." }
+  - { q: "The proof was weak. Why might the programme still be a good idea?", a: "It’s made up of things that good experiments elsewhere have shown to work. How likely it was beforehand counts as well." }
+  - { q: "How can you tell whether you’re a sceptic or only good at refuting your opponents?", a: "Look at whether you check the things that suit you just as closely as those that don’t." }
+  - { q: "Someone says, “You can prove anything with statistics, so I don’t believe any of it.” What would you answer?", a: "That believing nothing is as lazy as believing everything. You can check numbers, and some of them stand up to it. Without them, whoever shouts loudest wins." }
+recall:
+  - { prompt: "What are the three questions for when you’re in a hurry?", answer: "From what to what? Compared with what? Who says so?" }
+  - { prompt: "What are the two ditches on either side of the road?", answer: "Believing everything that has a number on it, and believing nothing at all." }

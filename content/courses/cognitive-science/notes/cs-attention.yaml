@@ -1,0 +1,206 @@
+id: cs-attention
+week: 1
+day: 3
+title: "What you don’t notice"
+question: "If my eyes are open, why do I miss so much?"
+why: "Your attention is the narrowest door in your mind, and nearly everything that you’ll ever know has to come through it. Today you’ll learn what gets in, what stays out, and why you can’t do two things at once, however sure you are that you can."
+minutes: 24
+sources: [cocktail-party, moray-1959, inattentional-blindness, change-blindness, strayer-2001, mobile-driving, ophir-2009, multitasking]
+parts:
+  - title: "The party at which you hear your name"
+    body: |
+      You’re at a wedding reception. There are three hundred people, a live band, and an MC who thinks that the microphone isn’t loud enough. You’re talking to a friend about her new job. You can follow every word.
+
+      Stop and think about how strange that is. The sound that’s reaching your ears is one single mess: the band, the MC, forty conversations, the generator. Nobody has sorted it for you. And yet you’ve picked out one thread and pulled it clear of all the others.
+
+      Then, from somewhere behind you, in a conversation that you hadn’t been listening to at all, someone says your name. And your head turns.
+
+      Now it’s stranger still. If you weren’t listening to that conversation, how did you hear it? And if you *were* hearing it, why can’t you tell me a single other word that was said?
+
+      In 1953, a British scientist, Colin Cherry, gave this puzzle its name: **the cocktail party problem**. It had come out of a very practical worry. In those days, air traffic controllers would hear the voices of several pilots, all coming out of one loudspeaker at the same time. They had to follow the right one. Lives hung on it. So what makes it possible to follow one voice, and what makes it hard?
+  - title: "Two voices, two ears"
+    body: |
+      Cherry’s way of studying it was wonderfully simple. Put headphones on somebody. Play one voice into the left ear and a different voice into the right. Then ask them to follow the right one, and to prove it by repeating each word aloud as it comes.
+
+      People find it hard at first, and then they manage quite well. When the voices come from two different places, it’s far easier than when both come from the same spot.
+
+      And then he asked the question that mattered. **“What was the other voice saying?”**
+
+      They’d no idea. They could tell him that there’d *been* a voice. They usually noticed if it changed from a man to a woman, or if it turned into a plain tone. But the words were gone. Many of them couldn’t say whether it had been speaking English. When it was switched to another language in the middle, they often didn’t notice.
+
+      It had been going into their ear, at full loudness, for minutes on end.
+
+      A few years later, in 1959, Neville Moray went further. He repeated short lists of words in the ignored ear, again and again, dozens of times. Afterwards, people didn’t recognise them. But when the ignored voice used the person’s *own name*, then a good number of them noticed. It wasn’t all of them. The experiment was small, only twelve people for that part, and about a third caught it. Later experiments with more people found much the same.
+
+      So here’s what we have. Most of what you aren’t attending to vanishes without leaving a trace. But not quite *all* of it is blocked. Something, somewhere, is keeping half an ear open for the few things that matter to you very much.
+  - title: "A guard at the gate"
+    body: |
+      How should we picture this? Researchers have been arguing about it since the 1950s, and the argument is a nice example of how a good guess gets improved.
+
+      **The first guess** came from Donald Broadbent, in 1958. Picture a guard at a narrow gate. A crowd wants to come in, and there’s room for only one at a time. The guard can’t stop to find out what each person wants, so he goes by something simple that he can see from a distance: which side they’re coming from, or whether the voice is high or low. All the rest are turned away before anyone’s asked them what they have to say.
+
+      It’s a tidy idea, and it explains Cherry’s results well. *But it can’t explain your name.* If the guard turns people away without listening to what they say, how can he know that one of them said “Pelumi”?
+
+      **The second guess**, by Anne Treisman, changed one thing. The gate isn’t shut to the others. They’re only *turned down*, like a radio in the next room. Most words need to be fairly loud to get through to you. But a few, such as your name, or “Fire!”, are so important that even a whisper is enough.
+
+      **The third** went the other way entirely. Perhaps *everything* gets in and is understood, and the choice is only made at the end, when it has to be decided what you’ll act on and remember.
+
+      Which is right? It seems to depend on how busy you are. When what you’re doing is easy, there’s some room left over, and other things leak in. When what you’re doing is really hard, almost nothing does. This is why you can hum along with the radio on an empty road, and why you turn it *down* when you’re looking for a house number. Your ears weren’t in the way of your eyes. But they were taking up some of the same room.
+  - title: "The clown on the unicycle"
+    body: |
+      You may have heard of the people who were counting passes in a basketball game and didn’t see a man in a gorilla suit walk through the middle of it. In the first course, we met the doctors who were looking so hard for one thing in a scan that they missed a gorilla that somebody had put there. About half of the people who are counting passes miss it. Researchers call it **inattentional blindness**: the eyes are open, the thing’s right in front of them, and it isn’t seen.
+
+      But that’s a laboratory, you might say. Who counts passes in real life?
+
+      So some researchers went outside. At an American university, they put a clown on a unicycle in the main square, in a purple and yellow costume, with a red nose. As people crossed the square, he rode round close to their path. When they came out at the other end, somebody asked them, “Did you see anything unusual?”
+
+      They compared people who’d been walking alone, people who’d been listening to music, people who’d been talking with a friend, and people who’d been talking on the phone. **The people on the phone were the least likely to have seen the clown.** Most of them had missed him. Those who were with a friend did quite well, better than those who were alone.
+
+      Think about that last bit. Talking isn’t the problem, then. A friend at your side has eyes of their own. When a clown appears, they stop in the middle of a word and say, “What on *earth*?” The person on the phone can’t see your road. They go on talking, and you go on being somewhere else.
+  - title: "The stranger who changed"
+    body: |
+      Here’s something that’s perhaps even harder to believe. You’d surely notice if the person that you’re talking to turned into somebody else?
+
+      Two researchers, Daniel Simons and Daniel Levin, tried it. A young man with a map stops somebody on a path and asks for directions. While they’re talking, two workmen carrying a door walk rudely straight between them. For a second or so, they can’t see each other. Behind the door, the man with the map changes places with one of the workmen. The door moves on. There’s now a *different person* standing there: a different height, a different voice, different clothes.
+
+      About half of the people went on giving directions.
+
+      This is called **change blindness**. You can try a milder form of it with those pairs of pictures in which you have to find five differences. If the two pictures could be laid on top of each other and flicked back and forth, the changes would leap out at you, since your eye is excellent at noticing *movement*. But put a short blank in between, or put them side by side, and you’ve got to compare them bit by bit. You may stare at a huge difference for a minute.
+
+      It works for ears, too. When the voice on the other end of a phone call was secretly replaced by another in the middle of the conversation, a large share of the listeners, 40 per cent or more in one study, never noticed.
+
+      What does it tell us? Yesterday, you learned that you don’t take in as much as you think. Now we can add something. You don’t *store* it, either. When you look at a scene, you keep hold of the main idea: “a young man, lost, with a map.” If the main idea is still true afterwards, then nothing rings.
+  - title: "Why it feels as though we see everything"
+    body: |
+      There’s one result that I find more important than all the others. If you *describe* these experiments to people and ask, “Would you have noticed?”, nearly all of them say yes. They’re quite sure. They laugh at the ones who didn’t.
+
+      So we have two blindnesses, one on top of the other. We don’t see the clown. And **we don’t see that we don’t see.**
+
+      Why not? Think about how you’d find out. To discover that you’ve missed something, you’d have to notice it. All day long, you miss things, and not one of them ever comes back to tell you. The things that you *do* notice are the only ones that you’ve got to go by, and you noticed 100 per cent of those. It’s like asking, “Is everybody here?” and hearing no complaints from the people who are absent.
+
+      This is why “But I was looking!” is one of the most honest and most useless sentences in the world. The driver who pulls out in front of a motorcycle says it, white in the face. “I looked! He came from nowhere!” He *did* look. He was looking for cars. In the road accidents of many countries, this is such a common story that the police have a nickname for it.
+
+      And it’s why you ought to be gentle with someone who missed what seems to you to be obvious. Your wife changed her hair, and you didn’t see it. The message was there on the board, and he walked past it. They weren’t necessarily being careless about *you*. Something else was in the doorway.
+  - title: "The narrow beam and the wide one"
+    body: |
+      We often compare attention to a torch, and it’s a helpful picture. Where you point it, things are bright, and the rest is dark. But this torch has a ring at the front that you can turn. You can make the beam **narrow and bright**, or **wide and dim**.
+
+      When you’re threading a needle, it’s narrow. Somebody could walk through the room. When you’re sitting on a balcony in the evening, looking at nothing much, it’s wide. You notice the boy with the kite, the smell of somebody’s cooking, the dog that has stopped barking. You couldn’t describe any of them exactly, but you’ve got them all.
+
+      Neither is better. They’re for different jobs, and trouble comes when you use one of them for the other’s job. The surgeon who’s bent over one small vessel may not notice that the patient’s blood pressure is falling. That’s why there’s another person in the room whose whole job is to keep the beam wide.
+
+      **Fear makes it narrow.** People who’ve been threatened with a gun can often describe the gun in detail, and can’t tell you anything about the face behind it. Hurry does the same. In 1972, an aeroplane came down in the Florida Everglades. A small light, the one that shows whether the front wheel is properly down, hadn’t come on. The captain, the first officer and the engineer all bent over that little bulb. While they were working on it, the autopilot was knocked off its setting without anyone noticing, and the plane sank slowly towards the ground, in the dark. A warning sounded, and they didn’t react to it. There was nothing wrong with the plane except the bulb.
+
+      It’s one of the saddest and most useful stories in the study of attention. All of them were experienced, and all of them were working hard. *That* was the trouble. They were all attending to the same thing.
+
+      The lesson that airlines drew from it is a good one for any family or business. When something goes wrong, **decide aloud who’s going to deal with it, and who’s going to go on flying the plane.**
+  - title: "Your eyes tell others where your mind is"
+    body: |
+      Here’s something that you’ve been doing since you were a baby. Look at somebody’s eyes, and you’ll know at once what they’re looking at. If they suddenly look past your shoulder, you’ll turn round. You can’t help it.
+
+      Human eyes are peculiar in this. We have a great deal of white round the coloured part, much more than in most of our relatives among the apes. It makes it very easy to see where a person’s looking, even from across a street. One idea is that it’s an advantage for an animal that lives by working together: my eyes *tell* you what I’m attending to. It’s a suggestion, and not a proven fact, but it’s an attractive one.
+
+      By the end of their first year, babies begin to follow another person’s gaze and to point at things, just in order to share them. “Look! A dog!” There’s nothing to be gained. The child doesn’t want the dog. They want you to *see it with them*. Researchers call it **joint attention**, and a good deal of learning rests on it. If you say “goat” while the two of you are looking at the same goat, the child has a word. If you say it while you’re looking at your phone, they’ve got a noise.
+
+      So attention isn’t only a private matter. It’s one of the first things that people ever share. A teacher who’s lost the eyes of the class has lost the class. A couple who look at the same thing together, even if it’s only a pot on the stove, are doing something that’s older than speech.
+  - title: "When nothing comes in but your thoughts"
+    body: |
+      There’s one rival to everything outside that we haven’t mentioned. You can be reading a page, with your eyes moving faithfully along the lines, and arrive at the bottom to find that you’ve read none of it. You were in last week’s quarrel.
+
+      No one distracted you. There was no buzz and no clown. **Your own mind opened the door from the inside.**
+
+      It happens to everybody and happens a great deal, and it isn’t simply a fault. It’s where plans come from, and sometimes good ideas. We’ll spend some time with it in the third week. For today, there’s just one practical point. You can’t notice the moment when you *leave*. You only notice, sometime later, that you’ve been away. So when you catch yourself, don’t waste time on being cross. *Catching yourself is the skill.* Just come back, find the last line that you remember, and go on from there.
+
+      If it keeps happening on the same page, it’s worth asking why. Often the page is too easy, or too hard, and your mind has gone to look for something of the right size. Sometimes there’s a worry that wants two minutes of your time, and it’s going to go on knocking until it gets them. Give it the two minutes. It’s cheaper.
+  - title: "Doing two things at once"
+    body: |
+      “That’s all very well,” says an invented friend of mine, Chidi, “but I’m good at multitasking. I answer messages in meetings all the time.”
+
+      Let’s look at what Chidi’s doing.
+
+      Some things really can be done together. You can walk and talk. You can fold clothes and listen to a story. In each pair, one of the two has been practised so much that it runs almost by itself, and hardly needs the door.
+
+      But try two things that *both* need the door. Try listening to somebody while reading a message about something else. You can’t. What you do instead is to **switch**. You read half a line, you jump back, you catch the end of a sentence, you jump again. Because it’s quick, it feels like both at once.
+
+      And every switch costs something. When you come back, you have to find your place: *What were we talking about? What was I going to say?* Each time, it’s only a little, perhaps less than a second for simple things and a good deal longer for hard ones. But you pay it twice for every interruption, and you pay in mistakes as well.
+
+      Here’s a small test, and it takes half a minute. Say the letters from A to J in your head as fast as you can. Then count from 1 to 10. That’s easy, perhaps five seconds in all. Now do them *mixed*: A, 1, B, 2, C, 3… up to J, 10. It’s exactly the same twenty things. Notice how slow it is, and how you have to keep hold of two places at once. That’s what a morning with twelve chats open feels like, only you’ve stopped noticing.
+
+      What about people who do it all day? Surely they’ve become experts? In 2009, researchers at Stanford compared people who habitually use many media at once with people who seldom do. When they were tested on switching between tasks, the heavy multitaskers were *worse*. They let more unimportant things in. Later studies have been mixed: some have found the difference and some haven’t. And we can’t tell from this whether the habit weakened their attention, or whether people whose attention wanders are drawn to the habit. But nobody has found what everybody expected, which is that the practice made them *better* at it.
+  - title: "The phone in the car"
+    body: |
+      There’s one place where this isn’t a matter of taste. It kills people.
+
+      In 2001, David Strayer and William Johnston put people in a simple driving simulator and asked them to react to red lights. Some of them were listening to the radio or to a recorded book. They did fine. Some were talking on a phone. **They missed about twice as many of the signals**, and when they did see one, they were slower to react.
+
+      “That’s because they were holding the phone,” you say. That’s what most people think, and in many countries it’s what the law thinks. But some of them were using a hands-free phone, and it made *no difference*. Their hands weren’t the problem. Their eyes were on the road. It was the conversation that had got into the doorway.
+
+      But then why’s it different from talking to somebody who’s sitting next to you? For the same reason as with the clown. Your passenger can see the lorry. They’ll stop talking when the road gets difficult. They might even shout. The person on the phone will go on asking whether you remembered the drinks.
+
+      Studies of real accidents tell the same story. Using a phone while driving goes with about four times the risk of a crash that puts someone in hospital. When people are *texting*, it’s far worse, because then your eyes have left as well. In one study of lorry drivers, texting multiplied the risk of a crash or a near crash by about twenty-three.
+
+      If you’d like to take only one thing from today’s lesson, take this. If somebody rings you and you can hear that they’re driving, say, “Call me when you’ve arrived.” You may have done them a bigger favour than you’ll ever know.
+  - title: "What grabs your attention without asking"
+    body: |
+      So far, I’ve spoken as if you were the one in charge of the door. Often you aren’t.
+
+      Some things walk straight in. **Sudden movement** is one, and so is **a loud noise**. So is anything that looks like **a face**, and above all a pair of eyes that are looking at you. So is **your own name**. So is anything that you’re **afraid of**, or **hungry for**. And so is **anything new**.
+
+      You can see why. For somebody living in the bush, a rustle in the grass was worth more than whatever they happened to be thinking about. A mind that said, “One moment, I’ll just finish this,” didn’t leave many grandchildren. So there are two systems, and they pull against each other. One of them is *you*, choosing: “I’m going to read this page.” The other is *the alarm*, which can take over at any moment, and which doesn’t ask for permission.
+
+      Now look at your phone with this list in your hand. It moves. It makes a noise. It shows faces. It uses your name. It gives you a small reason to worry (“You have 3 unread…”), and there’s always something new. That isn’t an accident. A great many clever people are paid well to know what comes through your door without knocking, and they’re selling the space.
+
+      I don’t say this in order to frighten you, or to tell you to throw your phone in the lagoon. It’s just helpful to know who you’re dealing with. You aren’t weak-willed for looking up when it buzzes. *You were built to look up.* That’s why deciding to “be stronger” works badly, and putting it in another room works well.
+  - title: "The magician’s secret"
+    body: |
+      There’s one group of people who’ve understood all this for centuries, without any laboratory.
+
+      A magician doesn’t need to be quicker than your eye. That’s what they’d like you to believe. What they do is much more elegant. **They decide where you look.** They look at their own left hand, and so do you. They tell a joke, and just as you laugh, the coin moves. They make a large movement, and the small one that matters goes by underneath it. Often the trick takes place in full view. You could have seen it. You were busy.
+
+      Pickpockets use the same knowledge for a less pleasant purpose. Somebody bumps into you on the bus and apologises warmly, holding your arm. You feel the arm. In a crowded motor park, one person asks for directions while another gets to work. Think about how closely it resembles the man with the map.
+
+      And so does a certain kind of argument. “You ask me where the money went. But let me tell you what *his* party did!” It’s a large movement with the left hand. A politician who’s been asked a difficult question will hardly ever refuse to answer it. They’ll answer a more interesting one.
+
+      Once you know it, there’s a question that you can ask in all three cases, and it’s worth having ready. **“What would I be looking at now, if nobody were pointing?”**
+  - title: "The size of the thing doesn’t matter"
+    body: |
+      Before we come to what you can do, let me clear away one last hope. You may be thinking, “I might miss something small. I’d never miss something *important*.”
+
+      But importance is something that you find out *after* you’ve noticed a thing. The door can’t sort by importance, since nobody’s looked at it yet. A gorilla in the middle of a game is as large and as odd as anything could be. In the operating theatre, on the road and in the cockpit, what got missed was the most important thing in the whole room.
+
+      So “I’d have noticed if it were serious” is a sentence to be careful with. It’s what people say about a lump, about a crack in the wall, about a friend who’s become very quiet. You notice what you’re looking for, and what moves, and what’s loud. Many serious things are none of these. They’re slow, and they’re silent. For those, you need something other than a good eye. You need a *day*: a time when you look on purpose, although nothing’s called you.
+  - title: "Looking after the door"
+    body: |
+      Let’s gather up what this can do for you. None of it requires you to become a monk.
+
+      **Decide what the door is for, before you open it.** If you walk into the day without knowing what you want to attend to, there are a thousand others who’ll be happy to decide.
+
+      **Protect a few stretches of time.** You don’t need the whole day. For something that’s hard, such as learning, planning, or a real conversation, take the interruptions *out of the room*. Remember that you pay to leave, and you pay again to come back.
+
+      **Put the easy with the easy.** Folding clothes and a podcast go well together. So do walking and thinking. A difficult book and a group chat don’t.
+
+      **When it matters, look twice, with a different question.** Before you pull out into the road, don’t look for “cars”. Look for “anything that’s moving”, and then once more for a motorcycle. When you check a contract, go through it once for the money and once for the dates. You find what you’re looking for, so make sure that you’ve looked for more than one thing.
+
+      **Use other people’s eyes.** Another person has a door of their own, and theirs is open at a different place. It’s the cheapest instrument there is.
+
+      And here’s a kinder thought to end with. Attention is the most valuable thing that you can give to anybody, because it’s the one thing you really can’t give to two people at once. When you put your phone face down and turn towards somebody, they feel it straight away. They’re right to. You’ve sent three hundred guests and a whole band away, and you’ve kept the door open for one.
+plain:
+  - "What you don’t attend to mostly leaves no trace, even when it goes straight into your eyes or your ears."
+  - "People don’t know how much they miss, because what they’ve missed never comes back to tell them."
+  - "Doing two demanding things at once is really switching between them, and each switch costs time and mistakes."
+  - "A phone conversation takes the driver’s mind off the road, and hands-free doesn’t solve it."
+  - "Some things come in without knocking, such as movement, faces, your name and anything new. Changing the room works better than trying to be strong."
+terms:
+  - { term: "Cocktail party problem", meaning: "Colin Cherry’s name for the puzzle of how we follow one voice among many." }
+  - { term: "Inattentional blindness", meaning: "Not seeing something in plain view because your attention is on something else." }
+  - { term: "Change blindness", meaning: "Failing to notice that something has changed when the change itself was hidden for a moment." }
+  - { term: "Task switching", meaning: "Moving your attention from one job to another and back. It’s what most “multitasking” really is." }
+questions:
+  - { q: "A driver says, “It’s safe, I’m using hands-free.” What would you answer?", a: "The study by Strayer and Johnston found that hands-free was no better. The conversation takes up the attention that the road needs, whatever the hands are doing." }
+  - { q: "Why did people who were walking with a friend notice the clown more often than people on the phone?", a: "A friend has eyes of their own and shares your surroundings. They can see something odd and point it out. The person on the phone can’t see where you are." }
+  - { q: "If you’re not listening to a conversation, how can you hear your name in it?", a: "What you ignore seems to be turned down and not shut off completely. A few things that matter very much to you need very little to get through. Even so, most people in the experiments missed their own name." }
+  - { q: "“I’d certainly have noticed the gorilla.” Why should this person be careful?", a: "Nearly everyone says so, and about half of them miss it. We never hear about the things we’ve missed, so we’ve got no way of feeling how many there are." }
+  - { q: "How is a politician’s change of subject like a magician’s trick?", a: "Both of them guide your attention to something larger or livelier at the very moment when the thing that matters is somewhere else." }
+recall:
+  - { prompt: "What happened to the voice in the ignored ear in Cherry’s experiment?", answer: "People could say that there’d been a voice, and often whether it was a man’s or a woman’s. They couldn’t report the words, and often didn’t notice when the language changed." }
+  - { prompt: "Why does multitasking usually fail with two demanding tasks?", answer: "Both need the same narrow attention, so you switch between them. At each switch you have to find your place again, which costs time and causes mistakes." }

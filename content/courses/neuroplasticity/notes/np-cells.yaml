@@ -1,0 +1,265 @@
+id: np-cells
+week: 1
+day: 2
+title: "The gap"
+question: "How do two cells talk to each other?"
+why: "All of your thoughts, all of your pain and every skill you’ve got pass across a gap that’s far too small to see. Nearly every medicine for the mind works there, and coffee, too. It’s also the place where learning happens. To understand what practice does, you’ve got to have been down there once."
+minutes: 24
+sources: [livewired-book, neuron, action-potential, synapse, loewi, neurotransmitter, cajal, conduction-velocity]
+parts:
+  - title: "The dream"
+    body: |
+      On the night before Easter Sunday in 1921, a man in the Austrian city of Graz woke up with an idea. Otto Loewi was a researcher, and he’d been carrying a question around with him for seventeen years. *How does a nerve tell a muscle what to do?* Is it a spark that jumps across? Or is it a drop of something?
+
+      Now he’d dreamed the answer. He switched on the light, scribbled a few words on a scrap of paper and went back to sleep.
+
+      In the morning, he knew that he’d written down something terribly important. *And he couldn’t read it.* He looked at it the whole day long. He held it up to the light. Nothing. It must have been the longest Sunday of his life.
+
+      The following night, at three o’clock, the dream came back. This time, he didn’t write anything down. He got dressed, went to his laboratory, and by morning, he’d done it.
+
+      That’s how he told it himself, many years later, and he liked telling stories. So don’t take every hour in it for gospel. But the experiment’s real, it’s been repeated many times, and it’s so simple that you could do it at a kitchen table (if you had two frogs and no pity). Before I tell you about it, you’ve got to know what it was that people were arguing about. For that, we’ll have to go down there.
+  - title: "One cell, close up"
+    body: |
+      Picture a tree. A real one, with roots, a trunk and a crown. That’s what most nerve cells look like, more or less.
+
+      At the one end, there are lots of fine branches. They’re the *ears*. Thousands of others knock on them. (They’re called dendrites, from the Greek for tree.)
+
+      In the middle, there’s the thick part, the *body*. It collects everything that’s coming in. Some of the knocks say, “Fire!” Others say, “Stay quiet!” They’re added up. All the time.
+
+      And then there’s one single long cable, and that’s the *mouth* (the axon). At the end, it splits up again and reaches thousands of others.
+
+      Most of them are tiny. But some have cables that you wouldn’t believe. There’s a cell whose body sits at the bottom of your back, and its cable goes all the way *down to your big toe*. A metre long, and it’s one single cell! In a giraffe, there are some of over four metres. If the body of that cell were as big as a football, then the cable would be several kilometres long and about as thick as a finger.
+
+      That’s your whole brain, 86 billion times: **ears, adding up, a mouth.** There isn’t anything else. No cell knows who you are. None of them has ever heard of Lagos. Not one of them can think. And yet you’re thinking.
+  - title: "All or nothing"
+    body: |
+      When does a cell say something? When enough has been collected. There’s a line, and as long as it stays below it, nothing happens. If it goes over the line, then it *fires*. A short electrical pulse goes down the cable, about a thousandth of a second long.
+
+      The nice thing is that it’s **always the same**. There isn’t a quiet one and a loud one. It’s like a light switch, or a sneeze. You can’t half sneeze.
+
+      So how does it say “strong” or “weak”? *By how often.* If somebody touches you lightly, then a cell in your skin fires a few times a second. If they press hard, it’s a hundred times. Always the same click, just faster. It’s like someone knocking on a door: you can hear from the *rhythm* if it’s the neighbour or the police.
+
+      And how fast does it travel? Here comes a surprise. Everybody thinks, “Electricity! As fast as light!” No. In the fastest cables, it’s about 100 metres a second, or a bit more. That’s a racing car. In the slow ones, such as those for dull pain, it’s about **one metre a second**. That’s someone out for a walk.
+
+      You’ve already noticed that yourself! If you stub your toe, then first you feel the *bang*. Then there’s a short pause, in which you think, “Oh no.” *And then comes the pain.* That was the walker.
+  - title: "The argument about the forest"
+    body: |
+      Now for the big quarrel. Around 1890, people had microscopes, but all they saw was tangled felt. An Italian, Camillo Golgi, had found a trick by accident. If you put brain tissue in a certain solution of silver, then a *few* of the cells turn black from top to bottom, and all of the others stay invisible. Nobody really knows to this day why it’s only those few. But suddenly, you could see a single tree in the forest.
+
+      Golgi looked and said, “They’ve all grown together. It’s **one single net**, like the pipes in a house.”
+
+      In Barcelona, there was a Spaniard with the same trick and better eyes. Santiago Ramón y Cajal had been a dreadful boy. When he was eleven, he’d built a cannon and shot a hole in the neighbour’s gate, and he was locked up for it. He’d really wanted to be a painter. His father wouldn’t let him. So he drew cells. For thousands of hours, by lamplight, so beautifully that they hang in museums today.
+
+      And he saw that *they don’t touch*. **Each cell stands alone.** They come very, very close to each other. But there’s a gap.
+
+      In 1906, the two of them were given the Nobel Prize together. They stood on the same stage. Golgi used his speech to explain that Cajal was wrong. *It was with the Italian’s own trick that Cajal had proved it.* The two of them never became friends.
+  - title: "So narrow that nobody saw it"
+    body: |
+      Cajal was right, but nobody saw the gap itself until the 1950s, when there were electron microscopes. It’s about **20 millionths of a millimetre** wide. If you laid several thousand of them side by side, then you’d have the thickness of a hair.
+
+      It’s called a *synapse*, from the Greek for “clasping together”. It’s an odd word for a place where two things **don’t** touch.
+
+      And now you’ve got the question that kept Loewi awake. There’s an electrical pulse racing down the cable. It gets to the end. *And there’s a hole.* What happens then?
+
+      One group said that the spark jumps across, as in a spark plug. They were called the *sparks*. The others said that no, there’s something being poured out, a substance, and it swims over. Those were the *soups*. They quarrelled for thirty years, and quite rudely.
+
+      The sparks had a good argument. It’s so quick! How would soup manage that, in less than a thousandth of a second? The soups had a good one, too. There are medicines and poisons that act *exactly there*. How is a poison supposed to act on a spark?
+
+      You see how a quarrel like that goes on for ever, as long as both of them are only arguing. **What was missing was an experiment that could only turn out one way or the other.** You know that from the first course. And that was what Loewi had dreamed.
+  - title: "Two hearts"
+    body: |
+      A frog’s heart goes on beating for a while if you take it out and put it in salt water. Loewi took two of them.
+
+      With the **first**, the nerve was still attached, the one that slows the heart down. With the **second**, he’d removed it.
+
+      He sent electricity through the nerve of the first one. It beat more slowly. Everybody knew that already.
+
+      *Now he took a little of the water that the first heart was lying in, and dripped it onto the second one.*
+
+      The second heart beat more slowly, too.
+
+      Do you see what that means? Nobody had touched it. It had no nerve. All that it had got was a bit of water. So something must have been *in* the water. **The nerve of the first heart had poured something out.** He called it “vagus stuff”, after the name of the nerve. It was a soup!
+
+      Today, it’s called *acetylcholine*, and it’s in every one of your muscles.
+
+      In 1936, he got the Nobel Prize. Two years after that, the Nazis marched into Austria, and he was a Jew. They came in the night and locked him up. He thought that he’d be killed, and he asked for a postcard and wrote down his latest results on it, so that they’d not be lost. He was only allowed to leave the country after he’d handed over his prize money. *He was 65 by then. He ended up in New York, and began again from the beginning.*
+  - title: "What happens in the gap"
+    body: |
+      So let’s go there. You’re standing at the end of a cable, on the shore, and you’re looking across the water.
+
+      Behind you, there are thousands of little bubbles, and in each of them, there are a few thousand molecules of a substance. A **messenger substance**. They’re lying there and waiting.
+
+      *Now the pulse arrives.* Some of the bubbles drift to the edge, burst, and empty out into the gap. The molecules float across. It’s only a tiny distance, and it takes less than a thousandth of a second.
+
+      On the other side, there are locks in the wall. Each of them only fits a certain molecule, like a key. *Click.* A tiny gate opens, and something flows in that says “Fire!”, or else “Stay quiet!”, depending on what sort of lock it is.
+
+      And then it’s got to be quickly cleared away. Otherwise, it would go on ringing for ever, as if somebody were leaning on the doorbell. So there are little pumps that suck the stuff back up again, and scissors that cut it to pieces.
+
+      That’s it. **Bubbles, gap, locks, pumps.** Whenever you hear about anything that affects the mind, whether it’s a medicine, a drug or a poison, then ask which of the four it’s messing with. It’s nearly always one of them.
+  - title: "Why there’s a gap at all"
+    body: |
+      Isn’t that awfully complicated? Why aren’t they simply soldered together? It’d be much quicker!
+
+      There are some like that, by the way, where the current runs straight through. You’ve got them as well, for instance where many cells have to do something at exactly the same time. The sparks weren’t entirely wrong. But most of them have got a gap, and there’s a good reason for it.
+
+      *You can’t turn a soldered joint up or down.* It’s either there, or it isn’t. If your brain were made of soldered wires, then it’d be finished on the day it was made. It could do what it can, very quickly, and *nothing new, ever*.
+
+      In a gap, on the other hand, there are a hundred little screws. More bubbles, or fewer. More locks on the other side, or fewer. The pumps slower or faster. A bigger area of contact. **Each of these is a place where something can become different without anything having to be rebuilt.**
+
+      You remember what I said yesterday about turning up the volume. *Here’s the knob.*
+
+      So the gap isn’t a design fault. It’s what you pay for being able to learn. A hesitation’s been built in at a hundred thousand billion places in your head. *And you live in those hesitations.*
+  - title: "A few of the messengers"
+    body: |
+      There are probably over a hundred of these substances. You ought to have heard of five of them, so that nobody can fool you with them.
+
+      **Glutamate** is the big “Fire!” Most of the messages in your brain go through it. Without it, there’s no learning.
+
+      **GABA** is the big “Stay quiet!” It’s the brake. *You need it just as much.* Without a brake, everybody starts firing at once, and that’s called a fit.
+
+      **Acetylcholine** you’ve already met, with the muscles. In the head, it’s got to do with being awake and paying attention.
+
+      **Dopamine**‘s got to do with wanting, moving and learning from surprises. It’s not a “happiness hormone”, and we’ll be cleaning up after that rumour in the third week.
+
+      **Serotonin**‘s got to do with mood, sleep, and your gut as well. (Most of what’s in your body isn’t in your head at all. It’s in your belly.)
+
+      And now for the most important thing. *None of these substances “is” a feeling.* There’s no drop of sadness. Dopamine isn’t joy in liquid form. The same molecule says one thing in one place and something quite different in another. It depends on which lock it meets, and who’s behind the door.
+
+      If somebody says to you, “You haven’t got enough serotonin”, then that’s as if you were to say of a sad letter, “There’s not enough ink in it.”
+  - title: "What the coffee’s doing"
+    body: |
+      Let’s try out the four questions: bubbles, gap, locks or pumps?
+
+      **Coffee.** While you’re awake, a substance collects in your brain that says, “Tired.” It fits into its own locks. *Caffeine looks very similar and sits down in the lock, but it doesn’t turn.* It’s like a broken-off key. The tiredness is still there. It’s standing in front of the door and can’t get in. And when the coffee wears off, they all come in at once.
+
+      **Alcohol** strengthens the brake and weakens the accelerator, among a lot of other things. That’s why speech gets slurred first, and then the walking.
+
+      **Many medicines for depression** block the pumps for serotonin, so that it stays in the gap for longer. They do it within hours. *But people only begin to feel better after weeks.* So it can’t be as simple as “more serotonin equals happier”. Something slower must be going on. How it works exactly isn’t known to this day. (That isn’t a reason to stop taking them! They help a lot of people. We just know less about why than the advertisements used to say.)
+
+      **Botox**, the poison from bad tins, cuts through the thing that the bubbles use for emptying themselves. The nerve calls, and nothing comes out. The muscle stays limp. In tiny quantities, people have it injected into their foreheads.
+
+      **Cocaine** blocks the pumps for dopamine.
+
+      All of these are at work in a gap that you could fit several thousand of into a hair.
+  - title: "The adding up"
+    body: |
+      We’ve been acting as if there were only one cell that’s talking to one other. In reality, a cell in your cortex has got **thousands** of them hanging on it, all at the same time. Some are shouting “Fire!”, others “Be quiet!”
+
+      Think of a village meeting with 7,000 people. Everybody’s calling out something. The chief sits in the middle and has only got *one* thing that he can do: ring the bell, or not. So he listens. And not every voice counts the same. There’s old Mama, right next to him. When she says something, then it counts for ten. There’s somebody right at the back, whom you can hardly hear. There’s one whom he hasn’t listened to for years.
+
+      If enough comes together in a short time, then he rings.
+
+      And his bell, together with thousands of others, is just one voice in the *next* meeting.
+
+      **What you know is in how much each voice counts.** It isn’t in the chief. It isn’t in the bell. It’s in the fact that he listens to old Mama, and doesn’t listen to the man by the door. If you were to exchange all of the people for others, and kept these weights, then the village would decide just the same.
+
+      And if you wanted to teach the village something, what would you have to change? Not the people. *Only how much who’s listened to by whom.* That’s tomorrow.
+  - title: "The quiet ones"
+    body: |
+      For a long time, everybody was only interested in the neurons. The other half of the cells were called *glia*, from the Greek for “glue”. Stuffing. The straw around the glasses.
+
+      You learned yesterday that people don’t throw away what they don’t understand quite so quickly any more. So let’s have a look at it.
+
+      One kind wraps the cables in **fat**, like insulating tape. That way, the pulse goes up to a hundred times faster, because it leaps from one gap in the wrapping to the next. If the wrapping’s damaged, as in multiple sclerosis, then messages get stuck. (On Sunday, we’ll see that practice can probably do something with that.)
+
+      Another sort *feeds* the neurons, and clears up after them in the gap. It sits at practically every synapse and is listening in.
+
+      A third is the police and the rubbish collection. It crawls around, looks at everything, and *eats up* contact points that aren’t being used. It really does eat them! In a child’s brain, it’s busy round the clock.
+
+      And it can go wrong, too. If the police get nervous, then they eat too much. Some researchers think that this plays a part in Alzheimer’s. It isn’t settled yet.
+
+      So half of your head consists of cells that people thought were packing material for a hundred years. Whenever somebody says of something, or of somebody, “Oh, they’re only there to fill up the space”, *you may remember the glue*.
+  - title: "When the gap goes wrong"
+    body: |
+      You can see how important something is from what happens when it breaks.
+
+      *Myasthenia* is an illness in which the body, by mistake, attacks the locks on the muscles. The nerve calls, the substance pours out, and there aren’t enough doors. In the morning, somebody can still keep their eyes open. By the evening, the lids droop. The more often they call, the less comes across.
+
+      With *Parkinson’s*, it’s a small group of cells deep down that makes dopamine. They die off, slowly. For years, nobody notices anything, because the others work harder. *When the hand first shakes, more than half of them are already gone.* There’s a medicine from which the brain can make new dopamine, and for a few years, it helps a great deal. People who were as stiff as a board get up and walk.
+
+      *Nerve gas*, like the one used on the underground in Tokyo in 1995, blocks the scissors that are meant to cut up the acetylcholine. The doorbell goes on ringing. All of the muscles cramp, and in the end, so do the ones for breathing. Some insecticides work in the same way, on a smaller scale. **That’s why there’s a skull on the can**, and why nobody should spray a field without gloves and a mask.
+
+      Three quite different misfortunes. One’s got too few locks. One’s got too few bubbles. One’s got no scissors. When people didn’t know about the gap yet, all of these were simply “weak nerves”, or a curse.
+  - title: "Is it like a computer?"
+    body: |
+      You’ll hear it everywhere: “The brain’s a computer.” You had a whole day on that in cognitive science. Now that you’ve been down there, you can say more precisely where it’s right and where it isn’t.
+
+      *It’s right* in that both of them process signals, and that both do it with a yes or no in the middle. The idea of the chief who adds up the voices and rings the bell led to the machines that recognise faces today. They’re called neural networks, and there’s truly something of Cajal in them.
+
+      *It’s wrong* in nearly everything else. In a computer, there’s a place for calculating and a place for storing. In you, it’s **the same place**. The connection that carries the message is also the memory. It’s as if the road from Ibadan to Lagos became better whenever somebody drove along it, and the road itself were the map.
+
+      In a computer, everything’s exact. In you, *it often fails*. At many synapses, the pulse arrives and nothing comes out, in half of all cases or more! It works all the same, because there are so many.
+
+      In a computer, the wiring stays as it is. In you, it’s being changed *by* the calculating.
+
+      And you can switch a computer off and on again. **You’ve been switched on without a break since some time before your birth.**
+  - title: "Why your head isn’t always on fire"
+    body: |
+      Something ought to have been bothering you. Each cell’s shouting at thousands of others, and those are shouting at thousands more. Why doesn’t it swell up until everybody’s screaming?
+
+      Because there’s a brake at every corner. About a fifth of the cells in the cortex do nothing but say, “*Stay quiet.*“ As soon as things get louder somewhere, they get louder, too. All the time, your brain’s balancing on a narrow ridge. On the one side, there’s silence. On the other, there’s the fit. In between, there’s just a strip that you can walk on, and **that’s where thinking happens**.
+
+      And there’s something slower, too, which was only discovered in the 1990s. If a cell hears too much for days on end, then it turns *everything* down a little. If it hears too little, it turns everything up. As in a radio studio, where somebody’s sitting at the desk and sees to it that it never gets too loud or too quiet.
+
+      You know something like that from the ears. After a night in a loud club, the world’s muffled. After a day in silence, you can hear the fridge.
+
+      So your cells don’t only learn. They’ve also got to keep taking care that they *remain able to learn*. Whoever listens to everything at full volume can’t hear anything new any more. That holds for villages, too.
+  - title: "How long is now?"
+    body: |
+      From everything that we’ve had today, something odd follows, and most people have never thought about it.
+
+      *Nothing that you experience is now.* If you see a ball, then the light has to be turned into pulses in your eye. That alone takes about a twentieth of a second. Then on to the back of your head, from one gap to the next. By the time that you “see” the ball, about a tenth of a second has gone by. A ball that somebody’s kicked hard has flown two or three metres on.
+
+      So how do you manage to catch it? **You’re guessing where it is by now.** You had that with seeing. Your brain shows you a forecast, and calls it the present.
+
+      It gets even odder. If you touch your nose and your toe at the same time, then the message from your nose has got a much shorter way to go. It arrives *earlier*. But you feel both at once! Your brain waits a little until everything’s come in, and then it says, “Right, that was all at the same time.”
+
+      A tall person might live a tiny little bit further in the past than a short one. (Eagleman, who wrote the book, likes saying that. It’s half a joke.)
+
+      And what’s it for? So that you know that you’re sitting in the middle of a *building site*. It’s not a window on the world. There are cables, soups and pauses, and somebody’s making a smooth film out of it all.
+  - title: "What this has to do with practising"
+    body: |
+      You wanted to know what practice can change. Now you know *where* to look.
+
+      If you practise something, let’s say a chord on the guitar, then at first, your chief has to listen to an awful lot of voices. Where’s the ring finger? Which string? Does it hurt? It takes time. At each gap, there’s a thousandth of a second. At a hundred gaps one after the other, that’s a tenth.
+
+      After a few hundred times, there are fewer voices, and they count for more. The path’s *shorter*. And it fires more reliably. In the end, you don’t do it any more: *it does it*.
+
+      You can’t speed that up by wanting to. No gap in your head can hear you saying, “Now concentrate!” It only gets what comes: pulse, or no pulse. **It believes what you do, and not what you’ve resolved to do.**
+
+      I think that’s one of the most important sentences in this course. You can read ten books about swimming, and your swimming gaps won’t have heard about it. You can swear to yourself every evening that tomorrow you’ll be patient. *They’ll wait and see.*
+
+      But the other way round’s true as well. You don’t have to believe in it. You can practise in a bad mood, full of doubts, with no talent. If the pulses go across, then they go across. They don’t ask if you were in the mood.
+  - title: "Loewi’s postcard"
+    body: |
+      Let’s go back to him one last time.
+
+      You remember that he asked for a postcard in his cell. He’d been locked up, two of his sons as well, he believed that he was going to be shot, and what was he thinking of? He wanted to write down the result of his last experiment, and he persuaded a guard to post it to a scientific journal. When the card was in the letter box, he later wrote, he felt *an indescribable relief*. The thing wouldn’t be lost.
+
+      I find that a wonderful picture for what we’ve been talking about today. A man in the dark, who’s got one small message, and there’s a gap. He doesn’t know if there’s anybody on the other side. He can’t get across himself. *He pours something out and hopes that it’ll find a lock.*
+
+      That’s what every one of your cells does, all day long. And if you think about it, it’s what we do as well. You say something to somebody. It’s only air. You don’t know what it opens in them. Between two people, there’s always a gap, too, and there’s no soldering it.
+
+      It got there, by the way. They let him go, and he lived for another 23 years.
+
+      Tomorrow, we’ll look at how it is that one gap learns to listen better to another. It begins with a sentence that was written in 1949, it goes on with a sea slug, and at the end, it’ll be clear why cramming the night before doesn’t work.
+plain:
+  - "Nerve cells don’t touch. Between them there’s a gap, and the message crosses it as a chemical substance."
+  - "A cell either fires or it doesn’t. It says how strong something is by how often it fires."
+  - "The gap’s slow and unreliable, but it can be adjusted. That’s why you can learn."
+  - "What you know is in how much each connection counts, and not in the cells themselves."
+  - "Your brain goes by what you do, and not by what you’ve resolved to do."
+terms:
+  - { term: "Synapse", meaning: "The tiny gap between two nerve cells, across which a message is passed on by a chemical substance." }
+  - { term: "Neurotransmitter", meaning: "A messenger substance that’s poured out into the gap, such as glutamate or dopamine." }
+  - { term: "Axon", meaning: "The long cable along which a nerve cell sends its message." }
+  - { term: "Glia", meaning: "The cells in the brain that aren’t neurons. They feed, insulate, clean up and take part in learning." }
+questions:
+  - { q: "How did Loewi show that nerves use a substance and not a spark?", a: "He made one frog’s heart slow down through its nerve and dripped the water from around it onto a second heart. That one slowed down too, so there had to be a substance in the water." }
+  - { q: "You stub your toe and feel the bang before the pain. Why?", a: "The two messages travel along different cables. The one for touch goes many times faster than the one for dull pain." }
+  - { q: "Why is it an advantage that cells aren’t soldered together?", a: "In a gap, there’s a lot that can be turned up or down without rebuilding anything. A fixed wire couldn’t learn." }
+  - { q: "What does caffeine do?", a: "It sits in the locks meant for the substance that says you’re tired. The tiredness isn’t gone, it only can’t get in." }
+  - { q: "What’s wrong with saying, “Dopamine is happiness”?", a: "No substance is a feeling. The same one does different things in different places, depending on which locks it meets." }
+recall:
+  - { prompt: "What did Golgi and Cajal argue about?", answer: "Whether the brain is one connected net, as Golgi said, or made up of separate cells, as Cajal said. Cajal was right." }
+  - { prompt: "Name the four places in the gap where medicines and drugs do their work.", answer: "The bubbles that empty themselves, the gap, the locks on the other side, and the pumps that clear up." }

@@ -1,0 +1,267 @@
+id: st-bigdata
+week: 3
+day: 6
+title: "The machine that learned from us"
+question: "What changes when there’s data about everything?"
+why: "Your phone, your bank, your search engine: everywhere, something’s being counted, and everywhere, something’s being decided on the strength of it. It’s the same statistics as in the last three weeks, only much bigger and much quieter. Today it’s about what it can do, how it goes wrong, and which questions you’re entitled to ask."
+minutes: 23
+sources: [art-of-statistics-book, lazer-2014, google-flu-trends, obermeyer-2019, compas, algorithmic-bias, benfords-law, german-tank-problem, gender-shades, target-pregnancy, eye-screening]
+parts:
+  - title: "The numbers on the tanks"
+    body: |
+      Let’s begin with very *little* data, so that you can see what it’s all about.
+
+      In the Second World War, the Allies wanted to know how many tanks Germany was making each month. Spies counted, prisoners were questioned, and they arrived at about **1,400 a month**. That was frightening.
+
+      A few statisticians took another route. Now and then, a tank was captured. And the Germans are an orderly people: *every one of them had a serial number*. On the gearbox, on the chassis, on the wheels, neatly one after the other.
+
+      Suppose you’ve captured four, with the numbers 19, 40, 42 and 60. How many are there altogether? At least 60, that’s clear. But it’d be odd if you’d caught the very last one. So you add a bit: about as much as the average gap between the numbers. 60 divided by 4 is 15, less 1. So, **about 74**.
+
+      It’s that simple. With a handful of numbers, they arrived at *246 a month*.
+
+      After the war, somebody looked it up in the German files. It had really been **245 a month**. The statisticians had been almost exactly right, and the spies had been out by more than five times.
+
+      What do you learn from it? *It’s not a matter of how much data you’ve got. It’s a matter of whether you know how it came about.* Hold on to that. Today, we’re going to see it from the other side.
+  - title: "Google and the flu"
+    body: |
+      In 2008, Google presented something that amazed the world. The authorities took one or two weeks to know how many people had the flu, since doctors first had to report it. Google could do it **in a day**. How? When people are ill, they search for “fever” and “sore throat”. They’d compared 50 million search terms with the flu of the past few years, and picked out the 45 that went along with it best.
+
+      It was in the most famous scientific journal. A new age! *You didn’t need to understand anything any more. You only needed enough data.*
+
+      Then came the winter of 2012. Google announced *twice* as much flu as there really was. Researchers looked back. In **100 out of 108 weeks**, the machine had been too high. Soon after that, it was switched off without much fuss.
+
+      What had gone wrong? You can say it yourself. *You* look through 50 million search terms and pick the best 45. It’s the barn in Texas, with 50 million holes! In the beginning, terms had got in that had to do with **school basketball**, because the basketball season’s in the winter, too.
+
+      And then the world changed. Google rebuilt its own search so that it suggested illnesses. The newspapers were writing about flu, and healthy people were searching for it. The machine had never learned what flu *is*. It had only learned what people were typing in the winters before.
+  - title: "How a machine learns"
+    body: |
+      “Artificial intelligence”, “algorithm”, “it’s learned that by itself”. Let’s take the fog out of it. At its heart, it’s something that you’ve been doing for three weeks.
+
+      An **algorithm** is a recipe. “If it’s raining, take an umbrella” is one.
+
+      In the old days, a person wrote the recipe. Now they often do it differently. You show the machine thousands of old cases, together with how they turned out. A hundred thousand loans: who paid back, and who didn’t? The machine looks for what went together with it. Income, address, how long somebody’s had the same phone number. *It turns the screws until its answers fit the old cases as well as possible.* That’s called training. After that, you give it a new person, and it says, “73 per cent.”
+
+      That’s all. It’s a gigantic, very clever way of finding out what goes together with what.
+
+      So you know its weak points, for you’ve had a whole course about them.
+
+      It doesn’t know **why**. It only knows “together”.
+      It only knows **the people it was shown**.
+      It’ll learn the **accidents** as well, if you let it.
+      It assumes that **tomorrow will be like yesterday**.
+      And it aims at exactly **the number that it was given**. *Tails.*
+
+      Whatever goes wrong with these machines is nearly always one of the five.
+  - title: "The clinic that counted money"
+    body: |
+      In America, hospitals wanted to help the sickest patients before things got really bad. They’d get their own nurse and more appointments. Whom do you choose? There was software for that, and something of the kind was used for about **200 million people** a year.
+
+      Researchers looked inside it. They found something that shocked them. If a black patient and a white one had been given the *same* score by the machine, then the black patient was on average **a good deal sicker**. Among those who were given the extra help, 17.7 per cent were black. It ought to have been **46.5**.
+
+      Was there racism built into it? Nobody had told the machine who was black. It hadn’t even been given that piece of information.
+
+      The mistake was in the question. “How ill will this person be?” is hard to measure. So they’d taken something that was already in the computer: *how much money will this person cost?* It sounds almost the same. Whoever’s sicker costs more.
+
+      But if you’re poor, or live far away, or aren’t taken seriously by doctors, then **less money’s been spent on you**, although you’re just as ill. The machine had learned that very precisely. “This patient’s cheap. So he’ll be healthy.”
+
+      It hadn’t made a mistake in the calculation. *It gave a perfect answer to the wrong question.* When the researchers changed what it was aiming at, most of it was gone.
+  - title: "Is it really what I wanted to know?"
+    body: |
+      Let’s stay for a moment with the thing that had gone wrong there, for it’s the most common mistake of all, and it’s got nothing to do with computers.
+
+      There’s something that you’d like to know, and it’s hard to measure. So you take something that’s *close to it* and easy to get. That’s called a **proxy**, a stand-in. We all do it, all day long.
+
+      You’d like to know if somebody’s *intelligent*. You listen to how they speak English.
+      You’d like to know if a hospital’s *good*. You look at whether the floor’s shiny.
+      You’d like to know if an employee’s *hard-working*. You look at who’s still there at seven in the evening.
+      You’d like to know if a book’s *important*. You look at how many copies it’s sold.
+
+      There’s something in each of them. That’s what’s so seductive about it. A stand-in’s right most of the time. But it’s wrong **in a certain direction**, and it’s nearly always the same people who pay for it: those who speak differently, those who’ve got to fetch their children at five, those who’ve got no money for a shiny floor.
+
+      So whenever a number’s lying in front of you, ask: “What did they *really* want to know? And who looks bad with this stand-in although they aren’t?” It’s a question for two minutes. With the software in the clinics, millions of people would’ve been spared something if somebody had asked it at the very first meeting.
+  - title: "Yesterday, cast in concrete"
+    body: |
+      A big company wanted to stop having to read a mountain of applications. So it had a machine trained. “Look at whom we’ve hired over the last ten years, and find more like that.” It was tidy, quick and neutral.
+
+      In the last ten years, they’d mostly hired *men*. The machine learned it. It marked down CVs with the word “women’s” in them, as in “captain of the women’s chess club”. They tried to repair it. Then they gave it up. That was Amazon, and it was in the newspapers in 2018.
+
+      It’s important that you see what’s happened there. **The machine isn’t biased. It’s *obedient*.** It was asked, “How did we do it?” And it answered, “Like this.”
+
+      People hope that machines will be fairer than we are, because they haven’t got any feelings. But they learn from *us*. If the police have been driving through a certain part of town every day for thirty years, then more’s been written down there. The machine learns, “There’s a lot of crime there”, and sends the police there. They find more. It’s written down. *The machine’s been proved right.*
+
+      It’s a snake that eats its own tail, and at every bite, it says, “The data shows…”
+
+      A person who’s prejudiced can be asked about it. They can be ashamed of themselves. They retire at some point. **A rule in a machine applies to a million people at the same time, never gets tired, and has got an answer to everything: “It’s been calculated.”**
+  - title: "Two kinds of fair"
+    body: |
+      In parts of America, judges are shown a score. “How likely is it that this man will commit a crime again?” The programme’s called COMPAS. In 2016, journalists from ProPublica looked into it.
+
+      They found this. Among those who did **not** commit another crime later on, black people had been wrongly classed as dangerous *almost twice as often* as white people. “It’s racist!”
+
+      The company answered. “That’s not right. When our programme says ‘seven out of ten’, then *just as many* black people as white people with that score commit another crime. It treats everybody the same!”
+
+      You’d think that one of them had to be lying. Neither was. *Both of the sentences were correct.*
+
+      Researchers then showed something that one has to think about for a while. If two groups differ in how often something happens (for whatever reason, and that may be a deeply unjust one), then **you can’t be fair in both ways at the same time**. It’s mathematically impossible. You’ve got to choose.
+
+      So “Is the machine fair?” isn’t a question for engineers. It’s a question for all of us. *What do we mean by it?* That the score means the same for everybody? Or that innocent people are hit equally often everywhere?
+
+      The machine didn’t create that quarrel. Judges had the same problem, for centuries. **It’s only that before, nobody had to write it down.**
+  - title: "The faces that it didn’t know"
+    body: |
+      Joy Buolamwini, a young researcher with roots in Ghana, was working with a programme that recognises faces. It didn’t recognise *hers*. When she put on a white mask, it worked.
+
+      She wanted to know more, and together with Timnit Gebru, she tested the programmes of big companies. The question was a simple one: is it a man or a woman? With **light-skinned men**, they were wrong in less than 1 per cent of cases. With **dark-skinned women**, in up to *a third*.
+
+      “Our programme’s over 90 per cent accurate”, the companies had said. That was right. On average. You remember the first week.
+
+      What was behind it? The spoon! In the photographs that the machines had learned from, there were mostly light-skinned men. *They were photos of the people who’d happened to be lying around.*
+
+      After it was published, the companies improved it. That’s good news, and it shows something: it *hadn’t* been a law of nature. It was just that nobody had looked at it who’d have noticed.
+
+      But think ahead. In several cases, the police in America have arrested innocent people because a machine had said, “That’s him.” Nearly all of those that became known were black. And every time, somebody could’ve made one phone call. *They believed the machine more than the man standing in front of them.*
+  - title: "What they know about you"
+    body: |
+      You buy unscented soap. A certain vitamin. A big bag. Each of them means nothing. But if a shop’s got millions of customers, then it can see that women who buy *these three together* often buy nappies seven months later.
+
+      An American chain is said to have calculated that. There’s a well-known story: a father came in, furious. “You’re sending my daughter coupons for baby clothes! She’s still at school!” Some days later, he apologised. There’d been something going on in his house that he hadn’t known about.
+
+      (It’s been told a thousand times. How much of it happened just like that is something that nobody’s been able to check. The calculation’s real enough.)
+
+      It shows you something new, all the same. In the past, your secrets were what you *told* somebody. Now they’re what somebody **works out** from things that you didn’t think were secrets. When you charge your phone. How fast you scroll. Which photo you stay on for half a second longer.
+
+      You can hardly prevent it altogether. But you can know two things. *First*, whatever’s free is being paid for in this way. *Secondly*, they don’t know *you*. They know “people who are like you”, and they’ve got a guess with a cloud round it. Sometimes they’re frighteningly right. **And sometimes, for a whole year, they’ll be offering you walking sticks because you once bought one for your grandmother.**
+  - title: "The number that starts with a one"
+    body: |
+      Now for something beautiful, before it gets too gloomy.
+
+      Take any long list of numbers from real life: the populations of towns, rivers in kilometres, bills, prices of shares. And look only at the **first digit**. How often’s it a 1? How often a 9?
+
+      You’d think that each comes up equally often, so about 11 per cent of the time.
+
+      No. A **1** is at the front in about *30 per cent* of cases. A 2, in about 18. A 9, in fewer than 5!
+
+      It’s called *Benford’s law*. In 1881, an astronomer noticed it because in the books with the tables of logarithms, the first pages were much dirtier than the last ones. People were always looking up numbers beginning with 1.
+
+      Why? Think of something that’s growing. In order to get from 1,000 to 2,000, it’s got to **double**. From 8,000 to 9,000, it’s only got to grow by an eighth. So it stays with the 1 for a long time, and it rushes past the 8.
+
+      And what use is that? *People who make up numbers don’t know it.* They spread the digits evenly, for that seems more “random” to them. Tax inspectors and accountants use it as a first glance. If the bills in a firm begin with a 7 or an 8 too often, then somebody takes a closer look.
+
+      But careful! It’s a lamp, and not a verdict. With body height, telephone numbers or prices such as 999, it doesn’t hold. After elections, people like to use it to “prove” fraud, and experts have warned about that many times. It doesn’t work well there.
+  - title: "The machine that can talk"
+    body: |
+      And what about the programs that you can chat with? They write poems, explain fractions to you and do your homework. Is that still statistics?
+
+      At bottom, yes. They’ve been shown an unimaginable amount of text, and they learned from it *what usually comes next*. “The capital of Nigeria is…” After that, “Abuja” is very likely. A great deal more has been built on top of it, and what comes out at the end is so good that it still amazes the people who made it. How much of it is understanding is something that they argue about themselves. You had that with the Chinese room.
+
+      For you, something quite practical follows. A machine like that has learned what a *good answer sounds like*. Usually, a good answer’s also a correct one. But not always! If it doesn’t know something, then it sometimes makes something up, **and it sounds exactly the same**. Names, dates, books that don’t exist, all in the same friendly and confident tone.
+
+      With a person, you hear it if they’re swimming. Their voice changes. *Here, there’s no voice that changes.*
+
+      So use it as you’d use a very well-read friend who can’t say “I don’t know” often enough. Wonderful for ideas, for explaining, for a first draft and for asking stupid questions at midnight. And as soon as something depends on it, such as money, health, a quotation or a law, then look it up where somebody’s put their name to it.
+  - title: "More isn’t better"
+    body: |
+      “The more data, the better.” It’s *the* sentence of our time. You already know why it isn’t right. Let’s put it together once.
+
+      *More of the wrong people* makes you more sure of the wrong answer. (The Literary Digest.)
+
+      *More things for each person* means more false hits. (The barn.) If you’ve got 10,000 pieces of information about each customer, then by pure chance, 500 of them will have “something to do” with whether they buy.
+
+      *More data doesn’t tell you what’s a cause.* A machine can know that people with ashtrays get lung cancer. If you take away the ashtrays, nobody gets any healthier.
+
+      And there’s a new one. With a lot of data, **everything becomes “significant”**. With ten million customers, a difference of a hundredth of a per cent is “highly significant”. The boring lawyer’s lost his voice. So you *only* have the one question left: *how big is it?*
+
+      What does big data do wonderfully, then? It’s excellent when it’s about recognising something that’s always the same, and when you can check at once if it was right. Letters on an envelope. A growth on an X-ray. Which word’s coming next. A dodgy payment at three in the morning in a foreign country.
+
+      It’s bad when it’s about *people’s futures*, when the world’s changing, and when nobody ever gets told if it was wrong. **Nobody ever finds out whether the man who wasn’t given the loan would’ve paid it back.**
+  - title: "The loan that was turned down"
+    body: |
+      Let’s look at that last sentence once more, for there’s something in it that’s hard to see.
+
+      A bank trains its machine with its old customers. Who paid back? But it only knows that about those **who’d been given a loan**. About the ones who’d been turned down, it knows nothing. *They’re the planes that didn’t come back.*
+
+      So the machine says about a market trader without a pay slip, “Risky. We’ve hardly got any like that who’ve paid back.” Of course not! You’ve hardly got any *at all*.
+
+      She doesn’t get any money. So there’s still no example. So the next one doesn’t get any, either. The machine’s never found out that it was wrong. Every evening, it reports, “Hit rate, 96 per cent.”
+
+      How do you get out of it? With something brave and very simple. *Every now and then, you give a loan to somebody whom the machine’s turned down.* A few, by lot. You’ll lose something on it. That’s the price for **finding out if you’re fooling yourself**.
+
+      It’s exactly what you know from people. Whoever’s never spoken to those people “knows” what they’re like. Whoever’s never hired anyone from there “knows” that they can’t do it. The numbers prove it, every day. *You’ve got to let somebody in now and then in order to know if your door’s in the right place.*
+
+      In Bangladesh, a professor lent poor women money that no bank would’ve given them, and nearly all of them paid it back. He had no better data. He’d only tried the door.
+  - title: "What a machine can do for you"
+    body: |
+      I don’t want you to go out of here with your phone at arm’s length. These things are fantastic where they fit.
+
+      Eye doctors in India train machines to find a disease in a photo of the back of the eye that makes people with diabetes go blind. In a village without any specialists, *a nurse with a camera* can do it. A programme listens to a cough. Another warns farmers of a pest on the maize leaf. Your bank calls because somebody in another country’s shopping with your card. You’re reading a text in a language that you don’t speak.
+
+      In such cases, the machine isn’t competing with a good doctor. It’s competing with **nobody at all**. That’s an important difference! “Is it as good as an expert?” is the right question in a big city. “*Is it better than what these people have got now?*“ is the right one in the village.
+
+      But just there, you’ve got to look twice. Was it trained with eyes like *these*? With this camera? With this light? One such system worked perfectly in the laboratory, and in real clinics in Thailand, it refused to judge about a fifth of the photos, because the light in the room was poor. The nurses had to send people away who’d travelled for half a day.
+
+      It wasn’t the machine that was stupid. **Nobody had sat in the waiting room beforehand.**
+  - title: "Who has to explain?"
+    body: |
+      A letter comes. “Your application has been rejected.” You ring up. “Why?” “*That’s what the system says.*“
+
+      It’s one of the most important sentences of your lifetime, and you shouldn’t put up with it.
+
+      A decision about people needs a **reason** that you can understand and argue with. “Because you’ve had three late payments.” Then you can say, “One of them was the bank’s mistake. Here’s the receipt.” With “The system says 41”, you can’t say anything. You’re standing in front of a wall.
+
+      Some of these machines are so complicated that even those who built them can’t say why it was 41. That may be all right for which film you’ll be offered. It isn’t for prison, a loan, a job, or an operation.
+
+      In Europe, there are laws about that by now, and Nigeria’s had a data protection law since 2023, too. You’ve got a right in many cases to know what’s stored about you, and to have a *person* look at an important decision. Hardly anybody asks for it.
+
+      So here’s what you can say. “I’d like a person to look at this.” “What information was it based on?” “How often is this system wrong, *and about whom?*“
+
+      They may not have an answer. **But then they’ve noticed that they haven’t got one.** That’s often how something begins to get better: not with a law, but with somebody at a counter who goes to the boss in the evening and says, “A customer asked me something today, and I couldn’t tell them.”
+  - title: "Seven questions for any machine"
+    body: |
+      If you ever have to decide something about a system like that, for your firm, your school or your clinic, then ask these. You don’t have to understand anything about computers.
+
+      1. **What exactly is it aiming at?** Is that what we want, or is it only a tail?
+      2. **Whom did it learn from?** Are there people like ours among them?
+      3. **How often is it wrong? And is it wrong equally often about everyone?**
+      4. **What happens to somebody about whom it’s wrong?** Do they notice? Can they object?
+      5. **How do *we* find out that it’s wrong?** Does it ever get told?
+      6. **Is it better than what we’ve got now?** And than the simple rule?
+      7. **Who’s responsible?** With a name.
+
+      With the seventh, you’ll often hear, “Well, the system…” A system can’t be responsible for anything. It can’t lie awake at night.
+
+      And there’s a question before all of these. *Should there be a number here at all?* There are things that get better when you count them, and there are others that die of it. How often the children cough, please count. How much a grandmother’s worth, no.
+
+      You’ve got the right to ask these. You’ve got it even though you’re not an engineer. **Perhaps you’ve got it precisely because you’re not one.**
+  - title: "In the hall with the 64,000"
+    body: |
+      Let’s go back to Richardson’s dream. The gigantic round hall. 64,000 people, each of them calculating for their own small patch, and in the middle, somebody with a lamp.
+
+      It’s been built now. Only there’s nobody sitting in it any more. It calculates by itself, and it no longer calculates air. It calculates *us*. Every patch is a person. What will she buy? Whom will she vote for? Will he stay? Will he pay?
+
+      And there’s one more difference. In Richardson’s hall, everybody knew what was being calculated. **It was the weather, and it was for everyone.**
+
+      I sometimes imagine how he’d walk through it today, a tall old gentleman with a hat. He’d be delighted. He’d have a hundred questions. He’d say what a pity it is that nobody writes poems about it. And then, I think, he’d stop, and he’d ask what he asked himself back then, when the men came from the army. *“What’s it being used for?”*
+
+      You aren’t sitting at a desk in this hall. But you’re not merely a patch, either. You’re somebody who’s learned over three weeks how this thing works, what it can do and where it gets it wrong. *There aren’t so many of those.*
+
+      Tomorrow’s the last day. There won’t be anything new. We’ll take **one single number**, one from the newspaper, and we’ll go with it from the beginning to the end, with everything that you’ve got.
+plain:
+  - "How data came about matters more than how much there is. A few serial numbers beat a whole army of spies."
+  - "A learning machine finds what goes together in old cases. It doesn’t know why, and it assumes that tomorrow will be like yesterday."
+  - "Check what it’s aiming at. A perfect answer to the wrong question can harm millions."
+  - "An average hit rate can hide the fact that it fails for some people far more often."
+  - "When a machine decides about people, they need a reason, a way to object, and somebody who’s responsible."
+terms:
+  - { term: "Algorithm", meaning: "A recipe, a fixed series of steps that leads from something you put in to an answer." }
+  - { term: "Machine learning", meaning: "Letting a program find patterns in many old cases instead of writing the rules by hand." }
+  - { term: "Proxy", meaning: "Something easy to measure that stands in for what you really want to know." }
+  - { term: "Benford’s law", meaning: "In many long lists of real numbers, about 30 per cent start with a 1, and fewer than 5 per cent with a 9." }
+questions:
+  - { q: "Why did Google’s flu machine go wrong although it had so much data?", a: "It had picked search terms out of millions that happened to go along with flu. When people’s searches and the search engine itself changed, the pattern no longer held." }
+  - { q: "Nobody had told the clinic’s program who was black. How could it treat black patients worse all the same?", a: "It was aiming at costs and not at illness. Less money had been spent on black patients who were just as ill, so it thought they were healthier." }
+  - { q: "“The program’s right in 96 per cent of cases.” What else do you want to know?", a: "Whether it’s wrong equally often about everyone, what happens to those it’s wrong about, and whether it ever finds out that it was wrong." }
+  - { q: "A bank’s machine hardly ever gives loans to market traders and is proud of how well it does. What’s the catch?", a: "It never learns if those it turned down would have paid back. It could only find out by lending to a few of them." }
+  - { q: "Why is Benford’s law a lamp and not a verdict?", a: "Many honest lists don’t follow it, such as heights or prices set at 999. It only shows where a closer look might be worth it." }
+recall:
+  - { prompt: "How did the statisticians estimate the number of German tanks?", answer: "From the serial numbers on captured tanks. They took the highest one and added about the average gap between the numbers." }
+  - { prompt: "What two kinds of fairness couldn’t both be had with the score for the judges?", answer: "That a score means the same for every group, and that innocent people in every group are wrongly classed as dangerous equally often." }

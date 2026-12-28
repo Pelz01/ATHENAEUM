@@ -4,8 +4,8 @@ day: 4
 title: The same idea in new clothes
 question: Can my understanding survive a change of subject?
 why: "An idea is much more valuable when you can use it far from the place where you learned it. Most people can't, and it isn't because they're slow. Today you'll see why, and how to get better at it."
-minutes: 22
-sources: [gick-holyoak-1983, transfer-learning]
+minutes: 27
+sources: [gick-holyoak-1983, transfer-learning, worked-example]
 parts:
   - title: The doctor and the tumour
     body: |
@@ -196,6 +196,57 @@ parts:
       4. **When you're stuck, change the question.** In place of “What do I know about this subject?”, ask, “Where have I seen this *shape* before? Something strong that can't go straight in. Something that comes too late. Something that reacts slowly.”
 
       You've noticed, perhaps, that these notes have been doing this to you. Each idea came with one main story and then three or four others from different parts of life. That's the reason they're here. If you skip the extra examples because you've “already got it”, you're skipping the part that makes it travel.
+  - title: When you're new, study the answer first
+    body: |
+      There's a question that we've skipped. All of this advice is about ideas that you already have. What about the beginning, when you're new to something and can't see any structure at all?
+
+      The usual advice is to try hard by yourself. “Struggle with it. It's good for you.” Sometimes that's right. But for a real beginner, there's something better.
+
+      In the 1980s, John Sweller and Graham Cooper worked with students who were learning algebra. Some of them were given problems to solve, in the ordinary way. Others were given problems that had *already been solved*, step by step, and were asked to study them. Those who'd studied the finished examples did better afterwards than those who'd spent the time solving. This has been found many times since, and it's called the **worked-example effect**.
+
+      It sounds like laziness being rewarded. Why would it work?
+
+      Think of your first day in a strange city. You're trying to find an address, watch the traffic, hold your bag and read signs in an unfamiliar style. You arrive, and somebody asks, “What did you think of the old market?” You walked straight through it, and you didn't see it. Every bit of your attention was used up in *not getting lost*.
+
+      A beginner with a problem is in the same position. All of their attention goes into “What do I do now? Is this allowed? Where was I?” There's nothing left over for noticing the shape. With a finished example, somebody else is driving, and you can look out of the window.
+  - title: How to look at a finished example
+    body: |
+      It only helps if you look properly. If you let your eyes slide down the page and nod, you'll get the feeling of knowing and nothing else. Here's how it might go, with a sum that catches many people in business.
+
+      *Bola buys a bag for ₦8,000. She wants 20% of her selling price to be profit. What should she charge?*
+
+      Most people work out 20% of 8,000, which is 1,600, and say ₦9,600. Here's the finished solution.
+
+      1. If 20% of the selling price is profit, then the other 80% has to pay for the bag.
+      2. So 80% of the price is ₦8,000.
+      3. So the price is 8,000 ÷ 0.8, which is ₦10,000.
+      4. Check it: 20% of ₦10,000 is ₦2,000, and ₦10,000 less ₦2,000 is ₦8,000. Good.
+
+      Don't move on yet. Stop at each step and ask, **“Why is this step here, and what would have happened without it?”** Without step 1, we'd have taken 20% of the wrong thing. That's the whole trap. The question said 20% *of the selling price*, and people take 20% *of the cost*. With a price of ₦9,600, her profit is ₦1,600, and that's less than 17% of what she charged.
+
+      Now a second example. *A dress costs ₦8,000 in a sale, after 20% was taken off. What did it cost before?*
+
+      It has nothing to do with profit or bags. But look: 20% of the *old* price was taken away, so 80% of the old price is left, and that's ₦8,000. The old price was ₦10,000. **It's the same sum.** Once more, the trap is to add 20% to 8,000.
+
+      Put the two side by side, as the students did with the general and the firefighters, and say what they share without mentioning bags or dresses. *A percentage is always a percentage of something, so find out of what.* You've now got something that will work on taxes, on commissions, on a politician who says that crime has fallen by half, and on a phone that's “50% faster”. Than what?
+  - title: Then take the help away
+    body: |
+      There's an important second half to this story. The effect *turns round*.
+
+      As people get better, finished examples help them less and less. In several studies, those who already knew the subject did *worse* with worked examples than without them. Researchers call it the **expertise reversal effect**. If you already know how to drive, somebody who explains the clutch to you is only in the way.
+
+      So the best way to study changes as you go. It moves roughly like this.
+
+      1. **At the very beginning, study finished examples.** Two or three at least, and as different from each other as you can find.
+      2. **Then cover the last step** and do it yourself. After that, cover the last two.
+      3. **Then do the whole thing alone,** and compare it with a good answer.
+      4. **Then mix it with other kinds of problem,** so that nobody is telling you which tool to use.
+
+      You'll recognise it from every good workshop in the world. First the apprentice watches. Then she sews the hem on a jacket that the master has made. Then she does the sleeves. One day she does the whole jacket. Nobody hands a girl a pair of scissors on the first morning and says, “Struggle. It's good for you.”
+
+      And there are two ways of going wrong, one on each side. **Some people never stop watching.** They've seen forty hours of videos on photography, and they've got eleven pictures. They're comfortable, and they stopped learning thirty-five hours ago. **Others won't watch at all.** They're proud, they want to find it out for themselves, and they spend a year discovering what somebody could have shown them on a Tuesday.
+
+      A good question to ask yourself now and then is, “Do I still need the help that I'm using?” If you know what's coming before they show you, it's time to cover up the next step.
   - title: What this means for the rest of your studies
     body: |
       There's a bigger point here, and it's the reason why one person would study many subjects.
@@ -213,11 +264,13 @@ plain:
   - "To make an idea travel, compare two very different examples and say what they share without naming either."
   - "Four to keep: costs that rise like stairs, enough that comes too late, the slow shower, and the slowest step that sets the pace."
   - "Every comparison breaks somewhere. Check that it holds in the parts that do the work."
+  - "When you're new, study finished examples first and ask what each step is for. Then take the help away, a step at a time."
 terms:
   - { term: Transfer, meaning: "Using something you learned in one situation in a different one." }
   - { term: Structure, meaning: "How the parts of a situation are related, whatever the situation happens to be about." }
   - { term: Analogy, meaning: "A comparison that says two different things work in the same way." }
   - { term: Fixed cost, meaning: "A cost you pay however much you sell, such as rent." }
+  - { term: Worked example, meaning: "A problem that's already been solved step by step, so that you can study how it was done." }
 questions:
   - q: The students had read the story of the general minutes earlier. Why did most of them fail to use it on the tumour problem?
     a: "They had stored it as a story about war, and the problem was about medicine. Nothing on the surface linked the two. When they were told that the story might help, most of them could use it, so the trouble was in noticing."
@@ -227,6 +280,9 @@ questions:
     a: "The slow shower. Customers need time to notice the new hours, so what you see now may still be the result of the old ones. Work out how long it should take to show before you change something else."
   - q: What makes two examples better than one for learning an idea that travels?
     a: "With one example, you can't tell which details matter. When a second one has the same idea and different objects, the details that don't matter fall away and the structure is left."
+  - q: "After a 25% discount, a phone costs ₦150,000. What did it cost before, and where's the trap?"
+    a: "It cost ₦200,000. What's left is 75% of the old price, and 150,000 ÷ 0.75 is 200,000. The trap is to add 25% to 150,000, which takes the percentage of the wrong amount."
 recall:
   - { prompt: "What happened in the tumour experiment when people were, and weren't, told that the story might help?", answer: "About 75 in 100 solved it when told that the story might help, about 30 in 100 when not told, and fewer than 10 in 100 without the story. Most people had the idea and didn't notice." }
   - { prompt: "What are the surface and the structure of a situation?", answer: "The surface is what it's about: the people, objects and place. The structure is how the parts are related. Ideas travel when you store them by structure." }
+  - { prompt: "What helps a beginner more than struggling with problems, and when does it stop helping?", answer: "Studying finished, step-by-step examples. As you get better they help less, and can even get in the way, so take the help away bit by bit." }

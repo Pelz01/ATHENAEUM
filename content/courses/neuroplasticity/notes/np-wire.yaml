@@ -1,0 +1,278 @@
+id: np-wire
+week: 1
+day: 3
+title: "Fire together, wire together"
+question: "What happens in there when you learn something?"
+why: "Yesterday you saw the gap. Today you’ll see it learning. There’s a single sentence from the year 1949, a slug the size of a rabbit, and a discovery that somebody made by chance and nobody wanted to have. At the end, you’ll know why your brain needs time, and why some habits are so terribly hard to get rid of."
+minutes: 24
+sources: [livewired-book, hebbian, hebb, long-term-potentiation, kandel, aplysia, memory-consolidation, spacing-effect, hm-patient]
+parts:
+  - title: "The sentence"
+    body: |
+      In 1949, the Canadian Donald Hebb (he’s the one whose children had rats as pets) wrote a book. In it, there’s a sentence that nearly the entire field has been working on ever since. In his words, it’s long and clumsy. Somebody later put it into five words.
+
+      **Cells that fire together wire together.**
+
+      It means this. If one cell again and again helps another to fire, then something changes, so that it’s got *more of a say* next time. The gap listens better.
+
+      That’s all. There’s no teacher sitting in there. Nobody decides, “This is important, let’s keep it.” It’s only one tiny rule in each gap: *were you there when it rang? Then you’ll count for more from now on.*
+
+      And if one calls and calls, and the other one fires without it? Then its voice gets quieter. “Out of time, out of line”, somebody made of that.
+
+      The nice thing is that Hebb had **no proof** for it. Nobody could measure anything like that at the time. He’d simply thought about how it would *have* to be if learning’s going to come about out of cells that don’t know anything. It took 24 years before somebody saw it. And, in part, he’d only noticed it by chance.
+  - title: "A bell, a face, a smell"
+    body: |
+      Let’s look at what can be made out of this tiny rule.
+
+      You’re at your grandmother’s. She’s frying plantain. In your head, two groups are firing at once: the ones for that *smell*, and the ones for *her*. They’re firing together. So they wire up. The next time, once again. After a hundred afternoons, there’s a road between them.
+
+      Thirty years later, you’re walking down a street in a foreign city. Somebody’s frying something behind a window. The smell group fires. *And because the road’s there, the other one goes along with it.* She’s standing there, with her headscarf, and she’s been dead for eleven years. You have to stop for a moment.
+
+      You didn’t try to remember. Nobody asked you. **It was only two groups of cells that had once been busy at the same time.**
+
+      That’s how a word gets to a thing. The sound “goat” and the sight of a goat, a few dozen times. That’s how a child knows that after “ready, steady” there comes “go”. That’s how you know that your boss is in a bad mood, from the way he puts down his keys, before you can say how you know.
+
+      And that’s how it comes that you feel sick at the smell of a certain drink. Once was enough for that.
+
+      *Everything that turns up together grows together.* That’s the whole of it. The rest of today’s just the question of how a gap does that.
+  - title: "The rabbit in Oslo"
+    body: |
+      In 1966, a young man called Terje Lømo was sitting in a laboratory in Oslo. He was looking at the seahorse of a rabbit that was under anaesthetic. He was sending short pulses down one cable, and he was listening at the other end to how strong the answer was. *Knock, answer. Knock, answer.* Always the same.
+
+      Then he once sent a quick burst. A lot of knocks, one after the other, for a second or so.
+
+      After that, he went back to single knocks. **And the answers were louder.** Not just for a moment. They remained louder, for hours.
+
+      He’d not been looking for that. He mentioned it at a meeting, and hardly anybody took any notice. It was only when the Englishman Tim Bliss came to Oslo that the two of them did it again properly. In 1973, it came out in a journal. Even then, it took years until people understood what it was.
+
+      It was Hebb’s sentence. *In a real brain, and you could measure it.* Two had fired together, and the gap between them had learned to listen better.
+
+      It’s got an awful name, **long-term potentiation**, which only means “a strengthening that lasts”. You don’t have to remember it. Remember the burst. A single knock doesn’t change anything. *It takes several, close together*, and something has to be going on on the other side as well. That’s not unimportant if you’d like to learn something.
+  - title: "How a gap notices that two were there"
+    body: |
+      But how does a gap know that both of them fired *at the same time*? It hasn’t got a watch!
+
+      It’s got something much prettier: a **door with two locks**.
+
+      On the far bank, there’s a special sort of door for glutamate, the big “Fire!” In order for it to open, a molecule has to be sitting in the lock. That means “The one over there has called”. But that isn’t enough, for there’s a plug in the doorway, too, a small lump of magnesium. It only pops out if the cell’s *already excited itself*. That means “And I was just about to fire as well”.
+
+      Only if **both** are true does the door open. Then calcium streams in, and that’s the signal: “*This one belongs with us. Strengthen it!*“
+
+      If you’ve ever had a safe-deposit box at a bank, then you know that. One key’s with the customer, the other with the bank. You need both of them, at the same moment.
+
+      I find that breathtaking. In your head, there’s a machine made of a few thousand atoms whose only job is to notice **that two things have happened together**. Everything you’ve ever learned had to go through a door like that. The word “mother”. The way home. That fire’s hot.
+
+      In mice, they’ve blocked that door with a drug. The mice could still see and swim. *But they couldn’t learn any more where the platform was.*
+  - title: "The slug"
+    body: |
+      In order to see it even more precisely, somebody had to go to an animal that’s *simple* enough.
+
+      Eric Kandel came from Vienna. When he was nine, the Nazis came, and his family had to leave everything and flee to America. He said later that he’d spent his life studying memory because he couldn’t forget that year.
+
+      In the 1960s, he wanted to know what a memory consists of. His colleagues all worked with rats and monkeys. He picked a **sea slug**. It’s called *Aplysia*, it’s as big as a rabbit, brown and ugly, and if you annoy it, it lets out purple ink. People warned him. “You’ll ruin your career! What’s a slug supposed to tell us about people?”
+
+      But it’s got only about 20,000 nerve cells, and *some of them are so big that you can see them with the naked eye*. And they’re the same in every animal. You can say, “That’s the one, number seven”, and it’s number seven in the next one, too.
+
+      And it can learn! If you touch it lightly, then it pulls in its gill. If you do that ten times, then it gets used to it. “Oh, it’s only you.” If you give it an electric shock on the tail, it’s jumpy, and it pulls the gill in *violently* at the lightest touch. It’s learned something: **the world’s dangerous.**
+
+      Now he only had to look at what had changed in between.
+  - title: "Two kinds of remembering"
+    body: |
+      And here’s what he found. It’s one of the most important things in this entire course.
+
+      *One* shock: the slug’s jumpy for a few minutes. Then it’s forgotten it.
+      *Four or five* shocks, with pauses in between: it’s jumpy for days, even weeks.
+
+      It wasn’t simply “more of the same”. It was **two different things** that were happening in the cell.
+
+      With the short one, something was only *turned up*. More bubbles were emptied out. The parts were all there. It’s like writing on your hand.
+
+      With the long one, a message went right down into the *nucleus* of the cell, to the genes. It said, “Build something!” The cell made new proteins, and with those, **it grew new contact points**. When Kandel’s people counted, the trained slugs had about twice as many of them at that spot.
+
+      If they blocked the making of proteins, then the slug could still learn for a few minutes. But nothing was left on the next day.
+
+      *Do you see what that means?* A thing that you still know tomorrow is **something that’s been built**. It’s made of matter. It’s got a weight, though a tiny one. When you wake up in the morning and still know the name of that person, then somebody in your head’s been laying bricks overnight.
+
+      He was given the Nobel Prize for it in 2000. When they rang him from Vienna and said how proud they were of “their” Austrian, he told them that it was an *American* one, and a Jewish one.
+  - title: "Why cramming doesn’t work"
+    body: |
+      With that, you can explain to yourself something that you’ve known for a long time.
+
+      You’ve got an exam tomorrow. You learn for eight hours straight, until three in the morning. In the exam, you can do it! *Two weeks later, it’s all gone.*
+
+      It was writing on your hand. It was turned up, but nobody had built anything. **You can’t lay bricks if there’s somebody pouring on new cement all the time.** A wall needs to dry.
+
+      In the slug, you can see it with a stopwatch. The same number of shocks, all of them in one go: hardly any long memory. The same number, *with breaks in between*: a long one. It isn’t the amount that decides. It’s the gaps.
+
+      It’s been known in people since the 1880s, and there are hundreds of experiments on it. Four times half an hour, spread over two weeks, beats two hours at one go, almost every time. It holds for words, for piano pieces, for surgeons’ stitches. You came across it in metacognition, as something that *works*. Now you know what it’s made of.
+
+      There’s one nasty thing about it. When you’re cramming, you feel that you’re getting better *from hour to hour*. When you space it out, you sit down on Thursday, and half of it’s gone, and you think, “I’m so stupid!” You aren’t. **You’re standing on a building site, and it’s just been raining.** Go on from there. It’s precisely the going back that says, “This one, please, in stone.”
+  - title: "The building site at night"
+    body: |
+      For a while after you’ve learned something, it’s soft.
+
+      You can see that in accidents. Somebody’s hit on the head. They still know who they are, they know what they learned at school. *But the last half hour’s missing*, and often the whole of that day. They don’t remember the car. What had only just come in hadn’t set yet.
+
+      It’s called *consolidation*, setting firm. The first part, in the gaps, takes a few hours. After that, there’s a second and slower one, and it takes weeks, months or longer. During that time, the memory slowly moves house. In the beginning, you need the seahorse for it. Later on, the cortex can do it alone.
+
+      You’ve already met Henry Molaison, whose seahorses had been taken out. He couldn’t keep anything new. But he still knew about his childhood. *That had already moved.*
+
+      You can picture it like this. The seahorse is a quick student with a small notebook. He writes everything down at once, higgledy-piggledy. The cortex is an old, slow monk with a big book. He only believes something if he’s heard it many times. *So the student reads it out to him, again and again.* And when does he do that? Mostly at night, while you’re asleep. We’ll have a whole day on that.
+
+      That’s why something you learned yesterday and something you learned ten years ago aren’t the same kind of thing. **One of them’s in the notebook. The other’s in the book.**
+  - title: "What’s built can be taken down"
+    body: |
+      If connections were only ever strengthened, then after a year, everything would be connected to everything. You’d smell plantain, and at the same time, you’d remember all the capitals, your first telephone number and every goat in your life. That’d be a fit, and not a memory.
+
+      So there’s got to be an opposite. *Long-term depression.* It’s got nothing to do with sadness. It only means “a weakening that lasts”. If one calls again and again and there’s never an answer, or it’s always too late, then it gets quieter, and at some point, the contact point’s taken down.
+
+      So forgetting’s not a breakdown. **It’s work.** There are cells that actually do it. In fruit flies, somebody’s found a mechanism that seems to do practically nothing but wipe fresh traces away. If you block it, then the flies remember for longer.
+
+      Think of a sculptor. He’s got a block of stone, and he makes a figure by taking away. *You can’t see the figure as long as everything’s still there.*
+
+      When you’re learning an instrument, half of what’s getting better is that you’re *leaving things out*. The shoulders that you pull up. The little finger that always wants to go along too. The tongue between your teeth. A beginner does too much, everywhere. A master’s got quiet hands. They haven’t added something. **They’ve stopped doing a hundred things.**
+  - title: "Learning what you didn’t want to"
+    body: |
+      Now for the uncomfortable side of it. The rule says: what fires together wires together. *It doesn’t say: what’s good for you.*
+
+      A door slams at home. After that, there’s shouting. After a hundred times, a child ducks when a door slams. Twenty years later, somebody’s sitting in an office, the wind catches a door, and their heart’s racing. *They know that it’s the wind.* It doesn’t help. It’s been laid in stone.
+
+      You’re stressed, and you light a cigarette. Stress and cigarette. Stress and cigarette. After ten years, stress doesn’t “make you think of” cigarettes. **It’s the front half of a cigarette.**
+
+      You’ve had a bad day, and you reach for your phone. You’ve sat down to work, and it’s difficult, and you get up and go to the fridge.
+
+      None of that’s weakness of character. It’s the very same thing that lets you read and play the piano. The gap can’t tell the difference! It hasn’t got a list saying “useful” and “harmful”. It’s got two locks.
+
+      So it isn’t only *when you practise* that you’re practising. You’re always practising. Whatever you do today, you’ll be able to do a little better tomorrow, *including postponing things*. Including being offended. If you grumble for an hour each evening, then in a year’s time, you’ll be a very well-trained grumbler.
+
+      The question’s never **if** you’re practising. It’s only *what*.
+  - title: "The word you keep getting wrong"
+    body: |
+      Here’s a small, everyday proof that the gap doesn’t know what’s right.
+
+      There’s somebody whose name you’ve got wrong. She’s called Kemi. The first time, you said “Kunle’s sister, Bisi”. Everybody laughed. The second time you met her, you wanted to get it right, you searched for it, and out came “Bisi… no, sorry!” The third time, too. *And by now, when you see her, “Bisi” always comes first.*
+
+      What have you done? You’ve practised it! Face and “Bisi”, three times, and with a fright each time, so that the watering can was out as well. You learned the wrong name with the greatest care.
+
+      The same thing happens with a word that you always mistype, with a bar in a piece that you always play wrong, and with an argument at home that always runs along the same rails.
+
+      So here’s something that musicians know. If you’ve played a passage wrong three times, *stop*. Don’t play it a fourth time and hope. Go so slowly that it **comes out right**, even if that sounds silly. Then once more, just as slowly. Your fingers don’t learn what you meant. They learn what they did.
+
+      And with Kemi? Look it up beforehand. Say it before you open the door: Kemi, Kemi with the glasses. You’ve got to be there *before* the wrong one comes.
+  - title: "Can you rub it out?"
+    body: |
+      And how do you get rid of something like that?
+
+      Pavlov, the man with the dogs, had already noticed something. If a dog’s learned “bell means food”, and you then ring for a long time *without* any food, it stops drooling. It’s forgotten it! *And then you let a few weeks go by, ring the bell once, and it drools.*
+
+      So it hadn’t been forgotten. The old road was still there. The dog had learned a **second** thing on top of it: “Bell means nothing, here, now.” There were two roads, and the second one was newer and weaker.
+
+      That’s how it is with fears and habits, too. You’re very rarely rubbing something out. *You’re building something new next to it.* That’s why it comes back when you’re tired, when you’re drunk, or when you’re standing in your childhood kitchen again. It isn’t a failure. It’s the old road, and it was the broader one.
+
+      What follows from that? Two things.
+
+      First: “I’m going to stop that” isn’t a plan. **What do you want to do *instead*?** A gap can’t learn “not”. It can only learn something else.
+
+      Secondly: when it does come back, don’t say, “It was all for nothing!” The new road’s still there. You only took the wrong turning. *Turn round, and go the new way.* And that one, too, gets a bit broader with every time.
+
+      (There are hints that a memory gets soft again for a few hours when you call it up, and could be changed then. In animals, it’s been done. In people, the results are mixed. Be careful with anybody who’s already selling it.)
+  - title: "It’s got to matter"
+    body: |
+      There’s still something missing from Hebb’s sentence, and he knew that himself.
+
+      You see thousands of things a day *at the same time*. The number plate and the cloud. The song on the radio and the crack in the wall. If everything that fired together were wired, then you’d be full of rubbish by midday. Something has to say: **“This one!”**
+
+      That’s what a few substances do that aren’t poured into one gap, but as if from a watering can *over a whole area*. Dopamine, when something turns out better than you’d thought. Acetylcholine, when you’re paying attention. Noradrenaline, when you’ve had a fright. They don’t say *what*‘s to be learned. They say, “Now! What’s just been going on here is worth it.”
+
+      You can see it in animals. In rats, they played a certain note. Nothing happened in the brain. *They played the same note and at the same time stimulated the place that pours out acetylcholine.* After some weeks, the area for this note had become far larger.
+
+      So a sound that you merely *hear* does hardly anything. A sound that you’re **listening for** does.
+
+      This is the most important reason why some people practise something for twenty years and don’t get any better. They drive a car every day and never become better drivers. They’re there, but they aren’t *in it*. There’s nobody standing there with the watering can.
+
+      If you’ve got only twenty minutes, then turn your phone off and give it twenty minutes. That’s worth more than two hours with one eye on the screen. It isn’t a moral. *It’s chemistry.*
+  - title: "A little too difficult"
+    body: |
+      When’s the watering can most generous? Not when everything’s going well. And not when you don’t understand a thing.
+
+      It’s when you **expected something and it turned out differently**. A mistake that you *notice*. You’re singing, you’re a little too low, you hear it, you slide up. In that moment, it opens.
+
+      If you play the piece for the hundredth time that you’ve been able to play for years, then it’s pleasant. It’s like stroking a cat. There’s nothing in it that would surprise anybody up there. So nothing’s changed.
+
+      If you’re playing something that’s three sizes too big for you, then it’s *all* wrong. You can’t even hear any more what the mistake was. That doesn’t help, either.
+
+      In between, there’s a narrow strip. You manage it, but not every time. Perhaps four times out of five. It’s a little uncomfortable, as if you were standing on the tips of your toes. **That feeling isn’t a sign that you’re bad at it. That’s what it feels like when something’s changing.**
+
+      When children learn to walk, they fall down. Somebody once followed them about with a camera and counted: about *seventeen times an hour*. No child has ever sat down and said, “I’m just not a walker.”
+
+      It’s later that we learn to be ashamed of it. We look for things where we don’t fall. *And then we’re surprised that we stop at the same spot for twenty years.*
+  - title: "What about just thinking it?"
+    body: |
+      Does it count if you only do it in your head?
+
+      In the 1990s, Alvaro Pascual-Leone had people learn a little exercise on the piano, five fingers, up and down. One group practised for two hours a day, for five days. A second group sat in front of the piano for two hours, and *only imagined it*, without moving a finger. A third did nothing.
+
+      With the first group, the area in the brain that moves the fingers had become larger, or at any rate easier to stir. **With the second, almost as much.** They also played better than those who’d done nothing, although not as well as the ones who’d really practised. After a single session at the keys, they’d nearly caught up.
+
+      It was a small study, so don’t build a house on it. But many others point in the same direction: imagining isn’t nothing. It uses some of the same roads. Athletes do it before a jump, and surgeons before an operation.
+
+      There’s a catch, though. You’ve got to imagine it **precisely**, from the inside, step by step, with the difficult bit. Seeing yourself taking a bow with flowers in your arms isn’t practice. *You’re practising bowing.*
+
+      And it doesn’t replace it. Without the keys, there’s nobody to tell you that you were wrong. In your head, everybody plays wonderfully.
+  - title: "How much of it’s certain?"
+    body: |
+      You’ve got a right to know what I’m sure of and what I’m not.
+
+      *Solid as rock*: That connections get stronger and weaker, and that you can see it. That long memory needs new proteins. That spacing beats cramming. That without the two-lock door, much of learning breaks down.
+
+      *Pretty sure, but not entirely*: that this strengthening is the **stuff that memories are made of**. For a long time, people said, “It looks like it.” Then some went further. In mice, they marked the cells that had been active during an experience, and later switched them on again with light. The mice froze with fear, *in a cage in which nothing had ever happened to them*. It was a memory, called up from outside. That’s a very strong hint.
+
+      *Open*: how something as rich as your tenth birthday is stored in it. We can find the ink. We can’t read the book. There are also people who say that part of the memory isn’t in the gaps at all, but inside the cells themselves. It isn’t out of the question. In 2018, somebody claimed that they’d passed on something learned from one slug to another by injection. Many others don’t believe it.
+
+      So “Fire together, wire together” is a good sentence. *It’s a very good sentence.* But it’s a headline. When somebody uses it in order to sell you a course, then he’s got only the headline.
+  - title: "The path in the grass"
+    body: |
+      In case you want to explain it to somebody, here’s a picture. It isn’t quite exact, but it’s honest.
+
+      Behind the university, there’s a big meadow with high grass. On the one side, there’s the hostel. On the other, there’s the canteen.
+
+      *The first one* to walk across has got to push the grass aside. It’s hard work. Behind him, it closes up again. By the evening, you can’t see anything.
+
+      If somebody goes across **every day**, then the grass stays down. After a few weeks, there’s a path. Now it’s easier to go this way than another, so more people do. The more there are, the wider it gets. At some point, somebody comes along with gravel. *That’s when you’ve stopped thinking about it.*
+
+      If somebody goes to and fro twenty times in one single evening, then the grass is trampled flat. It looks like a path! But in the night, it gets up again.
+
+      If nobody goes there any more, then it grows over. Not at once. If it was a broad one, you can still see it after years, and the second time, it’s trodden down much more quickly. (You haven’t ridden a bicycle in twenty years. You need half an hour.)
+
+      And if you’d like people to stop going past *that* corner? You can’t forbid it. **You’ve got to make a nicer path.** And you’ve got to walk along it yourself, on the first few mornings, when the grass is still wet.
+  - title: "Today’s path"
+    body: |
+      You’ve read this lesson. So something’s happened, whether you wanted it or not. A few gaps have been turned up. The word “slug” now has something to do with “Vienna”, and it didn’t have that this morning. A door with two locks. A meadow.
+
+      *At the moment, it’s writing on your hand.*
+
+      What’ll become of it is being decided in the next few hours and days, and mostly not by whether it was well written. It’ll be decided by whether **somebody goes along there again**. If on the bus tomorrow you ask yourself, “How was that with the slug? What was the difference between one shock and five?”, then that’s the second time across the grass. If you tell it to somebody in the evening, that’s the third. And if you never think of it again, then in three weeks’ time, you’ll say, “There was something about a snail.”
+
+      That’s not a reproach. You can’t keep everything, and you shouldn’t. The sculptor takes away. But it’s a good thing to know that *you’ve got a say in it*.
+
+      Tomorrow, there’s a quarrel. For almost a hundred years, the cleverest people in this field were quite certain that in grown-ups, all this was over. “Everything may die, nothing may be regenerated.” The man who wrote that sentence was one of the greatest of them all. *He’d drawn the forest.* And people believed him, for so long that others who saw something different with their own eyes were laughed at.
+plain:
+  - "What’s active at the same time gets connected. That’s true for faces and names, and for stress and cigarettes as well."
+  - "Short memory is something turned up. Long memory is something built, and it needs time and breaks."
+  - "That’s why four half hours spread out beat two hours at a stretch."
+  - "You rarely rub out a habit. You build another road next to it."
+  - "Your brain changes most when you’re paying attention and it’s a little too difficult."
+terms:
+  - { term: "Hebb’s rule", meaning: "If one cell again and again helps another to fire, the connection between them gets stronger." }
+  - { term: "Long-term potentiation", meaning: "A strengthening of a connection that lasts for hours, days or longer." }
+  - { term: "Consolidation", meaning: "The time in which something freshly learned sets firm, first in the gaps and later across the brain." }
+  - { term: "Extinction", meaning: "When a learned reaction fades because nothing follows any more. The old connection usually stays, with a new one on top." }
+questions:
+  - { q: "How does a gap notice that two cells were active at the same time?", a: "Through a door with two locks. It only opens if the one has called and the other’s already excited itself." }
+  - { q: "What was the difference in the slug between one shock and several with breaks?", a: "After one, something was only turned up for a few minutes. After several with breaks, genes were switched on, and new contact points grew." }
+  - { q: "You’ve learned for eight hours the night before and passed the exam. Why’s most of it gone two weeks later?", a: "It was turned up but never built. Building needs breaks, sleep and going back to it." }
+  - { q: "Somebody gave up smoking a year ago and lights one on a bad day. Was the year wasted?", a: "No. The old road was still there, because it’s rarely rubbed out. The new one’s there as well, and it gets broader each time that it’s taken." }
+  - { q: "Why do some people drive every day for twenty years without getting any better at it?", a: "They’re not paying attention to it, and nothing surprises them. Without that, hardly anything’s changed." }
+recall:
+  - { prompt: "What did Lømo and Bliss see in Oslo?", answer: "After a quick burst of pulses, the connection answered more strongly for hours. It was the first direct sign of what Hebb had described." }
+  - { prompt: "What does long-term memory need that short-term memory doesn’t?", answer: "New proteins, made by switching on genes, and new contact points built from them." }

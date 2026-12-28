@@ -1,0 +1,225 @@
+id: cs-community
+week: 3
+day: 3
+title: "Everybody’s knowledge"
+question: "How does a world work that nobody understands?"
+why: "You live among things that you couldn’t make and couldn’t explain, and so does everyone else. That isn’t a failure. It’s how people came to be so powerful. But it plays a trick on you, and it’s the trick from the very first day of the first course, only much larger."
+minutes: 24
+sources: [knowledge-illusion-book, i-pencil, division-of-labour, toaster-project, sloman-rabb-2016, collective-brain, fisher-2015]
+parts:
+  - title: "Who can make a pencil?"
+    body: |
+      Take an ordinary pencil. It costs almost nothing. Could you make one?
+
+      In 1958, an American, Leonard Read, published a short essay in which a *pencil* tells its own story. It introduces its family tree. There’s a cedar that was cut down on the west coast of America. To fell it, they needed saws, ropes and trucks. For the saws, they needed steel, and for the steel, ore. The loggers drank coffee, and thousands of people had a hand in *that*. The “lead” is graphite, from Sri Lanka, mixed with clay. There’s the lacquer, the glue, the brass band at the end, and the little eraser. There’s even a lighthouse keeper in it, who saw to it that the ship with the graphite didn’t run aground.
+
+      And then the pencil claims something astonishing. **Not a single person on the face of this earth knows how to make me.**
+
+      You want to object. The head of the pencil factory, surely? But he can’t fell a tree, mine graphite or make brass. The man in the mine has no idea about lacquer. Each of them knows a tiny piece. Some of them don’t even know that it’s for a pencil. And no one’s sitting at the top with an overview.
+
+      It lies there on the table, and it cost ₦100.
+  - title: "The man who made his own toaster"
+    body: |
+      “All right. But if you *really* wanted to, you could do it by yourself.”
+
+      A British design student, Thomas Thwaites, wanted to know. He bought the cheapest toaster that he could find. It had about four hundred parts. Then he tried to make one, *from scratch*. Not from parts that he’d bought. From the ground.
+
+      He got himself iron ore from an old mine, and tried to melt it at home. In the end, that only worked with a microwave. He got copper out of water from a mine. For the plastic, he’d have needed crude oil, and he asked an oil company if they’d let him have a jugful. (They wouldn’t.) So he melted down old plastic. He cut the four hundred parts down to a handful of materials.
+
+      After nine months, he had something that looks like a yellow cake that’s been left out in the sun. You can see it in a museum in London. He plugged it in, and it began to melt within seconds.
+
+      **It wasn’t that he was clumsy.** He was clever, stubborn, and had all of the world’s books at his disposal. He was only *alone*. The toaster in the shop has got hundreds of thousands of people behind it. He’d had to be all of them.
+
+      He’d taken the idea from a novel by Douglas Adams. There, a man is stranded on a simple planet and thinks that he’ll be able to make a great impression with everything he knows from our world. Then he realises that, left to himself, he couldn’t build a toaster. *He could just about make a sandwich.*
+  - title: "Not cleverer, but better joined up"
+    body: |
+      So let’s ask a big question. How did people get where they are?
+
+      We’re not strong. We’re not fast. “But we’re clever!” Each of us, by ourselves, isn’t quite as clever as we’d like to think. There’ve been European explorers, well fed and well educated, who got stranded somewhere in the Arctic or in the Australian desert, and who starved. They starved in a place *where people had been living for thousands of years*. They couldn’t work out how to get the poison out of a plant or how to find water. They hadn’t got a hundred generations to try it out.
+
+      The anthropologist Joseph Henrich, whom we’ll be meeting again on Friday, therefore says that the secret of our success isn’t in the single brain. It’s in what he calls the **collective brain**: many people who learn from one another, over long periods, so that nothing good gets lost again.
+
+      There’s a sad example of how it can go the other way. Tasmania, the island south of Australia, was cut off by the rising sea about ten thousand years ago. A few thousand people were living there, with no contact to anybody else. According to the archaeologists, they had *fewer* kinds of tools later on than their ancestors had had. Bone needles disappear. Fish-hooks aren’t found. Henrich’s explanation is that if there are only a few people, and the one who’s best at it dies early, then nobody will ever do it as well again. Some researchers read the finds quite differently, and say that these people simply had no use for such things there. It isn’t settled. But the thought behind it is one to remember: **Skill needs a certain number of people, or it leaks away.**
+  - title: "The trick that it plays on you"
+    body: |
+      You’ll remember the first lesson of the first course. People say that they know how a bicycle works, or a zip, or a toilet. Then they’ve got to explain it, and there’s hardly anything there. We called it the *illusion of explanatory depth*.
+
+      At the time, we asked how to discover it in yourself. Now we can ask **where it comes from**. That’s the subject of the book that belongs to this course, *The Knowledge Illusion*, by Steven Sloman and Philip Fernbach.
+
+      They answer more or less like this. We live in a world in which the knowledge isn’t in us. It’s in others, in things, in books. We’ve got good access to it. And because the access is so good, **we don’t notice where our own knowledge stops and that of the others begins.** We store it all in the same account.
+
+      You say, “We know how to do heart transplants.” *We?* You couldn’t put on a plaster properly. But it isn’t a lie. You belong to a “we” that can do it. “We’ve understood what lightning is.” “We’ve been to the moon.”
+
+      It’s just like the couple yesterday. She knows about the bank, and he knows that she knows. Only that now it’s eight billion people, and nobody tells you that you’ve never understood it yourself. It feels *exactly the same*.
+  - title: "The glowing rocks"
+    body: |
+      Sloman and his colleague Nathaniel Rabb tested it in a lovely experiment. People read a short invented report. Scientists have discovered a new kind of rock that glows by itself.
+
+      For one group, it went on: *They’ve understood how it works, and they can explain it.* It didn’t say what the explanation was. For the other group, it said: *They haven’t yet understood it.*
+
+      Then they were asked, “How well do **you** understand how the rock glows?”
+
+      You haven’t got any reason to say different things. In both cases, you’ve been told nothing whatsoever about the rock. But those who’d read that the *scientists* understood it said that they themselves understood it **better**.
+
+      And now the best bit. In a third version, the scientists had understood it, but it was *secret*. The military were keeping it under lock and key. Then the effect disappeared. So it wasn’t simply that somebody knows. It’s that somebody knows, **and I could ask.**
+
+      The differences weren’t large. Nobody claimed to have become an expert on glowing rocks. But you see how it works. Other people’s knowledge seeps in to you under the door, without your having learned a single thing. All that arrives is the *feeling*.
+  - title: "Strong opinions, thin legs"
+    body: |
+      With bicycles, that’s funny. It becomes serious when it’s about something that we’ve got to decide together.
+
+      Fernbach, Sloman and others asked people about political questions: a tax, a health reform, sanctions against a country. *How strongly are you for or against it? How well do you understand it?* Then, “Please explain, step by step, exactly how it’d work, from the first cause to the last effect.”
+
+      You can guess. After that, they felt that they’d understood it **less** well. And in the original study, their opinions had also become *more moderate*. (If you asked them for their *reasons* instead of for an explanation, that didn’t happen. Everyone’s got reasons.) You met this study in the first course, and we said then that others have repeated it: the first part has held up well, and the second only partly.
+
+      But look at it now with today’s eyes. Where do our strong opinions come from? From the feeling that *it’s been understood*. By whom? By **us**: by my party, by my newspaper, by the clever fellow at work. Each one relies on the next. If you went along the whole chain, you’d perhaps find one person, right at the back, who’d really read it. And perhaps you’d find *nobody*.
+
+      A community of knowledge is a splendid thing, as long as there’s somebody in it who knows. It can also be an empty room with everybody pointing at the door.
+  - title: "When a belief costs nothing"
+    body: |
+      There’s a second reason why so many people can be wrong together, and quite calmly.
+
+      If I’m wrong about whether my roof leaks, I get wet. If I’m wrong about where the stairs end, I fall. The world corrects me, and it doesn’t take long. But if I’m wrong about the causes of inflation, about what happened in a war two hundred years ago, or about whether some distant country is preparing an attack, *nothing happens to me*. I can hold that opinion until I die, in perfect health.
+
+      What does happen to me depends on something else: on what my friends think of it. If I say the right thing, then they nod. If I say the wrong one, it goes quiet at the table.
+
+      So for a great many questions, the price of being **wrong** is nothing, and the price of being **different** is high. Under those conditions, it’s perfectly sensible to believe whatever the others believe. You needn’t call it stupidity. It’s a very good bargain, for the individual. It’s only for all of us together that it’s a bad one. The roof belongs to everybody, and nobody’s getting wet yet.
+
+      It gives you a simple question for sorting your own opinions. **If I were wrong about this, how would I find out?** With some of them, you’ll be able to say it straight away. For others, you’ll find that there’s no answer at all. Those are the ones that you’ve got from the table. They may be true. But they’ve never been out in the rain.
+  - title: "Why facts alone don’t change much"
+    body: |
+      It also explains something that’s been driving well-meaning people to despair for years.
+
+      “If they only knew the facts!” So you tell them the facts. And it hardly changes anything. You think, “They’re stupid,” or, “They’re stubborn.”
+
+      But think about how *you* came by your convictions. You believe that the earth goes round the sun. Have you checked? You believe that germs make you ill. Have you ever seen one? You trust somebody, who trusts somebody, who’s seen it. There’s nothing wrong with that. You can’t do it any other way. Your convictions don’t hang *in you* on a nail. They hang **between you and the people whom you trust**.
+
+      So if you want to take one of them away from somebody, then you aren’t pulling at a nail. You’re pulling at a net. If he gives up that one thing, he’ll have to ask himself if he can still trust his brother, his pastor and the friends that he’s had since school. That’s a high price for being right about a vaccine.
+
+      That’s why it usually isn’t an argument that changes somebody. It’s a **person**: somebody inside the net, whom they like, who says, “You know, I used to think so, too.” And it’s why mockery works so badly. It says to them, “Your people are idiots.” You’ve only made the net tighter.
+
+      It goes for you as well. Which of your convictions would cost you *friends* if you gave it up? With that one, you ought to look twice at the reasons.
+  - title: "Whom should I believe, then?"
+    body: |
+      If you’ve got to rely on others, and there’s no getting out of it, then the most important skill of all isn’t to know a great deal. It’s to know **whom to ask.** You can’t check everything. But you can check the *one who’s telling you*. Here are five questions for it.
+
+      **Does the world tell him when he’s wrong?** The bridge builder’s bridge falls down. The pilot lands or doesn’t land. Those people have been to school with the world. A person who foretells what the economy will be like in ten years hasn’t been given any homework back.
+
+      **Do others who know about it agree with him?** Not everybody has to. But if he’s alone against all, then he’s probably not a misunderstood genius. There are misunderstood geniuses. There are a great many more people who are simply mistaken.
+
+      **Does he say where it stops?** “That I don’t know.” “It depends.” “We used to think so, and we were wrong.” Somebody who never says any of these isn’t more certain than the rest. They’re only selling something.
+
+      **What does he get out of it?** It doesn’t make it untrue. But it tells you how closely to look.
+
+      **Is he speaking about his *own* field?** A Nobel Prize for chemistry doesn’t tell you anything about vitamins, love or football. We like to carry the shine across from one room to another.
+
+      It’s not a perfect net. A clever deceiver can get through all five. But it’ll hold back most of what’s flying about.
+  - title: "How good knowledge gets made"
+    body: |
+      Let’s have a closer look at the best machine for making reliable knowledge that anyone has come up with so far, since it’s a community from top to bottom.
+
+      A researcher in Ibadan has an idea about malaria. By herself, she might be fooled, as you or I might. She wants it to be true. So the net gets to work.
+
+      *Before* she starts, others look at her plan. *While* she’s working, she keeps a record, so that somebody could follow every step. *When* she’s finished, two or three people who don’t owe her anything read it, and look for mistakes. They usually find some. *After* it’s been published, somebody in Brazil tries it as well. It comes out differently. Now there are two results, and a quarrel. A third group finds out that the mosquitoes there were of another kind. In the end, there’s a sentence in a textbook, and nobody knows any more how much sweat there is in it.
+
+      Every single person in this chain is biased, tired, vain, and sometimes simply mistaken. **It’s the arrangement that’s honest.** It makes use of the fact that we find it so much easier to see somebody else’s mistakes than our own. You learned about that last week, as a weakness. Here, it’s been turned into a motor.
+
+      It doesn’t always run well. You’ll hear tomorrow about whole shelves full of results that fell over when somebody pushed them. The two or three readers may be friends of hers, or enemies. Nobody pays for the boring job of repeating things. But when you ask why you should trust science at all, the answer isn’t, “Because scientists are so clever.” It’s: *because it’s the only net in which people are rewarded for cutting the weak strands.*
+  - title: "What it’s like to be the one who knows"
+    body: |
+      We’ve been talking as if you were always the one who’s asking. But in some part of the world, however small, you’re the *expert*. There’s something that others rely on you for. It might be cameras, or your village, or the price of cement, or how one gets through a certain office.
+
+      Now the five questions are pointing at you.
+
+      When somebody asks you, *do you tell them where it stops?* It’s surprisingly hard. They’re looking at you so trustingly. You’d like to say something. It’s a short step from “I know a lot about cameras” to “I know which phone you should buy”, and from there to “I know how you should bring up your son”.
+
+      *Do you tell them what you get out of it?* “I’d recommend this shop. It belongs to my cousin.” There’s nothing wrong with that sentence. It only becomes wrong if you leave out the second half.
+
+      *And do you find out how it went?* If you give people advice, then ask them again after three months. Most of us never do. It’s a bit frightening. But without it, your gut’s a pupil who never gets any homework back.
+
+      There’s a phrase that I’ve heard from very good craftsmen, and only from them: **“I’d have to have a look at that first.”** They know the whole of their field, and they still want to see *this* one. When somebody says that to you, you can give them the key to your house.
+  - title: "Why it looks as if we know less and less"
+    body: |
+      There’s something else about this. The more mankind knows, the *smaller* the part is that any one person knows.
+
+      A farmer three hundred years ago could mend nearly everything that he owned. He knew where his bread came from. He knew less than you do, about almost everything. But he had a *larger share* of what was known in his world. You know much more, and you’re standing in front of a coffee machine with a blinking light, and have to ring somebody.
+
+      This will go on. Doctors divide up into ever smaller fields. Nobody can read any more what’s published in a single week about a single illness. Scientific papers used to have one name at the top. Now, there are often ten, and sometimes several thousand.
+
+      You can find that sad. The person who knew everything, like Aristotle or Ibn Sina, doesn’t exist any more, and won’t ever exist again. But you can also see it like this. **Since nobody can do it alone, a new kind of person has become valuable.** Not the one who knows the most. It’s the one who can stand between two who don’t understand each other, and *translate*. She knows enough about medicine to be able to ask the doctor something sensible, and enough about her aunt to be able to explain it to her afterwards.
+
+      If I had to say what this university’s for, then it’s perhaps that. You won’t become a doctor, a lawyer or a linguist from it. But you’ll be able to *talk* to them. And you’ll notice when they’re talking past each other.
+  - title: "Taking your place in it"
+    body: |
+      How do you live well in a world like that? I’d like to suggest four things.
+
+      **Say “I don’t know” without lowering your voice.** After today, you know that it’s the normal state of affairs, for everybody, on almost any subject. “I don’t know, but I know who does” is a very *strong* sentence. In the language of yesterday’s lesson, it’s half of the memory.
+
+      **Say thank you.** It sounds old-fashioned. But anyone who’s understood what’s inside a pencil goes through the world differently. There’s a light on. Somebody’s up in the night because of that. The road, the water, the word “tomorrow”. You’re being carried, all the time, by people who don’t know your name.
+
+      **Bring something along.** A net in which everybody only takes wears out. You needn’t be a genius. *Know one thing so well that others can rely on it.* It doesn’t matter whether it’s tax law, tomatoes, or how to calm a frightened child. And pass it on, freely, as it was passed on to you.
+
+      **Now and then, go to the bottom of something.** You can’t do it with everything. But do it with *one* thing: how your water gets to your tap, how a law’s made, where your phone comes from. Not so that you’ll be independent. That’s over. It’s so that you don’t forget what understanding *feels like*. Whoever’s done it once can tell the real thing from the feeling that seeps in under the door.
+  - title: "“Do your own research”"
+    body: |
+      You’ve certainly heard this one. “Don’t believe the experts. Do your *own research*!” It sounds like everything that I’ve been preaching for weeks. *Look for yourself. Ask what it rests on.* So what’s wrong with it?
+
+      What it usually means is: sit down for two evenings with a search engine. You know from Monday what happens then. You’ll find what you’re looking for, and you’ll feel that you *know* it.
+
+      Real research is something else. A person measures something for years, and then puts it in front of people **who’d be delighted to show that she’s wrong.** That’s the point of it. It isn’t that she’s cleverer than you are. She’s *surrounded by critics*. What’s left over after they’ve all had a go at it is worth more than what anybody could come up with alone, on two evenings, or for that matter in twenty years.
+
+      So there’s a better form of the sentence. “Do your own research *on whom you should trust*.” You can do that. Who’s checked it? What do those say who disagree, and what’s the reply to them? Is there somebody who’s changed their mind, and why?
+
+      And experts do get things wrong! Sometimes all of them together. In the first course, you met the doctors who laughed at the man who told them to wash their hands. But notice **who** put it right in the end. It wasn’t somebody who didn’t believe in medicine. It was *other doctors*, with better evidence. The net mended itself. It took a scandalously long time. There isn’t a better net.
+  - title: "A village doctor and a search engine"
+    body: |
+      Let’s put it to work, with an invented family.
+
+      Mr Adeyemi’s got sugar. The doctor’s given him tablets. His nephew sends him a video, in which a friendly man in a white coat says that it can be cured with bitter leaf, and that the companies are hiding it. It’s had two million views. His wife’s cousin was cured by it!
+
+      What does he do? He can’t check it himself. He’s got no laboratory. And he’s got *two nets* that are pulling at him.
+
+      Let him ask the five questions. *Does the world tell him?* The doctor sees her patients again. If the tablets don’t work, there they are, in front of her. The man in the video never sees anybody again. *Do others agree?* *Does he say where it stops?* The doctor says, “It helps most people, and we’ve got to keep an eye on your kidneys.” The man says, “It cures everyone.” *What does he get out of it?* There’s a link to a shop under the video. *Is it his field?* You can buy a white coat.
+
+      And the cousin? She may really be feeling better. You know from the first course what one case is worth, and what might be behind it.
+
+      What would be a *good* step now? Not to say, “Uncle, that’s nonsense!” Then he’d have to choose between his nephew and his pride. Rather: “Ask her about it. Take the leaf along with you, and ask the doctor what she thinks.” Perhaps she’ll even say that bitter leaf isn’t bad, along with the tablets, and that there’s been research into it. **He’s kept his net, and he’s gained a second strand.**
+  - title: "The pencil once more"
+    body: |
+      Go back to the pencil for a moment. Read drew a certain conclusion from it. He was a friend of the free market. If nobody’s in charge, and it works all the same, he thought, then nobody *should* be in charge.
+
+      You needn’t go along with him there. Others have answered him: who built the roads, on which the cedar was carried? Who paid the lighthouse keeper? He wasn’t paid by the market. In the economics course, you’ll have both sides before you, and you’ll be able to weigh them up at leisure.
+
+      But apart from any politics, there’s something in his essay that nobody can dispute. It’s a kind of wonder that we’ve got out of the habit of. Right now, you’re surrounded by things that nobody could make. The chair, the window, the light. A cup! They’re all **frozen knowledge**, and it’s come from people who’ve never met, who spoke different languages, and some of whom would’ve been at each other’s throats.
+
+      It isn’t true that you know very little. *You* know very little. That’s right. But the thing that you belong to knows a tremendous amount. And it’s only ever been held together by one thing. Somebody showed somebody else how it’s done.
+  - title: "What’s yours in it"
+    body: |
+      So, how much of what you know is in your own head?
+
+      We’re nearing the answer, and it’s smaller than most people think at the start. Of the pencil, almost nothing. Of the zip, very little. Of the reasons for your most important convictions, probably less than half. The rest is lying about: in things, in others, in *the trust that somebody will know*.
+
+      You could feel small about it. I’d suggest something else. Think of the Tasmanians, the toaster, and the explorers in the desert. A clever human being, all alone, is a rather helpless animal. And look at what the same animal can do when it’s joined to others.
+
+      **You were never meant to know everything. You were meant to be able to ask.**
+
+      The danger isn’t in not knowing. It lies in *not noticing*: in confusing the net with yourself, and then hanging heavy things from a strand that isn’t fastened to anything. You’ve got a remedy for that, and it’s been the same since the first day. Pick something that you’re sure of. Shut the door. Explain it from beginning to end. Where it goes quiet, there begins everybody else.
+plain:
+  - "No single person knows how to make even simple things such as a pencil. The knowledge is spread over many people."
+  - "People are powerful chiefly because they learn from each other and hold on to what’s been found."
+  - "We confuse what others know with what we ourselves know, because we’ve got such good access to it."
+  - "Our convictions hang in a net of people whom we trust, so facts alone seldom change them."
+  - "The most important question is often whom to believe. Ask whether the world corrects them, and whether they say what they don’t know."
+terms:
+  - { term: "Community of knowledge", meaning: "The people and things in which most of what we “know” is really kept, and on which we rely." }
+  - { term: "Collective brain", meaning: "Joseph Henrich’s name for many people who learn from each other over generations and so can do more than any single mind." }
+  - { term: "Division of labour", meaning: "Splitting a job into parts that are done by different people, who each become good at one of them." }
+questions:
+  - { q: "What does the pencil mean when it says that nobody knows how to make it?", a: "Each of the people involved knows only a small part, such as felling trees or mixing lacquer. Nobody has the whole of it, and it gets made all the same." }
+  - { q: "Why did people think that they understood the glowing rock better when scientists had understood it?", a: "Knowing that somebody has the answer, and that it can be asked for, gives us the feeling that we’ve got it ourselves. When the knowledge was secret, the feeling went away." }
+  - { q: "“If people only knew the facts, they’d change their minds.” Why does this usually fail?", a: "A conviction is tied to people whom somebody trusts. Giving it up may mean giving up part of that net. A trusted person from inside it can do more than a list of facts." }
+  - { q: "What’s good and what’s bad about the advice to do your own research?", a: "It’s good to ask what a claim rests on. It’s bad if it means two evenings with a search engine, which mostly gives you the feeling of knowing. It’s better to look into who’s checked it and whom you should trust." }
+  - { q: "How do you see the difference between a doctor and a man in a video, when you can’t test the medicine yourself?", a: "Ask whether they see their patients again, whether others in the field agree, whether they say where their knowledge stops, what they get out of it, and whether it’s their field." }
+recall:
+  - { prompt: "What’s the “knowledge illusion”, according to Sloman and Fernbach?", answer: "We believe that we understand more than we do, because we don’t notice where our own knowledge ends and that of others begins." }
+  - { prompt: "What did Thomas Thwaites try to do, and what happened?", answer: "He tried to make a toaster from raw materials by himself. After nine months, he had something that began to melt within seconds of being plugged in." }

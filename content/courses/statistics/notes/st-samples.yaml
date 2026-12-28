@@ -1,0 +1,262 @@
+id: st-samples
+week: 1
+day: 6
+title: "A spoonful of soup"
+question: "How can a few people speak for millions?"
+why: "You’ve probably never been asked in a survey, and still they say what “Nigerians think”. It sounds like a swindle. In fact, it can work astonishingly well, on one condition. When that condition’s broken, even two million answers are worthless."
+minutes: 23
+sources: [art-of-statistics-book, literary-digest, election-1936, sampling-bias, truman-1948, margin-of-error, squire-1988, survey-questions]
+parts:
+  - title: "The biggest survey in the world"
+    body: |
+      In 1936, America was about to elect a president. Franklin Roosevelt wanted to go on. Alfred Landon wanted his place.
+
+      There was a magazine, the *Literary Digest*, that had asked people how they’d vote at every election since 1916. It had been right *every single time*. This time, it wanted to do something bigger than anyone had ever done. It sent out **ten million** cards. About 2.4 million came back. Imagine the room. Imagine the bags of post.
+
+      The result was clear. Landon would win easily, with 57 per cent.
+
+      At the same time, there was a young man called George Gallup. He asked about *fifty thousand* people, and said that Roosevelt would win. And he said something else, which was pretty cheeky: he announced what the *Digest* would get wrong, before it had even published anything.
+
+      On election day, Roosevelt won in 46 of the 48 states. It was one of the biggest victories in the history of the country. Landon didn’t get 57 per cent. He got 37.
+
+      The magazine never recovered from the embarrassment. Two years later, it was gone.
+
+      Two million four hundred thousand answers! **And it was more wrong than if they’d asked people at a single bus stop.** How can that be?
+  - title: "One spoonful is enough"
+    body: |
+      Before we look at the mistake, we ought to understand why it can work *at all*. For it really is odd. There are two hundred million people, and somebody asks a thousand. How are they supposed to know?
+
+      Think of a big pot of soup. How do you find out whether there’s enough salt in it? Do you drink the pot? You take **one spoonful**.
+
+      Does it need to be a bigger spoon if the pot’s bigger? For a family’s pot, a spoonful’s enough. For a pot for four hundred wedding guests, a spoonful’s enough *as well*. It doesn’t depend on the size of the pot. It depends on one thing only: **you’ve got to have stirred it.** If all the salt’s at the bottom, then you can try ten ladles from the top and you’ll still know nothing.
+
+      That’s the entire secret of surveys. A thousand people are quite enough for a village, for Nigeria and for the whole world, if they’ve been *well stirred*. And two million aren’t enough if they were all ladled off the top.
+
+      It’s one of those facts that nobody wants to believe. “A thousand, out of two hundred million? That’s one in two hundred thousand!” It doesn’t matter. What counts is **how many there are in the spoon, and if it was stirred.** How much was left in the pot doesn’t come into it.
+  - title: "Where the cards went"
+    body: |
+      So where did the *Digest* ladle?
+
+      They needed addresses. They took their own subscribers. They took lists of people who owned cars, and telephone directories.
+
+      It was 1936. It was in the middle of the worst economic crisis in the history of the country. *Who had a car at that time? Who had a telephone?* Not the man who was standing in line for soup. And it was precisely he who loved Roosevelt.
+
+      At earlier elections, it hadn’t mattered so much, since rich and poor hadn’t voted so very differently. This time, they did. The salt had sunk to the bottom, and nobody had noticed.
+
+      That was the first mistake: **not everyone had a chance of getting into the spoon.** It’s called *bias in the selection*. And now you can also see why two million didn’t help. If you ladle from the wrong place, then it doesn’t get better with a bigger ladle. It only gets *more certain of itself*. You remember the darts: beautifully close together, in the upper left-hand corner.
+  - title: "Who sends the card back?"
+    body: |
+      But that isn’t the whole story. Later researchers have gone over it once more, and they found that the second mistake was perhaps even the larger one.
+
+      Ten million cards had been sent out. 2.4 million came back. **Seven and a half million people threw the thing away.** What did they think?
+
+      Imagine it for yourself. A card comes. You’ve got to fill it in and take it to the post. Who does that? Somebody who’s *angry*. Somebody who wants something to change. Those who are more or less content put it on the pile by the door, and there it lies.
+
+      People who were against Roosevelt were more eager to answer. Among the very same car owners, those who sent back the card had voted differently from those who didn’t.
+
+      That’s called *bias in the answering*, and today, it’s a greater trouble than ever. In the late 1990s, a good telephone survey in America still got an answer from more than a third of those who were called. Twenty years later, it was about six in a hundred. All the others hang up, or don’t pick up at all. *What sort of person doesn’t hang up?*
+
+      So when you hear, “We asked 1,000 people”, there’s a second question that belongs to it, and hardly anybody ever asks it. **How many did you have to ask in order to get 1,000?**
+  - title: "The stars and the shouting"
+    body: |
+      You come across this mistake every day, without anybody calling it a survey.
+
+      *Ratings on the internet.* Who writes one? The one who’s overjoyed, and the one who’s foaming at the mouth. The ninety who thought that it was all right went home and forgot about it. That’s why so many places have a strange picture: a great many fives, a great many ones, and in the middle, nothing.
+
+      *Comments below an article.* Out of ten thousand who read it, twenty wrote something. You read these twenty, and think, “So that’s what people are like!”
+
+      *Phone-ins on the radio.* Who’s got the time to hang on the line for half an hour at eleven in the morning?
+
+      *“Vote now! What do you think?”* Fifty thousand clicks. They’ve ladled from one corner of one pot, and nobody can even say which one.
+
+      *The complaints on your desk.* If you run a business, you hear from the angry ones. You hardly ever hear from the ones who simply never came back.
+
+      I’m not saying that you should ignore it. An angry customer can be right. Often, he’s the most useful person you’ll meet all week. But he’s **one person who’s right**. He isn’t “the customers”. In your mind, always put the silent ones beside him, and guess how many there are.
+  - title: "Your own spoon"
+    body: |
+      Now for the hardest part. *What do you, yourself, ladle from?*
+
+      “Everybody I know thinks so.” That’s a survey. You’ve asked perhaps forty people. How did you choose them? They’re your family, your colleagues, the ones you went to school with, the ones in your church or mosque. They live where you live. They earn about what you earn. **There’s hardly any spoonful in the world that’s been less well stirred.**
+
+      And then there’s your phone, with a machine inside it that’s been put there for the sole purpose of showing you *more of what you’ve already looked at*. It’d be as if someone stood beside the pot and put the same three pieces of meat on your spoon every time, because you’d smiled at them once.
+
+      That’s why you’re so often amazed by elections. “How could he possibly win? I don’t know *anyone* who voted for him!” Yes. Exactly.
+
+      You can’t get out of it completely. But you can do two things. The first is to *say* it. “In my circle, people think that…” It’s an honest sentence. The second’s to **stir** now and then. Take a different bus. Ask the woman who cleans your office what she’s worried about. Read a newspaper from another part of the country for a week. You won’t become a statistician by doing that. But you’ll notice that the pot’s deeper than you’d thought.
+  - title: "How to stir"
+    body: |
+      How does one stir people?
+
+      It sounds too simple. You *draw lots*. You need a list of everyone, and then chance decides who’s asked. Not the one who happens to be walking by. Not the one who looks friendly. It’s chance, and nothing else.
+
+      Why is chance so good at it? **Because it doesn’t know anything.** It doesn’t know who’s rich, or who’s angry, or who’ll be at home. So it can’t favour anybody, not even by mistake. A human being who tries to choose “a nice mixture” always brings something of themselves into it. Perhaps they don’t dare to go up to the big man with the dog.
+
+      If you draw lots, then something wonderful happens. Everything’s mixed in, *including what you hadn’t thought of*. If 12 per cent of people are left-handed, then there’ll be about 12 per cent left-handers in the spoon. You didn’t have to make sure of it. You didn’t even need to know that it mattered.
+
+      In reality, it’s laborious. In Nigeria, there’s no complete list of all the people. So they first draw lots among *areas*, then among streets, and then among houses. Then somebody has to go there and, inside the house, *draw lots again* for who’s going to be asked. Otherwise, it’s always the one who opens the door.
+  - title: "The man who asked twelve kinds of people"
+    body: |
+      There’s another way, and it’s cheaper. It was the one that Gallup used at the time. It’s instructive because it went well for so long.
+
+      You say to yourself: the country’s half women, so half of the people I ask have to be women. So many of them old, so many young, so many poor, so many from the countryside. You tell your interviewer, “Bring me seven women under forty from the working class.” *Whom* she takes is up to her.
+
+      In 1936, it worked. In 1940 and 1944, too. In 1948, all the great institutes said that Truman would lose. One newspaper was so sure of it that it had already printed the front page: “Dewey Defeats Truman”. There’s a photo of Truman holding it up, the morning after. He’s grinning from ear to ear.
+
+      What had gone wrong? Several things. They’d stopped asking weeks before the election, and people were still changing their minds. And **the interviewers had been allowed to choose.** They’d taken the seven women under forty from the working class who lived in nicer streets, who were easier to talk to, and who had time. Everything on the list was right. And in everything that *wasn’t* on the list, it was crooked.
+
+      You can only stir in what you know about. **Chance stirs in the rest as well.** That’s the reason why statisticians love it so much.
+  - title: "How big does the spoon need to be?"
+    body: |
+      You’ll want to know: how many people do I have to ask?
+
+      It’s got a surprising answer. The result gets more exact as you take more people, but *slowly*. If you want it to be **twice** as exact, then you need **four times** as many people. For three times, nine times as many.
+
+      With 100 people, you can be off by about 10 points, up or down. With 400, by about 5. With 1,000, by about 3. With 10,000, by about 1.
+
+      You see why most surveys ask about a thousand. Up to there, it’s worth it. After that, you’re paying a great deal of money for very little. To get from 3 points to 1, you’d have to ask nine thousand people more.
+
+      And a hundred thousand? You’d be down to a third of a point. It sounds great! But if the spoon’s crooked by *five* points, because the angry ones are more likely to answer, then your wonderful third of a point is ridiculous. **Beyond a certain size, it’s no longer the number that matters. It’s only the stirring.**
+
+      We’ll look more closely at this “off by” in the third week. For now, a rule of thumb will do. If two candidates are at 47 and 49 in a survey of a thousand people, then nobody’s ahead.
+  - title: "What was the question?"
+    body: |
+      Suppose that the spoon has been stirred perfectly. You can still ruin everything, *with the first sentence that you say*.
+
+      “Do you think that the government should help the poor?” Nearly everybody says yes.
+      “Do you think that the government should spend more on welfare?” All of a sudden, far fewer do.
+
+      In America, that’s been tested over decades. It’s the same people and the same money. With “help for the poor”, around two thirds were in favour. With “welfare”, it was only around a quarter.
+
+      The *order* works, too. If you first ask, “How happy are you with your marriage?” and then, “How happy are you with your life?”, the answers stick together. If you ask it the other way round, they hardly do.
+
+      And the *possible answers* do. “How much television do you watch a day?” If the boxes go from “less than half an hour” up to “more than two and a half”, then people tick something low. If they start with “less than two and a half” and go up to “more than four and a half”, they tick something high. **People take the middle of the list as a sign of what’s normal.**
+
+      So whenever you’re told a result, ask for the *question*, word for word. A decent institute prints it along with the result. If someone doesn’t want to tell you, then you’ve got your answer.
+  - title: "What people don’t say"
+    body: |
+      And even if the question’s good, not everyone says what they think.
+
+      “How often do you wash your hands after going to the toilet?” “*Always!*“ Then somebody sat down in the washroom and counted.
+
+      “How much do you drink in a week?” If you add up what everybody says, then in many countries, it comes to about half of what’s sold in the shops. Is the rest being poured down the sink?
+
+      “Did you vote?” Regularly, more people say yes than there were ballot papers.
+
+      Not all of this is lying. Some of it’s the memory, which likes to be on our side. And some of it is that a stranger’s standing in the doorway with a clipboard, and you’d like to look good.
+
+      There’s a very clever trick against it. The interviewer says, “Please toss a coin, and don’t show it to me. If it’s *heads*, say yes, whatever the truth is. If it’s *tails*, answer honestly. Have you ever paid a bribe?” Now nobody can know what your “yes” meant. You’re safe. But anyone who’s asked a thousand people can work it out. About 500 said yes because of the coin. If there were 700 in all, then 200 out of the honest 500 have paid one: **40 per cent**.
+
+      I like that very much. *The single person stays hidden, and the truth comes out all the same.*
+  - title: "The people who can’t be asked"
+    body: |
+      There’s a third group, besides those who don’t answer and those who don’t tell the truth. It’s those who **were never on the list at all**.
+
+      People without a fixed address. People in prison, in the army, in a hospital. People who don’t speak the language of the interviewer. People in areas where nobody goes because it’s too dangerous. The migrant who hides when somebody knocks.
+
+      They have one thing in common. They’re often *the ones worst off*. So a survey on poverty will find too little poverty. A survey on safety will leave out the most dangerous places. A survey on health won’t find those who are too ill to go to the door.
+
+      It isn’t anybody’s fault. But it ought to be written down somewhere at the bottom. *“In three areas, no interviews could be carried out.”* If you read that, then don’t take it for small print. It’s perhaps **the most important sentence in the whole report**.
+
+      And it’s true for history as well. What do we know about the past? What was written down. Who could write? Think of how much we know about kings, and how little about the people who cooked for them. It isn’t that nothing happened to them. *They weren’t in the spoon.*
+  - title: "When the spoon is medicine"
+    body: |
+      It isn’t only about opinions. Whole areas of medicine rest on spoonfuls, and some of those were ladled very strangely.
+
+      For a long time, new medicines were mainly tested on *men*. Women might be pregnant, and their hormones only made it more complicated. So it was assumed that it would be the same for them. In 2013, the American authority had to halve the recommended dose of a well-known sleeping pill *for women*. Many still had enough of it in their blood in the morning to make driving dangerous, because their bodies broke it down more slowly. (Some researchers think that halving it was more than was needed. That’s just the sort of thing that one would have liked to know *before*.)
+
+      A great many studies on genes have been made with people of European descent. In one count of the big ones, it was around four fifths, though they make up about a sixth of mankind. A test that says, “You’ve got a higher risk”, can be quite wrong for somebody from Enugu. And on the African continent, where people differ from one another more in their genes than anywhere else, there’s more to be discovered than in any other place.
+
+      You’ve met this. It’s the same mistake as with the ninety-six per cent. **Whoever was in the spoon is called “man”.** It isn’t a matter of politeness that others should be in it as well. It’s a matter of the medicine’s being *right*.
+  - title: "The same people, again and again"
+    body: |
+      So far, we’ve always taken *one* spoonful at one time. There’s something that you can’t see with that, and it leads people astray all the time.
+
+      Suppose you ask people of every age today how content they are. It comes out that those of seventy are more content than those of forty. “You get more content as you grow older! How lovely.”
+
+      Perhaps so. But there’s another possibility. The seventy-year-olds of today are *different people* from the forty-year-olds. They grew up in another time. Maybe they were always more content, even at twenty. And there’s a third one, which isn’t so nice: **the discontented have died sooner.** They aren’t there to be asked any more.
+
+      You can’t tell from the one spoonful which of the three it is. To do that, you’ve got to take the same people and ask them *over and over again*, for decades. There are a few studies like that. There’s one in Britain that has been following thousands of people who were all born in the same week of March 1946, from the cradle on. Researchers have been handing them down from one generation to the next, like a family Bible.
+
+      So whenever somebody compares old people with young ones, and says, “That’s how one changes”, ask: **are these the same people?**
+  - title: "What a thousand can’t tell you"
+    body: |
+      One more thing about size, for it catches out even experts.
+
+      “We asked 1,000 Nigerians. Overall, 52 per cent are in favour, plus or minus 3 points.” That’s fine. And then it goes on: “Among women under thirty in the south-east, on the other hand, it’s *71 per cent*!”
+
+      How many women under thirty from the south-east are there in a thousand people? Perhaps **twenty-five**. For this one sentence, they’ve suddenly got a spoon with twenty-five grains in it. It isn’t plus or minus 3 any more. It’s plus or minus 20. Next month, it’ll be 48, and somebody will write a clever article about why young women in the south-east have changed their minds.
+
+      A survey that’s large enough for the whole isn’t large enough for its parts. *Each part needs its own thousand.*
+
+      You’ll come across this in the third week with a grand name, and there, it’ll be about medicines. For today, just keep the question: **“And how many people is that sentence standing on?”** If the answer is “twenty-five”, then you may enjoy the story, and you should forget it again straight afterwards.
+  - title: "Would you like to know something about your customers?"
+    body: |
+      Let’s do it ourselves. An invented example.
+
+      Bola has a small online shop for shoes. She’d like to know why so many people put something into the basket and then don’t buy it. Her first idea is to post a question on her page: “Why don’t you buy? Tell me!” She gets thirty answers. Nearly all of them say, “Too expensive.”
+
+      *What sort of spoon is that?* Only those who follow her page, and only those who like answering. Those who left after ten seconds aren’t in it. And “too expensive” is what people say when they don’t want to think about it.
+
+      Second idea. Out of the 900 people who abandoned a basket last month, she takes **every thirtieth**, starting with a number that she’s drawn. That’s 30 people. She calls each of them up personally. When someone doesn’t pick up, she tries again, *three times*, on different days, and doesn’t simply take the next one. And she doesn’t ask, “Was it too expensive?” She asks, “**What happened?**“
+
+      She reaches 22 of them. Eleven say more or less the same thing. *They hadn’t been sure what the delivery would cost, and it only came at the very end.* Not one of the thirty on her page had said that.
+
+      It was a smaller survey. It took two evenings. And it was worth more than a hundred thousand clicks.
+  - title: "Not every spoon needs stirring"
+    body: |
+      To be fair, I ought to add that there are cases in which a crooked spoon does no harm at all.
+
+      If you want to know **whether something exists**, then a single one’s enough. “Are there black swans?” You don’t need a survey. You need one swan.
+
+      If you want to understand **how something feels**, then five long conversations are often better than a thousand ticks. What’s it like to lose a child? Nobody would draw lots for that.
+
+      If you want to know **how something works**, such as a kidney, a muscle or falling, then you can begin almost anywhere, if there are good reasons for thinking that it’s the same in everyone. (But you know by now how quickly people assume that.)
+
+      And if you’re testing **whether something can go wrong**, then take the worst, and not the average! You don’t try out a bridge with the average car.
+
+      You only have to stir if you want to say, “**So and so many per cent of all…**“ or “**Most…**“ or “**In general, people…**“ As soon as one of those words turns up, look for the spoon.
+  - title: "Six questions for a survey"
+    body: |
+      Here’s what you can ask the next time that it says “62 per cent think that…”:
+
+      1. **Out of what pot?** *Who* is it supposed to be about: all adults, voters, customers?
+      2. **How were they chosen?** By drawing lots, or because they happened to come by?
+      3. **How many were asked, and how many answered?**
+      4. **What was the question, word for word?** And what came just before it?
+      5. **Who couldn’t be reached at all?**
+      6. **Who paid for it?** “According to a study by the Coffee Association…”
+
+      If you can’t find out *any* of it, and that’ll often be so, then you know something as well. Then “62 per cent” means about as much as “I’ve heard that”.
+
+      And one more, for when you like the result. *That’s* when you’ve got to ask most strictly. A survey that gives you the answer that you’d wanted feels as though it had been well done. You’ve known since the first course what comes of that.
+  - title: "Four hundred grains"
+    body: |
+      There’s an example that I’d like to close with, since it’s so old and so beautiful.
+
+      It’s said that long ago, in China and in Europe, merchants who bought up rice by the shipload didn’t open every sack. They had a long, hollow stick with a point. They pushed it deep into a sack, turned it, and drew it out again. In the hollow, there lay a thin line of grains, from the very top right down to the bottom. Then they did it with another sack, and another one, *here and there, and not where the seller was pointing*.
+
+      The seller, by the way, always liked to point at the sacks at the front.
+
+      You’ll need nothing more than that for the rest of your life. When you want to know how it stands with something large, with a country, a firm or a people, then **don’t take what’s lying on top, and not what’s being held out to you.** Push the stick in deep. In several places. Let chance decide where. And then trust the few grains that you’ve got.
+
+      Tomorrow’s the last day of the first week, and it’s about the most famous sentence in the whole subject. Two things go together. *Is the one causing the other?* It sounds like a question for a philosopher. It turned into a fight that cost millions of people their lives, because one side didn’t want to hear the answer.
+plain:
+  - "A small sample can speak for millions if everybody had a chance of being in it. Its size matters far less than how it was chosen."
+  - "A larger sample doesn’t cure a crooked one. It only makes the wrong answer look more certain."
+  - "Those who answer are often different from those who don’t, so ask how many were asked."
+  - "The wording, the order and the choice of answers can all change the result."
+  - "Whatever you hear from your friends and your phone is a spoonful that hasn’t been stirred."
+terms:
+  - { term: "Sample", meaning: "The part that you look at in order to learn something about the whole." }
+  - { term: "Random sample", meaning: "One in which chance alone decides who’s in it." }
+  - { term: "Sampling bias", meaning: "When some people are more likely than others to get into the sample, so that it’s crooked." }
+  - { term: "Non-response bias", meaning: "When those who answer differ from those who don’t." }
+questions:
+  - { q: "Why was a poll of 2.4 million people wrong, when one of 50,000 was right?", a: "The addresses came from lists of people with cars and telephones, and mostly the discontented sent the card back. More answers from a crooked selection don’t make it any straighter." }
+  - { q: "Someone says, “You can’t ask a thousand people and say something about 200 million.” What would you answer?", a: "Think of a spoonful of soup. If the pot’s been well stirred, then the spoon doesn’t have to be larger for a larger pot. What matters is how the thousand were chosen." }
+  - { q: "A restaurant has only five-star and one-star reviews. What does that tell you?", a: "Mainly who writes reviews. Those who found it quite all right rarely bother. You learn little about how most of the guests felt." }
+  - { q: "Why is chance better at choosing people than a careful person?", a: "Because chance doesn’t know anything and so can’t prefer anybody. It also mixes in things that nobody had thought of." }
+  - { q: "When don’t you need a random sample?", a: "When you only want to show that something exists, when you want to understand an experience from the inside, or when you’re testing the worst case. You need one when you want to say how many or most." }
+recall:
+  - { prompt: "What were the two mistakes made by the Literary Digest in 1936?", answer: "It took its addresses from lists of better-off people, and it relied on those who bothered to send the card back." }
+  - { prompt: "How many more people do you need to ask to be twice as exact?", answer: "Four times as many." }

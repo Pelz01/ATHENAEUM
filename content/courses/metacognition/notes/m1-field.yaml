@@ -4,8 +4,8 @@ day: 6
 title: Asking the world
 question: Does the world agree with my explanation?
 why: "So far we've tested ideas by thinking about them. But an explanation can be clear, complete and wrong. Today is about how to let the world answer back."
-minutes: 21
-sources: [clever-hans, john-snow]
+minutes: 28
+sources: [clever-hans, john-snow, james-lind, lady-tea]
 parts:
   - title: The horse that could count
     body: |
@@ -144,6 +144,43 @@ parts:
       When scientists test a new medicine, they give it to one group and give another group something that looks the same and does nothing. Then they compare. It isn't that they distrust the patients. They're building the thing that we never have in ordinary life: the other version of the week.
 
       You usually can't build it. But you can nearly always *ask* for it. When someone shows you a result, ask what it's being compared with. If the answer is “nothing”, you haven't been shown a result yet.
+  - title: Twelve sailors and some oranges
+    body: |
+      Here's one of the first times in history that somebody asked “compared with what?” and really did something about it.
+
+      In the 1700s, long journeys by sea killed huge numbers of sailors, and most of them weren't killed by storms or guns. They died of scurvy. Their gums rotted, old wounds opened, and they became too weak to stand. In the 1740s, a British fleet under George Anson sailed round the world with 1,900 men. About 1,400 of them died, most of them probably from scurvy.
+
+      Everyone had a cure to recommend. The trouble was that every cure had a story. “I knew a man who took vinegar and got better.”
+
+      In May 1747, James Lind, a ship's surgeon on HMS Salisbury, chose **twelve men who were ill with scurvy**. He gave them all the same food, and he divided them into six pairs. Each pair got one extra thing every day.
+
+      - The first pair got cider.
+      - The second got drops of weak sulphuric acid.
+      - The third got vinegar.
+      - The fourth got sea water.
+      - The fifth got two oranges and a lemon.
+      - The sixth got a spicy paste and some barley water.
+
+      After six days, the fruit ran out. By then, one of the two men who'd eaten it was fit for work, and the other had almost recovered. The pair with the cider had improved a little. Nobody else had.
+
+      See what he'd built. The same ship, the same illness, the same food, the same week. *Only one thing was different between the pairs.* If he'd given oranges to all twelve, and they'd got better, he'd have had one more story. Because ten others got something else, he had a comparison.
+  - title: He was right, and he didn't believe it
+    body: |
+      It would be a lovely ending if the navy had bought a million lemons the next morning. It didn't happen, and the reasons are as instructive as the test itself.
+
+      Lind left the navy the next year. He published his results in 1753, in a long book, and it was mostly ignored. Even he didn't say, “It's the fruit, and nothing else.” He believed, like the other doctors of his time, that scurvy came from bad digestion, damp air and hard work, and that it had several causes and needed several cures. **The result was sitting in his own hands, and it didn't fit his picture, so he didn't see how large it was.**
+
+      He also made things worse without knowing it. Fresh fruit goes bad on a ship. So he recommended boiling the juice down into a syrup that would keep. It was a sensible idea, and the boiling destroyed the very thing that cured people. Nobody could have told him so. Nobody had heard of vitamin C.
+
+      It was only in 1795, almost half a century later, that lemon juice was ordered for the whole fleet. In those years, sailors went on dying of something that twelve men and a box of fruit had already answered.
+
+      There are three lessons in it for us.
+
+      **A test can be right when the explanation is wrong.** Lind thought that acids helped against something rotting. It isn't so. The oranges worked anyway. Hold on to the result, even if you have to let go of the reason.
+
+      **A good result doesn't speak for itself.** Somebody has to notice it, say it plainly, and go on saying it. If he'd written one page and not a long book, who knows?
+
+      **If you change the thing, you have to test it again.** “Fresh lemons work” doesn't mean that boiled lemon syrup works. It's a mistake that people still make every day. The course that worked with ten students in a room is put online for ten thousand, and everybody's surprised.
   - title: The problem with small numbers
     body: |
       Suppose you toss a coin five times and it comes up heads every time. Is it a trick coin?
@@ -157,6 +194,34 @@ parts:
       How many cases are enough? There's no single answer, but a rough feeling for it helps. If something makes a huge difference, a few cases can show it. You needn't test a parachute many times. If it makes a small difference, you'll need a great many. A change that brings in 5% more customers can't be seen in one week at a shop that gets thirty customers a day, since the number jumps around by more than that for no reason.
 
       So before you get excited or give up, ask: **could this have happened by luck?** And if the answer is “easily”, you don't need to throw the idea away. You just need to wait and count some more.
+  - title: The lady and the eight cups
+    body: |
+      Lind had only two men in each pair. Could it have been luck? With an effect as big as that, probably not. But is there a way to say *how* unlikely luck would be? There is, and it was explained beautifully with cups of tea.
+
+      In England, about a hundred years ago, a scientist named Muriel Bristol said that she could taste whether the milk or the tea had been poured into the cup first. The statistician Ronald Fisher was there. Most people would have laughed, or argued. Someone suggested testing her.
+
+      Here's the test, as Fisher described it later. Make **eight cups**: four with the milk first, and four with the tea first. Put them in a random order. She's told that there are four of each, and she has to pick out the four in which the milk went in first.
+
+      Now, what if she can't taste any difference, and is only guessing? There are 70 different ways to choose four cups out of eight, and only one of them is completely right. So someone who's guessing would get all of them right **once in 70 times**. That's about 1.4%.
+
+      What if she gets three out of four? It sounds impressive. But it turns out that someone who's guessing will do *at least* that well 17 times in 70, or nearly one time in four. So three out of four should hardly move you at all.
+
+      Isn't that surprising? “She got three of the four!” and “She got all four!” sound so close to each other. One of them means almost nothing, and the other is hard to explain by luck.
+
+      It's said that she got every cup right.
+  - title: What the tea teaches
+    body: |
+      You won't often test people with cups of tea. But look at what was settled *before* anybody took a sip.
+
+      **What would luck look like?** This is the question that's nearly always forgotten. A friend says, “I dreamed about my aunt, and the next day she phoned!” How many dreams have you had in your life? How often does your aunt phone? If you've had a thousand dreams about people you know, then a few of them were bound to land beside a phone call.
+
+      **How many cups would it take?** With only two cups, one of each kind, a guesser is right half of the time, and nothing that she does could convince you. With eight, a perfect score means something. So when somebody offers to prove a thing to you, ask first whether the test is *big enough to prove it*. A taxi driver who says that he always knows who'll tip well shouldn't be judged on tonight's three passengers.
+
+      **What result would we accept, and what wouldn't we?** It was fixed beforehand that only a perfect score would count. If they'd waited to see, somebody would certainly have said, “Three out of four, that's very good, she *nearly* did it!”
+
+      **And they tested the claim that she really made.** Nobody asked whether milk-first tea is *nicer*, or *why* it would taste different. One claim, one test.
+
+      There's something else that I like about this story. Fisher could have won the argument by being clever, and he was very clever. The lady could have been offended. In place of that, they put the kettle on. Many quarrels could end there, if only both people would say, “All right. How could we find out?”
   - title: When the world says no
     body: |
       You made a clear prediction. You looked, and it didn't happen. What now?
@@ -213,11 +278,14 @@ plain:
   - "Keep what you saw apart from what you took it to mean."
   - "Change one thing at a time, and look for the comparison that's missing."
   - "With small numbers, luck can look exactly like skill."
+  - "Lind's oranges worked though his explanation was wrong. Keep the result, even when you have to change the reason."
+  - "Before a test, ask what pure luck would look like, and whether the test is big enough to tell the difference."
 terms:
   - { term: Observation, meaning: "What anyone standing there could confirm." }
   - { term: Interpretation, meaning: "The meaning you add to what you observed." }
   - { term: Variable, meaning: "Something that can change. Change only one at a time, or you won't know which one made the difference." }
   - { term: Control group, meaning: "The people or cases that you leave alone, so that you have something to compare with." }
+  - { term: Scurvy, meaning: "An illness that comes from having too little vitamin C. It killed huge numbers of sailors before fresh fruit was supplied." }
 questions:
   - q: Hans answered strangers correctly, and nobody was cheating. Why wasn't that enough to show that he could count?
     a: "Another idea explained it just as well: that he was reading people's faces. A test has to be made in a place where the two ideas give different results. When Hans couldn't see the person asking, he got only 2 answers right out of 35."
@@ -227,6 +295,9 @@ questions:
     a: "Which of the two did it? They were changed together, so nobody can say. And compared with what? Sales might have gone up last month anyway, so look at a similar shop or at the same month last year."
   - q: Someone has picked five winning investments in a row. Why might this mean very little?
     a: "If enough people are guessing, some will get five in a row by luck alone. About 1 in 32 people would do so just by tossing coins, and those are the ones you hear about."
+  - q: "A friend claims to know by taste which of two brands of water he's drinking. He's right twice out of two. Are you convinced?"
+    a: "No. Someone who's guessing would be right both times once in four. Give him eight cups, four of each, in a random order, and decide beforehand what score would convince you."
 recall:
   - { prompt: "How did Pfungst show that Clever Hans wasn't counting?", answer: "He asked what should make no difference if Hans were counting, and changed it. When Hans couldn't see the person asking, his score fell from 50 out of 56 to 2 out of 35." }
   - { prompt: "What three questions turn a vague prediction into one that can lose?", answer: "How much? By when? Compared with what?" }
+  - { prompt: "What did James Lind do in 1747, and why was it better than a story?", answer: "He took twelve sailors with scurvy, gave them the same food, and gave each pair a different extra. Only the pair with oranges and a lemon recovered quickly. The other pairs showed what would have happened without the fruit." }

@@ -1,0 +1,15 @@
+id: neuroplasticity
+version: 1
+title: Neuroplasticity
+question: What can practice change, and what can it not?
+about: "Your brain changes with what you do. That's true, and it's also been turned into a great many false promises. Week one is about how it works: nerve cells, connections, maps, and what really happens when you practise. Week two is about time: which doors close in childhood, what neglect does, what blind people and stroke patients can teach us, and what happens as we get older. Week three is about using it: sleep, exercise, brain apps, habits, pain and the best-known legends. On the last day, you help one family tell hope from nonsense."
+book:
+  source: livewired-book
+  plan:
+    - "Week 1: read the first third. It covers how the brain's maps take shape."
+    - "Week 2: read the second third."
+    - "Week 3: finish the book, and notice where it promises more than the lessons do."
+weeks:
+  - { week: 1, title: The changing brain, question: "What happens in your head when you learn something?", faculty: Science and Technology, connects: "medicine, music and sport" }
+  - { week: 2, title: Windows, question: "When is it too late?", faculty: Science and Technology, connects: "childhood, ageing and disability" }
+  - { week: 3, title: Using it, question: "What really helps?", faculty: Science and Technology, connects: "health, habits and work" }

@@ -8,6 +8,9 @@ async function collect() {
   const c = await caches.open(CACHE)
   try {
     await Promise.all(FILES.map(async (f) => {
+      // The names in assets change whenever their contents do, so what an earlier version saved can be kept. An update then only fetches what is new.
+      const had = f.startsWith('assets/') && (await caches.match(f, { ignoreVary: true }))
+      if (had && !isPage(had)) return c.put(f, had)
       const r = await fetch(f, { cache: 'reload' })
       if (!r.ok || isPage(r) !== (f === './')) throw new Error(`Unexpected answer for ${f}`)
       if (f === './') { const html = await r.clone().text(); if (!FILES.some((x) => x.endsWith('.js') && html.includes(x))) throw new Error('The page belongs to another version') }

@@ -10,6 +10,6 @@ book:
     - "Week 2: read the second third."
     - "Week 3: finish the book."
 weeks:
-  - { week: 1, question: "How do I know when I understand something?", faculty: Philosophy, connects: "photography, physics and business" }
-  - { week: 2, question: "How often am I right when I feel sure?", faculty: Science and Technology, connects: "Yoruba philosophy, statistics and memory" }
-  - { week: 3, question: "What would change my mind?", faculty: Philosophy, connects: "decision-making, rhetoric and personal conduct" }
+  - { week: 1, title: Real understanding, question: "How do I know when I understand something?", faculty: Philosophy, connects: "photography, physics and business" }
+  - { week: 2, title: How sure to be, question: "How often am I right when I feel sure?", faculty: Science and Technology, connects: "Yoruba philosophy, statistics and memory" }
+  - { week: 3, title: Changing your mind, question: "What would change my mind?", faculty: Philosophy, connects: "decision-making, rhetoric and personal conduct" }

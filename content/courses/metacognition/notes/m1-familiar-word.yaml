@@ -4,7 +4,7 @@ day: 2
 title: The comfort of a familiar word
 question: What is left when I put the technical term away?
 why: "Knowing the name of something feels very much like understanding it. Today you'll learn how to tell the two apart, using a photograph, a zip and the price of bread."
-minutes: 24
+minutes: 30
 sources: [rozenblit-keil-2002, fernbach-2013]
 parts:
   - title: A word that sounds like an answer
@@ -200,6 +200,60 @@ parts:
       **When it keeps coming up.** If a word appears again and again in your field, it's worth an hour of your life. You'll be using that box for years, so make sure there's something in it.
 
       And a word of caution about people. Once you see this trap, you'll notice it everywhere, especially in others. Try not to use it as a weapon. If somebody uses a word they can't explain, they're doing what everyone does, including you, probably earlier today. “How does that work?” asked with real curiosity is a gift. The same question asked to embarrass someone teaches nobody anything.
+  - title: A page with no hard words in it
+    body: |
+      So far, we've blamed the technical words. But a page can defeat you without a single one. Read this slowly. (I made it up for this lesson.)
+
+      > First decide how many you need, since too many is worse than too few. Some people start with it cold, and others wait. Cover it, but not completely. After a while the sound changes, and that's when you have to pay attention. If you keep looking, you'll slow it down. If you never look, your nose will tell you before your eyes do. When it's done, leave it alone for a few minutes. What's stuck at the bottom isn't always a failure. In some families, people fight over it.
+
+      You knew every word. Every sentence was correct. And unless you were lucky, you had the strange feeling of reading something perfectly clear that wouldn't turn into anything.
+
+      It's about cooking rice.
+
+      Now read it again. Nothing on the page has changed, and yet it's a different page. “Too many” means cups. “The sound changes” is the water drying up. “What's stuck at the bottom” is the burnt part. You aren't being told more than you were before. You've been given **a place to put it**.
+
+      This is a very important thing to know about reading. Understanding doesn't travel from the page into your head like water through a pipe. *You* build it, using what's on the page together with what you already have. If the writer assumes that you have something, and you don't, then the page will be fog, however simple the words are.
+
+      It also explains something that hurts people for years. You open a book on economics or law, you read the first chapter, and nothing stays. You decide that you aren't clever enough. But very often, it's rice. Nobody told you what the chapter was about. The writer has known it for so long that they forgot to say.
+  - title: Four ways of being stuck
+    body: |
+      “I don't understand this” feels like one problem. It's really at least four, and each has its own cure. If you use the wrong cure, you can read the same page ten times and get nowhere.
+    table:
+      columns: ["What's missing", "How it feels", "What to do"]
+      rows:
+        - ["A word", "One term keeps stopping you", "Look it up, then say it in your own words"]
+        - ["A step", "You're fine until “therefore”, and then lost", "Go back to the last sentence you were sure of"]
+        - ["The background", "Clear words, but no picture", "Find out what it's about before you go on"]
+        - ["An example", "You could repeat it, but not use it", "Invent a small case, with real numbers in it"]
+    after: |
+      Rereading is a good answer only to the second one. For the others, it's like speaking louder to somebody who doesn't know your language.
+
+      Let's try it on a sentence of the kind that you'd meet in a newspaper:
+
+      > An increase in the policy rate affects prices only after a delay.
+
+      *Is it a word?* Yes, “policy rate” is one. It's the interest rate that a country's central bank sets, and other banks follow it when they lend. Good. Now read the sentence again.
+
+      *Is it a step?* Yes, there's a large one hiding here. How would an interest rate do anything to the price of tomatoes? Let's walk. The central bank puts its rate up. Other banks charge more for loans. A shop owner who was going to borrow to open a second shop decides to wait. A family puts off buying a car. People are spending a little less, so sellers find it harder to raise their prices. There it is. And you can now see for yourself where the *delay* comes from. Every one of those decisions takes weeks or months.
+
+      *Is it an example?* Suppose that the shop owner wanted to borrow ₦1,000,000 for a year. At 20%, she'd pay ₦200,000 for it. At 27%, she'd pay ₦270,000. If she expected the new shop to earn her ₦230,000 in that year, then the first loan makes sense, and the second doesn't. The rate went up by seven, and a shop didn't open.
+
+      One sentence, and it took a page to unpack. It isn't because you're slow. *That's how much was in it.* People who read such sentences quickly have already done this work, once, on some other day.
+  - title: What to do when a book is too hard
+    body: |
+      Sooner or later, you'll want to read something that's really above you. Good. That's where the growth is. Here's how to go in without being thrown out again.
+
+      **Find out what it's about first.** Read the back cover, the headings, the last page, or a short article that explains the topic to beginners. It isn't cheating. It's asking for the word “rice” before you start.
+
+      **Go through once without stopping.** On the first reading, let yourself understand a third of it. You're finding out where things are. Many people get stuck on page 4 for a month, when page 9 would have explained it.
+
+      **Then go back, and mark the exact spot in your mind.** “I don't understand chapter 2” can't be helped by anybody. “I don't see why he says that prices fall *before* wages do” can be answered in a minute by a friend, a search or a machine. The better you can say where you're stuck, the less stuck you are.
+
+      **Change the writer.** If one explanation doesn't work after two honest attempts, find someone else's. It's the same mountain, but another path. A video, a children's book or an older textbook may start from where you happen to be standing.
+
+      **And know when to leave.** Sometimes the honest answer is, “I need another book before this one.” It isn't giving up. You've found out what comes first, and that's more than most people know when they close a book in anger.
+
+      There's one more possibility, and it's worth keeping in the back of your mind. *Sometimes the writer doesn't understand it either.* Fog on the page can come from fog in the author. How could you tell? Ask for one step or one example. A person who understands can usually give you one. A person who doesn't will give you another long word.
   - title: How to use this while you read
     body: |
       You'll read a great deal in this course and beyond it. Here is how to keep words from fooling you, without slowing down too much. It takes no writing. You can do it in your head, on a bus.
@@ -216,6 +270,8 @@ plain:
   - "To test yourself, take the word away and say what causes what, one step at a time."
   - "Asking “how does it work?” shows you your gaps. Asking “why do I believe it?” usually doesn't."
   - "Do this for things you act on, argue about or meet again and again. You don't need to do it for everything."
+  - "Clear words can still be fog if you don't know what they're about. Get the background first."
+  - "When you're stuck, find out what's missing: a word, a step, the background or an example. Each has its own cure."
 terms:
   - { term: Jargon, meaning: "Special words used inside a field. Useful between people who already understand the idea, and a hiding place for people who don't." }
   - { term: Illusion of explanatory depth, meaning: "Believing that you can explain how something works in more detail than you really can. It usually fades when you try." }
@@ -229,6 +285,9 @@ questions:
     a: "With a capital city, either the name comes or it doesn't, so you know at once. With a zip, many true things come to mind, such as how it looks and feels, and they hide the one thing that's missing: how it actually works."
   - q: You want to know whether you really understand a policy you support. Should you list your reasons for it, or explain how it would work?
     a: "Explain how it would work, one step at a time. In the 2013 experiment, only the step-by-step explanation made people see their gaps. Listing reasons didn't."
+  - q: "You've read a page three times, know every word, and still have no picture of it. Will a fourth reading help?"
+    a: "Probably not. What's missing is the background or an example, and neither of them is on the page. Find out what it's about from somewhere simpler, or make up a small case with real numbers, and then come back."
 recall:
   - { prompt: "What did people do in Rozenblit and Keil's study, and what happened to their ratings?", answer: "They rated how well they understood everyday things such as zips, wrote step-by-step explanations, then rated themselves again. The ratings fell after they tried to explain, though nobody had corrected them." }
   - { prompt: "How can you tell whether you have an explanation or only a word?", answer: "Take the word away. Say what causes what in plain words, then work out what would happen if something changed. If you can only offer another technical word, you have a label." }
+  - { prompt: "What are the four ways of being stuck on a page?", answer: "A word is missing, a step is missing, the background is missing, or an example is missing. Rereading only helps with a missing step." }

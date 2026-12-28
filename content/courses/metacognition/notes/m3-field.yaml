@@ -4,8 +4,8 @@ day: 6
 title: A test you could lose
 question: What does the world say about it?
 why: "You've examined your belief from every side in your own head. But a head is a comfortable place. Today you'll learn how to design a small, honest test in real life, and how to read what comes back."
-minutes: 21
-sources: [clever-hans, survivorship, regression-mean, lord-1984]
+minutes: 24
+sources: [clever-hans, survivorship, regression-mean, lord-1984, scared-straight-2013, scared-straight-2021, scared-straight-film]
 parts:
   - title: The question that can't lose
     body: |
@@ -150,6 +150,36 @@ parts:
       This is how people who study the past or the stars have to work, and doctors as well, a good deal of the time. They can't make it happen again. So they ask, “If my story's right, what *else* should I be able to find?” And then they go and look for exactly that. You'll remember Le Verrier and his planet.
 
       You'll be less certain at the end than you would be after a real test. That's as it should be. Say so, and carry on.
+  - title: The best idea in the world
+    body: |
+      Before we look at what to do with a result, here's a true story about why it's worth all this trouble. It's about an idea so sensible that hardly anybody thought of testing it.
+
+      Teenagers who get into trouble don't know where it leads. So *show them*. Take them to a real prison. Let them hear the doors. Let men who are never coming out shout in their faces and tell them what it's like. Who wouldn't be frightened into behaving?
+
+      In 1978, a film was made about such a visit, to a prison in New Jersey, in the United States. It was called *Scared Straight!* The prisoners were terrifying. The teenagers came in laughing and came out in silence. The film reported that most of them had stayed out of trouble since. It won an Academy Award, and programmes like it started up all over the country.
+
+      Now use your tools. “Most of them stayed out of trouble.” *Compared with what?* How many of them would have stayed out of trouble anyway, just by growing up? The film didn't say. There was nobody to compare them with.
+
+      Other people did the comparison. In several places, teenagers were divided by chance or something close to it. Some went to the prison, and others didn't. A careful review, last updated in 2013, found nine such studies, from eight American states, with **946 young people** in them. For seven of them, there were official records of what happened afterwards.
+
+      The ones who'd been to the prison were **more** likely to break the law afterwards, and not less. The odds were about 1.7 times as high. The reviewers concluded that the programme did more harm than doing nothing at all.
+  - title: How can a good idea do harm?
+    body: |
+      Nobody knows exactly why. People have made guesses. Perhaps the prison looked less terrible than what they'd imagined. Perhaps they made friends with other young people who were in trouble. Perhaps being treated like a criminal gives you the idea that you are one. All of these are reasonable, and you can now see for yourself that a reasonable story isn't worth much.
+
+      I should add something, because this course has to live by its own rules. A later review, from 2021, looked at the question again, with its own choice of studies, and found *no clear effect in either direction* on offending. The young people's *attitudes* did improve, which is just what a camera would pick up. So the honest position is this. It may do harm, or it may do nothing. What **neither review** found is what the film promised.
+
+      Look at what was in favour of it. It *made sense*. The people who ran it were sincere, and many of them were prisoners who truly wanted to spare somebody else what they'd been through. You could *see* it working, in the faces of those children. There was a film, and there was a prize.
+
+      What was missing was one dull thing, the group that didn't go.
+
+      There are two lessons here that I'd like you to keep.
+
+      **Meaning well isn't evidence.** It's uncomfortable to ask, “Is it working?” about something that's done out of love. It can feel like an insult. But if you really care about the children, and not about being somebody who helps children, then you want to know more than anyone.
+
+      **A strong reaction isn't a result.** The teenagers cried. The audience at the seminar stood up and clapped. The customer said, “Wow.” All of that is about *now*. The question was about *next year*. When somebody tells you how moved everyone was, ask what they were doing six months later.
+
+      It's worth looking for this in your own life. What do you do, with the best of intentions, again and again, that you've never checked? It could be the talk that you give your younger brother every time he comes to visit. Is he different afterwards? Or only quiet?
   - title: When the test says no
     body: |
       Let's say that it's gone badly. You had a belief that you cared about, you gave it a fair test, and it lost. What then?
@@ -221,6 +251,7 @@ plain:
   - "Go where the belief would show its weakness: the clients who left, not the ones who stayed."
   - "Keep it small, quick, cheap and real. When words and money disagree, believe the money."
   - "Report what you saw, how much of it there was, and what's missing."
+  - "Meaning well isn't evidence, and neither is a strong reaction. Ask what happened to people who didn't get the help."
 terms:
   - { term: Test, meaning: "Here: something you do whose result you don't know beforehand, and which could show that you're wrong." }
   - { term: Comparison, meaning: "The other number that gives the first one its meaning." }
@@ -234,6 +265,9 @@ questions:
     a: "Selling to strangers. They have to do something real, they've no reason to be kind, and they could say no. Friends will say yes to please you, whatever they think."
   - q: Your test came out just as you'd hoped. What should you ask before you celebrate?
     a: "Whether something else could have given the same result, and whether it was hard enough. If your aunts bought most of the soap, try a street where nobody knows you."
+  - q: "A company sends its staff on a weekend that leaves everybody in tears and full of plans. Has it worked?"
+    a: "We don't know yet. A strong reaction tells you about the weekend. To know whether it worked, compare what they do some months later with similar staff who didn't go."
 recall:
   - { prompt: "What two questions show whether something is really a test?", answer: "“What would I see if I'm right?” and “What would I see if I'm wrong?” If the answers are the same, it can't teach you anything." }
   - { prompt: "What belongs in an honest report of a small test?", answer: "What you saw, how much of it there was, how it could mislead you, and what's missing, such as a comparison." }
+  - { prompt: "What did careful comparisons show about taking teenagers to prisons to frighten them?", answer: "A 2013 review found that they broke the law more often afterwards than those who didn't go. A later review found no clear effect either way. Neither found the benefit that the film had promised." }

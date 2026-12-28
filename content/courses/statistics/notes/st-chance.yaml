@@ -1,0 +1,271 @@
+id: st-chance
+week: 2
+day: 1
+title: "Chance has no memory"
+question: "What does it mean to say that something is likely?"
+why: "Everybody uses the word “probably”, and hardly anybody can say what’s meant by it. This week’s about chance: what it does, what it doesn’t do, and why our feeling for it is so bad. We’ll begin with a single coin, and with a night on which people lost a fortune because they thought that it owed them something."
+minutes: 24
+sources: [art-of-statistics-book, probability-interpretations, law-of-large-numbers, gamblers-fallacy, chen-moskowitz-2016, probability-history]
+parts:
+  - title: "A night in Monte Carlo"
+    body: |
+      On 18 August 1913, in the casino at Monte Carlo, the ball fell on black.
+
+      There’s nothing special in that. Red and black are equally likely. Then it was black again. And again. After ten times, people began to gather round the table. After fifteen, they were pushing and shoving. *Now* red had to come! It couldn’t go on like this! They doubled their stakes. They borrowed money.
+
+      Black. Black. Black.
+
+      It went on until the twenty-seventh spin. Twenty-six times in a row, it had been black. By then, the casino had earned millions.
+
+      What were these people thinking? They were thinking something that you’ve thought as well: **“It’s got to even itself out at some point.”**
+
+      Now imagine the ball. It’s a little ivory ball. It’s lying there after twenty times black, and it’s thrown in again. *How does it know?* How does it know what happened before? It hasn’t got a notebook. It hasn’t got a conscience. It doesn’t owe anyone anything.
+
+      The chance of red on the twenty-first spin was exactly the same as it had been on the first. Chance has no memory. It’s one of the simplest sentences in this whole course, and even people who know it can feel their hand twitching.
+  - title: "What does “one half” mean?"
+    body: |
+      Let’s take a coin. “The probability of heads is one half.” You say it without thinking. What do you mean by that?
+
+      You can’t mean, “Out of two throws, one’s always heads.” Try it! Often it’s two, or none.
+
+      You can’t mean, “On this throw, it’ll be half heads.”
+
+      There are two ways of answering, and the experts have been quarrelling about them for three hundred years.
+
+      **The first one**: *if you threw it very, very often, then about half of the throws would come up heads.* So the probability’s a statement about a **long series**. That’s nice and solid. You can check it.
+
+      But what about “The probability that my sister will get the job is 70 per cent”? There’s only *one* sister, and one job. Nobody’s going to repeat it a thousand times. Is the sentence nonsense, then?
+
+      **The second one**: *a probability says how strongly I ought to expect something, given what I know.* So it isn’t in the coin. It’s in **me**. If I’d seen how you flicked it, how hard and how high, then I might not say “one half” any more. I might say, “Heads, 90 per cent.”
+
+      You can use both. For dice, insurance and factories, the first is good. For your sister, tomorrow’s weather and the question of whether somebody’s guilty, you need the second. It’s enough if you notice which one it is that somebody’s talking about.
+  - title: "Is there such a thing as chance at all?"
+    body: |
+      Now you could ask something quite awkward. The coin’s flying through the air, and it obeys the laws of physics. If you knew the force, the spin and the air exactly, then you could *calculate* what’ll come up. There are machines that throw a coin in such a way that it’s always heads.
+
+      So is there no chance in it at all? Is it only that *we don’t know*?
+
+      With coins, dice, traffic and the weather, that’s how most people see it. There are thousands of tiny causes, and they’re so small and so many that nobody can keep track of them. “Chance” is the name for the pile of everything that you don’t know.
+
+      In the world of atoms, it seems to be different. When a single radioactive atom decays doesn’t seem to depend on *anything*. It isn’t that we don’t know the reason. According to most physicists, there isn’t one. Einstein couldn’t stand that. You’ll come to it in the physics course.
+
+      For us, it makes no difference. **It doesn’t matter if the dice is really undecided, or if it only is for you.** In both cases, you’ve got to deal with it in the same way. And the beautiful and surprising thing is that you *can* deal with it. Chance follows rules. They’re only different ones from those you’d expect.
+  - title: "What the long run does"
+    body: |
+      You throw a coin ten times. Seven heads. You shrug. A hundred times: let’s say 56. A thousand times: 512. Ten thousand times: 4,961.
+
+      In per cent: 70, 56, 51.2, 49.6. You see how it’s *closing in* on one half. It’s called the **law of large numbers**, and the whole world of insurance, casinos, factories and surveys rests on it. A single throw’s completely unpredictable. A hundred thousand are nearly as reliable as the sunrise.
+
+      During the war, an English mathematician, John Kerrich, was interned in Denmark. He had a lot of time. He tossed a coin *ten thousand times* and noted each result. Out came 5,067 heads.
+
+      Isn’t that strange? You put ten thousand little ignorances on top of one another, and out of it comes a certainty.
+
+      That’s how somebody who runs an insurance company can sleep at night. She doesn’t know who’s going to have an accident tomorrow. She knows nearly exactly *how many* it’ll be. And that’s how the casino can lose tonight, and tomorrow as well, and it doesn’t lift an eyebrow. It isn’t playing against you. **It’s playing the long run, and you’re only playing this evening.**
+  - title: "But it doesn’t even itself out"
+    body: |
+      Here there’s a misunderstanding, and it’s precisely the one that ruined the people in Monte Carlo. So let’s look very closely.
+
+      “In the long run, it’ll be half and half. There’ve been a lot of blacks. So there have to be *more reds now*, in order to make up for it.” It sounds so logical!
+
+      Look at the numbers above again, this time not in per cent. After ten throws, there were 7 heads, and 5 would have been expected: **2 too many**. After a hundred, 56, so 6 too many. After a thousand, 512: *12 too many*. After ten thousand, 4,961: 39 too few.
+
+      The distance *isn’t* getting smaller. It’s getting larger! Nobody’s ever paid the 7 heads at the start back. They’ve just been **drowned**. Two too many out of ten is a lot. Two too many out of ten thousand can’t be seen any more.
+
+      So chance doesn’t put anything right. It has no broom. It simply goes on pouring, new, clean, ordinary chance on top of the old, until nobody can see the stain any longer.
+
+      If you remember just one picture from today, then let it be this one. **It isn’t evened out. It’s watered down.**
+  - title: "Judges, bankers and umpires"
+    body: |
+      “I don’t gamble,” you’ll say. Neither did the people in this study.
+
+      In 2016, three researchers looked at what judges in America had decided in more than a hundred thousand cases of people asking for *asylum*. The cases came to them in a random order. Then they asked: does it depend on what the judge decided *just before*?
+
+      It shouldn’t. But it did. If a judge had just said yes, then on the next case, she was a bit more likely to say **no**. After two yeses in a row, even more so. It’s a matter of a few percentage points. But for the one who comes in after two lucky ones, it’s a matter of their life.
+
+      They found the same with bank employees who decide on loans, and with umpires in baseball. After several good ones, people feel, “*It can’t be another good one again.*“
+
+      Nobody there wanted to be unfair. They’d have been outraged if you’d told them. You know from the last course why: their gut had asked itself an easier question. “Does this look like a nice mixture?”
+
+      So whenever you’ve got to judge several things one after the other, whether it’s exam papers, applications or children, look out for that voice. **The next one has nothing to do with the last one.** It’s a new throw.
+  - title: "What chance looks like"
+    body: |
+      Here’s a small test. Two people were asked to throw a coin twenty times and note the result. One of them really did it. The other was too lazy and *made it up*. Which one is it?
+
+      *A:* H T H H T H T T H T H T T H H T H T T H
+      *B:* H H T H T T T T T H H H T H H T T T H T
+
+      A lot of people say, “B was made up. Five tails in a row? That isn’t chance.”
+
+      It’s **A**. It looks so nicely shuffled. The longest run in it is two. If someone really throws a coin twenty times, then there’s a run of at least four somewhere in about three quarters of the cases, and in nearly half of them, there’s one of five. People who make something up don’t dare to do that.
+
+      A mathematics teacher likes to play this game with her pupils. Half of the class throws a coin two hundred times, and the other half makes it up. She goes out of the room, comes back, and with one glance, she can say of nearly every sheet which it is. She just looks for a run of six. The children think she’s a witch.
+
+      Remember it. **Real chance is lumpy.** It looks as if it had something in mind. If it looks too evenly mixed, then there’s been a hand in it.
+  - title: "The shuffle that had to be broken"
+    body: |
+      When the first music players came out, they had a button: *play in random order*. Soon the complaints came in. “It isn’t random! It’s just played three songs by the same singer!”
+
+      It *was* random. That’s exactly what random does.
+
+      So the engineers did something wonderful. They made it **less random**, so that it would *feel* more random. Songs by the same person are now spread out neatly. The head of one firm said so in public.
+
+      It’s a funny story, and it’s got a serious side. We don’t recognise chance when it’s standing in front of us. Whenever we see a lump, we believe that there’s *something behind it*. Three accidents at the same crossroads. Four deaths in one family. Two bad news stories on the same morning. “That can’t be a coincidence!”
+
+      Yes, it can. It might be something. You’ve got to go and look. But the lump on its own isn’t a proof. *Lumps are what chance is made of.* On Saturday, we’ll spend a whole day on that.
+  - title: "Not every probability is a coin"
+    body: |
+      Until now, we’ve had it easy. With a coin, both sides are equally likely, and you can *see* it. With a dice, it’s one in six.
+
+      In life, it’s hardly ever like that. “I’ll get it, or I won’t get it. So **it’s fifty-fifty!**“ It’s a favourite sentence of people who are buying a lottery ticket. There are two *possibilities*. That doesn’t make them equally likely. Either an elephant will walk into your room in the next minute, or it won’t.
+
+      Where do you get the number, then? There are three ways.
+
+      **From the build of the thing.** Coin, dice, cards. Everything’s the same, so you count.
+
+      **From experience.** Out of a hundred thousand births, 51,200 were boys. So it’s a little more than one half. (That’s really so, nearly everywhere in the world. A little more than half.)
+
+      **From thinking it over**, when there’s no other way. How likely is it that the client will pay on time? You’ve had about twenty of that kind. Twelve were on time. This one’s already written twice, and has a new office. Shall we say, 70?
+
+      The third one’s soft. But it’s *far better than nothing*, and far better than, “You never know!” In the first course, you practised saying a number and checking afterwards if you’d been right. **That’s how a feeling becomes a tool.**
+  - title: "Zero and one hundred"
+    body: |
+      There are two numbers that you should be extremely careful with, and people use them all the time.
+
+      *Zero per cent.* “It’s impossible.” *A hundred per cent.* “It’s certain.”
+
+      If you put something at zero, then you’ve locked the door. **Nothing that you see after that can ever change it.** If I’m a hundred per cent certain that my brother isn’t stealing, then I can catch him with his hand in the till. “There’ll be some explanation.” We’ll see on Wednesday how that’s true quite literally, in the calculation.
+
+      An English general, Oliver Cromwell, once wrote to the Scots before a battle. “I beseech you, in the bowels of Christ, think it possible you may be mistaken!” A statistician has made a rule out of it that’s named after him. *Never give anything 0 or 100, unless it’s pure logic.*
+
+      There’s always a small remainder. You can say, “99.9 per cent”. That’s a very strong sentence! But the door isn’t locked. It’s only that something very heavy is leaning against it.
+
+      It sounds like hair-splitting. But look at the disasters. “The *Titanic* is unsinkable.” “House prices never fall in the whole country at once.” “The two engines can’t both fail.” **Somebody had written down a zero.**
+  - title: "The other way of putting it: odds"
+    body: |
+      There’s a second language for the same thing, and you’ll come across it with bets. “Three to one.”
+
+      If the chance is 25 per cent, then out of four cases, it happens in *one*, and in *three*, it doesn’t. So it’s “three to one against”. For 50 per cent, it’s “one to one”, or evens. For 80 per cent, it’s “four to one in favour”.
+
+      It’s easy to translate. *Three to one* makes four parts altogether. One out of four: 25 per cent.
+
+      Why should you know that? For one thing, because the odds that a bookmaker gives you aren’t honest probabilities. Take a football match. Work out the percentages for win, draw and defeat from the odds, and add them up. They ought to come to 100. **They come to about 105, or 110, or more.** The bit on top is what he lives on. No matter how it ends, he’s taken his slice out of the cake beforehand. There are people who know everything about football and who lose all the same, year after year, because they’ve got to be better than everyone else by *that* much merely in order to come out at nothing.
+
+      And for another thing, because it’s useful for examining yourself. “I’m 90 per cent sure!” is quickly said. Turn it into odds. *Would you bet 9,000 naira against my 1,000?* All of a sudden, you go quiet. It’s the same number. But now it costs something.
+  - title: "The word “probably” is a mess"
+    body: |
+      A doctor says, “It’s *unlikely* that there’ll be complications.” You think: one in a thousand. She means: one in twenty.
+
+      In the 1950s, an American secret service sent a report to the President. An attack on Yugoslavia was a “serious possibility”. Someone asked the author of the report, Sherman Kent, what he’d meant by that. “Something like 65 to 35 in favour.” The other man was horrified. *He’d taken it for something much lower.* So Kent asked round among the colleagues who’d written it **together with him**. Their numbers ran from 20 to 80 per cent. They’d all put their names to the same sentence!
+
+      Everybody nods at the words, and everyone’s thinking of something different. “Perhaps”, “quite possibly”, “there’s a good chance of it”, “I’d say so”, “God willing”.
+
+      It’s easily cured. *Say a number with it.* “It’s unlikely, perhaps one in fifty.” “I’ll probably come, 80 per cent.” To begin with, people will look at you oddly. After a while, they’ll like it, because they know where they are with you.
+
+      And ask in return. “You say it’s *likely*. If you had to give it a number?” Most people can do it at once. It was in there. It’s just that nobody had ever asked for it.
+  - title: "Why it took so long to be discovered"
+    body: |
+      Here’s something that’s puzzled historians. People have been playing with dice for at least five thousand years. The Romans were mad about it. There were great mathematicians in Greece, in India, in the Arab world. They’d calculated the size of the earth. *And nobody worked out what the chances with two dice were.*
+
+      It isn’t difficult. A ten-year-old can learn it. Why did it take until the seventeenth century?
+
+      Perhaps because the dice weren’t even. They were often made of little bones, and each of them fell differently. Perhaps because there wasn’t any handy way of doing fractions. But it seems that there’s more to it. For most people in most ages, a throw of the dice wasn’t **chance** at all. It was *an answer*. You asked, and somebody, a god, an ancestor or fate, let the bones fall. Whoever wants to calculate *that* is asking for trouble.
+
+      In Ifá, the babaláwo casts sixteen palm nuts or a chain with eight halves of a seed. There are 256 possible figures, and to each of them belong verses that he’s learned by heart over many years. If you look at it from the mathematical side, it’s a remarkable system. Every figure’s a number made up of eight times either-or, *exactly like a byte in a computer*. But nobody who goes there is asking, “How likely was that?” They’re asking, “What does it mean?”
+
+      I won’t tell you which of the two questions is the right one. **They’re two different ones.** It’s only that you ought to know which one you’re asking.
+  - title: "The gentlemen and the unfinished game"
+    body: |
+      In 1654, a French gentleman who liked to gamble had a problem. Two players each put the same amount of money into a pot. Whoever’s first to win three rounds gets it all. It’s at 2 to 1, *and then they’ve got to break off.* How do you share out the pot fairly?
+
+      People had been arguing about it for more than a hundred years. “Two to one, so two thirds and one third!” “The one who’s ahead gets everything!”
+
+      The gentleman asked Blaise Pascal. Pascal wrote to Pierre de Fermat. And in a few letters in the summer of 1654, a new science came into being.
+
+      Their idea was this. *Don’t look back at what’s been. Look at what could still come.* The one who’s behind would have to win the next **two** rounds. That’s a half of a half, a quarter. In three cases out of four, the other one wins. So he gets **three quarters** of the pot.
+
+      It sounds simple. But think of what had happened there! For the first time, somebody had *calculated with a future that never took place*. They’d taken all of the ways in which it could have gone on, and weighed them up like flour.
+
+      Today, that’s how the price of a house in a flood area’s calculated, the dose of a radiation treatment, and the premium on your car. It began with two gentlemen who had to go home.
+  - title: "When it does have a memory"
+    body: |
+      “Chance has no memory.” I’ve got to add something to that, or you’ll use it where it doesn’t belong.
+
+      It holds for coins, dice, roulette and for the sex of the next child. (After four girls, the fifth has the same chance as the first. Ask your aunt.) It holds whenever nothing’s changed by what went before.
+
+      It *doesn’t* hold for cards that aren’t put back. If three aces have been played, then a fourth one’s less likely. The pile remembers.
+
+      It doesn’t hold for people. A striker who’s missed three penalties may be nervous now. It doesn’t hold for machines. A generator that’s stopped twice this week won’t have forgotten about it. *It’s broken.* Nor for the weather. After a rainy day, rain’s more likely than after a dry one.
+
+      So there’s no rule that you can use blindly. You’ve got to ask a question about the world, and not about the numbers. **“Does the last one change anything for the next one?”** How could it? By what route?
+
+      With the little ball in Monte Carlo, there wasn’t any route. But if red had come twenty-six times in a row in a *back room in a bar*, then I’d have thought of something else. Not, “Black’s due now.” Rather, “**That wheel’s crooked.** I’m betting on red.”
+  - title: "Luck that you can count on"
+    body: |
+      “Then it makes no difference what I do! It’s all chance!” No. That’d be the wrong lesson.
+
+      You can’t command a single throw. But you can choose **how often you throw** and **which game you sit down at**.
+
+      Suppose that you’re sending applications for something that works out in one case out of ten. One attempt: 10 per cent. Ten attempts: how high’s the chance that *at least one* will work? You work it out backwards. The chance of all ten going wrong is 0.9 times itself ten times, about 35 per cent. So the chance is **65 per cent**. With twenty, it’s 88. (You know this calculation from the first course. It was about Kemi’s customers.)
+
+      That’s no guarantee. But whoever tries twenty times is living in a different world from someone who tries once, takes it personally, and stops.
+
+      And then there’s the choice of game. In a casino, every single game’s built so that you lose in the long run. If you play often, then you *certainly* lose. With other things, it’s the other way round: learning, saving, being kind to people, asking politely. Each time, nothing much happens. **In the long run, it’s you who’s the casino.**
+  - title: "Making your own chance"
+    body: |
+      So far, chance has been the opponent. But you can also hire it as a member of staff.
+
+      *You can’t decide between two things.* You’ve turned it over for weeks. Both are equally good. Then throw a coin, and watch yourself while it’s in the air. For half a second, you’ll catch yourself hoping. **Now you know.** You needn’t even look to see how it landed. (An economist, Steven Levitt, once had thousands of people decide about big things in their lives by means of a coin on the internet. Those who’d made the change were, on average, happier half a year later. It doesn’t prove that change is good for everyone. But it might be a small hint for all those who’ve been hesitating for years.)
+
+      *You want to be fair.* Who gets the big piece? Who has to work on the holiday? If you decide, then you’ll be suspected for ever. A lot is honest because it doesn’t like anyone.
+
+      *You want to be unpredictable.* A guard who goes round every evening at ten past nine might as well stay at home. If he throws dice for the time, nobody can learn it. In football, the best penalty takers are those in whose choices you can’t find any pattern, and researchers who’ve checked have found that professionals come remarkably close to it.
+
+      *You always go to the same places.* Let chance choose a book, a street, a dish. You can’t be surprised by yourself. By a dice, you can.
+
+      It’s rather a nice thought. The thing that we’ve been afraid of all day is also the only adviser who hasn’t got any interests of their own.
+  - title: "Good decision, bad luck"
+    body: |
+      One last thing, and it’s perhaps the most useful one of all.
+
+      You drive home drunk and nothing happens. *Was it a good decision?*
+
+      You take the safe road, wear your seat belt, drive slowly, and somebody drives into you. *Was it a bad one?*
+
+      If there’s chance in it, then you can’t judge a decision by how it turned out. **Good decisions sometimes turn out badly, and bad ones sometimes turn out well.** Somebody who calls every success skill and every failure stupidity won’t ever learn anything, since they’re reading the dice and not themselves.
+
+      Poker players have a word for it. They say “resulting” when somebody makes that mistake.
+
+      So how do you judge it, then? Go back to the evening on which you decided. *What did I know at the time? What could I have known? Was it a good bet?* If so, then do the same again next time, even if it went wrong. If it wasn’t, then be ashamed, even if it went well, and don’t ever do it again.
+
+      It’s got something comforting in it, too. There are people who’ve been tormenting themselves for twenty years: “If only I’d gone by another road that day!” You didn’t know. It was a good road. *It was the ball.* It has no memory, and it doesn’t mean you.
+  - title: "The coin on the table"
+    body: |
+      Let’s put today’s coin on the table once more, and see what’s become of it.
+
+      It’s got two sides. It doesn’t know anything. **You can’t know anything about the next throw, and nearly everything about the next hundred thousand.** That’s the whole wonder of the thing, and you’ll never quite get used to it.
+
+      What did we have? “Probable” means two things: how often in a long series, or how strongly I ought to expect it. What’s gone before isn’t made good. It’s drowned. Real chance is lumpy. Two possibilities aren’t automatically fifty-fifty. Don’t ever say zero, and don’t ever say a hundred. When somebody says “perhaps”, ask for a number. And judge a throw by the hand, not by the coin.
+
+      You could take a real one and carry it in your pocket for the rest of the week. When somebody says, “It *has* to work out now, it’s gone wrong three times!”, then put your hand in your pocket and feel for it.
+
+      So far, we’ve only had *one* throw at a time. Tomorrow, we’ll take several together, and right away, something happens that nobody believes. You’re sitting in a room with twenty-two other people. I’ll bet you that two of them have their birthday on the same day. *Would you take the bet?*
+plain:
+  - "Chance has no memory. After twenty blacks, red’s exactly as likely as before."
+  - "In the long run, the share comes close to what you expect. It isn’t evened out. It’s watered down."
+  - "“Likely” can mean how often something happens in a long series or how strongly you ought to expect it."
+  - "Real chance is lumpy. A run of four or five is no proof of anything."
+  - "Judge a decision by what you knew when you made it, and not by how the dice fell."
+terms:
+  - { term: "Probability", meaning: "A number between 0 and 1, or 0 and 100 per cent, for how likely something is." }
+  - { term: "Law of large numbers", meaning: "The more often you repeat something, the closer the share gets to the probability." }
+  - { term: "Gambler’s fallacy", meaning: "The belief that something is “due” because it hasn’t come up for a long time." }
+  - { term: "Independent", meaning: "Two events are independent if the one changes nothing about the chance of the other." }
+questions:
+  - { q: "A family has four daughters. “The next one’s got to be a boy!” What do you say?", a: "The fifth child has about the same chance as the first. Nothing in the first four births changes the next one." }
+  - { q: "If it doesn’t even out, why does the share still come close to one half?", a: "Because new throws keep being added. The surplus from the beginning stays, but it hardly shows among thousands of others." }
+  - { q: "In a bar, red comes up twenty times running. What should you think, and why not “Black’s due”?", a: "That the wheel may be crooked. With a fair wheel, the past changes nothing. With a crooked one, red’s even more likely than before." }
+  - { q: "Somebody invests all of their savings in one risky thing and gets rich. Was it a good decision?", a: "You can’t tell from the result. It depends on what they could have known and how bad it would have been if it had gone wrong. A bad bet can still win." }
+  - { q: "Why is it better to say “80 per cent” than “probably”?", a: "Because people understand very different things by the word. A number can be compared, and afterwards, you can check how often you were right." }
+recall:
+  - { prompt: "What happened at the roulette table in Monte Carlo in 1913?", answer: "Black came up twenty-six times in a row. People lost a great deal of money because they thought that red was due." }
+  - { prompt: "How can you recognise a made-up series of coin tosses?", answer: "It’s too well mixed. There are no long runs in it, although real ones nearly always have some." }

@@ -1,0 +1,291 @@
+id: li-colour
+week: 3
+day: 2
+title: "The wine-dark sea"
+question: "Do you see a colour better when you’ve got a word for it?"
+why: "Nothing seems more certain than what’s in front of your eyes. The sky’s blue, full stop. Today you’ll find out why Homer never said so, why nearly all languages come by their colour words in the same order, what a Russian sees more quickly than you, and what’s wrong with a famous film about the Himba in Namibia."
+minutes: 23
+sources: [language-glass-book, gladstone, geiger, color-term, berlin-kay, universality-2006, blue-green, winawer-2007, thierry-2009, regier-2017, lateral-2017, roberson-2005, faces-2006]
+parts:
+  - title: "A politician reads Homer"
+    body: |
+      William Gladstone was prime minister of Britain four times. That’d have been enough for most people. But he loved Homer, and in 1858, he published a work about him. *Three volumes. Over 1,700 pages.* In the last one, right at the back, there’s a chapter about something that had struck him as odd.
+
+      **The colours aren’t right.**
+
+      The sea’s “wine-dark”. *Wine?* So are oxen. Iron’s violet. Sheep are violet. Honey’s green, and so’s a frightened man’s face. And a hero’s hair’s like hyacinths.
+
+      Then he counted. Black: about 170 times. White: around 100. Red: thirteen. Yellow and green: fewer than ten. *Blue: nought.*
+
+      Homer’s describing the sky! It’s starry, it’s wide, it’s made of iron, it’s made of copper. It’s never blue.
+
+      You could say, “He’s a poet.” But he describes everything else so precisely that you could build the ship from it. You could say, “He was blind.” That’s only a legend.
+
+      Gladstone said: they were **seeing** differently. The feeling for colour was still in its infancy then. The eyes of humankind first had to practise.
+
+      People smiled politely. And then it turned out that it wasn’t only Homer.
+  - title: "It isn’t only the Greeks"
+    body: |
+      A German scholar, Lazarus **Geiger**, went on looking. He read the old songs of India, over ten thousand lines, in which there’s hardly anything but sky. Dawn, sun, clouds, lightning. *Nobody says that it’s blue.* He read the Bible in Hebrew. The heavens appear hundreds of times. Not once blue. He read the Icelandic sagas, the Koran, old Chinese stories.
+
+      And he noticed something else. In all of these languages, the words for colours seemed to come in **the same order**. First black and white. Then red. Then yellow or green. And blue right at the end.
+
+      *As if somebody’d been unpacking a box of paints, always from the same side.*
+
+      Darwin was the talk of the town at the time. So people said, “There you are! The eye’s still developing. The ancients were colour-blind, and so perhaps are the savages today.”
+
+      So an eye doctor sent off questionnaires and little pieces of coloured wool, to missionaries and officials in all corners of the earth. “Please find out what the natives can see.”
+
+      And the answers came back. The people out there sorted the wool **perfectly**. They saw every difference. *They only shrugged when they were asked what this blue was called.* “Black”, they said. Or “like leaves”. “Can’t you see that they’re different?” “Of course they’re different. What about it?”
+  - title: "Three words are enough"
+    body: |
+      Let’s look at our own.
+
+      In Yoruba, there are three real colour words. **Funfun**: white, and everything that’s light, clear, pale. **Pupa**: red, and whatever’s warm: orange, yellow, reddish brown, palm oil, fair skin. **Dúdú**: black, and everything dark or cool: blue, dark green, purple, the night, the deep forest.
+
+      If you need it more exactly, you say what it’s like. *Àwọ̀ ewé*: the colour of leaves. *Àwọ̀ ojú ọ̀run*: the colour of the face of the sky. *Àwọ̀ eérú*: ash. Or today, simply *búlùú* and *yẹ́lò*.
+
+      Now somebody comes with a clipboard and writes, “The Yoruba only know three colours.” *And they’re standing in front of a dye pit in Abeokuta or Osogbo.* There, women have been dyeing cloth with indigo for centuries. They dip it once, twice, ten times, and for each stage of **blue** there’s a name: light like the breast of a guinea fowl, deeper, still deeper, nearly black. They can see from the edge of a cloth how often it’s been in.
+
+      It’d be hard to find people in the world with a finer eye for blue. *Only, “blue” isn’t what they call it.*
+
+      So you see: a **missing word isn’t a missing eye**. But is there perhaps still something? A trace? Wait.
+  - title: "The box of paints"
+    body: |
+      In 1969, two young Americans in Berkeley, Brent **Berlin** and Paul **Kay**, went about it properly. They took 329 little coloured squares and asked speakers of twenty languages. “Show me everything that you’d call *pupa*. And now show me the **best** one.”
+
+      Then they compared nearly a hundred languages. And they found Geiger’s order, *more than a hundred years later*. They’d never heard of him.
+    table:
+      columns: ["How many words", "Which ones, roughly"]
+      rows:
+        - ["Two", "dark/cool, light/warm"]
+        - ["Three", "+ red"]
+        - ["Four", "+ green or yellow"]
+        - ["Five", "+ the other one of the two"]
+        - ["Six", "+ blue"]
+        - ["Seven", "+ brown"]
+        - ["More", "+ purple, pink, orange, grey"]
+    after: |
+      If a language has got a word for blue, then it’s got one for red as well. **It’s hardly ever the other way round.**
+
+      And where people put the “best red” was astonishingly alike all over the world. Your best red’s fairly close to that of an old man in New Guinea.
+
+      It’s been checked since then with 110 languages without writing. It isn’t quite so tidy, there are exceptions and messy cases. But the pattern’s there.
+
+      *So it isn’t arbitrary.* The language can’t draw its lines just where it likes. There’s something in the eye, in the light, or in life that’s guiding its hand.
+  - title: "Why red first, and blue last?"
+    body: |
+      There are several answers, and they don’t rule each other out.
+
+      **The eye.** We’ve got three kinds of cells for colours. Reddish and yellowish tones stand out from everything else more strongly. The strongest red’s further away from grey than the strongest blue. *It shouts louder.*
+
+      **What matters.** Ripe or unripe? Blood? A fire? A snake? Somebody who’s got a fever or is ashamed? All of that’s red. What have you got to say about blue? In nature, there’s hardly anything blue that you could *take into your hand*. A few flowers, a bird, a butterfly. The sky. And you can’t bring that home.
+
+      And **what one can make**. As long as a colour’s only stuck to a thing, you don’t need a word of its own for it. “Bring me the banana!” and not, “Bring me the yellow thing!” It’s only when there are two shirts that are the same *except for the colour* that you need one. *Dyes make colour words.* Red’s easy: ochre, clay, blood. People have been painting with that for a hundred thousand years. Blue’s hard. Egypt had it, as a paint, and Egypt was one of the very few old peoples with a word of its own for blue!
+
+      In 2017, researchers added something. In languages all over the world, one can talk about *warm* colours more exactly than about cool ones. Why? Look at a photo. **The things are warm. The background’s cool.** And we talk about the things.
+  - title: "What colour’s the sky?"
+    body: |
+      Guy Deutscher, who wrote the book for this course, did an experiment on this, and he did it at home.
+
+      He’d got a small daughter. He taught her all of the colours, blue above all. She could do them perfectly: the blue ball, the blue cup. There was just one thing that he never said to her. *He never told her that the sky’s blue.* He asked her mother not to say it, either.
+
+      When she could do them all, he went outside with her in the most beautiful weather, pointed up, and asked, “**What colour’s that?**“
+
+      She looked up. She looked at him. *“What do you mean?”* There wasn’t anything there!
+
+      For weeks, he asked again and again. Nothing. For “that”, there was no colour. It wasn’t a thing. After two months or so, she said once, “**White.**“ Later, sometimes “blue”, sometimes “white”. It took months until she stuck to “blue”.
+
+      It’s only one child. But since then, I’ve been looking up differently. *It’s so natural that the sky’s blue?* You learned it. It was in the first picture book, right after the red apple. If nobody’d ever told you, you might be standing there today and saying, “Colour? What of?”
+
+      So perhaps Homer wasn’t colour-blind. **Nobody’d ever asked him.**
+  - title: "Two blues"
+    body: |
+      So is it only the label after all? Everybody sees the same, and the words are stuck on afterwards? For decades, that was how it looked. Then came the Russians.
+
+      In Russian, there’s no word for “blue”. There are two. **Goluboy**: light blue, like the sky. **Siniy**: dark blue, like a policeman’s uniform. They aren’t “light” and “dark” versions of one colour. For a Russian, they’re as different as pink and red are for you. (Strictly speaking, pink’s only “light red”. *You’d never say that.*)
+
+      In 2007, Jonathan Winawer and his colleagues in Boston showed people three blue squares: one above, two below. Which one of the two at the bottom’s the same as the one on the top? You press a key. It’s very easy. **Nearly nobody gets it wrong.** It’s only the time that’s measured.
+
+      With English speakers, nothing special. With the Russians: if the two at the bottom were on different sides of the border, one goluboy and one siniy, *they were faster*. If both were the same distance apart but both siniy, slower.
+
+      *About a tenth of a second.*
+
+      So the border in the language had left something behind, in a task in which nobody was saying a word!
+  - title: "They take away the words"
+    body: |
+      And now comes the trick that I promised you yesterday.
+
+      “Perhaps it isn’t the language, after all. Perhaps there are more shades of blue in Russia, or different cats.”
+
+      So they did it again. This time, people had to *repeat a row of digits silently in their heads* the whole time. It keeps the language in the brain busy. The rest’s free.
+
+      **And the advantage was gone.** The Russians were just like the others!
+
+      When they had to remember a *pattern* instead of the digits, which is just as hard but hasn’t got any words in it, the advantage stayed.
+
+      So it was the language, and it was *working along with them, at that moment*. It’s as if a small helper were standing behind the Russian and whispering to him, “Different! That one’s goluboy!” He’s only got a tenth of a second’s head start. If you hold his mouth shut, he’s silent.
+
+      Now you can see what it is, and what it isn’t. *It isn’t a prison*: the English could see it all, too. *It isn’t a mere label*, either: something’s really happening. It’s a **quiet helper**. He’s quick, he’s always there, and you’ve never noticed him.
+
+      In Greek, there are also two blues. Greeks who’d lived in Britain for a long time and spoke English all day long *lost* the head start again bit by bit.
+  - title: "In the brain, in a fifth of a second"
+    body: |
+      How deep does the helper reach? Does he whisper to you when you’ve already seen it, or does he hold your eyelids?
+
+      In 2009, Greeks and Britons were wired up. They were to look for a *shape*, a square among circles. The colour was of no importance, nobody even mentioned it. Now and then, a light blue one turned up among dark blue ones.
+
+      In the brainwaves, there’s a little twitch that says, “Something’s different!” It comes after about **a fifth of a second**, long before you decide anything. In the Greeks, it was stronger with the two blues than with two greens. In the Britons, blue and green were the same.
+
+      So it isn’t only at the end, on the tongue. It reaches quite far down.
+
+      “Then they do **see** it differently!” Careful with the big words. A fifth of a second’s fast. But by then, the light’s been through several stations already. *What’s sent up from the eye’s the same in both.* What becomes important out of it’s a bit different.
+
+      And another thing that you need to know: not everything in this subject has been repeated successfully. For a while, it was said that the effect was only in the *right* half of what you see, because that goes to the left, “speaking” half of the brain. Newer experiments sometimes find it, sometimes on both sides, sometimes not. **I wouldn’t tell that one at a party.**
+  - title: "The film about the Himba"
+    body: |
+      Now to something that you’ll very likely have seen. It goes round every few months, in blue and green.
+
+      There’s a people in Namibia, the **Himba**. They’ve got one word, *buru*, for blue and green together. In a BBC film from 2011, a Himba man’s sitting in front of a screen. There’s a circle of green squares, and *one is blue*. For you, it shouts at you. He can’t find it! Then there’s a circle of greens which all look the same to you. One’s a tiny bit different. He finds it at once. *Because he’s got a word for that.*
+
+      “**They can’t see blue!**“ The internet went mad.
+
+      It isn’t true.
+
+      Jules Davidoff and Debi Roberson really have done careful research among the Himba. There, it was about tiny differences in time and memory at the *borders* of the words. Nobody’d ever found that somebody couldn’t see a bright blue square among green ones. When others asked, one of the researchers said that the scene in the film had been made up for the camera, more or less. It wasn’t an experiment.
+
+      And now look at what happened. The true finding was *small and interesting*. The film was large and false. Which one had 50 million views?
+
+      *You were at this place yesterday with the snow.* It doesn’t stop. The Himba are a people of herdsmen who can describe the coat of a cow for you in one word, by the way.
+  - title: "What the real study found"
+    body: |
+      Let me tell you what’s really been measured among the Himba. It’s a smaller story, but it’s true.
+
+      Take two greens that are a certain distance apart. For the English speaker, one’s called “green” and the other “blue”. For the Himba, both are “buru”. Then take two others, the same distance apart. For the English, both are “green”. For the Himba, one’s “dumbu”, and the other’s “buru”.
+
+      You show somebody one, take it away, wait half a minute, and lay down two. “*Which one was it?*“
+
+      Each does better **where the border of their own words runs**. The English on their border. The Himba on theirs.
+
+      Why? You’re trying to remember a colour. Hardly anybody can do that exactly. So you make a note of something beside it: “It was a green.” If it now says “green or blue”, then you know. If it’s “green or green”, your note’s no use to you.
+
+      *That’s all it is.* It isn’t a different world. It’s a different notebook. And you use it when your memory gets shaky.
+
+      And there, you’ve got something that’s true far beyond colours. **When it’s lying in front of you, everybody sees the same. When you’ve got to remember it, the word helps.** And think of how much of your life is lying in front of you at the moment, and how much of it you only remember.
+  - title: "The green light that’s blue"
+    body: |
+      Let’s go to Tokyo. The traffic light changes. “*Ao!*“ says the mother. “**Blue!** We can go.”
+
+      It’s green. You can see it. She can, too.
+
+      In old Japanese, *ao* was blue and green together, as in half of the world. *Midori*, “green”, came later as a word of its own. By the time that everybody was using it, some things were already called *ao*: young leaves, green apples, vegetables. When the traffic lights came in the 1930s, they were *ao*, too.
+
+      And then something funny happened. The word was in the law. The lights were supposed to be “blue”, and they were green. Foreigners laughed. So in 1973, the government ordered that the lights should be made **as bluish as possible, while still counting as green internationally**. *They bent the light to fit the word!*
+
+      You can go and look: some of the lights in Japan are really a bit bluer.
+
+      That’s a tiny case. But it turns something round that we always take for granted. We think, “First there’s the thing, and then somebody makes a word that fits it.” It goes the other way as well. *Somebody’s got a word, and then he builds the world until it fits.* With lamps, that’s charming. With “tribe”, with “race”, with “a real man”, it’s less so.
+  - title: "What colour is your skin?"
+    body: |
+      While we’re at it. *What colour are you?*
+
+      “**Black.**“ Look at your arm. It’s brown. Perhaps it’s a reddish, a golden, a very dark brown. I’ve never met anybody the colour of a car tyre. And the ones over there, the “white” ones? They’re pink, beige, spotted. If somebody were really white, you’d send for a doctor.
+
+      There, two colours have been taken from the box that are as far apart as they can be, and stuck on people *who all are somewhere on a slope between light and dark brown*. Do you remember the cup and the bowl? The dialects from Portugal to Sicily? Somebody drew a line through a slope there as well. **And then he wrote laws about it.**
+
+      In Yoruba, somebody with light brown skin’s *pupa*: red. In Igbo, the same person’s *ọcha*: light, white. In Nigeria, hardly anybody’s “black”. It’s only when they get off the plane in London that they become it. Chimamanda Adichie’s got a whole novel about that. “*I wasn’t black until I came to America*“, people say.
+
+      You haven’t changed on the flight. You’ve only landed in another box of paints.
+
+      And does that one do something to you? With two shades of blue, it’s a tenth of a second. *With this word, it’s been four hundred years.* I’d say that somebody ought to do more research on that than on squares.
+  - title: "What you do with people"
+    body: |
+      There’s been a bit of research on it. You take a face that’s exactly in the middle between “typically black” and “typically white”, worked out by a computer. *It’s the same picture for everybody.* Underneath, it says for the ones “black”, for the others “white”.
+
+      Afterwards, people are asked to say how light or dark the skin was, or to adjust a grey patch. **With the label “black”, they remember it as darker.** The same picture!
+
+      It’s just like with the Himba. The memory’s shaky, and the word helps it along. Only this time, it’s pulling it in one direction.
+
+      Now imagine a witness. It was dark, it was quick. “Yes, a dark man.” *How dark?* What does she really still know, and what’s the notebook telling her?
+
+      So the quiet helper who does a Russian a small favour with blues isn’t always a friend. He gives you a head start at the borders. **And the price is that everything within one drawer moves closer together.** Two siniys look more alike to the Russian than they are. “All of them look the same to me”, says somebody about people from another part of the world. *They don’t.* You’ve only got one word for them, and you never needed a second one.
+  - title: "Colours that aren’t colours"
+    body: |
+      One more stop, since it shows how much of a colour isn’t in the eye.
+
+      What colour’s mourning? In Lagos, black, perhaps, since the British. In Ghana, red and black, and white for somebody who’s died very old. In China and in India, *white*. What colour’s a bride? White, since Queen Victoria. In China, red. So a woman in a white dress at a party in Shanghai may be marrying or burying somebody, according to who’s looking.
+
+      And when you say that you’re “feeling blue”? In German, “blue” means drunk. In Russian, light blue means gay. In Yoruba, somebody whose belly’s *dúdú* inside isn’t dressed in black. There’s something wicked in there.
+
+      You’d think, “That’s only decoration.” But it goes along with it, every time that you say the word. A child learns “black” for the car, for the night, for the sheep that nobody wants, for the market, for the magic, for the list. *And then for itself.*
+
+      Nobody planned that. The night was dark, and one was afraid, and the words came along with it, long before people had been sorted by skin. But they were lying there ready. **A word never comes alone. It brings its cousins.** You had that on the first Wednesday with the friends of a word.
+
+      In America in the 1960s, somebody took hold of it and turned it round. “*Black is beautiful.*“ That’s three words. They didn’t alter one shade of anybody’s skin. They only seated the word next to other cousins.
+  - title: "Can one learn it?"
+    body: |
+      If a language can do that, can you also *get* it for yourself?
+
+      Yes, and very quickly. In one experiment, English speakers were taught two new names for two kinds of blue or green in a few hours. After three days, you could measure a small effect at the new border. Not as if they’d been born with it. *But the helper had moved in.*
+
+      That’s not only something for laboratories. Go with a wine expert, a tailor, a painter, a midwife. “Do you see that it’s got a slight touch of grey?” “No.” “Here, next to this one.” “…*Oh!*“ Then she gives you a word for it. A week later, you’re seeing it everywhere. **You weren’t blind before. You’d never been told where to look.**
+
+      You had that in the course on the mind with the X-ray doctors. The word isn’t the seeing. But it’s the hook on which the seeing gets hung up so that it’s still there tomorrow.
+
+      So if you want to see something better, birds, clouds, cloth, the moods of your child, then *learn the names*. Not in order to show off with them. They say to your eye, “There’s something here. It’s worth it.” And then ask people who work with it. The woman at the dye pit will tell you more in an hour than all of this lesson.
+  - title: "And Homer?"
+    body: |
+      Let’s take the old man home.
+
+      *Was he colour-blind?* No. His eyes were like yours. Evolution doesn’t build a new eye in three thousand years.
+
+      *Was he lying about in wine?* Probably not. “Wine-dark”, *oînops*, “wine-faced”, perhaps doesn’t mean the colour at all. Think of the sea in the evening: heavy, dark, a gleam on it, a bit dangerous. Think of wine in a clay bowl. *That’s* what they’ve got in common. When Homer called something by its colour, then he looked more at how **light or dark**, how shining, how fresh it was. Honey isn’t “green”. It’s *chlōrós*: fresh, moist, pale, like a young shoot. And a frightened man’s pale. We’re the ones who put it in the wrong drawer.
+
+      So he wasn’t seeing less than we are. *He was sorting by something else.*
+
+      Gladstone, by the way, had put it much more carefully than the ones who came after him. He’d noticed something that thousands of professors had read past, since he’d taken the trouble to count. The explanation was wrong. **The observation was gold.**
+
+      You’ve had that several times now, with the mirror box, with Clever Hans, with the empty drums. A question that’s been put properly can live for a hundred and fifty years, *even if its first answer was nonsense*.
+  - title: "What’s standing now"
+    body: |
+      So on Monday, we’d got three pictures: prison, label, habit. What does colour say?
+
+      *The prison’s gone.* All people with healthy eyes can see all of the differences. Nobody’s “missing” blue.
+
+      *The pure label’s wobbling.* There is a trace. It’s small: a tenth of a second, a bit better memory at the border, a twitch in the brainwaves. It’s there as long as the language is allowed to join in, and nearly gone when you keep it busy.
+
+      *And the language isn’t free, either.* It doesn’t draw its borders just anywhere. Red comes before blue, nearly everywhere. The eye and life have a say in it.
+
+      If anybody wanted to be disappointed, then now would be the moment. “All that noise for a tenth of a second?” I understand that. But look at what we’ve tested! Two squares on a screen, both visible at the same time. *There, the language has hardly got anything to do.* It’s the hardest place for it. If you find a trace even there, what about things that you **can’t** see? Directions. Yesterday. Who was to blame. Whether you’ve seen it or only heard about it.
+
+      There, the eye doesn’t help you. *Tomorrow, it gets bigger.*
+  - title: "Tomorrow, an ant on your south-west leg"
+    body: |
+      Where’s your left hand?
+
+      You lifted it, just slightly. You didn’t have to think. Left, right, in front, behind: the whole world’s lying round **you** like a dress. If you turn round, then it turns with you. What was on the right’s now on the left. Nobody finds that strange.
+
+      Now imagine a people for whom that’d be utter madness. “The thing’s standing still, and suddenly it’s on the *other side*, just because you’ve turned round?” They say, “There’s an ant on your **south-west** leg.” “Move the cup a bit to the *north*.” Indoors. At night. After three hours in the bus.
+
+      And to do that, there’s something that they always have to know, *without a single break*, from the time that they’re about three. It’s something that you’ve just now not known, and I’ll bet on it.
+
+      Where’s north? *Point to it. Now.*
+plain:
+  - "People with healthy eyes see the same differences in colour, whatever words they’ve got. A missing word isn’t a missing eye."
+  - "Nearly all languages get their colour words in a similar order: dark and light, then red, then yellow and green, then blue."
+  - "Words leave a small, measurable trace. Russians are a little quicker at telling light from dark blue, as long as they can use their language while doing it."
+  - "When you’ve got to remember something, the word helps, and at the same time it pulls the memory in its direction."
+  - "If you want to see more, learn the names from people who work with it."
+terms:
+  - { term: "Basic colour term", meaning: "A simple word for a colour that isn’t the name of a thing, such as “red” or Yoruba “pupa”." }
+  - { term: "Category effect", meaning: "That we tell two things apart more easily when they’ve got different names than when they’ve got the same name." }
+  - { term: "Verbal interference", meaning: "An experiment’s trick: people repeat digits in their heads so that their language can’t help them with another task." }
+questions:
+  - { q: "Why did Homer not call the sky blue?", a: "Hardly any old language had a word for blue. Greek sorted colours more by light and dark. The eyes were the same as ours." }
+  - { q: "What did the experiment with the row of digits prove?", a: "That the Russians’ head start came from the language working along with them. When it was kept busy, the head start disappeared." }
+  - { q: "What was wrong with the film about the Himba?", a: "It claimed that they couldn’t see a blue square among green ones. No study had found that. The real research found only small differences in memory and speed at the borders of the words." }
+  - { q: "Why do languages often have a word for red long before one for blue?", a: "Red stands out strongly, it’s important (blood, ripeness, fire), and dyes for it are easy to make. Blue’s rare on things that you can take in your hand." }
+  - { q: "What happens if a neutral face is labelled “black” or “white”?", a: "People remember the skin as darker or lighter, according to the label, although it was the same picture." }
+recall:
+  - { prompt: "Which three basic colour words are there in Yoruba?", answer: "Funfun (white, light), pupa (red, warm) and dúdú (black, dark and cool)." }
+  - { prompt: "How big was the Russians’ head start?", answer: "About a tenth of a second." }
