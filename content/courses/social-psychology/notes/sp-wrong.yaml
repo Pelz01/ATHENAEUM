@@ -1,0 +1,307 @@
+id: sp-wrong
+week: 3
+day: 6
+title: "I was wrong"
+question: "How does a whole subject find out that it’s been wrong, and what does it do then?"
+why: "You’ve watched one famous story after another fall over in these three weeks. You could be angry by now. Were they all liars? Can you believe any of it? Today, we’ll look at the subject itself, just as we’ve been looking at Dayo. In the years around 2011, it had to admit that a large part of what it had been telling people didn’t stand up. That was embarrassing, and it’s one of the best things that ever happened to it. And up on the third floor of the faculty, somebody’s going to hang up a piece of paper that nobody made him write."
+minutes: 23
+sources: [stapel-w, bem-2011, simmons-2011, bargh-1996, doyen-2012, osc-2015, ml2-2018, strack-2016, coles-2022, scheel-2021, henrich-2010, rohrer-2021, fetterman-2015, kahneman-underpowered, replication-crisis, soto-2019]
+parts:
+  - title: "The second notice"
+    body: |
+      On Sunday morning, there’s a new notice on the board. It’s in the same place as the one from Thursday. It’s the same handwriting, big and sloping forwards, like somebody who’s used to people standing up.
+
+      *On Thursday, I wrote here that the committee has a strong suspicion. That was wrong. There was no proof, and there was no suspicion that we could have justified. Ibrahim M. had nothing to do with it. I knew something myself that should’ve been said, and I didn’t say it. I led the committee. It was my fault.*
+
+      *Segun A.*
+
+      And under it, a little smaller: *If you passed on the photo, please pass this on as well.*
+
+      There are people standing in front of it, reading. It’s very quiet, more so than on Thursday.
+
+      “He didn’t have to do that”, says somebody. “Everybody knows it by now anyway.”
+
+      “Precisely”, says Ese.
+
+      Dayo reads it three times. There isn’t a “but” in it. It doesn’t say, “Mistakes were made.” It doesn’t say, “if anybody feels hurt”. It says *I*, four times.
+
+      And he thinks of something that he’d never have expected to think about a notice on a board: *that’s the strongest thing that I’ve ever seen him do.* He’s known him since the first day, with the kettle and the voice and the whistle. He’s never looked so tall. And all it says there is that he was wrong.
+
+      **Why’s that so rare?** And what if it isn’t a final-year student who’s got to write a piece of paper like that, but an entire science?
+  - title: "The man who made it all up"
+    body: |
+      Let’s begin with the worst case, and then we’ll have it behind us.
+
+      In the Netherlands, there was a star called Diederik Stapel. He was a professor of social psychology and the head of his faculty. His results were in the best journals. People who can see rubbish lying about discriminate more. Anyone who thinks of meat becomes more selfish. They were always so elegant, and it always came out right.
+
+      In 2011, it came out *why* it always came out right. **He’d made it up.** Not only brushed it up a bit. He’d sat at the kitchen table and typed the numbers into the columns himself.
+
+      Who noticed it? It wasn’t the professors, and it wasn’t the journals. It was **three young researchers** who were working under him. They’d gathered evidence for months. Imagine that for a moment: you’re at the very beginning, he’s the most powerful man in the building, your whole future’s in his hands. And you’ve got a button in your fist.
+
+      *They said it.*
+
+      Fifty-eight of his papers have been withdrawn. And the committee that examined it all wrote something that hurt the subject more than Stapel himself. They said, in effect: how could it be that nobody’d noticed anything? It was too good to be true, and lots of people had seen that.
+
+      So that was one liar. There’s one in every profession. But in the same year, something happened that was *much* more uncomfortable. Because this time, **nobody had been lying.**
+  - title: "A professor proves that you can see into the future"
+    body: |
+      In 2011, one of the most respected journals in the subject published an article by Daryl Bem. (You know him, he was the one with “we look at what we’ve done and work out from it what we think”.) He’d done nine experiments with over a thousand people. And eight of them showed that **people can feel the future.**
+
+      For example, they learned words by heart and were tested. And *afterwards*, they were allowed to practise some of the words. They’d done better at those in the test. Before they’d practised them!
+
+      What do you do with something like that?
+
+      Bem hadn’t cheated. He’d followed the rules, *the same rules that everybody was following.* The statistics were done the way that they’re done everywhere. The journal’s experts had checked it and hadn’t found anything.
+
+      So there were two possibilities. Either people can see into the future. Or **the rules that everybody was following can prove anything.**
+
+      It was a bit like when somebody uses your scales to show you that an elephant weighs three grams. You don’t think, “Gosh, what a light elephant.” *You take a look at the scales.* And then you think about everything that you’ve weighed on them in the last thirty years.
+
+      Others tried to do it again. Nothing came out. And the journal at first didn’t even want to print that, because it was “only a repetition”. That sentence made lots of people really angry. *What use is a science that doesn’t want to know whether it’s true?*
+  - title: "How to prove that a song makes you younger"
+    body: |
+      How can it happen, without anybody cheating? In the same year, three researchers, Joseph Simmons, Leif Nelson and Uri Simonsohn, showed it. And because they were funny, they proved some nonsense: if you listen to the Beatles’ “When I’m Sixty-Four”, *you become a year and a half younger afterwards.* Not that you feel younger. Your date of birth changes.
+
+      They’d really done the experiment. The numbers were real. How did they do it?
+
+      They asked people about lots of things and only reported what fitted. They’d looked in between whether it was “there” yet, and if it wasn’t, they’d got some more people in. They’d had three groups, and they’d quietly dropped one.
+
+      Each of those things had been quite normal. Everybody did it, and everybody had a good reason for it. They worked it out: with just four of those little liberties, **you get a “result” in six out of ten cases, even if there’s nothing there at all.**
+
+      You know it from Dayo’s phone call! *It’s the cushions.* You don’t notice that you’re cheating. You only notice that it’s rubbing less. “This group was odd, there was something wrong with it, let’s leave it out.”
+
+      And so, for decades, there were people in hundreds of laboratories, honest people, who were making gold out of chance, and they were amazed at how well it was going. **Nobody had told a lie. They’d only never told each other what they’d tried out before that.**
+  - title: "Old words, slow feet"
+    body: |
+      And then it hit the darlings.
+
+      In 1996, John Bargh and his colleagues had let students sort words. With some of them, there were words that remind people of old age: *grey, Florida, bingo.* Afterwards, somebody secretly timed them on their way to the lift. **Those with the old words walked more slowly.**
+
+      It was an unbelievable hit. A few words, and your legs do as they’re told! It was called *priming*, and a whole industry came out of it. People who’d thought about money were meaner. People who’d held a warm cup were friendlier. Books about it sold millions.
+
+      In 2012, Stéphane Doyen and others did it again in Brussels, and with better equipment: with light barriers instead of a stopwatch. *Nothing.* Then they did it once more with a stopwatch in somebody’s hand. And they told some of those with the stopwatch: these people are probably going to walk more slowly. **And there it was again!** But only on the stopwatches of those who were expecting it.
+
+      It wasn’t the legs that had been primed. It was the one who was measuring.
+
+      Bargh was furious, and he wrote a rather unfriendly piece about it. Daniel Kahneman, the one from *Behavioral economics*, sent a worried letter round to everybody: do something, I can see a train crash coming. He’d told the story in his own book. Later on, he wrote that he’d placed too much faith in such small studies.
+
+      Stamp for “a few words, and your legs do as they’re told”: **gone.** That something that you’ve just seen colours what you think of next, in small ways: *that* holds.
+  - title: "A hundred, and then the big round"
+    body: |
+      If you’ve got your doubts about the scales, then you need to do something boring. You’ve got to weigh everything again.
+
+      In 2015, 270 researchers together took a hundred studies from three good journals and did them again, as precisely as they could. You heard of it in the very first group of courses. Of the original ones, nearly all had “worked”. **Of the repeated ones, it was a good third.** And with social psychology, it was the worst: *about a quarter.*
+
+      Then they thought, perhaps it was because of where it was done, or because of the people? So in 2018, a huge project came. It had 28 well-known effects, sixty laboratories for each half of them, over fifteen thousand people, and *36 countries*. If an effect exists only in certain places, then you ought to be able to see it there.
+
+      Fourteen of them came out quite clearly again, or fifteen, depending on how strict you are. That’s half.
+
+      And here’s the surprise: **those that worked did so nearly everywhere. Those that didn’t work didn’t work nearly anywhere.** It didn’t depend much on the country. So the excuse “you did it with the wrong people” was mostly just an excuse.
+
+      On average, the effects were only about a *quarter* as big as in the first study.
+
+      You can learn that by heart like a times table. *If you read about a brand-new, astonishing result, then halve it. And then halve it again.* **What’s left is a good guess.** If it’s then still interesting, it’s worth having.
+  - title: "The pencil between the teeth"
+    body: |
+      It isn’t always so clear. Here’s one where the subject’s had to change its mind *twice*.
+
+      Take a pencil between your teeth, without touching it with your lips. Now you’re smiling, whether you like it or not. In the 1980s, people who were holding a pencil like that were said to find cartoons funnier. So your face tells your head how you’re feeling! It was in every textbook.
+
+      In 2016, 17 laboratories did it again. **Practically zero.** Gone, everybody thought.
+
+      Fritz Strack, who’d come up with it, said: you pointed a camera at people! Nobody smiles properly if he’s being filmed. An excuse, lots of people thought.
+
+      And then somebody did something clever. Nicholas Coles invited *both sides*, those who believed in it and those who didn’t, to work out an experiment together. They’d all agree beforehand on what would count. In 2022, it was ready, with 3,878 people in 19 countries.
+
+      And? With the pencil: *not clear.* But if people copied a happy face in a photo or pulled up the corners of their mouths on purpose, then **yes, they did feel a bit happier.** A bit.
+
+      So: *the famous experiment wobbles. The idea behind it holds, and it’s small.*
+
+      And did you see what’s so beautiful about that? They didn’t shout at each other from two different sides of the yard. They sat down at a table and asked: *what would we both have to see in order to believe it?* You can use that sentence at home. Before you quarrel about it for another ten years, ask: **what would change your mind? And I’ll tell you what would change mine.**
+  - title: "The envelope with the stamp on it"
+    body: |
+      And what did the subject do about it, apart from being ashamed of itself?
+
+      It did something very simple. You write down *beforehand* what you’re expecting, how many people you’ll ask and what you’ll count. And you put it somewhere where nobody can change it any more, with a date on it. It’s called **preregistration**. It’s like putting your tip in an envelope before the match. Anyone can be right afterwards.
+
+      And then somebody took it a step further. What if the journal decides *before* there are any results? You send in the plan. They say, “Good question, decent plan, we’ll print it, *whatever comes out.*” Now nobody’s got a reason to cheat any more, not even a little.
+
+      In 2021, Anne Scheel and two colleagues compared the two. In the normal psychology studies, the researchers had been right about what they’d expected in **96 out of a hundred** cases. With the new kind: in **44**.
+
+      Let that sink in for a moment. Ninety-six! If a friend told you that he’s right 96 times out of a hundred, then you wouldn’t think, “How clever!” *You’d think that he isn’t telling you about the other times.*
+
+      And forty-four’s a wonderful number. It means that people are asking questions to which they don’t know the answer. **A science that’s always right isn’t finding anything out. It’s only looking in the mirror.**
+  - title: "Whose people are they, anyway?"
+    body: |
+      There’s something else that they had to admit, and it’s important for you in particular.
+
+      In 2010, Joseph Henrich and two colleagues asked: *who are the people in our studies, actually?* And the answer was: nearly all of them come from rich Western countries, and a huge part of them are students who get a few points for taking part. But in the articles, it says “people”. People think. People feel. People conform.
+
+      As if somebody had only ever been to one hostel and then written a book about *mankind*.
+
+      They showed with lots of examples that those people aren’t even particularly typical, but often the exception. You’ve seen it in this course: how one explains a murder in the newspaper. How children in Chicago and in Mysore learn to talk about “why”.
+
+      I did try to look around for you, in Kaduna, in Kano and Harare, in Accra, in India, in Iraq, in Rwanda. There’s more there than I’d thought, and a lot less than there ought to be. When you read “holds” in this course, then it often means: *holds where people have looked.* And they haven’t looked in Ibadan nearly as often as in Indiana.
+
+      That isn’t an insult. It’s an **empty chair.** Somebody’s going to have to sit down on it. Perhaps it’ll be somebody who knows what it’s like when a lecturer gives three hundred and ten people a sheet of paper, and nobody puts his hand up. Who’s shared a room with somebody from Kano. And who’s good at lists.
+  - title: "The same with a friendly face"
+    body: |
+      Everything that I’ve told you could be turned into a weapon. “You see! It’s all rubbish! They don’t know anything!” There are people who live on that.
+
+      Don’t fall for it, because it’s as lazy as believing everything.
+
+      *First*: how do we know that the cellar at Stanford was led? That the sect fell apart? That the song doesn’t make you any younger? Nobody from outside uncovered most of that. **It was the subject itself.** You can’t praise somebody for having told you his mistake, and then say that you don’t believe a word he says any more because he makes mistakes.
+
+      *Second*: it isn’t only this subject. In medicine, in cancer research and in economics, people did the same thing and got a shock as well. Social psychology only began early, and did it loudly.
+
+      *Third*: a good deal’s still standing. Look at the lists at the end of the weeks! And with Soto’s studies on character, 87 out of a hundred were right.
+
+      And *fourth*: what would be the alternative? Believing your uncle? *He’s never repeated anything.* He’s had 96 out of a hundred as well.
+
+      I’d rather have somebody who tells me on Sunday, “I was wrong on Thursday”, than somebody who’s never been wrong. With the first one, I know that he’s looked.
+
+      It’s the hospital with more mistakes. **You don’t trust the ward where nothing’s written in the book.**
+  - title: "The detector for your pocket"
+    body: |
+      Here’s the thing that you can take home with you from this lesson. It works for studies, for newspaper articles, for cures and for cousins.
+    table:
+      columns: ["Ask", "Why"]
+      rows:
+        - ["How many people were there?", "With forty, you can only see elephants"]
+        - ["Has somebody *else* done it again?", "The first one always thinks that he’s right"]
+        - ["Was it written down beforehand?", "Anyone can hit the target if he draws it on afterwards"]
+        - ["How *big* is it?", "”Significant” only means “probably not nothing”"]
+        - ["Who were they?", "Students in Ohio aren’t “people”"]
+        - ["What did they really *do*?", "Filling in a questionnaire isn’t the same as helping"]
+        - ["Is it too beautiful?", "The nicer the punchline, the harder the hammer"]
+        - ["Would I be checking this if I didn’t like it?", "Yes? Then check it now as well"]
+    after: |
+      The last line’s the most important one. You’ve got to hold it up to yourself. Think back over these three weeks. Were you pleased about the bench in Harare? And did you ask how many people there’d been just as strictly as you did with the cellar at Stanford?
+
+      And there’s one more question that isn’t about the study but about *you*. Somebody tells you something, and you think straight away, “That’s exactly right, I’ve always said so!”
+
+      Then sit down for a minute. **That’s the moment when nobody’s checking.** It’s the button in the tin, and everybody’s looking past it, because they know who it was.
+  - title: "Why it’s so hard for people with a name"
+    body: |
+      Let’s go back to the piece of paper on the board. Why’s that so rare?
+
+      Think about what Segun had to lose. He’s the Chairman. His whole position rests on people believing that he knows what’s going on. And then he stands there and writes, *it was my fault*.
+
+      With professors, it’s the same, only with a bigger office. Your name’s attached to an idea. You’ve written books about it, you’ve got students whose jobs depend on it. They’ve named a lecture hall after you. And then somebody of twenty-six comes along with a light barrier.
+
+      You know everything that happens in a head like that now. *The cushions.* “They did it wrong.” *The label.* “He only wants to make a name for himself.” *The circle.* Your friends gather round you. And it gets more certain from day to day.
+
+      Not everybody does it like that. Julia Rohrer and her colleagues set up a project for it, where you could write in and say which of your own results you no longer believed in, and why. Thirteen people did, by name, and in 2021 it was published. When they asked around among other researchers, it turned out that a surprising number of them had a result like that. *They’d just never told anybody.*
+
+      And what happens to people who do? You’d think that their reputation’s ruined. In 2015, Adam Fetterman and Kai Sassenberg asked nearly three hundred researchers how they’d judge somebody whose result couldn’t be found again. The fear was bigger than the damage. And *somebody who admitted it came off better than somebody who didn’t.*
+
+      That’s week one again. **The mishap that feels like a catastrophe from the inside looks like something honest from outside.** *The T-shirt with the face on it.*
+  - title: "How to change your mind"
+    body: |
+      I want to show you how it’s done. Because “I was wrong” is a skill, like a backhand. You’ve got to practise it with small balls before a big one comes.
+
+      **Say it quickly.** With every day that you wait, it gets more expensive. Nine seconds on Tuesday. A whole yard on Friday.
+
+      **Say “I”.** “Mistakes were made” is a sentence in which nobody lives.
+
+      **Say exactly what.** Not, “I didn’t do everything right.” But, “I wrote that there was a suspicion. There wasn’t one.”
+
+      **Say it in the same place.** That’s what was so good about Segun’s piece of paper! It was hanging where the first one had been hanging. Lots of people trumpet out the mistake and whisper the correction.
+
+      **Say what’ll be different now.** And then really do it.
+
+      And practise it. You can try it today, at supper. “You were right about that film.” “I told you that the shop closes at eight, it’s nine.” You’ll be surprised at how nice it is. It’s as if you’d put down a bag that you’d been holding on to for so long that you’d forgotten it.
+
+      And it’s just as true of a course like this one. Something in these twenty-one lessons is going to turn out to be wrong. I can’t tell you which bit, or I’d have crossed it out. It’ll probably be one of the nice ones. There are stamps on everything, but they’re only from today, and the ink isn’t waterproof.
+
+      When you come across it one day, in a newspaper or in an archive, then please don’t be disappointed. **Get a pen, and cross it out. That’s how it’s meant to be used.**
+  - title: "On the third floor"
+    body: |
+      Dr Effiong’s got her office on the third floor. Dayo’s standing in front of it because he wants to apologise for having walked out on Friday.
+
+      There’s something hanging on the door. It’s a printed sheet, and it’s quite fresh.
+
+      *Correction to last week’s lecture. I said that the experiment in the Stanford prison shows how the situation makes ordinary people cruel. I’ve since read the newer work on this. The guards had been instructed. I should’ve known that. On Tuesday, we’ll talk about how I came to believe it for so long. Please bring your notes, we’ll cross something out together. E. Effiong*
+
+      He reads it twice.
+
+      The door opens. She’s standing there with a cup in her hand, the green jacket’s hanging over the chair. Without it, she looks smaller.
+
+      “Ah”, she says. “The one who walked out.”
+
+      “I’m sorry. It was…”
+
+      “I’ve heard what it was.” She takes a sip. She doesn’t say anything about it, and he’s glad. “You were the one in the first week with the left-hand drawing. With the two arrows.”
+
+      “Yes.”
+
+      “Do you know why I give everybody that wrong proof every year?” She nods at the door, at the sheet. “It’s for the one who sits there and thinks, ‘That can’t be right’, and thinks it’s his fault. I’ve been waiting for him to put his hand up for eleven years.” She looks at him over the top of her cup. “*And then I stood up there myself and nodded for eleven years.*”
+
+      Dayo doesn’t know what to say.
+
+      “**Tuesday at eight**”, says Dr Effiong. “Three hundred and ten people. I’ve never been so nervous.”
+  - title: "What we’ve got so far"
+    body: |
+      So is it all rubbish? No. But it’s good to know what a whole subject looks like when it’s tidying up.
+
+      *One of its stars had simply made up his numbers*: that happened, and three young people uncovered it.
+
+      *Honest people had “proved” things for decades that weren’t there*: **holds**, unfortunately. They’d had too many small freedoms, and hadn’t told anybody about them.
+
+      *A few words make your legs slower*: **gone.**
+
+      *When it was all done again, it was about a quarter of the social psychology that came out in the first big round, and about half of the famous effects in the second*: **holds.** And what does come out is mostly smaller.
+
+      *It’s because of the different countries*: mostly not. But nobody’s looked in most of the countries yet.
+
+      *If you pull up the corners of your mouth, you feel a bit happier*: **holds, tiny.**
+
+      *If you write it down beforehand, you’re right a lot less often*: **holds**, and that’s the best news of the day.
+
+      And our question? Today, it was asked by a whole science. *Would we still want to know it if it weren’t a hit? If it weren’t in the newspaper, if nobody clapped, and if all that came out was “no”?* For a long time, the answer was no. Studies that hadn’t shown anything went into the drawer.
+
+      Now there are people who write down their question, put it in an envelope, and then publish whatever it turns out to be. **That’s what it looks like when somebody wants the thing itself, and not the applause for it.**
+  - title: "Something for the road"
+    body: |
+      In the evening, there are four people in room 214. That hasn’t been the case since Thursday.
+
+      It isn’t nice. Nobody’s laughing. Tobe’s sitting on the edge of his bed, and he’s holding something in his hands. It’s a sheet of paper, written on both sides, with a lot crossed out.
+
+      “I’ve written it down”, he says. “What I did. In order.” He isn’t looking at anybody. “I wanted to read it out on Friday. But then I noticed that I’d put ‘because’ in it nineteen times.” He turns the sheet over. “*I’ve crossed them out. Now it’s quite short.*”
+
+      He reads it out. It takes less than a minute. At the end, it says what’s going to be different. He’s found something at the market, repairing fans, on Saturdays. He’s going to pay back the cost of the seal as well.
+
+      Nobody says anything. The fan turns. Chairman’s holding the kettle, and he’s forgotten to switch it on.
+
+      Ibrahim’s sitting by the window with his back very straight. He’s been looking at his hands the whole time. Now he says, “The second sentence isn’t right.”
+
+      Tobe flinches. “What?”
+
+      “It says there that you took it on Monday at half past six.” Ibrahim’s so precise. “I came back from the canteen at half past six. You weren’t there any more. It must’ve been six.”
+
+      There’s a pause.
+
+      Tobe looks at his sheet of paper. He looks for his pen. He crosses out one word, and he writes another over it. His hand isn’t quite steady.
+
+      “Six”, he says.
+
+      “Good”, says Ibrahim. And then, after a while, not very loudly: “**Now it’s right.**”
+plain:
+  - "Around 2011, psychology found out that its usual rules could “prove” nearly anything, even without anybody cheating."
+  - "When famous studies were repeated, about a quarter to a half of them came out again, usually with smaller effects."
+  - "It helps to write down beforehand what you expect, and to publish it whatever comes out."
+  - "Most people in these studies came from a few rich countries. “Holds” often means “holds where people have looked”."
+  - "You can trust somebody who admits mistakes more than somebody who supposedly never makes any."
+terms:
+  - { term: "Replication", meaning: "Doing a study again in order to see whether the same thing comes out." }
+  - { term: "Preregistration", meaning: "Writing down, with a date, what you expect and how you’ll measure it before you begin." }
+  - { term: "Publication bias", meaning: "Successful studies get published, and the others stay in the drawer. So the picture looks better than it is." }
+  - { term: "Adversarial collaboration", meaning: "Researchers who disagree plan a study together and agree beforehand on what would count as an answer." }
+questions:
+  - { q: "Why was Bem’s article about the future so important, even if nobody can see into the future?", a: "Because he’d followed the usual rules. So something had to be wrong with the rules." }
+  - { q: "What did Doyen find with the stopwatches?", a: "That those who were timing and expected slow walkers measured slower times. With light barriers, there was no difference." }
+  - { q: "What does it mean that 96 out of a hundred normal studies confirmed their expectation, but only 44 of those decided on in advance?", a: "That before, a lot of what didn’t work wasn’t shown to anybody." }
+  - { q: "What was good about the second notice on the board?", a: "It said “I”, said exactly what was wrong, had no “but”, and was hanging in the same place as the first one." }
+recall:
+  - { prompt: "You read something and think, “I’ve always said so!” What do you do?", answer: "Check it, because nobody else is checking at that moment." }
+  - { prompt: "What do you ask somebody you’ve been arguing with for a long time?", answer: "What would change your mind?" }

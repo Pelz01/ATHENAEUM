@@ -1,0 +1,15 @@
+id: social-psychology
+version: 1
+title: Social psychology
+question: Would I still want it if nobody could see it?
+about: "Dayo's nineteen, he's just moved into a hostel, and he wants a pair of white shoes so badly that it hurts. Does he want them, or does he want to be seen in them? Week one looks at how other people get into us: being watched, comparing, copying, nodding along, and keeping quiet because we think we're the only one. Week two puts people into strong situations, with an order, a uniform, somebody lying on the ground, and asks how much of you is left. Week three is about us in the plural: who belongs, what a group does to a suspicion, when a crowd kills and when it rescues, and what being left out does. A lot of the famous experiments in this subject have fallen over, and you'll be told which. Every claim gets a stamp: holds, probably holds, open, wobbles, or gone."
+book:
+  source: ross-nisbett-book
+  plan:
+    - "Week 1: read chapters 1 and 3, the introduction and the one on how we construe the social world."
+    - "Week 2: read chapters 2, 4 and 5, on the power of the situation, on how consistent people are, and on what we get wrong about both."
+    - "Week 3: read chapters 7 and 8, on culture and on using all this, and put today's stamps on what you find."
+weeks:
+  - { week: 1, title: "Who's in the stands?", question: "How do other people get into what I want and think?", faculty: Psychology, connects: "economics, media and politics" }
+  - { week: 2, title: "How much of it is you?", question: "How strong is a situation, and what's left of me in it?", faculty: Psychology, connects: "law, ethics and history" }
+  - { week: 3, title: "Us, in the plural", question: "What happens to people when they become a group?", faculty: Psychology, connects: "politics, work and the history of science" }

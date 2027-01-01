@@ -1,0 +1,366 @@
+id: sp-final
+week: 3
+day: 7
+title: "The seal"
+question: "Would I still want it if nobody could see it?"
+why: "It’s the last day. For three weeks, you’ve been carrying a question around with you, like a stone in your pocket. It’s got quite smooth in the meantime. Today, we’ll take it out and look at what it’s turned into. There are all the stamps once more, in one place, so that you can look things up. There’s a list of what you can do with it from tomorrow on. And there’s somebody who gets up at four in the morning and does something that nobody’s going to find out about. Except for you."
+minutes: 24
+sources: [ross-nisbett-book, spotlight, asch-conformity, haslam-2014-milgram, philpot-2020, scacco-warren-2018, civic-2019, bateson-2006-eyes, northover-2017, richard-2003, funder-ozer-1983, kumar-epley-2023, sheldon-1999]
+parts:
+  - title: "Three weeks later, in the same place"
+    body: |
+      It’s Monday, eight o’clock. Three hundred and ten people are sitting in the lecture hall. Dayo’s in row four.
+
+      He’s late. Only by half a minute, but the door’s already shut. He opens it. It squeaks, as it always does. Three weeks ago, he’d have gone home again. Three hundred heads, a hundred of them turn round, and for about one second, they see a boy with a rucksack.
+
+      *One second*, thinks Dayo. He counts along. Then they all turn back to the front again. He squeezes past eleven knees. Somebody holds his bottle for him.
+
+      And when he’s sitting down, he notices something strange. He isn’t sweating.
+
+      It isn’t that he doesn’t care any more whether they’re looking. He does care. He’ll always care, you’ve learned why. But he’s got a *number* for it now. They look for one second, and they’ve forgotten it by lunch. It’s like somebody who’s afraid of dogs and has found out how long the chain is.
+
+      Ese slides her folder over a bit so that he’s got room for his elbow. He’s left-handed. She’s never said anything about it. *She’s been sitting on his left since the second week*, so that they don’t bump into each other.
+
+      It’s only today that he notices.
+
+      He thinks of the milk on the windowsill. He thinks of all the things in a life that somebody’s done and never mentioned. You don’t see them. That’s exactly what’s the matter with them.
+
+      “What are you grinning at?”, whispers Ese.
+
+      “*Nothing*”, says Dayo.
+  - title: "The question, and what’s become of it"
+    body: |
+      It was quite simple at the beginning. *Would I still want it if nobody could see it?* It was about shoes.
+
+      And behind it, there were three others, on the very first day. Who’s in the stands? What would be left? And is that bad?
+
+      Then the question went for a walk, and it grew on the way. Here are its brothers and sisters, one after the other, as they turned up:
+
+      *Would I still do it if nobody had told me to?* That was Tuesday, with the bucket.
+
+      *Would I still want the whistle if nobody stood still when I blew it?*
+
+      *Would I still believe it if I had to explain it to somebody who remembers Wednesday?*
+
+      *Would I still give it if I’d read about it at home, on my own, on a piece of paper?*
+
+      *What do I want that I don’t dare show as long as they’re all looking?* That one came late, and it turned everything round.
+
+      *Would we still want to know it if it weren’t a hit?*
+
+      They’re all the same question, only seen from different sides. And it always does the same thing. It takes away one person for a moment, or sixty, and looks at what’s still standing there.
+
+      You don’t need to ask it every day. Nobody’d be able to stand that. You’d never buy a pair of trousers again. But it’s good to know where it is. **It belongs in the drawer where the torch is. You need it when the light goes out.**
+  - title: "Who was in the stands?"
+    body: |
+      Let’s answer the three from the first day, now that we know more.
+
+      **Who’s in the stands?** Far fewer people than you think. They look for less time, they remember less, and they’re mostly busy wondering how *they’re* doing. They like you a bit more than you believe. And those who matter wouldn’t leave because of a stain.
+
+      And there’s somebody sitting up there whom you’d forgotten: you yourself. In forty countries, people gave back wallets with money in them, when nobody would’ve noticed if they’d kept them. The one in the stands who really counts *never goes home.* So it’s worth getting on well with him.
+
+      **What would be left?** That’s the biggest surprise. You’d have guessed: not much. But look at what was left with Dayo when he took away all the others. Kicking a tin can around until it’s dark. The moment when two arrows fit together. Carrying water. *Things that he’s already doing.* And then it turned out that he couldn’t take the others away at all. They were in there. Madagascar was from Emeka.
+
+      **And is it bad?** No. That a wish comes from others isn’t bad. We’re made out of each other. What’s bad is when you’re *paying* for a wish that you don’t even like, with your money, with your years, or with somebody else who’s kneeling in the cold.
+
+      *The question was never supposed to chase out the others.* It was only supposed to tell you who’s holding the steering wheel.
+  - title: "The map of all the stamps, part one"
+    body: |
+      Here’s everything that held, in one place. If you ever forget the rest, this is enough.
+    table:
+      columns: ["It holds", "Where"]
+      rows:
+        - ["People notice our mishaps less than we think, and like us better than we think", "Week 1"]
+        - ["With easy things, being watched helps a little. With hard ones, it gets in the way", "Week 1"]
+        - ["We compare ourselves without wanting to, and mostly with those next to us", "Week 1"]
+        - ["One against many: people give in about a third of the time. One ally breaks a lot of it", "Week 1"]
+        - ["Everybody’s against it and thinks that the others are for it", "Week 1"]
+        - ["Situation and character are about equally strong, and both middling", "Week 2"]
+        - ["In small steps, for a good cause, ordinary people go very far", "Week 2"]
+        - ["In unclear situations, each single person helps less. And still, somebody nearly always helps", "Week 2"]
+        - ["What you’ve heard often sounds truer", "Week 2"]
+        - ["When, where and how gets more done than fear does", "Week 2"]
+        - ["The same letter with a different name gets fewer replies", "Week 3"]
+        - ["Groups talk about what everybody knows already", "Week 3"]
+        - ["In emergencies, people help each other", "Week 3"]
+        - ["Being left out hurts straight away and nearly everybody", "Week 3"]
+        - ["Small kindnesses are bigger than the giver thinks", "Week 3"]
+    after: |
+      Read it slowly once more, and then ask yourself: what sort of a creature is that?
+
+      It’s one that’s always looking at the others and keeps getting them wrong. *It thinks that they’re stricter, happier, surer and colder than they are.* It’s easily led, in both directions. It hardly ever does anything really bad by itself. It nearly always gives a hand when it knows that it’s needed.
+
+      **I find that I rather like it.**
+  - title: "The map of all the stamps, part two"
+    body: |
+      And here’s the other drawer. They’re the famous ones that you’ll go on hearing for the rest of your life. You may smile quietly to yourself when you do.
+    table:
+      columns: ["What people say", "Stamp"]
+      rows:
+        - ["Thirty-eight witnesses watched and nobody did anything", "Gone"]
+        - ["A uniform makes people cruel all by itself", "Gone"]
+        - ["When prophecy fails, faith gets stronger", "Gone, with the famous example"]
+        - ["In a crowd, people turn into animals", "Gone"]
+        - ["In an emergency, everybody panics", "Gone"]
+        - ["”Because” is a magic word", "Gone"]
+        - ["A few words about old age make your legs slow", "Gone"]
+        - ["A test on the internet shows your hidden prejudice", "Gone, for single people"]
+        - ["You have more ideas together", "Gone"]
+        - ["First a small favour, then a big one", "Wobbles"]
+        - ["We change our minds because it rubs", "Open"]
+        - ["Loneliness is an epidemic", "Open"]
+        - ["Football between two groups brings them together", "Only if they’re in one team"]
+    after: |
+      Is there anything that strikes you about this list? Hold it up against the light.
+
+      *Nearly all of them make people look worse than they are.* We’re cold, cruel, mad, easily programmed. And they were all believed for decades, by clever people.
+
+      Perhaps because bad news sounds cleverer. Somebody who says, “People are basically decent, they only get muddled”, sounds like somebody’s grandmother. Somebody who says, “There’s a monster in all of us”, gets invited on television.
+
+      *But the grandmother had better data.*
+
+      That doesn’t mean that everything’s fine. There are Hillsborough and Kaduna and the letters with the wrong name. But it’s rarely monsters who do it. **It’s a lot of people standing round a circle, each of them with a sentence in his mouth.**
+  - title: "How big is all of this, actually?"
+    body: |
+      Let’s be honest about the size once more, because you should be able to say it if somebody asks you.
+
+      In 2003, three researchers added up a hundred years of social psychology: 25,000 studies, eight million people. On average, a connection in this subject’s about **0.2** on that scale from nought to one. You’ll remember that the famous situations and character came to just under 0.4.
+
+      That’s *small to middling*. If I tell you that there are others standing around, I can guess a bit better whether you’ll help. I can’t know it.
+
+      Some people are disappointed by that. They’d like to have buttons that you can press. I think that it’s wonderful. Imagine if it were 0.9! Then you’d be a machine. Then somebody with the right trick could get you to do anything. *What’s left over, between 0.2 and 1, that’s you.* It’s your day, your history, your grandmother, and that you happened to sleep well.
+
+      But don’t make the opposite mistake, either. Small isn’t nothing. A wind that pushes you to the side by one degree doesn’t bother you when you’re crossing the yard. **But if you walk for forty years, then you’ll arrive in a different town.**
+
+      And it’s blowing on everybody at once. If in a city of a million people, one in a hundred more opens the door, then that’s ten thousand doors.
+
+      *So you’re freer than the tricksters say, and less free than you feel.* You can live quite well in between.
+  - title: "The five that you can take with you"
+    body: |
+      Nobody can remember twenty-one lessons. Take these five. They fit on a hand.
+
+      **The thumb: “It looks different from inside.”** You feel your stain, your shaking voice, your silence. The others don’t see it. And theirs, you don’t see either. *Whenever you think that you’re the only one, then count on there being about ten.*
+
+      **The index finger: “What’s going on around him at the moment?”** Before you say, “He’s just like that.” And if you’ve seen him a thousand times: then you may.
+
+      **The middle finger: “So was I.”** Stand next to somebody. You don’t have to win, you don’t need an argument. The second one’s worth more than the tenth.
+
+      **The ring finger: “When, where, and through which door?”** For yourself, and for everybody whom you’d like to have come along.
+
+      **The little finger: “What do you know that nobody else here knows?”** In every meeting, and in every quarrel. And ask yourself as well, *what have I got in my pocket?*
+
+      And the palm, which holds it all together, is the question.
+
+      You can practise it this very week. You don’t have to save anybody. There’s somebody at your work, in your street, in your family who’s looking at the floor at the moment, or is sitting with a book that they aren’t reading. You know who I mean. *You thought of somebody just now.*
+
+      **That’s how it starts. It nearly always starts with somebody having thought of somebody.**
+  - title: "The lesson about the cellar"
+    body: |
+      At eight on Tuesday, Dr Effiong does it.
+
+      She’s standing at the front, without notes. She’s put a sheet of paper on everybody’s seat, and it’s the one from last week, with the prison on it. There are 310 pens lying ready.
+
+      “I told you something that wasn’t right”, she says. “I did it for eleven years.” Her voice is a bit higher than usual. “There were doubts about it the whole time, in good journals. I hadn’t read them. Do you want to know why not?” She waits. “*Because it was such a good lecture.* You always went so quiet. Nobody ever looked at their phone. I loved it.”
+
+      It’s so quiet now that you can hear the fan.
+
+      “So I had two reasons for telling it. One was that I thought it was true. And the other one was you.” She smiles, a bit crookedly. “I’ve been wondering which of them was the stronger one.”
+
+      *There she is*, thinks Dayo. She’s asking it herself, in front of three hundred people. Would I have gone on telling it if nobody’d been listening?
+
+      “Would you please all cross it out”, says Dr Effiong.
+
+      It’s a noise that he’ll never forget. It’s three hundred pens, all at the same time, like rain beginning.
+
+      And then, in the silence after it, a hand goes up. It’s right at the back. Somebody from row nineteen. His voice is shaking a bit.
+
+      “Ma? What you said last week about the sample… I didn’t understand that.”
+
+      And all over the hall, **very slowly, one after the other, hands are going up.**
+  - title: "Two people with two cups"
+    body: |
+      How did it go on with the four? You’ll want to know that. I can’t give you a film ending.
+
+      Ibrahim and Tobe haven’t made up. Not really. They say good morning. On Wednesday, Ibrahim laid a screwdriver on Tobe’s bed that he’d borrowed on the first weekend. He didn’t say anything. *It could have meant “here you are”, and it could have meant “we’re quits now”.* Tobe turned it over in his hands for an hour.
+
+      On Thursday, the fan started rattling again. Everybody heard it. Nobody said anything. Ibrahim lay there and read and turned a page every four minutes. After half an hour, he said to his book, “It’s the second screw from the left.”
+
+      Tobe got up and did it.
+
+      It’s small. It might still go wrong. *In Kaduna, the heads were the same as before after sixteen weeks. And the hands had already begun.*
+
+      The sixty from the yard? A few of them have apologised, mostly at night, mostly by text message. Most of them haven’t. They look away when he comes along. Ibrahim’s noticed that. “It’s odd”, he said to Dayo. “*Now they’re the ones who look at the floor.*”
+
+      He’s been practising something, by the way. It isn’t looking up. If somebody says something silly, he puts down his book and asks, quite politely, “How do you mean that?” It’s amazing how few people have got an answer to it.
+
+      And on the corridor, there’s now a box with a slit in it, without a name. It says: **What do you know that nobody else here knows?** On the first evening, there were eleven pieces of paper in it. Six of them were about the toilet. *But one wasn’t.*
+  - title: "What’s left for the big world"
+    body: |
+      It was only a hostel. Forty people, a pump, a tin. But if you look closely, it was all in there.
+
+      A country’s nothing other than a very big corridor. There are two floors there who think the worst of each other. There’s a committee with a strong suspicion. There’s a tin, and there’s money missing from it. There’s a picture on every phone, with a flame under it. *And there are millions of people who think that they’re the only ones who are still normal.*
+
+      What can one single person do there? I don’t want to lie to you. Not much, mostly.
+
+      But you’ve seen how it’s put together. Nobody in that yard was *for* it. It was only standing there because everybody thought that it was standing. It wasn’t a wall made of stone. **It was a wall made of guesses about each other.** And walls like that have got a weak spot. They can’t bear it when somebody says out loud what it’s really like.
+
+      That’s why people with bad intentions are so afraid of quite small things. Of a list on a corridor. Of a question. Of somebody who’s standing next to somebody else.
+
+      Nineteen out of twenty were against the fund. And they’d have gone on paying for years. *How many things are there in your country, in your firm and in your church that are only still going on because each of the nineteen thinks that he’s the twentieth?*
+
+      You won’t find out by thinking about it. You’ll only find out by asking. And somebody’s got to be the first. **It doesn’t always have to be you. But sometimes, it’s your turn.**
+  - title: "Visitors"
+    body: |
+      On Saturday, there’s a taxi standing at the gate. Out of it climb Kunle, a large bag and Auntie Bisi, in that order.
+
+      “We were in the area”, says Kunle. Ibadan’s three hours away.
+
+      He looks at everything. The path with the curve. The new bulb. The nail with the whistle. He shakes hands with everybody, twice. When it’s Tobe’s turn, there’s a tiny pause. Dayo’s told him everything. Kunle holds the hand a bit longer. “I’ve heard that you can repair fans”, he says. “*Mine rattles as well.*”
+
+      Auntie Bisi’s walking across the yard with the gardener. They’ve found each other within four minutes. They’re standing in front of a stump that nobody else had ever noticed, and she’s knocking on it with her stick.
+
+      “*Mangifera indica*”, she says. “Nineteen years. And look at that!” There’s a thin green shoot sticking out at the side. “It isn’t dead at all. It’s only been *waiting*.”
+
+      At midday, they’re all sitting at one table. There’s fish, and there’s too much of it. Lanre’s arguing with Chairman about whether a bridge can sing. Ese’s got her folder open. Ibrahim’s explaining something to Kunle, and for that, he needs three glasses and a fork.
+
+      Dayo’s sitting at the end and looking at it. Nobody’s paying any attention to him.
+
+      Kunle leans over. “And?”, he says quietly. “Have you found out what you want?”
+
+      Dayo looks along the table. “*Roughly this*”, he says.
+
+      Kunle follows his eyes, and then he looks at his brother’s feet. “I thought that you were saving up for white ones. And what’s *that*?”
+
+      “That’s Africa”, says Dayo. “**It was a stain.**”
+  - title: "Something was still missing"
+    body: |
+      There’s one thing that I haven’t told you yet. It’s from the night before that Saturday, and it isn’t in any notice.
+
+      You’ll remember that the pump had been leaking since the match. They’d patched it up with a strip of tyre. It held, more or less. The new seal would’ve cost twenty-eight thousand, and there was money there again now. But Chairman had said, “We’ve got to vote on it first”, and that’s the way things should be done. So that’d be on Monday.
+
+      And on Friday evening, the strip of tyre began to hiss.
+
+      Dayo heard it when he went to fill his bottle. It was only a little noise. By the morning, it would’ve burst. *And Saturday was the day on which forty people wanted to wash and everybody’s visitors were coming.*
+
+      He stood there for quite a while. He could’ve woken somebody. He could’ve put it in the group. It’d have got thirty hearts.
+
+      At the market, there’s a man who sells spare parts and who sleeps behind his stall. At four in the morning, somebody knocked there.
+
+      It was Dayo. He’d got an envelope in his hand. There were lots of small notes in it, quite soft from being counted. He’d been putting something by every week, five hundred here, a thousand there, from carrying bags for people and from what Kunle gave him for the bus.
+
+      The man held the envelope up to the lamp and turned it round. There was a word on the back. “*Shoes?*”, he said. “I haven’t got any shoes.”
+
+      “I know”, said Dayo.
+
+      The man looked at him. He looked down at his feet, at the brown stain with the lakes drawn in. He counted the notes, slowly, twice, and pushed the last few back across the counter. Then he reached behind him and put down a small, black rubber ring.
+  - title: "At the tank"
+    body: |
+      It’s ten to five. It’s that hour when it isn’t dark any more and isn’t light yet either.
+
+      He’s wearing his old shoes. Africa’s getting wet. They’ve got worn-down heels, and they don’t pinch anywhere. *He’s never noticed that before.*
+
+      He switches off the pump. He moves the small slab, which goes by itself if you know where to hold it. Tobe had shown him how you do it once, with the fan: first look, for a long time, then touch. The strip of tyre’s in shreds. He pulls it off. He cleans the groove with his shirt tail. Ibrahim’s plan’s in his head, second from the left.
+
+      The ring’s tight. He’s got to warm it up in his hands first and breathe on it. His tongue’s sticking out a little.
+
+      *Who’s in the stands?*
+
+      He looks round. There’s nobody there. The windows are dark. There isn’t a pair of eyes stuck up anywhere, not on a poster, not on a tin. There’s a bird somewhere, trying out one single note.
+
+      It slips in. It makes a small noise, like a kiss.
+
+      He switches the pump on. It coughs. It clears its throat, and then it begins to hum, evenly and low. Not a drop.
+
+      He squats there and listens to it. And he waits, quite curiously, for what comes now. Pride? He’s got a sentence in his head already, “*By the way, guess who…*” It’s a good sentence. Ese’d look at him.
+
+      He lets it go by. He watches it, as you’d watch a bus that you don’t need.
+
+      And underneath it, there’s something else. It’s quite quiet, and it’s just there, like the humming. **It’s all right. It’s simply all right.**
+
+      *So that’s what it feels like*, thinks Dayo.
+  - title: "What was under the slab"
+    body: |
+      At six, the first ones come. They’re sleepy, with towels round their necks. They turn on the tap. Water comes out.
+
+      “It’s working again”, says somebody with a toothbrush in his mouth.
+
+      “Hm”, says somebody else. And they talk about something different.
+
+      That’s all. *That’s the whole applause.*
+
+      And now look at Dayo. He’s standing in the queue like all the others, with his bucket, in his old shoes. He’s got a black streak on his forearm. And he isn’t saying anything. It isn’t because he’s so modest. He isn’t thinking about whether he’s modest. He’s wondering whether there’ll be eggs.
+
+      You asked at the beginning whether there’s such a thing: a wish that’s still there when nobody’s looking. You’ve had it explained to you with cockroaches and with wallets, with pairs of eyes above a coffee tin, with numbers and with stamps. *Here’s one. It’s made of rubber, it’s twenty-two millimetres wide, and it’s lying under a slab.*
+
+      Was it really pure? He did think of the sentence. He did look round. And he’d learned from others that it matters to forty people whether they’ve got water. He’d never have known how to do it without Tobe and Ibrahim. And the money had been meant for something quite different.
+
+      No. It wasn’t pure. Nothing is that’s alive. **But it was his.**
+
+      And nobody’ll ever find out about it. Not Ese, not Kunle, not the man at the gate.
+
+      *Only you. And you won’t tell.*
+  - title: "What we’ve got so far"
+    body: |
+      Three weeks, twenty-one days. Here’s the whole thing in one breath.
+
+      Others get into us, much more than we notice, and that isn’t bad. We copy how they stand and what they take for true. And what we think about them’s nearly always wrong *in the same direction*: too strict, too cold, too sure of themselves.
+
+      Situations push us. They’re about as strong as we are. They get hold of us in small steps, with a good reason, and when we’re in a hurry. And anybody can put up another situation: with a map, with too much fish, with one step into a circle.
+
+      In the plural, we’re quick at drawing lines and at believing in them. We leave people out, and it hurts them more than we’d think. But the same people who were standing at the window on Wednesday were hanging on one rope on Wednesday evening.
+
+      And the whole subject’s only got one thing ahead of your uncle: *it’s prepared to cross something out.*
+
+      If you only keep one single sentence, then please take this one: **most of the walls between us are made of guesses.**
+
+      *Would I still want it if nobody could see it?* You don’t have to be able to answer yes every time. You just ought to know which of your wishes you could say it about. Two or three are enough. Look after those. They’re the ones that’ll still be there when the stands are empty.
+  - title: "Something for the road"
+    body: |
+      Sunday evening. The taxi’s gone. Auntie Bisi’s left behind a jar of something on the windowsill, next to the milk.
+
+      Dayo’s sitting on the steps with Ibrahim. There’s a board with little round pieces between them, and Ibrahim’s been explaining the rules to him for ten minutes. He’s so precise.
+
+      “So if I go there”, says Dayo, “then you’ll go there.”
+
+      “Yes. But only if I think that you think I won’t.”
+
+      “Then I won’t go there.”
+
+      “*I knew that*”, says Ibrahim. “And so I’ve already…” He moves a piece.
+
+      Dayo stares at the board. He’s lost. Again. He goes back through it in his mind. It hadn’t depended on what he’d wanted. And it hadn’t depended on what Ibrahim had wanted either. It’d depended on what each of them had thought the other one would do.
+
+      And then something begins to tingle at the back of his neck. Because he *knows* that from somewhere. The fund, with nineteen people all waiting for each other. The price of the belt. The two at the tap, who both let the other one go first. Tobe, who’d waited for it to stop by itself.
+
+      “That isn’t only on the board”, he says slowly.
+
+      Ibrahim looks at him. He’s nearly smiling. It’s the first time in two weeks.
+
+      “No”, he says. “It’s got a name. There’s a whole subject about it.” He puts the pieces back in their places, each one exactly in the middle of its square. “*It asks: what game am I in, and who else is playing?*”
+
+      Dayo pulls up his sleeve. There’s still a small black streak there.
+
+      Ibrahim looks at it. He looks at it for quite a long time. He looks at the shoes, where there’s dried mud right up to Madagascar. He looks over to the tank, which is humming. He’s so precise.
+
+      He doesn’t say anything.
+
+      “**Your move**”, says Ibrahim.
+plain:
+  - "Far fewer people are watching us than we think, and they’re kinder than we believe. The one who’s always there is you."
+  - "That a wish comes from others doesn’t make it false. What counts is whether you want to keep it."
+  - "Situation and character are both middling. What’s left over is a lot, and small pushes add up over the years."
+  - "Many walls between people only consist of guesses about each other. Somebody who asks or stands next to somebody makes them thinner."
+  - "The most famous stories in this subject often made people look worse than they are. Most of what’s held up is quieter."
+terms:
+  - { term: "Social psychology", meaning: "The study of how other people influence what we think, feel and do, even when they aren’t there." }
+  - { term: "Pluralistic ignorance", meaning: "Everybody privately thinks one thing and wrongly believes that the others think something else." }
+  - { term: "Ally", meaning: "One single person who stands next to you. Often, that’s enough to break the pressure of a group." }
+  - { term: "Effect size", meaning: "How big something is, and not only whether it’s there. In this subject, it’s mostly small to middling." }
+questions:
+  - { q: "What’s been answered to “Who’s in the stands?”", a: "Fewer people than we think, looking for less time, and mostly busy with themselves. And we ourselves are always there." }
+  - { q: "What do nearly all the famous stories that fell over have in common?", a: "They made people look colder, crueller or madder than they really are." }
+  - { q: "Why’s a small average effect in this subject good news too?", a: "Because nobody can steer us like machines. And because small things still add up over many people and many years." }
+  - { q: "What was special about the rubber ring?", a: "He did it when nobody could see it, and he didn’t tell anybody. But he’d learned everything that he needed for it from others." }
+recall:
+  - { prompt: "What are most walls between us made of?", answer: "Guesses." }
+  - { prompt: "Which question comes next?", answer: "What game am I in, and who else is playing?" }

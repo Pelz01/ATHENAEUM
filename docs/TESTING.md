@@ -2,15 +2,15 @@
 
 Last full run: 1 January 2027, on Windows 11 with Node 24. Everything below passed.
 
-## Logic and content: 313 checks (`npm test`)
+## Logic and content: 355 checks (`npm test`)
 
 Recall dates, time zones, backup and restore of every kind of record, and refusal of damaged backups. For every lesson: its length, that its reading time matches that length, that its text displays properly, and that its sources and tables are complete. The sums used in the lessons are worked out again.
 
-## In a browser: 56 checks (`npm run test:e2e`, a few minutes)
+## In a browser: 62 checks (`npm run test:e2e`, a few minutes)
 
 | Check | What it does |
 | --- | --- |
-| read-course-week, 21 in all | Opens and finishes every lesson of every course. None asks for writing or recording, and answers stay folded until opened |
+| read-course-week, 24 in all | Opens and finishes every lesson of every course. None asks for writing or recording, and answers stay folded until opened |
 | place | A long lesson opens again at the section where the reader stopped. A double tap finishes it once |
 | courses | Subjects, weeks and lessons open in turn, each lesson says where it belongs, and old addresses still work |
 | again | A reader sees the day they started. Starting again asks first, clears lessons and questions, and keeps anything they once wrote |
@@ -22,7 +22,7 @@ Recall dates, time zones, backup and restore of every kind of record, and refusa
 | update | A new version keeps the lessons already saved and fetches only what changed |
 | weakConnection | A lesson that can't be fetched says so, and opens on the next try |
 | offline | The site reloads, saves and moves between pages with the network off, including lessons that were never opened before |
-| layout-size-course, 24 in all | 471 page views: every page and every lesson at three sizes. The phone view is 360 px wide with the largest text. Nothing is cut off, drawings included, and the automatic accessibility checks (WCAG AA) find no violations |
+| layout-size-course, 27 in all | 534 page views: every page and every lesson at three sizes. The phone view is 360 px wide with the largest text. Nothing is cut off, drawings included, and the automatic accessibility checks (WCAG AA) find no violations |
 
 One part can be run alone, for example `node scripts/e2e.mjs read-linguistics` or `node scripts/e2e.mjs layout-phone`.
 

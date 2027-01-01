@@ -1,0 +1,338 @@
+id: sp-labels
+week: 3
+day: 1
+title: "Look how he’s looking at the floor"
+question: "What happens to somebody once we’ve put a label on them?"
+why: "Week three. So far, it’s been about you and the others. Now it’s about us and them. And it begins in the worst way that it can begin in a hostel: something’s gone. An envelope with forty-one thousand naira in it was in a tin in room 214, and now the tin’s empty. By ten in the morning, everybody knows who it was. Nobody’s seen anything. Today, you’ll find out how it is that we “know” things like that, what’s been found out about it in experiments and in real life, and what hasn’t. And Dayo’s going to stay silent for longer than he’ll be able to forgive himself for."
+minutes: 23
+sources: [tajfel-1971, fiske-2002, darley-gross-1983, snyder-1977, jussim-harber-2005, bertrand-2004, quillian-2017, kline-2022, adida-2010, goldin-rouse-2000, greenwald-1998, oswald-2013, forscher-2019, lerner-1966]
+parts:
+  - title: "The tin"
+    body: |
+      Tuesday, half past seven. Tobe wants to put fifty naira in. He shakes the tin. It doesn’t rattle.
+
+      The tin belongs to everybody. There’s a slit in the lid, and it says *for light and water* on it. Since nobody’s had to write down any more who gives what, there’s been more in there than ever before. It was supposed to buy a new pump seal and a second bulb. On Sunday, Chairman had counted it, in front of witnesses. **Forty-one thousand.**
+
+      And now there’s a button in it.
+
+      By eight, there are eleven people standing in the room. By half past, they’re standing on the corridor as well.
+
+      “Who was in here yesterday?”
+
+      “Everybody was in here yesterday.”
+
+      “The door was open from four to six.”
+
+      “*Ibrahim* was here”, says somebody at the back. It’s just a fact. He lives here.
+
+      “Ibrahim’s always here”, says somebody else, and there’s a small, strange silence after it.
+
+      Ibrahim’s standing by the window in his ironed shirt. He hasn’t said anything so far. He doesn’t like it when a lot of people are talking at once. Now they’re all looking at him, and he does what he always does when people look at him. He looks down.
+
+      “Look at that”, somebody whispers. “**Look how he’s looking at the floor.**”
+
+      Dayo hears it. He thinks: *that’s rubbish. He always does that.* It’s there in his head, in clear words, ready to be said.
+
+      And he waits for somebody else to say it.
+  - title: "From blue to us"
+    body: |
+      How can something like that go so fast? Yesterday, they’d all been sitting in front of a green door with their sleeves rolled up.
+
+      You met Henri Tajfel in *Evolutionary psychology*. He’d been looking for the smallest reason there is for people to divide up into “us” and “them”. He showed schoolboys in Bristol a few paintings and then told them which group they were in, supposedly according to their taste. (Really, it was by chance.) They didn’t know who else was in it. They’d never see them. And still, they gave more money to those from their own group.
+
+      That’s been done again a great many times. Stamp: **holds.**
+
+      But look closely at what comes out there. It isn’t hatred. They didn’t want to *harm* the others. They only gave their own a bit more. It’s like with the milk on the windowsill: you don’t notice that there’s a line there. You only notice who gets some.
+
+      In the hostel, there are a hundred lines like that. Second floor, first floor. First-years, final-years. Those with fans and those without. Those who pray here and those who pray there. Most of the time, they’re asleep. You can go past them for months and not know that they’re there.
+
+      *And then something goes missing.* And all at once, somebody’s got a torch in his hand and is shining it on one of the lines.
+
+      Nobody’d said “Muslim”. Nobody’d said “from the north”. Nobody’s that kind of person. They’d just said, “Ibrahim was here.” **And eleven people had all had the same thought, and each of them had noticed that the others had had it too.**
+  - title: "Warm and clever"
+    body: |
+      What’s in a label like that? For a long time, people thought that a prejudice is simply something bad: we’re good, they’re bad.
+
+      In 2002, Susan Fiske, Amy Cuddy and some others had people rate lots of groups, and not according to what they themselves thought but according to *what people generally think of them*. And they found that it mainly comes down to two questions.
+
+      *Do they mean well by us?* That’s **warmth**.
+
+      *Can they do anything about it?* That’s **competence**.
+
+      And now you can put groups in four corners, and it gets creepy because you immediately know who’s meant.
+    table:
+      columns: ["What people think of them", "Feeling", "Typical sentence"]
+      rows:
+        - ["Warm and clever", "Pride", "”People like us”"]
+        - ["Warm, not clever", "Pity", "”They’re so sweet. You have to help them”"]
+        - ["Clever, not warm", "Envy", "”They’ve got their fingers in everything”"]
+        - ["Neither", "Disgust", "”You have to keep an eye on your bag”"]
+    after: |
+      Look at the two in the middle. They don’t *sound* like prejudice. “Old people are so sweet!” “Those people are good at business, you’ve got to hand it to them.” A nice word and a nasty one in the same bag. And when things go wrong, it’s only the second one that’s taken out.
+
+      Ibrahim’s in the third corner. He’s precise. He’s got a 94. He doesn’t laugh along when he hasn’t understood a joke. *Clever, yes. But do you ever know what he’s thinking?*
+
+      It was found in many countries, with differences. **Probably holds.** You can try it out on yourself. It’ll hurt a bit.
+  - title: "A girl named Hannah"
+    body: |
+      And once the label’s stuck on, what does it do with what we *see*?
+
+      In 1983, John Darley and Paget Gross showed people a film about a girl called Hannah, nine years old. Some of them saw her playing in a rich area with big gardens. The others saw her in a poor one, by a fence in front of old blocks of flats.
+
+      Then they asked: how good’s she at school? And nearly all of them said that you can’t tell from that. They were careful. They weren’t *prejudiced*! Good.
+
+      But others were shown a second film afterwards, and it was the same one for everybody. In it, Hannah’s answering questions in a test. Sometimes she gets a hard one right, and sometimes she gets an easy one wrong. It goes back and forth, and it isn’t clear at all.
+
+      And now? **Those who’d seen her in the rich area thought that she was above her class. The others thought that she was below it.** They’d all seen the same answers. And they could prove it! “Did you see how she got the hard one right?” “Did you notice how she wasn’t concentrating?”
+
+      They hadn’t judged her because of where she lived. They’d have been ashamed of that. The label had only whispered to them *what they should be looking for.* And they then found it for themselves, with their own eyes.
+
+      It’s an old study, and small. But the pattern of looking for what you expect is one of the best-known there is, you’ve had it in nearly every course.
+
+      Eleven people are looking at a boy who’s looking at the floor. **Before somebody said “Ibrahim”, they’d have seen someone who’s shy.**
+  - title: "The voice on the phone"
+    body: |
+      It gets worse. A label doesn’t only change the one who’s looking. *It can change the one who’s being looked at.*
+
+      In 1977, Mark Snyder and his colleagues had men and women talk to each other on the phone. They’d never met. Before that, each man got a photo: that’s who you’re talking to. With some of them, it was a very beautiful woman. With the others, it wasn’t. The photos were false, and the women didn’t know that there were any.
+
+      The men with the beautiful picture were warmer, funnier, more open. That’s hardly surprising.
+
+      But then they had other people listen to the recordings, and *only the women’s half of them.* And those women who were taken to be beautiful *sounded* different. They were more confident, warmer and livelier. They’d answered what had come to them down the line.
+
+      And at the end, each man could say: “You see? I knew it. She was charming.”
+
+      That’s called a **self-fulfilling prophecy**. I treat you as if you were something, you react to it, and I take it as proof.
+
+      You can go through that with Ibrahim. They don’t trust him. So they stop talking when he comes in. So he comes in less often. So he’s always alone in the room. So he’s mysterious. *So you don’t ever know what he’s thinking.*
+
+      It was a small experiment. But you don’t even need it to see that it’s possible. You’ve had it done to you. **Somebody took you for clumsy, and you dropped the plate.**
+  - title: "How strong is it, though?"
+    body: |
+      Careful, here comes the hammer. Because this one’s told a lot bigger than it is.
+
+      Perhaps you’ve heard of the teachers who were told that certain children were about to “bloom”. They’d been drawn by lot. And a year later, those children were supposed to have become cleverer, just because the teachers had believed in them. It’s in every teachers’ training course in the world.
+
+      In 2005, Lee Jussim and Kent Harber went through 35 years of research on that. And their summary was sober:
+
+      *Yes, it exists.* What teachers expect does rub off.
+
+      *It’s usually small.* And it doesn’t add up over the years. If anything, it wears off.
+
+      *Whether it makes children cleverer isn’t clear.*
+
+      *And when a teacher’s expectation matches the result, then it’s mostly because she’s right.* She knows the child.
+
+      But there was one exception, and it’s an important one. With pupils who belong to a group that people look down on anyway, the effect could be a lot bigger.
+
+      That fits, when you think about it. If one teacher thinks that you’re stupid, and the rest of the world treats you normally, then it bounces off. *But if it comes from all sides?* From the one at the gate, from the one in the shop, from the one at the counter. Then you don’t have anywhere left where somebody sees you without the sticker.
+
+      Stamp for “what others expect of you makes you”: **holds, small.** For “believe in him, and he’ll be a genius”: *gone.*
+  - title: "Two letters with the same life"
+    body: |
+      “Well, all right”, somebody’ll say now. “Films and phone calls. But in real life, what counts is whether somebody can do the job.”
+
+      You can test that, and it’s been done beautifully simply. You write an application. Then you make a copy, and change *only the name.* And you send both of them off.
+
+      In 2004, Marianne Bertrand and Sendhil Mullainathan did that in Boston and Chicago, with about five thousand letters. Some had names that sounded white, like Emily and Greg, and some had names that sounded Black, like Lakisha and Jamal. They had the same schools and the same jobs in them.
+
+      Emily and Greg had to send **about ten** letters for one phone call. Lakisha and Jamal had to send **about fifteen**.
+
+      Was that only them? No. In 2017, Lincoln Quillian and others put together 24 such experiments done since 1989. White applicants got about a third more replies than Black ones. And what shocked people: *for the Black ones, it hadn’t got any better in 25 years.*
+
+      In France, in 2010, it was done with two women with the same first name of Senegalese background. One of them had worked for a Catholic aid organisation, and the other for a Muslim one. The one with the Muslim signs got a reply **two and a half times less often**.
+
+      These are real firms, and real letters. Nobody was pretending. Stamp: **holds**, and it’s one of the strongest in the whole course.
+
+      And hardly any of those who’d put the letter aside would’ve said that he’d got something against Jamal. He’d have said, “*I don’t know, it just didn’t quite fit.*”
+  - title: "Eighty-three thousand letters"
+    body: |
+      Then somebody did it on a really big scale. Patrick Kline, Evan Rose and Christopher Walters sent **83,000 applications** to 108 of the largest companies in America. It was so many that they could see something that nobody had been able to see before: not just *whether*, but *who*.
+
+      On average, the difference was there, but it was smaller than in the old studies: about two in a hundred.
+
+      And it was spread incredibly unevenly. With most of the firms, you could hardly find anything. **About a fifth of them were responsible for roughly half of it.** And with those, it happened in every town and in every branch.
+
+      I find that one of the most important results in this lesson, because it takes two sentences away from us that we like to have at the ready.
+
+      The one is: “*Everybody’s prejudiced, that’s how people are.*” No. At lots of companies, you couldn’t see it. So it’s possible!
+
+      And the other: “*It’s just a few bad apples.*” No again. It wasn’t single people who were in a bad mood. It was whole firms, year in, year out. So what’s different there? In the firms where everything went through one central office with fixed rules, the gap was smaller.
+
+      It’s the cellar again. It isn’t the uniform, and it isn’t human nature. *It’s how somebody’s set it up.*
+
+      And then you can change something. Nobody has to wait until two hundred managers have become better people. **You can begin by asking who opens the letters, and what they’ve got to write down when they put one aside.**
+  - title: "Behind the curtain"
+    body: |
+      There’s a favourite example of that, and you need to hear it with both ears.
+
+      In the 1970s and 80s, lots of big orchestras in America began to put up a *curtain* for auditions. You could only hear who was playing. Some even laid down a carpet, so that you couldn’t hear the heels.
+
+      After that, there were a lot more women in the orchestras. Claudia Goldin and Cecilia Rouse looked through the lists in the archives and published in 2000 what they’d worked out: the curtain had helped the women to get further. Goldin later got the Nobel Prize for her research on women and work.
+
+      It’s a wonderful story. It’s told at every conference. And some people then read the paper closely, the way you would by now. *The figures are shaky.* In some comparisons, the women did better behind the curtain, and in others worse. The authors say so themselves, and they say that some of it can’t be told apart from chance.
+
+      So: **wobbles.** I still think that the curtain’s a good idea. It costs a piece of cloth. And nobody can say afterwards that it was because of something else. But I can’t tell you that it’s been *proved* how much it did.
+
+      It’s annoying when a story that you like doesn’t stand up straight. But that’s the test for whether you mean it. Anyone can use a hammer on the other side’s stories.
+
+      *If you only check what you don’t like, then you aren’t checking.* **You’re just arguing.**
+  - title: "The test on the internet"
+    body: |
+      And now for something that you may even have done yourself. On the internet, there’s a test where you’ve got to sort words and faces by pressing keys very fast. At the end, it says: *you have a slight preference for…* And lots of people are shocked.
+
+      It’s called the **Implicit Association Test**. Anthony Greenwald and his colleagues introduced it in 1998. The idea’s that there are two words that have moved in next to each other in your head, whether you like it or not, and that makes you quicker when they share a key.
+
+      Millions of people have taken it. It was in every newspaper. Police officers and managers were sent on training courses about their “unconscious bias”.
+
+      What have people found out since then?
+
+      *If you take it twice, you’ll quite often get a different result.* So as a thermometer for a single person, it isn’t much good.
+
+      *In 2013, Frederick Oswald and others looked at whether you can predict from it how somebody really behaves towards other people.* Only very poorly, and hardly better than if you simply ask them.
+
+      *In 2019, Patrick Forscher and others put together 492 studies in which people tried to change the result.* You can. By a little. But when the test moved, the behaviour *didn’t move with it.*
+
+      So the test does measure something, over large groups of people. But not the secret monster inside you.
+
+      Stamp for “the test shows how prejudiced you are”: **gone.** And that doesn’t mean that there’s no such thing as prejudice. *You’ve just seen the letters.* You don’t have to look into people’s heads for it. You only have to look at their desks.
+  - title: "The floor in room 214"
+    body: |
+      Back to room 214. It’s ten to nine.
+
+      “Nobody’s saying anything against anybody”, says Musa from 212. “But he *is* the one who’s always here.”
+
+      “And he was against the fund at the beginning.”
+
+      “He was against the *list*”, says somebody quietly. It’s Emeka. Nobody takes it up.
+
+      “We could simply have a look”, says somebody. “In the cupboards. In *all* the cupboards, of course.”
+
+      Everybody’s looking at one particular cupboard.
+
+      Ibrahim lifts his head. He’s gone pale around the mouth. “You can look”, he says, and his voice is quite flat. He unlocks it, opens the door, and steps aside. There are seven shirts in there, ironed, in order, from white to blue. There’s a prayer mat. There’s a folder with coloured dividers.
+
+      Nobody’s touching anything. It’s gone very quiet. There’s something in the air like the moment when a glass has fallen but hasn’t landed yet.
+
+      Dayo’s standing next to the door. He had a sentence ready an hour ago. It’s still there. *He always looks at the floor. He did it when he got the 94 as well.* It’s nine seconds long. He’s counted it. His mouth’s dry. He looks at Tobe. Tobe’s looking at him. **Chairman’s looking at the tin.**
+
+      You know how it goes, he thinks. There’s a line on a card. There’s smoke. *I know it all.* I could draw it for them on the blackboard!
+
+      And then somebody says, “Well, it isn’t in there”, and it sounds almost disappointed. And everybody goes.
+
+      **Dayo’s still standing there. The sentence is still in his mouth.**
+  - title: "From inside the label"
+    body: |
+      We’ve been looking at it from the outside the whole time. Let’s change sides for a moment, because it’s different in there.
+
+      Ibrahim’s sitting on the steps to the library. He’s got a book on his knees. Two people from the first floor are coming towards him, and they stop talking. Is that because of him? *Perhaps.* Or had they simply finished? He doesn’t know.
+
+      That’s what’s so tiring about it. It isn’t the one who says it to your face. With him, you know where you stand. It’s the other ninety-nine times when you’ve got to guess. Was the man at the kiosk short with you because of your name, or is he short with everybody? Did you not get the job because of your marks, or because of something that it says on your letter? **You’ll never find out. And so you’ve got to do the sum again every time.**
+
+      Those who haven’t got a label don’t notice any of that. They say, “Aren’t you being a bit sensitive?” And they mean it kindly. They’ve only ever seen *one* of the hundred times.
+
+      And then there’s the advice. Just look people in the eye! Just laugh along a bit more! As if he were the one who had something to repair.
+
+      Ibrahim’s thinking about whether he ought to practise looking up. He’s really thinking about it. He lifts his head, and he looks at a pigeon, straight in the eye, for three seconds. It feels like lying.
+
+      *It was eleven people who made a mistake this morning*, he thinks. *So why am I the one who’s practising?*
+  - title: "He must have done something"
+    body: |
+      The cupboard was empty. So that’s all right, then? No. At midday, it’s going round on the corridor: “Of *course* it wasn’t in there. He isn’t stupid.”
+
+      You’d think that if somebody’s been suspected for nothing, then people would feel sorry for him. Mostly, something else happens.
+
+      In 1966, Melvin Lerner and Carolyn Simmons had people watch a young woman who seemed to be getting painful electric shocks for her mistakes. (She was an actress.) If the watchers could put a stop to it, then they did. But if they thought that they couldn’t do anything and that it’d go on like that, *then they began to think less of her.* She’s a bit odd. She’s got something unlikeable about her.
+
+      Lerner’s explanation was: we want to live in a world in which people get what they deserve. Because then I only need to be good, and nothing’ll happen to me! And if somebody gets hit for no reason, it scares us. So we look for a reason. *There’s got to be something the matter with her.*
+
+      He called it the **belief in a just world**. How strong it is and when it turns up, people are still arguing about that. But you know the sentences. “No smoke without fire.” “What was she doing there at that time of night?” “He must’ve done *something*.”
+
+      It’s Friday’s fourth cushion, only this time it’s for the spectators. Eleven people had been standing there and hadn’t said anything. Now there are two possibilities. Either they’ve done an injustice to somebody. **Or he’s odd.**
+  - title: "What might have helped"
+    body: |
+      Dayo lies on his bed in the afternoon and looks at the ceiling, and he goes through it. He doesn’t do it in order to punish himself. He wants to know where the doors were.
+    table:
+      columns: ["The moment", "What might have helped"]
+      rows:
+        - ["”Who was in here yesterday?”", "”Let’s write down what we *know*, before anybody says a name”"]
+        - ["”Ibrahim was here”", "”So was I. So was Tobe. So were you”"]
+        - ["”Look how he’s looking at the floor”", "”He always does that when people are looking at him”"]
+        - ["”Let’s look in the cupboards”", "”Good, we’ll start with mine”"]
+        - ["Silence", "One question: “Has anybody seen anything?”"]
+        - ["At midday in the corridor", "”I was there. There was *nothing*. Please don’t pass it on”"]
+    after: |
+      It strikes him that hardly any of those needs courage. Not the big kind, with trumpets. They’re nearly all quite small and a bit boring.
+
+      And they’ve got something in common. They all do the same thing: they pull the torch *away from him.* You don’t have to prove that he’s innocent. You don’t even have to be sure. You only have to say, “Wait a minute, what do we actually know?”
+
+      And the earlier it is, the easier. At half past eight, one sentence would’ve been enough. By nine, he’d have needed three. Now, at four in the afternoon, it’s all over the building.
+
+      *It’s like with the grey box.* At fifteen volts, anyone can say, “Hold on a second.” **And the best sentence was the second one. “So was I.” It costs nothing. It’s true, and then he’s no longer standing there alone.**
+  - title: "What we’ve got so far"
+    body: |
+      Something’s disappeared, nobody knows anything, and everybody’s sure. What do we know about it?
+
+      *The smallest reason’s enough for “us” and “them”*: **holds.** It begins with giving your own a bit more, and not with hatred.
+
+      *A label tells us what to look for, and then we find it*: **probably holds**, and it fits with lots of other things.
+
+      *What others expect of you changes you a little*: **holds, small.** More when it comes from all sides.
+
+      *The same letter with a different name gets fewer replies*: **holds**, in many countries. And very unevenly: a few firms do a lot of it, and many hardly any.
+
+      *A test on the internet shows how prejudiced you are*: **gone.**
+
+      *When somebody suffers for nothing, we like to look for what’s wrong with him*: **probably holds.**
+
+      And here’s the thing about our question that’s been bothering me since this morning. For two weeks, you’ve been asking: would I want this if nobody could see me? That was good for shoes. But in room 214 at ten to nine, it was the other way round. *There, Dayo wanted the right thing.* If nobody had been there, he’d have said it straight away! To Ibrahim, to Kunle, to the mirror.
+
+      The others didn’t put a false wish into him. **They only held his mouth shut on the right one.**
+
+      So there’s a sister to our question, and from today, she’ll be walking beside it: *what do I want that I don’t dare show as long as they’re all looking?*
+  - title: "Something for the road"
+    body: |
+      It’s night. The fan’s turning on three. In the bottom bunk by the window, there’s no light on.
+
+      Usually, Ibrahim reads until eleven. You get used to it, a small yellow spot down there, and every four minutes or so, a page being turned.
+
+      Dayo’s lying on his back. He’s known for an hour that Ibrahim isn’t asleep. You can hear it. Somebody who’s asleep doesn’t breathe so *carefully*.
+
+      “Ibrahim”, he says into the dark.
+
+      Nothing.
+
+      “I knew that you always do that. With the floor. I wanted to say so.” He’s got a lump in his throat. “I had the sentence ready. I just… I didn’t…”
+
+      He stops. It was about to turn into a “but”. He can feel the cushion.
+
+      It’s quiet for a very long time.
+
+      “I know”, says Ibrahim at last. His voice comes from a long way down. “*I saw it on you.* You had it written all over your face.” And after a while, “I was waiting for it.”
+
+      That’s all. He doesn’t say it in an angry way. He’s always so precise.
+
+      Above Ibrahim, Chairman turns over. He isn’t asleep either. Tobe isn’t asleep. **There are four people lying in a room, each in his own dark, and they all know that the other three are awake.**
+
+      Dayo thinks of what the old gardener said. He thinks of a small light switch at five in the morning.
+
+      He hasn’t got a light switch. He’s only got tomorrow.
+plain:
+  - "The tiniest reason is enough for people to divide into “us” and “them”. At first, it means giving your own a bit more."
+  - "A label tells us what to look for. Then we find it and take it for proof."
+  - "Applications with the same content get fewer replies if the name belongs to a group that’s looked down on. That’s very well established."
+  - "The well-known test for hidden prejudice says little about a single person and hardly predicts their behaviour."
+  - "The earlier somebody asks “What do we actually know?”, the less it takes."
+terms:
+  - { term: "Stereotype", meaning: "A fixed picture of what the people in a group are like." }
+  - { term: "Self-fulfilling prophecy", meaning: "An expectation that helps to bring about exactly what it expected." }
+  - { term: "Correspondence study", meaning: "Sending out the same application with different names in order to see who gets a reply." }
+  - { term: "Just-world belief", meaning: "The wish to believe that people get what they deserve, which can lead us to blame victims." }
+questions:
+  - { q: "Why did people see two different Hannahs in the same film?", a: "They’d been shown a rich or a poor area beforehand. It told them what to look for in her answers." }
+  - { q: "What did the 83,000 applications show that wasn’t known before?", a: "That discrimination’s spread very unevenly. About a fifth of the firms were responsible for about half of it." }
+  - { q: "What’s wrong with using the internet test as a thermometer?", a: "The result changes from one time to the next, it hardly predicts behaviour, and changing it doesn’t change behaviour." }
+  - { q: "Why did Dayo stay silent even though he knew all about it?", a: "Knowing wasn’t enough. He was waiting for somebody else, and with every minute, it got harder." }
+recall:
+  - { prompt: "Somebody says a name, and there’s no proof. What’s the cheapest sentence?", answer: "So was I." }
+  - { prompt: "The suspicion turns out to be empty. What comes next if nobody’s careful?", answer: "“He must have done something.”" }

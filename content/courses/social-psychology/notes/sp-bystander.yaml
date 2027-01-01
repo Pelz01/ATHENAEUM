@@ -1,0 +1,314 @@
+id: sp-bystander
+week: 2
+day: 4
+title: "Somebody’s already called"
+question: "Why does nobody help when so many people are there, and is that even true?"
+why: "There’s a story that everybody knows: a woman’s murdered in New York, thirty-eight neighbours watch, and not one of them calls the police. A whole field of research was born out of it. The story’s wrong, and the research that came out of it was good all the same. Isn’t that strange? Today, we’ll take the two apart. And then we’ll look at what the cameras in three countries recorded when people really did fight in the street. It’s a lot better than you think."
+minutes: 24
+sources: [genovese-w, manning-2007, darley-latane-1968, latane-darley-1968-smoke, bystander-w, fischer-2011, philpot-2020, liebst-2019, levine-2005, beaman-1978, transparency-1998, flynn-lake-2008, levine-cities-2001]
+parts:
+  - title: "The boy on the stairs"
+    body: |
+      It’s Thursday, a quarter past twelve. The big staircase by the lecture hall’s full, hundreds of people are pushing their way down, and everybody’s hungry.
+
+      On the landing, a boy’s sitting against the wall. His head’s tipped forward, and his rucksack’s lying next to him. Dayo sees him over somebody’s shoulder.
+
+      *He’s asleep*, he thinks. Or he’s drunk? At midday? His hand’s twitching a bit. Or is that just how it looks?
+
+      He looks at the others. A girl glances at the boy and walks on. Two people are going round his feet without interrupting their conversation. A lecturer with a pile of papers is looking straight ahead. *So it can’t be that bad.* There are so many people here, somebody’ll have asked already. He’s probably waiting for a friend. Wouldn’t it be embarrassing to go up to him now, and he says, “What do you want?”
+
+      The crowd pushes. Dayo’s already three steps further down.
+
+      And then he stops, so that somebody bumps into him from behind. Because it’s strange. He’s having a thought, and he knows the thought from somewhere. *So it can’t be that bad, the others are all so calm.*
+
+      There was a room with smoke in it, last Saturday.
+
+      He turns round. That’s harder than you’d think when two hundred people are coming towards you. He squeezes along by the wall, three steps up. It takes about four seconds, and it feels like an exam.
+
+      “Hey”, he says and squats down. “**Are you all right?**”
+  - title: "The night in Queens"
+    body: |
+      In the early hours of 13 March 1964, Kitty Genovese was coming home from work. She was twenty-eight, and she ran a bar in Queens, a part of New York. A man had followed her. He attacked her with a knife outside the building where she lived, and later a second time in an entrance at the back. She died on the way to the hospital.
+
+      Two weeks later, there was an article on the front page of the *New York Times*. It began with a sentence that went round the world. For more than half an hour, it said, thirty-eight respectable, law-abiding citizens had watched a killer stab a woman in three separate attacks. *And nobody had phoned the police.*
+
+      Thirty-eight! Behind their curtains!
+
+      There were sermons about it, and songs, and books. People said that it was the big city. People have gone cold. We don’t know each other any more. We sit there as if we were in front of a television set.
+
+      It’s a story that makes you shudder, and you’ve probably heard it before, perhaps with another city in it. Somebody tells it every time that something bad’s happened and somebody else was standing nearby with a phone.
+
+      And two young researchers in New York heard it, and they didn’t agree with the sermons. They thought: *what if the thirty-eight weren’t cold at all?* What if each of them would’ve helped if he’d been the only one? **What if the problem was that they were thirty-eight?**
+
+      That was a really good thought. And now I’ve got to tell you about the other one.
+  - title: "What really happened"
+    body: |
+      In 2007, three British researchers went through the files of the court case. And what they found was this: **there’s no evidence for thirty-eight people who were watching.**
+
+      There weren’t three attacks, there were two. The second one took place inside a stairwell, where hardly anybody could see anything. Most of the people who’d noticed something had *heard* a scream, in the middle of the night, in winter, behind closed windows. Some had thought that it was a couple quarrelling outside the bar on the corner. Very few had seen that somebody was being attacked there, and nobody had watched the whole thing.
+
+      And somebody had opened his window after the first attack and shouted, “*Let that girl alone!*” The man ran away. She got up and went round the corner. Anybody who’d been looking out of the window must’ve thought that it was over.
+
+      And did nobody phone? One man said later on that his father had called the police. Two people did so towards the end, for certain. There wasn’t even one number for emergencies back then. You had to phone the police station, and they didn’t always take you seriously.
+
+      And a neighbour, Sophia Farrar, a tiny woman, ran down the stairs in the middle of the night when she heard what had happened, without knowing whether the murderer was still there. She held Kitty in her arms until the ambulance came. *She wasn’t in the article.*
+
+      In 2016, when the murderer died in prison, the *New York Times* wrote itself that its own story had been badly exaggerated.
+  - title: "Right in spite of it"
+    body: |
+      One person really could have done more, by the way. He’d opened the door a crack, seen it, and shut it again. He phoned a friend to ask what he should do. But one frightened man’s a different story from thirty-eight cold-hearted ones.
+
+      So the story was wrong. And now it gets interesting, because *the idea that two people had had because of it was right all the same.* It happens in science from time to time. Somebody looks for a route to India and finds something else.
+
+      In 1968, John Darley (him with the seminary students) and Bibb Latané asked students to have a conversation about college life. So that it wasn’t embarrassing, each one sat alone in a little room with a microphone. They heard the others’ voices over headphones. One of them mentioned that he sometimes had seizures.
+
+      Then, when it was his turn to speak again, he started to stutter. He got louder. He was gasping, “I… could somebody… h-help…” And then there was silence. (It was all on tape.)
+
+      Some of them thought that they were the **only one** who could hear him. Of those, 85 out of a hundred went out to get help before the seizure was over. They needed less than a minute.
+
+      Others thought that there were **four more people** listening. Of those, it was 31 out of a hundred.
+
+      The ones who stayed put weren’t cold. When somebody came in later, they had sweaty hands. “Is he all right? *Has somebody gone to him?*”
+
+      **They hadn’t decided not to help. They just hadn’t decided yet.**
+  - title: "Five doors"
+    body: |
+      The two of them thought about what has to happen in somebody’s head before he helps. They counted five steps, and at every one of them, you can get stuck.
+    table:
+      columns: ["The door", "What goes through your head", "What closes it"]
+      rows:
+        - ["I notice it", "”What’s that over there?”", "Being in a hurry, your phone, noise"]
+        - ["I see that it’s serious", "”Is he asleep, or is he ill?”", "The others look so calm"]
+        - ["I feel that it’s my job", "”Somebody ought to…”", "There are so many here"]
+        - ["I know what to do", "”Call? Hold on to him? Water?”", "Nobody’s shown me"]
+        - ["I do it", "”Now.”", "What if I make a fool of myself?"]
+    after: |
+      Look at the second and the third ones, those are the two that have to do with the others.
+
+      On the second, it’s the smoke from Saturday. Everybody’s looking at everybody else, and sees calm faces. *Everybody’s a wrong clue for everybody else.* You also know from week one that people overestimate how much you can see of their worry. In one of those experiments, people thought that the others could tell how alarmed they were. They couldn’t.
+
+      On the third, it’s simple arithmetic, except that nobody does it out loud. If I’m alone, then it’s completely up to me. If there are ten of us, it’s only a tenth up to me. They called it **diffusion of responsibility**. *It gets spread so thin that nobody can feel it any more.*
+
+      And on the fifth, it’s the audience from the first day.
+
+      Dayo got through the first door and was stuck at the second. And what gave him a push was only this: *he recognised the door.*
+  - title: "Does it hold?"
+    body: |
+      In 2011, Peter Fischer and a number of colleagues put together everything that had come out on it over fifty years, with more than 7,700 people in all.
+
+      The result: **yes, it exists.** On average, a single person’s less likely to help when others are there. The effect’s of middling size.
+
+      But then comes the part that’s hardly in any book. When it was *really dangerous*, when there was a violent man there, or somebody was being attacked, then the effect got a lot smaller. In some of those situations, it even turned round.
+
+      Why? If it’s dangerous, then it’s clear. Nobody has to wonder whether the man’s asleep. The second door’s wide open. And then the others aren’t a hindrance any more, *they’re a help*. You can do something together that you’d never have dared to do on your own.
+
+      So the bystander effect’s at its strongest where things are unclear, and where the others are strangers who are sitting around. And it’s weakest where you’re sure that it’s about life and death.
+
+      That’s the opposite of the story about Kitty Genovese, isn’t it? There, it was supposed to be the murder at which everybody had watched. *In reality, it’s more the boy on the stairs who gets left sitting there.* It’s the flat tyre, the crying woman on the bus, the email to forty people that says, “Could somebody please…?”
+
+      Stamp: **holds, of middling size, and mainly where it isn’t clear.** And now for the best bit of the day.
+  - title: "The cameras"
+    body: |
+      All of these studies have got something artificial about them. The seizure was on tape, and the smoke was steam. What do people do when it’s *real*?
+
+      In nearly every big city nowadays, there are cameras hanging over the streets. In 2020, a group round Richard Philpot looked at such recordings from England, the Netherlands and South Africa. They picked out **219 real arguments and fights** in public, and they counted what those who were standing round did. Did somebody get in between them? Did somebody pull one of them away? Did somebody comfort the one who’d been hit?
+
+      What would you guess?
+
+      **In nine out of ten cases, at least one person stepped in.** And usually it wasn’t one, it was several, on average nearly four.
+
+      And it was about the same in Lancaster, in Amsterdam and in Cape Town. You’d have thought that people would stay out of it in a city with a lot of violence, because they’re afraid. It wasn’t so.
+
+      And then the nicest sentence in the whole study. *The more people were there, the more likely it was that the one in trouble got help.*
+
+      “But that’s the exact opposite!”, says Tobe when Dayo tells him about it.
+
+      It isn’t. It’s both at the same time, and you’ve got to think about it slowly once. *Each single one of them* might be a little less likely to do something if there are more of them. But there *are* more of them. If each of them only buys one ticket in ten, then with twenty people, somebody’s going to win all the same.
+
+      If you’re lying on the ground, then you don’t care which one of them comes. **You want somebody to come. And somebody nearly always does.**
+  - title: "Who steps in?"
+    body: |
+      In 2019, the same group looked at who exactly it was that stepped in. They had 81 violent incidents from Copenhagen and 764 people who were standing around.
+
+      What counted most was something simple: **whoever knew one of the two was much more likely to step in.** A friend, a brother, a colleague. The number of people standing round only mattered a little by comparison.
+
+      But what counts as knowing somebody? In 2005, Mark Levine tried out something that fits very well here. He got fans of Manchester United to come to a university, one by one, and talked to them for a bit about football. Then they had to go over to another building. On the way, somebody was running along, slipped and fell, held on to his ankle and groaned.
+
+      Sometimes he was wearing a shirt from Manchester United. Sometimes one from *Liverpool*. (You’ve got to know that those two can’t stand each other at all.) And sometimes a plain one.
+
+      He got helped most when he was wearing the Manchester shirt. With the Liverpool shirt, he didn’t get any more help than with the plain one.
+
+      Then they did it again. The only thing that they changed was the conversation beforehand. This time, they didn’t talk about Manchester. They talked about **being a football fan**, how nice it is, how people love this game.
+
+      *And now they helped the man in the Liverpool shirt just as much.*
+
+      It’s the same shirt, and the same ankle. But before, he’d been one of them. And now he was one of *us*.
+
+      “One of us” isn’t a fact. It’s a line that you can draw in one place or another. **And it takes one conversation to move it.**
+  - title: "Why the wrong story lived for so long"
+    body: |
+      It’s strange, when you think about it. The files were there the whole time. People who’d lived in the building were still alive. You could’ve asked them. And for forty years, the thirty-eight were in nearly every textbook.
+
+      The article had been set going by an editor, A. M. Rosenthal. He’d had lunch with the head of the police, who’d told him something about thirty-eight witnesses. He sent a reporter. It fitted with what people were afraid of at the time anyway, that the city was falling apart and nobody cared about anybody.
+
+      And then something happened that you know from the cellar yesterday. The researchers needed a beginning for their story. “Two voices on a tape” isn’t a beginning. “A woman was murdered, and thirty-eight people watched” is. So it went on the first page of every chapter. Students learned it, and some of them became teachers.
+
+      It did some good as well, and that should be said. Today, there’s one short number for emergencies in the United States, and the anger about this case was one of the things that helped it along.
+
+      But it cost something too. *Generations of people have learned that nobody’s going to come.* And you know from week one what a wrong idea about the others does: it makes itself come true. If I think that nobody ever helps, then I’m a fool if I do it. So I walk on. And the next one sees me walking on.
+
+      **A false story about people isn’t harmless. We live up to it.**
+  - title: "It’s the city, isn’t it?"
+    body: |
+      One thing’s left over from the sermons of 1964: in the big city, people are cold.
+
+      Around the turn of the millennium, Robert Levine and two colleagues sent students out into 23 big cities all over the world. They dropped a pen and acted as if they hadn’t noticed. They limped with a bad leg towards a pile of newspapers that had fallen down. They stood at the traffic lights with a white stick and dark glasses. And then they counted.
+
+      The differences were enormous. In Rio de Janeiro, people helped in 93 out of a hundred cases. In Kuala Lumpur, 40. Cities in countries with more money were on average *less* helpful. And it had something to do with the pace: where people walk faster, they’ve got less time. You know that from the seminary.
+
+      But be careful with such tables. Kuala Lumpur isn’t full of cold people. Maybe it’s rude there to draw attention to somebody else’s weakness. Maybe “you’ve dropped your pen” means something different. It was the researchers’ pen, and it was their idea of what counts as helping.
+
+      And the people from Rio weren’t friendlier in every respect. In some cities where people help quickly, they don’t say hello. And in others, where they smile a lot, they walk on.
+
+      What you can take from it is that *it isn’t the size of the city as such.* Rio’s enormous.
+
+      On the whole, Dayo’s hostel’s louder and more crowded than any street in Ibadan. And yesterday, somebody had a fever, and by the evening, there were four pots of soup standing in front of his door. **They got in each other’s way.**
+  - title: "Knowing it helps"
+    body: |
+      So. Now you’ve learned this. Is it any use to you, or do you only know it?
+
+      In 1978, Arthur Beaman and his colleagues tested exactly that. Some students heard a lecture about the bystander effect and the five doors. Others heard something else. Two weeks later, each of them was walking past somebody who was sitting slumped against a wall. Next to them, there was another person who did nothing. (He was in on it.) They didn’t know that it had anything to do with the lecture.
+
+      Of those who hadn’t heard the lecture, **about 25 out of a hundred** stopped. Of those who had heard it, **about 43.**
+
+      It isn’t everybody. It’s not even half. But it was one lecture, two weeks before, and it still made that much of a difference.
+
+      It’s one old study with small groups, so I’d put a “probably holds” on it and no more. And you can see in Dayo how it might work. He hadn’t become a better person. *He’d only recognised a thought that he was having.* “It can’t be that bad, the others are all so calm.” That’s the thought! It’s got a number. It’s door two.
+
+      It’s like with a trick that a market trader’s got. If you know it, you can still fall for it. But there’s a little bell there.
+
+      And so that’s the reason that I’m telling you all this, not only today but for three weeks. **You’ve just been given the vaccination.** I can’t promise you that it works. It was forty-three out of a hundred.
+  - title: "How you get help"
+    body: |
+      And now for the other side. What if *you’re* the one who’s lying there?
+
+      If you know the five doors, then you can open them for the others. They want to help. They’re stuck.
+
+      **Open door two: say that it’s serious.** Don’t groan, don’t smile, don’t say, “It’s all right”. Say, “I need help.” Use those words.
+
+      **Open door three: pick one.** Don’t shout into the crowd. Look at somebody, point at them, and describe them: “*You, in the blue shirt. Please call an ambulance.*” Now it’s no longer a tenth. It’s his completely. He’ll be almost grateful to you.
+
+      **Open door four: say exactly what.** “Hold my bag.” “Stay here until my brother comes.” “Phone this number.”
+
+      It works the same way with much smaller things. An email to forty people: “Could somebody take care of the key?” Nobody answers. Write to one of them: “Musa, could you take care of the key by Friday?” It takes a minute longer, and you’ve got the key.
+
+      And you can really expect to get it. In 2008, Francis Flynn and Vanessa Lake had people ask strangers for favours, such as filling in a questionnaire or lending them a phone. Beforehand, they had to guess how many people they’d need to ask. **They guessed about twice as many as they really needed.** People said yes far more often than they’d been expected to.
+
+      Those who ask think about how much trouble it’d be for the other person. Those who are asked think about *how embarrassing it’d be to say no.* Whoever’s asking doesn’t see that.
+  - title: "And what if you could get hurt?"
+    body: |
+      One thing’s got to be said before you run off. I don’t want you to jump in between two men with knives because I told you something nice about cameras.
+
+      Most of the people on those recordings didn’t do anything heroic. They put a hand on somebody’s arm. They stood in between, with open palms. They said, “Leave it, he’s not worth it.” Often there were several of them, and each did a little bit. That was usually enough.
+
+      There’s a small list that’s taught in many courses, and it’s good because there’s something in it for everybody, even for somebody who’s five foot tall:
+
+      **Call somebody.** Security, the police, a teacher, the big man from the shop. It’s often the best thing that you can do, and it isn’t cowardly.
+
+      **Distract them.** “Excuse me, do you know when the bus is coming?” It sounds silly. It breaks the spell.
+
+      **Do it together.** Turn to the one next to you: “Do you see that as well? Shall we go over?” *And now there are two of you.* That’s Friday’s ally, and now you’ve made him yourself.
+
+      **Look after them later.** Go to the person when it’s over and say, “I saw that. It wasn’t all right. Do you need anything?” People who’ve been through something like that often say later on that the worst thing was that everybody had looked away.
+
+      None of those needs muscles. And the last one works even if you were too slow, too frightened or too far away. *So there’s always one door left open.*
+  - title: "The boy’s name"
+    body: |
+      The boy on the landing lifts his head. His face is grey, and there’s sweat on his forehead.
+
+      “Are you all right?”, Dayo says again.
+
+      “Sugar”, says the boy. It’s hardly audible. He’s trying to open his rucksack, but his fingers won’t do what he wants. “In the… front.”
+
+      Dayo opens the bag. There’s a small packet of glucose in there and a bottle of something red. He hasn’t got a clue what you’ve got to do. That’s door four. He turns round to all those legs.
+
+      “*You*”, he says and points at a girl. “In the yellow dress. Do you know anything about diabetes?”
+
+      She stops as if she’d been switched off. “My mother’s got it”, she says. And she’s already kneeling next to him. “The bottle. In small sips. Hold his head.”
+
+      “And you, with the papers!” It’s the lecturer. “Could you call the sickbay, please?”
+
+      It’s quite amazing. A minute ago, there’d been a river there, and everybody had been flowing round the boy’s feet. Now there’s an island in the middle of the staircase. Somebody’s folding up a jacket. Somebody’s holding people back. Somebody’s got a biscuit.
+
+      *They’d all been ready.* They were only waiting for somebody to start.
+
+      After ten minutes, the boy’s got some colour again. His name’s Lanre. He’s in his second year, he studies architecture, and he’s annoyed with himself because he’d skipped breakfast.
+
+      “How long had you been sitting there?”, asks the girl in the yellow dress.
+
+      Lanre looks at his watch. He thinks about it.
+
+      “**Twenty-five minutes**”, he says.
+  - title: "What we’ve got so far"
+    body: |
+      Twenty-five minutes, and hundreds of people. And each of them will say this evening, “There was a boy there, I hope that somebody looked after him.”
+
+      Let’s tidy up.
+
+      *The thirty-eight witnesses from New York*: **gone.** There’s no evidence for it. Somebody shouted, some people phoned, and a neighbour held her in her arms.
+
+      *The bystander effect*: **holds.** In unclear situations, a single person’s less likely to help if others are there. It’s of middling size. When it’s clearly dangerous, it gets smaller or disappears.
+
+      *And “nobody helps nowadays”?* On the recordings from three countries, somebody helped in nine out of ten cases. The more people there were, the better it was for the one in trouble. **Holds, as far as it’s been looked at.**
+
+      Those who know somebody help more often. And who counts as “one of us” can be changed with one conversation.
+
+      If you know the five doors, you’re probably more likely to get through them. If you need help yourself, then pick one person and say what you need.
+
+      You’ve probably noticed something. Milgram, Stanford, Genovese: three of the most famous stories in the subject, three days running, and all three were told worse than they’d been. **And each time, they made people look worse than they are.** One of them was a lot better than its reputation, one of them was led, and one never happened like that.
+
+      Why do we like it so much when somebody tells us that we’re bad? I don’t know. But *anybody who believes that nobody’s going to help won’t bother to call.*
+  - title: "Something for the road"
+    body: |
+      In the afternoon, Dayo’s sitting on the landing. There’s hardly anybody there now. He only wanted to see what it’s like to sit there.
+
+      You see knees. You see lots of shoes. Nobody looks down. From here, the people aren’t cold, it’s rather as if they were under water. You can hear bits of sentences. “…and then she told me that…” “…on Friday, or perhaps…” They don’t see you because they’re somewhere else.
+
+      He sits there for five minutes. Then he wants to get up again.
+
+      And then there are two shoes in front of him, and they aren’t going any further. They’re old brown men’s shoes, freshly polished, with new laces.
+
+      “Young man”, says a voice. “Is something the matter?”
+
+      It’s the gardener. He’s got his rake over his shoulder. He’s nearly seventy, and he’s bending down, and you can tell that his back doesn’t like it.
+
+      “No”, says Dayo. He’s embarrassed. “I was only… I was just sitting here.”
+
+      “Hm”, says the gardener. He doesn’t walk on. He looks at him for a bit longer, the way that you check on a plant. “Sure?”
+
+      “Yes. Thank you. *Really.*”
+
+      The old man nods. He goes down the stairs, slowly, with one hand on the rail. At the bottom, he turns round once more.
+
+      Dayo stays there for another minute. Nothing was wrong with him, and it was completely unnecessary. And he’s got such a warm feeling in his stomach that he doesn’t want to get up yet.
+
+      Ninety seconds. **On an empty staircase, with nobody there except for the one who asked.**
+plain:
+  - "The story of the thirty-eight witnesses who did nothing isn’t true. There’s no evidence for it in the files."
+  - "In unclear situations, each single person’s less likely to help when others are there. When it’s clearly dangerous, that hardly applies."
+  - "On recordings of real fights in three countries, somebody stepped in about nine times out of ten."
+  - "More onlookers means a better chance for the person in trouble, even if each one of them hesitates a little more."
+  - "If you need help, speak to one particular person and say exactly what you need."
+terms:
+  - { term: "Bystander effect", meaning: "A single person’s less likely to help when other people are there as well." }
+  - { term: "Diffusion of responsibility", meaning: "The more people there are, the less each one feels that it’s up to them." }
+  - { term: "In-group", meaning: "The people whom somebody counts as “us” at that moment." }
+  - { term: "Meta-analysis", meaning: "A study that puts together the results of many studies on the same question." }
+questions:
+  - { q: "What was wrong with the famous newspaper story?", a: "There’s no proof of thirty-eight people watching. Most had only heard something, somebody shouted, some phoned, and a neighbour came to help." }
+  - { q: "How can both be true: that each one helps less and that help’s more likely?", a: "Each single person’s chance goes down a little, but there are more people. So the chance that at least one of them does something goes up." }
+  - { q: "What changed the football fans’ behaviour?", a: "They’d been talking about being a fan instead of about their own club. So the rival counted as one of them." }
+  - { q: "Which two doors have most to do with other people?", a: "Whether I see that it’s serious, because the others look so calm, and whether I feel that it’s my job." }
+recall:
+  - { prompt: "You’ve fallen over and twenty people are standing around. What do you say?", answer: "You, in the blue shirt, please help me up." }
+  - { prompt: "You’re thinking, “It can’t be that bad, everybody’s so calm.” What is that?", answer: "Door two." }

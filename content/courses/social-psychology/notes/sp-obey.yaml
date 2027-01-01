@@ -1,0 +1,318 @@
+id: sp-obey
+week: 2
+day: 2
+title: "Please continue"
+question: "Why do ordinary people do something terrible when somebody tells them to?"
+why: "This is the experiment that made the subject famous. Ordinary people press a switch, somebody screams behind the wall, and they press the next one. You’ve probably heard about it, and most likely you’ve heard: people do everything that somebody in a coat says. That isn’t quite what came out. Today, we’ll open up the boxes in the archive, and there we’ll find nervous laughter, doubts, a colleague who didn’t want to go on, and a sentence that made nearly everybody stop. And in the yard behind the hostel, somebody’s got a bucket in his hand."
+minutes: 23
+sources: [milgram-1963, milgram-w, milgram-book, tarnow-2000, ross-nisbett-book, haslam-2014-milgram, burger-2009, dolinski-2017, burger-girry-2014, haslam-2014-mere, haslam-2015-happy, perry-2020, hofling-1966, rank-jacobson-1977, caspar-2016]
+parts:
+  - title: "Eleven o’clock, behind the hostel"
+    body: |
+      “First-years! Out! *Shirts off!*”
+
+      It’s Tuesday night. There’s a full moon. Twenty of them are standing in a row behind the building, where the water tank is. It’s a tradition, they’ve been told. Everybody’s been through it. It’s funny, and afterwards you belong.
+
+      Chairman’s standing there with a whistle round his neck. He’s with two others from the final year. It’s all quite cheerful at the beginning. They’ve got to sing. They’ve got to hop on one leg. Dayo laughs along, and it really is rather funny.
+
+      Then there are buckets.
+
+      “You”, says Chairman and points at Dayo. “You’re the one with the list. Come out here. And you.” He points at Emeka. “Kneel down.”
+
+      Emeka kneels down. He’s got goosebumps on his back.
+
+      “One cup”, says Chairman to Dayo. “Over the head. To welcome him.”
+
+      One cup. What’s one cup? Dayo takes it, pours it, Emeka snorts, everybody laughs. Emeka laughs too.
+
+      “Another one.”
+
+      The second one. The third. Then it’s the small bowl. Then the big one. The water’s from the tank, and it’s ice-cold at this hour. Emeka isn’t laughing any more. He’s wrapped his arms around himself.
+
+      “And now the bucket.”
+
+      Dayo’s got the bucket in his hand. He looks at Chairman. Chairman isn’t angry. He’s calm, and he says it almost in a friendly way: “Go on. *We can’t stop halfway.*”
+
+      **What would you do?** Don’t answer yet. First, let’s go to New Haven.
+  - title: "The advertisement"
+    body: |
+      It’s the summer of 1961. There’s an advertisement in the local paper: Yale University’s looking for men for a study about memory. It pays four dollars and the bus fare. There’s a postman who answers it, a teacher, an engineer, a worker from the factory.
+
+      When you come in, there are two people there. One of them’s wearing a grey lab coat, and he’s stern and polite. The other one’s taking part, like you. His name’s Mr Wallace. He’s forty-seven, an accountant, chubby and nice.
+
+      You draw lots. You’re the *teacher*, and he’s the *learner*.
+
+      You go along to the next room, and you see him being strapped to a chair, with something on his wrist. He mentions in passing that he’s got a bit of a heart problem. (That was in most of the later rounds.) You get a taste of it yourself: forty-five volts. It tingles unpleasantly.
+
+      Then you’re sitting in front of a grey box in the room next door. It’s got **thirty switches**, from 15 to 450 volts. There are labels underneath. *Slight shock. Moderate. Strong.* Further over it says: *Danger: severe shock.* And under the last two, there’s only *XXX*.
+
+      The rules are simple. You read out pairs of words. If he gets one wrong, then you press a switch. And each time, you take the next one up.
+
+      He gets one wrong. Fifteen volts. You press it.
+
+      What you don’t know is that Mr Wallace is in on it, and the lots were fixed. *The box doesn’t do anything at all.* **There’s no learner here. There’s only one person being tested in this building, and it’s you.**
+  - title: "Up the switches"
+    body: |
+      At 75 volts, he grunts. At 120, he calls out that it’s getting painful. At 150, he shouts, “*Get me out of here! I don’t want to go on!*” At 270, he’s screaming. At 300, he’s pounding on the wall. And after that, there’s nothing. It’s silent.
+
+      (In the very first version, people only heard the pounding at 300 volts. The shouting came later, in the other versions.)
+
+      You turn round to the man in the grey coat. He’s sitting behind you. He says, quite calmly, “**Please continue.**”
+
+      He had four sentences like that. They came in order if somebody refused: *Please continue. The experiment requires that you continue. It’s absolutely essential that you continue. You’ve got no other choice, you must go on.* If that didn’t help either, it was over.
+
+      Beforehand, Stanley Milgram had described the whole thing to psychiatrists and asked them how many people would go all the way to the end. They thought that it’d be one in a thousand. Only somebody who’s ill. And most people would stop when he demanded to be let out.
+
+      In the first version, there were forty men.
+
+      **Twenty-six of them pressed the last switch.** Sixty-five per cent. None of them stopped before 300 volts.
+
+      They were sweating. They were trembling, they were stuttering, and some of them bit their lips until they bled. One businessman had come in smiling, and after twenty minutes, he was a wreck. And he went on. He said out loud, “Oh God, let’s stop it.” *And he pressed it.*
+  - title: "What’s so gripping about it"
+    body: |
+      Milgram was twenty-seven when he started. His parents were Jewish and had come from Eastern Europe. While he was running his experiments, Adolf Eichmann was on trial in Jerusalem, the man who’d organised the trains to the camps. He sat there in a glass box and said that he’d only been following orders.
+
+      *Was that an excuse? Or could it happen to anybody?* That’s what was standing behind the grey box. And that’s why the number went round the world like that.
+
+      For a long time, this was the story: **there’s a little Eichmann in everybody. A man in a coat’s all that it takes.**
+
+      It’s the kind of sentence that you want to repeat at dinner. It gives you a shiver, and it explains an awful lot. It was told like that for decades.
+
+      But you’ve been here for more than a week, and you know what we do with sentences like that. We ask: *what did they really do? What came out when something was changed? Has anybody done it again? And who looked in the boxes?*
+
+      With Milgram, all of it’s been done. There are boxes and boxes of it at Yale: sound recordings, notes, letters from participants. For decades, hardly anybody had touched them. From around 2000, people sat down with headphones and listened through them.
+
+      What they heard was still a serious story. But it’s a different one. **The man in the coat’s got a smaller part in it than we thought.** And there’s a lot more talking in it.
+  - title: "Twenty-three different evenings"
+    body: |
+      What people like to leave out is that Milgram didn’t do *one* experiment. He did it in more than twenty versions, and that’s the best part of his work. Because in every one of them, he moved something.
+    table:
+      columns: ["What was changed", "How many went to the end"]
+      rows:
+        - ["The learner’s in the next room and only pounds on the wall", "65 out of 100"]
+        - ["The learner’s in the same room", "40"]
+        - ["You’ve got to press his hand down onto the plate yourself", "30"]
+        - ["The man in the coat only gives his instructions by telephone", "about 20"]
+        - ["It isn’t at Yale, it’s in a shabby office in another town", "47"]
+        - ["Two other teachers next to you refuse", "10"]
+        - ["Two men in coats, and they disagree", "0"]
+    after: |
+      Read the table slowly from top to bottom. It’s the same people each time, ordinary men from the area. And it goes from sixty-five down to *nothing*.
+
+      You only need to put the man with the coat on the phone. Then some of them cheat: they say, “Yes, yes, I’m pressing it”, and they press the lowest one.
+
+      You only need two people next to you who say, “I’m not doing this any more.” That’s Asch’s ally, from Friday!
+
+      And when the two in the coats quarrel, then nobody goes on, not one.
+
+      In 2014, researchers added up the versions. Over all of them, it was **44 out of a hundred** who went right to the end. So that’s fewer than half. *If somebody asks you what came out in the Milgram experiment, then you can say: which one?*
+  - title: "Did it come out again?"
+    body: |
+      You can’t do it again like that today. It’d be forbidden, and rightly so. People went home believing for hours, and some of them for months, that they might have killed somebody. Many of them only got a letter about it much later.
+
+      But in 2009, the American Jerry Burger found a way. He’d noticed that there’s one point where it’s all decided: *150 volts*, when the learner first shouts that he wants to get out. Of the ones who went on after that in Milgram’s experiment, about eight out of ten went right through to the end. So Burger simply stopped everybody there. He’d seen what he wanted to know.
+
+      Seventy people took part, men and women. **70 per cent of them would’ve gone on.** In Milgram’s experiment, it’d been 82. So that’s a bit less, but it isn’t a different world.
+
+      In 2017, a group in Poland did something similar with eighty people. Nine out of ten pressed the tenth switch.
+
+      Two things surprised Burger. Women and men hardly differed. And when he put somebody in there who refused early on, *it didn’t help*, unlike with Milgram. Maybe it was because there was only one of them, and not two.
+
+      So that has to be said as well: it isn’t that people were more obedient back in the sixties. Stamp: **that lots of ordinary people go very far in this set-up: holds.**
+
+      What we don’t know by any means from it is *why*.
+  - title: "The sentence that didn’t work"
+    body: |
+      Here’s a discovery that turns the whole thing upside down.
+
+      You remember the four sentences of the man in the coat. The first was “Please continue”. The fourth was, “You’ve got no other choice, you must go on.” Only the fourth one’s really an *order*.
+
+      If people were simply obedient, then the fourth ought to have been the strongest.
+
+      Burger looked at what happened when it came to that. **After the fourth sentence, nobody went on.** Nobody at all. One of them said something like, “Of course I’ve got a choice.” And he got up.
+
+      In 2014, Alexander Haslam and others tested it separately. They had people do something unpleasant on a computer, and each of them only got one of the four sentences. The one that appealed to *science* worked best: the experiment needs it. The one that gave an order worked worst.
+
+      So what’s been sitting in front of that box for sixty years isn’t a robot. It’s somebody who **wants to help**. He thinks that it’s important, what’s being done here. It’s a great university. They’re finding out something about learning, it’ll be useful to children. It’s hard, but somebody’s got to do it. *And he wants to be a good participant.*
+
+      There are letters and cards in the archive from people who were asked afterwards how they felt about it. Many of them wrote that they were *glad* to have taken part. They were happy to have been of service to science.
+
+      Haslam and Stephen Reicher call it **engaged followership**. You don’t do it because you’ve got to. You do it because you believe that it’s for something good.
+  - title: "And did they even believe it?"
+    body: |
+      There’s another box, and it’s the most awkward one. Milgram had asked everybody later on: *did you believe that the learner was getting real shocks?*
+
+      More than half said that they’d been sure, or nearly sure. Quite a lot had had doubts. Some had thought to themselves: a famous university’s going to let somebody die here on a Tuesday? It can’t be.
+
+      An assistant called Taketo Murata had worked out something back then that Milgram never published. He’d divided people up according to how firmly they’d believed in it. An Australian writer, Gina Perry, found the piece of paper in the archive, and in 2020, she did the sums again with two colleagues. In 18 of the 23 versions, it was the same: **those who really believed that it was hurting stopped earlier.** Those who had doubts went further.
+
+      So some of the obedience was perhaps only the belief that it’s a bit of theatre.
+
+      *It’s not that easy, though.* They were asked afterwards. Somebody who’s gone all the way to 450 volts has got a very good reason to say, “I knew all along that it wasn’t real.” You know about our vain book-keeper.
+
+      You can’t get it out of the boxes for certain any more. But I find it comforting. It means that the more real the pain was to people, the more often they stood up. **What makes people go on is often that they don’t know quite exactly what they’re doing.** And anybody who wants something bad from you will see to it that you don’t.
+  - title: "Little by little"
+    body: |
+      If Milgram had said on the first evening, “Please give this man 450 volts”, how many would’ve done it?
+
+      *Nobody*, I’m pretty sure.
+
+      It was the stairs that did it. Fifteen volts are nothing. And if you’ve given fifteen, why not thirty? There isn’t any point where you could say, “Here’s where it changes.” If 300’s wrong, then 285 was wrong too. And you’ve just done that. To stop now means admitting that the last step was already bad. *So you take another one, so that the last one was all right.*
+
+      Jerry Burger listed in 2014 what was built into that room:
+
+      **Small steps.** Each of them’s only slightly worse than the one before.
+
+      **Nobody knows what’s normal here.** You’ve never done anything like it before. There’s only one person who seems to know his way around, and he isn’t worried.
+
+      **Somebody else is responsible.** Many people asked, “Who’s responsible if something happens to him?” “I am”, said the man in the coat. And then they went on.
+
+      **No time.** One question came after the other. There was never a minute in which you could’ve just stood there and had a think.
+
+      Those four things make a good list. Learn it. You won’t often meet somebody with a grey box. *But you’ll meet somebody at work who asks you to sign for something quite small.* A receipt. Then a second one. He’ll take care of it. It’s got to go out today. And everybody else does it like that.
+
+      **One cup. What’s one cup?**
+  - title: "On the night ward"
+    body: |
+      Does something like that happen in real life, where there’s no laboratory and nobody’s being paid for it?
+
+      In 1966, a doctor called Charles Hofling had somebody phone hospitals. It was the evening. A nurse picks up the phone, and a voice says, “This is Dr Smith. Please give the patient twenty milligrams of Astroten. I’ll be over in ten minutes.” She doesn’t know him. The medicine isn’t on the list. On the packet, it says that ten’s the most that you’re allowed to give. And it was forbidden to take orders like that over the phone.
+
+      **Twenty-one out of twenty-two nurses went to the patient with the medicine.** (It was only sugar. Somebody stopped them in front of the door.)
+
+      That’s terrible, and it’s in lots of books. What’s seldom next to it is the second experiment. In 1977, Steven Rank and Cardell Jacobson did it again and changed two small things. The medicine was one that *the nurses knew*. And they could *talk to somebody*, a colleague or anybody else on the ward.
+
+      **Two out of eighteen were ready to do it.**
+
+      That’s the same job. It’s the same voice on the phone, and it’s the same respect for doctors. But they knew what they were dealing with. And there was somebody there whom they could ask, “Tell me, does that sound right to you?”
+
+      Twenty-one out of twenty-two, or two out of eighteen. *Between those two hospitals, there aren’t any better people.* There’s just a colleague in the corridor. And a medicine that they knew. **That’s how much depends on not being alone, and on understanding what’s in the syringe.**
+  - title: "It feels further away"
+    body: |
+      In 2016, Emilie Caspar and some colleagues went and looked at what an order does on the inside.
+
+      They had two people at a time sit opposite each other. One could take a little money away from the other, or give her a small, *real* shock that really hurt. Sometimes she was free to decide. Sometimes the researcher stood there and said, “Do it.”
+
+      Every time somebody pressed a button, there was a sound a moment later. And they had to guess how long it had taken. It sounds like a strange question, but there’s a trick behind it: when we do something on purpose, then it seems to us that the sound comes sooner. What we do and what comes of it move closer together in our heads.
+
+      **With an order, they moved apart again.** It felt as if it took longer, just as it does when your hand’s being moved by somebody else.
+
+      So perhaps “I was only following orders” isn’t always a lie. It may be that it really *feels* like that: as if it weren’t quite you.
+
+      But it’s important not to take that the wrong way. Feeling less responsible doesn’t make you less responsible. The woman on the other side feels the whole shock. And it’s a small experiment, on just one thing, and there are others who argue about what that guessing of time really measures.
+
+      What you can take from it is this. *If you notice that something feels as though it weren’t you who was doing it, then that isn’t a reason to go on.* **It’s the alarm.**
+  - title: "And when it’s good that people listen"
+    body: |
+      I don’t want you to leave here thinking that obeying’s always bad. That’d be nonsense, and dangerous.
+
+      When the fire brigade says, “Get out of the house!”, then get out. When the surgeon says, “Clamp”, nobody starts a discussion. You stop at a red light even when nobody’s coming, and that’s why your sister’s still alive. A country in which nobody did what somebody else said wouldn’t be a free one. *It’d be a traffic jam.*
+
+      So the question isn’t “Do you obey or not?” You need something finer.
+
+      In an aeroplane, that was a matter of life and death. For a long time, the captain was something like a god. There were accidents where the co-pilot had *seen* that something was wrong, and he’d said so, but very quietly and very politely, and the captain hadn’t listened. When people looked through the recordings of crashes, they found that again and again. So the airlines began to practise something: the young one has to say it loudly, and the old one’s got to listen. Since then, it’s been part of the training.
+
+      The captain’s still in charge. He’s still the one who decides. But now there’s somebody next to him who’s *allowed to say, “Stop”*, and whose job it even is.
+
+      That’s the thing to look for. With a good authority, you can ask, and you get an answer. You can say no, and you’ll still be there tomorrow. And it’s clear who it’s supposed to be good for.
+
+      **With a bad one, there’s only ever one answer to every question: “Please continue.”**
+  - title: "And those who got up?"
+    body: |
+      In all the versions put together, more than half didn’t go to the end. Nobody ever talks about them. So let’s look at them.
+
+      Milgram describes some of them in his book. There was a man who worked as an engineer. He got to 255 volts, and the man in the coat said, “You’ve got no other choice.” He leaned back and said that he’d got quite a few choices. There was a woman who simply said, “No. I don’t want to be responsible.” She was quite calm. She’d grown up in Germany. *She’d seen where it leads.*
+
+      They weren’t louder than the others. They weren’t angrier, either. Most of them just did three things, and you can learn them.
+
+      **They turned round.** They stopped looking at the box, and looked at the person in the coat, or at the wall behind which somebody was shouting. They got off the assembly line.
+
+      **They asked about the person.** Not, “Do I have to?” but, “Is he all right?” That’s a completely different question. “Do I have to?” gets an answer: “Yes.” But “Is he all right?” can’t be answered with “Please continue”.
+
+      **They said “I”.** “I’m not doing it.” They didn’t say, “It isn’t allowed” or “One shouldn’t”. You can argue about that for hours. But what do you want to say against “I’m not doing it”?
+
+      None of that’s heroic. You don’t need a loud voice for it or a strong back. You need about four seconds in which you don’t look at the box.
+
+      And they did it *early*. Most of those who stopped did so at the point where the learner first said that he didn’t want to go on. **Those who’d gone past the first no had a much harder time with the second one.**
+  - title: "The bucket"
+    body: |
+      So. Dayo’s got the bucket in his hand. It’s heavy. It’s got a handle that cuts into your fingers.
+
+      “Go on”, says Chairman. “We can’t stop halfway.”
+
+      Emeka’s kneeling on the concrete. His lips look dark in the moonlight. He isn’t saying anything. He’s looking at the ground. And around them, there are twenty people, and nobody’s laughing any more, and nobody’s saying anything.
+
+      Dayo’s had the lecture about lines. He’s had the lecture about the tomatoes. And let me tell you how it was, because I promised you that I wouldn’t make it prettier. He thinks: *I’ve done five already.* He thinks: *it’s only water.* He thinks: *if I don’t do it, then I’ll be the one who’s kneeling there.*
+
+      **And he pours.**
+
+      It’s a loud noise. Emeka gasps, as if somebody had hit him. And then he starts shivering, his whole body, his teeth are chattering. He can’t stop it.
+
+      “And another”, says Chairman.
+
+      And at that moment, somebody walks out of the row. It’s Tobe. He hasn’t got a shirt on, only his big gold watch, and it looks silly. He doesn’t look at Chairman at all. He squats down in front of Emeka and says, “Are you all right?”
+
+      “N-n-no”, says Emeka.
+
+      “He’s not all right”, says Tobe, into the air.
+
+      It’s quiet. Then there’s a second one next to him with a towel. It’s Ibrahim. And then a third, and a fourth.
+
+      Chairman’s got the whistle in his mouth. *He doesn’t blow it.* Dayo’s standing there with an empty bucket. **Nobody’s looking at him, and he wishes that they would.**
+  - title: "What we’ve got so far"
+    body: |
+      Dayo did it. I could’ve written it differently, and perhaps you were hoping that I would. But then you’d have thought that it only takes a few good lectures.
+
+      What do we know?
+
+      In a set-up that leads you upwards in tiny steps, lots of ordinary people do something that they think is terrible. In the famous version, it was 65 out of a hundred. Over all the versions, it was 44. In Burger’s, more than forty years later, it was still similar. **Holds.**
+
+      But it isn’t blind obedience. An outright order was what worked worst. Many of them carried on because they thought that they were serving a good cause. Those who really believed in the pain stopped more often. **Probably holds.**
+
+      It depends enormously on the details. Somebody next to you who refuses. Seeing the other person. Two bosses who quarrel. Knowing the medicine. A colleague in the corridor.
+
+      And those who stopped did it early. They turned round, asked about the person, and said “I”.
+
+      That’s why I don’t like the sentence “there’s an Eichmann in everybody”. It sounds deep, and it lets everybody off: if it’s in all of us, then there’s nothing that we can do about it. And there’s so much that you can do! *You can make the steps smaller to go down, too.*
+
+      **Our question’s got a second sister today. Not “would I still do it if nobody could see it?” but “would I still do it if nobody had told me to?”**
+  - title: "Something for the road"
+    body: |
+      It’s past one. Emeka’s lying in his bed with three blankets and Ibrahim’s ironed shirt on, and he’s got a cup of something hot in his hand. He’s going to have a cold, nothing worse.
+
+      Dayo’s sitting on the steps by the tank. He’s sat there often. He hears the door, and he thinks that it’s Tobe.
+
+      It’s Chairman. He sits down two steps further up. For a long time, he doesn’t say anything. He’s got the whistle in his hand, and he keeps winding the string around his finger and unwinding it.
+
+      “They did it to us with *ice*”, he says at some point. “In my first year. I was the one who was kneeling.” He winds. “I had a fever for a week. I didn’t tell anybody. And then, in the second year, I was allowed to stand on the other side.”
+
+      Dayo doesn’t say anything.
+
+      “Everybody always said that it’s something you’ve got to go through.” He looks at the whistle as though somebody had put it there. “I actually did think that it’d be *good* for you.”
+
+      And for a moment, Dayo sees it as if it were drawn: a long row of people with buckets, back into the dark, one behind the other, each of them pouring over the one in front. And each of them’s been told that it’s a tradition. And each of them only ever poured *one* bucket.
+
+      “I poured the big one”, says Dayo.
+
+      “Yes”, says Chairman. “I know. *I told you to.*”
+
+      And they sit there, and neither of them gets anything out of it. **You can share responsibility as often as you like. It doesn’t get any smaller.**
+plain:
+  - "In small steps and with a good reason, many ordinary people go very far. That’s been shown again with the methods that are allowed today."
+  - "It isn’t blind obedience. An open order worked worst, and the belief that it’s for a good cause worked best."
+  - "The details change everything: with two refusing colleagues, or two disagreeing bosses, hardly anybody or nobody went to the end."
+  - "Nurses who knew the medicine and could ask somebody hardly ever followed a dangerous order."
+  - "Those who stopped did so early, asked about the other person, and spoke for themselves."
+terms:
+  - { term: "Obedience", meaning: "Doing something because a person in authority has told you to." }
+  - { term: "Engaged followership", meaning: "The idea that people go along because they believe in the cause and want to help, not because they’re obeying blindly." }
+  - { term: "Gradual escalation", meaning: "Going on in such small steps that there’s never a clear point for saying stop." }
+  - { term: "Archive", meaning: "A place where old papers and recordings are kept, so that others can check later what really happened." }
+questions:
+  - { q: "Which number belongs to the Milgram experiment?", a: "It depends on the version. In the famous one, it was 65 per cent, over all of them about 44, and in one of them, none at all." }
+  - { q: "What speaks against blind obedience?", a: "The sentence that came closest to an order worked worst. Appeals to science worked better." }
+  - { q: "Why’s the second hospital study so important?", a: "There, the nurses knew the medicine and could ask each other, and only two out of eighteen were ready to follow the order." }
+  - { q: "What did the people who stopped have in common?", a: "They turned to the person, asked how he was, said “I’m not doing it”, and mostly did it at the first no." }
+recall:
+  - { prompt: "Somebody says, “It’s only a small thing, and I’ll take responsibility.” What’s ringing?", answer: "The alarm." }
+  - { prompt: "Which question can’t be answered with “Please continue”?", answer: "Is he all right?" }

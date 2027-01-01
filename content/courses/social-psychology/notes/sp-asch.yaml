@@ -1,0 +1,325 @@
+id: sp-asch
+week: 1
+day: 5
+title: "One person says it’s line two"
+question: "What do we do when everybody else says something that we can see is wrong?"
+why: "Yesterday, nobody knew the right answer. Today, everybody can see it, a child could, and then seven people say something else, one after the other, and it’s your turn next. It’s one of the most famous experiments in the world, and it’s nearly always told wrongly. We’ll tell it properly. Then it turns out to be a story about courage, and about how little it takes: one single person who says what they see."
+minutes: 23
+sources: [asch-w, asch-conformity, friend-1990, bond-smith-1996, franzen-2023, mori-arai-2010, haun-tomasello-2011, allen-levine-1971, moscovici-1969, wood-minority-1994, centola-2018, pronin-2007]
+parts:
+  - title: "Eight chairs at the front"
+    body: |
+      “I need one volunteer”, says Dr Effiong.
+
+      Three hundred and ten people look at their shoes. Dayo makes the mistake of looking up.
+
+      “You. In the sixth row. With the nice stain.”
+
+      He goes to the front. He’s hot. There are eight chairs in a row, and seven of them are already taken by older students whom he doesn’t know. They look bored. He gets the last but one.
+
+      “It’s about eyesight”, says Dr Effiong. “Nothing else. I’m holding up two cards. On the left, there’s one line. On the right, there are three: one, two and three. One of them’s as long as the one on the left. You say which one it is, out loud, in order.”
+
+      It’s ridiculously easy, a child of five could do it with a cold. The first one says, “Two.” The second, “Two.” Six times two. Dayo says, “Two.” Then the next cards: three, everybody says three. He relaxes. He’s even wondering whether he could still get some groundnuts after this.
+
+      Third round. He sees it straight away: *it’s number two.* One’s much shorter.
+
+      “One”, says the first student.
+
+      Dayo blinks.
+
+      “One”, says the second. “One”, says the third, and yawns.
+
+      He looks at the card. He tilts his head. Is there something he’s missed? Did she say “shorter”? Does it depend on where you’re sitting? Four. Five. His heart’s beating. Six. *One, one, one.*
+
+      And then it’s quiet, and everybody’s looking at him.
+
+      **It’s line two. He can see it.** It’s as clear as the fact that he’s got two feet. And his mouth opens.
+  - title: "A room in 1951"
+    body: |
+      We’ll leave him sitting there for a bit. It won’t do him any harm.
+
+      What Dr Effiong’s doing there was thought up by Solomon Asch, around 1950, at a small college in America. He’d been born in Warsaw and had come to New York as a boy. He said later on that a memory from his childhood had been part of it. He was seven, it was the evening of Passover, and there was a glass of wine standing on the table for the prophet Elijah. “He’ll take a sip”, his uncle said. “Watch closely!” And little Solomon watched. *And it seemed to him that the wine had really gone down a little.*
+
+      He knew Sherif’s dot of light. And it bothered him. Of course people follow each other when nobody knows anything! What else are they supposed to do? He wanted to know what happens when **the answer’s lying there on the table.**
+
+      So he took lines. He tested the task with people who were on their own: they made mistakes less than once in a hundred times. That’s how easy it was.
+
+      Then he put one clueless student in a room with a group of others who were all in on it. They went through eighteen rounds. In six of them, the others gave the right answer, so that it didn’t get suspicious. In twelve, they all said the same wrong thing.
+
+      Now guess. How many times out of a hundred did people go along with something that they could see was wrong?
+
+      And then guess the second number: **how many of them never went along with it, not once?**
+  - title: "The two numbers"
+    body: |
+      Here’s the first one: **about 37 out of a hundred.** In roughly a third of the rounds in which the group was wrong, the person in question said the same wrong thing.
+
+      That’s the number that’s in every book. It’s supposed to frighten you. *A third! With lines!* And it is a lot.
+
+      But look at the other side of the same number. 63 out of a hundred times, they said what they saw. They were sitting there on their own, seven people were staring at them, and they said, “Two”.
+
+      And if you don’t count the answers but the people, then it looks like this. About three quarters went along with it at least once. About **a quarter never did**, not in any of the twelve rounds. And only very few, about one in twenty, went along with it every time.
+
+      So most of them did both. They gave in once or twice, and then they’d had enough, and then they wavered again.
+
+      In 1990, researchers looked through ninety-nine textbooks to see how Asch is told in them. What they found was that in most of them, it says: *look how people conform!* The ones who stood firm got smaller and smaller over the years, and the number of those who caved in got bigger. Asch himself had seen it quite differently. For him, it was about both: how strong the pressure is, and *how strong people are who withstand it.*
+
+      Isn’t that lovely? **A study about following the herd gets told wrongly for decades, because everybody’s copying it from everybody else.**
+  - title: "What goes on in there"
+    body: |
+      Asch didn’t just let people go. He sat down with each of them afterwards and asked what they’d been thinking. That’s the best part of his work, and hardly anybody reads it.
+
+      Some of them had really begun to *doubt*. Seven people can’t be wrong. There must be something the matter with my eyes. They gave in because they thought that the others were right. That’s yesterday’s hint.
+
+      More of them had known perfectly well that it was wrong. And they’d said it anyway. *I didn’t want to spoil it. I didn’t want to look stupid.* That’s the ticket.
+
+      And those who stood firm? They weren’t made of stone. That’s what comforts me most. They’d sweated as well. They’d moved forward on their chairs, they’d squinted, they’d laughed out of embarrassment. One of them said that he was sure, and still it felt as though he were doing something forbidden. Some of them said “two” and then added, “*I’m sorry.*”
+
+      They felt the same pressure as the others. They only did something else with it.
+
+      You need to remember that if you think that brave people have got no fear. **They’re afraid, and their voice shakes, and they say “two” in a shaky voice.**
+
+      And if people could write their answer down instead of saying it out loud, with the others going on giving theirs, then the giving in dropped by around two thirds. *The eyes hadn’t got any better. But nobody was looking any more.* So a good part of it was the ticket.
+  - title: "The eighth person"
+    body: |
+      And now, the finest thing. Asch tried out lots of versions. How big does the group have to be? With one person against you, hardly anything happens. With two, a bit. With three, it’s nearly at full strength, and after that, it hardly gets any stronger, not even with fifteen.
+
+      Then he did something very simple. He took one of those who were in on it, and told him to *say what was right.*
+
+      It was one single person, in the middle of the row. Everything else stayed the same. Six said “one”. One said “two”.
+
+      The giving in fell to about a quarter of what it had been.
+
+      It was enough that there was **one**.
+
+      And then he made it stranger. What if the one who broke ranks didn’t say the right thing at all, but something *even more wrong*? Six say “one”, and somebody says “three”. That’s no help with the lines. He’s obviously blind. And still people gave in much less. What had been broken wasn’t the wrong answer. What was broken was the *everybody*.
+
+      In 1971, researchers pushed it to the limit. They put somebody next to the test person who was wearing glasses as thick as the bottom of a bottle, and who said openly that he could hardly see anything. It was an eye test! And *even he* helped a bit when he said something different. He helped less than somebody with good eyes, though.
+
+      You don’t have to be right to help somebody. **You’ve only got to be the first one who doesn’t say it along with them.**
+  - title: "What happened with Dayo"
+    body: |
+      So his mouth opens. Six times “one”. Everybody’s looking at him.
+
+      “On—“, says Dayo. And then he stops, because he can hear how it sounds.
+
+      He looks at the card. He looks at the people in the hall, three hundred faces. In the third row, there’s Ese. She’s got her eyebrows up as high as they go. She isn’t allowed to say anything. But it’s written there, as clearly as with a pen: *what are you DOING?*
+
+      It’s only a face. It’s twelve metres away.
+
+      “Two”, says Dayo. It comes out squeaky. “I think. Sorry. It’s two.”
+
+      “One”, says the last student next to him, and yawns.
+
+      And then Dr Effiong puts down the card, and the whole hall breathes out at once. Somebody starts clapping. The seven older students are grinning, and one of them pats him on the back.
+
+      “Thank you”, says Dr Effiong. “How was it?”
+
+      “*Terrible*”, says Dayo, and everybody laughs, and his knees are shaking so much that he’s glad that he’s sitting. “I thought that there was something wrong with me.”
+
+      “How sure were you that it was two?”
+
+      He thinks about it. “Before they all said it? A hundred per cent.”
+
+      “And at the end?”
+
+      He’s quiet for a while. Then he says it, because it’s true, and because he’s too tired to make up something better: “**Sixty.**”
+
+      It’s very quiet in the hall then. Everybody’s looking at the card. It’s still line two.
+  - title: "Has it stayed like that?"
+    body: |
+      Since 1951, there’ve been lots of people who’ve held up lines. In 1996, Rod Bond and Peter Smith collected 133 studies like that from seventeen countries.
+
+      They found two things.
+
+      **First: in America, it had become less over the years.** At the beginning of the fifties, people gave in more often than in the eighties. At that time, somebody who stood out could lose his job because he was suspected of being a communist. The times sit in on every experiment.
+
+      **Second: it was different in different countries.** Where people think of themselves first of all as part of a family or a group, they went along with it more often than where everybody’s expected to go his own way. Asian, African and Arab countries were on average higher than Western Europe and North America.
+
+      Be careful, though, not to turn that into “they’re more easily led”. *You can look at it differently.* If seven people say “one”, and you say “two”, then you’re showing them up in front of everybody. In many families, that’s not courage, it’s rudeness. You keep quiet, and afterwards you quietly go up to your uncle and say, “I think that it was line two.” They can see just as well. They’ve just got a different idea of what you do with it.
+
+      And today? In 2023, Axel Franzen and Sebastian Mader did it again with two hundred and ten students in Switzerland. The result was 33 per cent. *After seventy years, in another country, nearly the same number.*
+
+      Stamp: **holds.** That doesn’t happen often in this course. You may enjoy it for a moment.
+  - title: "What about if there’s money in it?"
+    body: |
+      “They were only being lazy”, somebody in the fourth row says. “It’s about *lines*. Nobody cares. If it were about something, they’d say what’s right.”
+
+      That’s a good objection. The Swiss had it as well. They tried it: for some of the participants, there was money for every right answer. So now it cost something to go along with it.
+
+      It did help. The giving in went down from 33 to 25 per cent. *But it didn’t disappear.* A quarter of the time, people preferred to pay rather than stand out.
+
+      Then they swapped the lines for political questions. There’s no right or wrong answer there, only opinions. And there, people followed the group even more, in 38 out of a hundred cases.
+
+      And finally, they wanted to know: *who* is it who gives in? They measured everything that you can measure quickly. How clever is somebody? How high’s their opinion of themselves? How much do they want to be liked? What kind of personality have they got?
+
+      Hardly any of it made a difference. Only people who were more open to new things went along with it a little less.
+
+      That’s worth stopping for. We’d all like to know in advance who’ll stand firm. We’d say: the strong ones, the clever ones, the ones with a loud voice. And then, you measure it, and **it can’t be seen from looking at them.** Chairman might have said “one” straight away. Perhaps the quiet boy from Kano would have said “two”.
+
+      You only find out when it’s your turn.
+  - title: "Four years old, and already at it"
+    body: |
+      When does it start? In Leipzig, Daniel Haun and Michael Tomasello tested it with children who were a bit older than four.
+
+      They got picture books with animals in them: a big one, a middle-sized one and a small one. *Show me the one that’s the same size as this one!* Four children each, and each of them had a book. Only that in one of the four books, there were sometimes different pictures in there, and the child who had it didn’t know.
+
+      So three children said, “The big one!” And the fourth saw a small one.
+
+      *A lot of them said, “The big one.”* At the age of four.
+
+      Then the researchers changed something. The children could either say it out loud, or point secretly. And secretly, they pointed at the right one. **They knew it.** They only didn’t say it.
+
+      It’s worth stopping there for a moment. At the age of four, a child can barely tie its shoes. But it’s already got two answers, one for inside and one for outside, and it knows which one belongs where.
+
+      Is that sad? You could see it like that. But that’s also the age when they learn not to say “You’ve got a fat belly” to Auntie. They’re learning that what you think and what you say are two different things, and that it’s sometimes kind to leave a gap between them.
+
+      *The trick’s knowing when.* About Auntie’s belly, you can keep quiet. About the small animal that everybody’s calling big, better not. And about a boy who’s being accused of something, **you mustn’t.**
+  - title: "The blue that was green"
+    body: |
+      So far, it’s always been the many against the one. But if it only worked in that direction, then nothing would ever have changed. We’d still be sacrificing to the moon.
+
+      In Paris, a man called Serge Moscovici turned it round. In 1969, he put six people in a room and showed them slides. They were all *blue*. They were supposed to say what colour it was. Out of the six, two were in on it. And those two said every time, calmly and clearly: **“Green.”**
+
+      It was two against four, and they were wrong.
+
+      What did the four do? Mostly, they said “blue”, of course. But in about eight out of a hundred cases, they said “green”. *About a third of them said it at least once.*
+
+      And when the two weren’t consistent, and sometimes said green and sometimes blue? Then there was nothing. Hardly anybody went along with them.
+
+      So eight out of a hundred isn’t a lot. But it’s two people and obvious nonsense, and it wasn’t zero. And Moscovici’s point was: **a minority doesn’t work through numbers. It works through not letting go.** The majority makes you think, “What’ll they think of me?” A minority that stays calm makes you think, “*What is it that they’re seeing?*”
+
+      In 1994, a team put together ninety-seven experiments on that. It fits rather well. When few people stand against many, hardly anybody agrees with them openly. But if you ask people on their own, or about something that’s only related to it, then something’s moved. And those who stay consistent have the greatest effect.
+
+      People won’t tell you, “You were right.” *They’ll tell it to somebody else, half a year later, as their own idea.*
+  - title: "A quarter"
+    body: |
+      How many do you need, then, so that everything tips over? Is there a number?
+
+      In 2018, Damon Centola and his colleagues built a small world on the computer. Groups of about twenty-five people were to agree on a name for a face in a photo. You were always playing with one other person, and you got money if you both said the same. After a while, everybody was saying the same thing, *“Mary”*, let’s say. Then it was a custom.
+
+      And then, they smuggled in people who stubbornly said “Lucy”.
+
+      When there were few of them, nothing happened. They were talking to a wall. But when they made up **around a quarter** of the group, the whole thing tipped over. Suddenly everybody was saying “Lucy”. In one case, a single extra person made the difference.
+
+      The papers made “the 25 per cent rule” out of that. *Please don’t take it like that.* It was a game with names in which nothing was at stake, and everybody earned money by agreeing. With religion, money or power, it’s different. The researchers themselves said that the number depends on the circumstances.
+
+      But there are two things in it that I’d keep.
+
+      **The first one:** you don’t need more than half. It can tip over long before then.
+
+      **The second:** before it tips, you can’t see anything. With 20 per cent, it looked just as hopeless as it did with 5. If somebody had asked the stubborn ones shortly beforehand, “Is it getting you anywhere?”, they’d have said, “No. It’s completely pointless.”
+
+      *And they’d have been one single person away from it.*
+  - title: "Only the others are sheep"
+    body: |
+      At this point, I’ve got to ask you something. When you read the thing about the lines, who did you see yourself as?
+
+      Most people see themselves as the quarter. *I’d have said two.*
+
+      In 2007, Emily Pronin and her colleagues looked into this in five studies. It was about shopping, and about politics, and about all sorts of things. And every time, people said: others go along with everything. I don’t.
+
+      It was sweet how they explained it. If you ask somebody whether they let others influence them, they have a look inside themselves. They look for a feeling like “I’m doing it now because the others are”. They don’t find one, and they say: no, not me. *With others, they don’t look inside, because they can’t.* They look at what they do. They all have the same phone. So: sheep.
+
+      You know why that goes wrong since yesterday. Copying doesn’t feel like copying. If you look for it inside, you’ll never find it. You’ve got to look at yourself the way that you’d look at somebody else: **what did I do? And what were the others doing just before it?**
+
+      Three quarters went along with it at least once. Of those who’re reading this, three quarters would have too. I’d have as well, I’m fairly certain of it.
+
+      It isn’t there to make you feel small. It’s practical. *Somebody who thinks that he’d never fall over doesn’t hold on to the railing.* If you know that it can get you, then you can get ready. You can decide beforehand what you’ll say.
+  - title: "How to say “two”"
+    body: |
+      So let’s get ready. I’ve picked out what the studies give us. Nobody’s tested this list as a list, but every line in it’s got a reason.
+    table:
+      columns: ["What you can do", "Why it helps"]
+      rows:
+        - ["Look before you hear", "Make up your mind before the others start talking. Write it down for yourself if you can"]
+        - ["Go early", "The first ones have it easier. With each “one”, it gets harder"]
+        - ["Say what you can see, not what they are", "”I can see two” is much easier to say than “You’re wrong”, and nobody loses face"]
+        - ["Look for the second one", "Somebody in the room’s usually thinking the same. Look at the faces"]
+        - ["Be the second one", "If somebody else says it, then say, “I see that as well.” It’s the cheapest courage there is"]
+        - ["Stay calm and stick to it", "A minority that wobbles isn’t heard. One that’s shouting isn’t either"]
+    after: |
+      Look at the fifth row again. *Everybody always wants to be the first one.* There are films about it, and monuments. But remember what Asch found out: one against seven’s terribly hard. Two against six is already much easier.
+
+      So the second one does just as much as the first. He turns a madman into an opinion. And it costs him half as much. **You don’t need to be a hero. You just need to not leave one alone.**
+
+      And if you’re the one who’s running the meeting, then it’s even easier. Have everybody write it down before anybody speaks. And let the most important person go last. It costs you five minutes, and you’ll hear things that you’d never have heard otherwise.
+  - title: "The corridor meeting"
+    body: |
+      On Friday evening, there’s a knock on all the doors. “Meeting!”, somebody shouts. “First-years!”
+
+      There are about twenty of them in the common room. Chairman’s sitting on the table with his legs dangling. He’s got a list. He’s friendly, and he’s got that voice.
+
+      “Welcome”, he says. “We’ve got a tradition here. Every new one pays three thousand for the corridor fund. It’s for light, for water, for emergencies. It’s voluntary, of course.” He smiles. “*Who’s against it?*”
+
+      He looks along the row. He goes from face to face, slowly.
+
+      Three thousand’s a week’s food. Dayo looks around. Nobody’s moving. Somebody nods. Then a second one. He can hear his heart. *And then, he has to grin, because he knows this room. He was sitting in it yesterday, at the front, on the last chair but one.*
+
+      He thinks: look before you hear. He thinks: look at the faces.
+
+      Two seats further along, a boy’s staring at the floor with red ears. Ibrahim’s sitting at the back, very upright.
+
+      *Say it. It’s line two.* Dayo opens his mouth.
+
+      “Is there”, he says, and his voice squeaks again, it’s embarrassing, “is there some kind of list of what it’s been spent on?”
+
+      It’s dreadfully quiet.
+
+      Chairman looks at him. It isn’t nasty. It’s rather as if he were seeing him for the first time. “A list”, he says.
+
+      “I’d be interested in that as well”, says somebody at the back. It’s very calm and very correct. “**A list would be good.**”
+  - title: "What we’ve got so far"
+    body: |
+      Chairman said that he’d see about a list. Nobody paid on that evening. It isn’t a victory. Chairman doesn’t forget things like that, and next week, that’ll come round again. But for now, it’s Friday, and they’ve still got their three thousand.
+
+      Here’s what you can take with you.
+
+      When all the others clearly say something wrong, then people go along with it in about a third of the cases. That was so in 1951 and was almost exactly the same in 2023. *It holds.* But it means as well that two thirds of the time they said what they saw. A quarter never gave in. For decades, the books told only the first half.
+
+      Some go along with it because they begin to doubt. More go along with it because they don’t want to stand out. If people were allowed to answer on paper, a lot of it disappeared.
+
+      It isn’t the size of the group that does it, **it’s that they all agree.** One single person who says something else is enough to break it. He doesn’t even have to be right.
+
+      A minority that stays calm and sticks to it does move something, mostly quietly and with a delay. And it can tip over long before half are convinced.
+
+      And nearly everybody thinks that only the others are sheep.
+
+      For our question: **would I still say it if nobody could hear me?** With Asch, lots of people would’ve said something different on paper. It’s the same question as the one about the shoes, only the other way round. There it was: *do I only want it because they’re looking? Here it’s: am I only keeping quiet because they’re looking?*
+  - title: "Something for the road"
+    body: |
+      When Solomon Asch was an old man, somebody asked him about the glass of wine. Whether he still believed that it had gone down that evening.
+
+      I don’t know what he said. I didn’t find it anywhere, so I won’t make anything up for you. But I like to imagine the table.
+
+      It’s 1914, Warsaw, there are candles. There are aunts, there are cousins, and it smells of soup. A glass is standing in the middle, and nobody’s allowed to touch it. And everybody’s looking at it. And his uncle says, quite seriously: “Watch. It’ll go down.”
+
+      What’s a child of seven supposed to do? It could say, “But it’s just as full as before.” It would even be right. *It’d be line two.*
+
+      But then there’d only be a glass there.
+
+      And the child looks, and looks, and it *wants* to. And then it’s gone down, by just a tiny bit. The uncle nods. And that evening, all of them have seen the same thing.
+
+      You know, I don’t believe that he was led astray there. I think that he was invited. And maybe that’s the reason why it kept him busy for a lifetime: that the same force that makes us say “one” when it’s two also makes a table out of eleven people who happen to be related.
+
+      *You can’t just throw it away.* You’ve got to look at it each time: **is there a prophet coming, or is it only about three thousand naira?**
+
+      Good night. And tomorrow, twenty people will find out that none of them wanted to pay.
+plain:
+  - "When a whole group says something obviously wrong, people go along with it in about a third of the cases. Two thirds of the time, they don’t."
+  - "A quarter never gave in. Textbooks often left that out."
+  - "It isn’t the size of the group that counts but that it’s unanimous. One person who says something else breaks most of its power."
+  - "A minority works by staying calm and consistent. It often works quietly and with a delay."
+  - "Almost everybody believes that only the others go along with things."
+terms:
+  - { term: "Conformity", meaning: "Changing what you say or do so that it fits in with a group." }
+  - { term: "Confederate", meaning: "Somebody in an experiment who’s in on it but pretends to be an ordinary participant." }
+  - { term: "Minority influence", meaning: "When a few people change what many think, mostly by being consistent." }
+  - { term: "Tipping point", meaning: "The size at which a small group can turn a whole custom over." }
+questions:
+  - { q: "Which number’s often left out when people talk about Asch?", a: "That about a quarter never gave in and that people said what was right in nearly two thirds of the cases." }
+  - { q: "Why did even a partner who was wrong help?", a: "Because he broke the unanimity. It was no longer “everybody against me”." }
+  - { q: "What happened when people could write down their answer?", a: "They gave in far less. So many of them had known what was right and only hadn’t wanted to stand out." }
+  - { q: "Why do people think that they themselves hardly ever conform?", a: "They look inside for a feeling of copying and don’t find one. With others, they look at what they do." }
+recall:
+  - { prompt: "Somebody’s just said out loud what you were thinking as well. What do you do?", answer: "Say, “I see that too.”" }
+  - { prompt: "Seven people say one. You can see two. What do you say?", answer: "I see two." }
