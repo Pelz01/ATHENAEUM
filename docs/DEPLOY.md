@@ -6,6 +6,14 @@ Hosting settings are in `vercel.json`. There's no database, and there are no sec
 
 To undo a bad update, open the project in Vercel, go to **Deployments**, pick an earlier one and choose the option to roll back to it.
 
+## Counting visitors
+
+The live site counts visits with Vercel Web Analytics. Switch it on once: open the project in Vercel, go to **Analytics** and choose **Enable**. It starts working at the next update of the site after that. The numbers are on the same page.
+
+- Opening the site counts as one page view. Moving between lessons doesn't add any.
+- The same person is counted again the next day. Reading offline, or with an ad blocker, may not be counted.
+- If the address of the site changes, change it in `src/lib/count.ts` too.
+
 ## Moving to another host
 
 The site is plain files, so any static host works. Use these settings:

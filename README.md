@@ -64,4 +64,6 @@ scripts/     the browser test
 
 ## Privacy
 
-There is no server, account or tracking. Your progress stays in your browser. So does anything you wrote in the first version.
+There are no accounts. Your progress stays in your browser. So does anything you wrote in the first version.
+
+Visits to the live site are counted with Vercel Web Analytics. It uses no cookies, and shows totals such as visitors per day, country and type of device. Which lesson you open isn't sent. The code is in `src/lib/count.ts`, and it does nothing on a copy of the site at another address.

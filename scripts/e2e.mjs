@@ -237,6 +237,20 @@ const parts = {
     await ctx.setOffline(true); await page.reload(); await page.evaluate(() => { location.hash = '/lesson/st-final' }); await page.locator('article.notes .part').first().waitFor()
     await ctx.close(); own.close(); return 'an update keeps what is already saved and fetches only what is new'
   },
+  async counter() {
+    // At the real address, one script is fetched, and it's told nothing about which lesson is open. Nothing is counted elsewhere, and the site works without it.
+    const real = 'https://athenaeum.pelz.fyi/', visit = async (answer) => {
+      const ctx = await browser.newContext({ serviceWorkers: 'block' }), page = await ctx.newPage(), asked = [], broken = []; page.setDefaultTimeout(8000)
+      page.on('pageerror', (e) => broken.push(String(e))); page.on('request', (r) => r.url().includes('/_vercel/') && asked.push(r.url()))
+      await page.route('**/*', async (r) => { const u = new URL(r.request().url()); if (u.origin + '/' !== real) return r.abort(); return u.pathname.startsWith('/_vercel/') ? answer(r) : r.fulfill({ response: await r.fetch({ url: base + u.pathname.slice(1) }) }) })
+      await page.goto(real + '#/lesson/li-bees'); await page.locator('article.notes .part').first().waitFor(); await to(page, 'courses'); await page.locator('h1').first().waitFor()
+      ok(asked.join() === real + '_vercel/insights/script.js', `asked for: ${asked}`); ok(!broken.length, broken.join())
+      const sent = await page.evaluate(() => (window.vaq ?? []).filter(([k]) => k === 'beforeSend').map(([, f]) => f({ type: 'pageview', url: location.href }).url)); ok(sent.join() === real, `address sent: ${sent}`); await ctx.close()
+    }
+    await visit((r) => r.fulfill({ contentType: 'text/javascript', body: '' })); await visit((r) => r.fulfill({ status: 404, body: '' }))
+    const page = await open(), asked = []; page.on('request', (r) => r.url().includes('/_vercel/') && asked.push(r.url())); await page.reload(); await page.locator('h1').first().waitFor(); ok(!asked.length, 'counted away from the real address')
+    clean(page); return 'a visit is counted once at the real address, without the lesson, and never elsewhere'
+  },
   async keyboard() {
     const page = await open(); await page.keyboard.press('Tab'); ok((await page.evaluate(() => document.activeElement.textContent)) === 'Skip to the page', 'no skip link')
     const reach = async (name) => { for (let i = 0; i < 60; i++) { await page.keyboard.press('Tab'); if (await page.evaluate((n) => (document.activeElement.textContent || document.activeElement.id || document.activeElement.name) === n || document.activeElement.id === n || document.activeElement.name === n, name)) return } throw new Error(`cannot reach ${name} by keyboard`) }

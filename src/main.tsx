@@ -12,6 +12,7 @@ import { all, save } from './lib/db'
 import { LESSONS } from './lib/curriculum'
 import { spread } from './lib/recall'
 import { exportBackup } from './lib/backup'
+import { countVisit } from './lib/count'
 import { download } from './ui/bits'
 import { Today } from './pages/Today'
 import { Courses } from './pages/Courses'
@@ -89,3 +90,4 @@ class Guard extends Component<{ children: ReactNode }, { broken: boolean }> {
   }
 }
 createRoot(document.getElementById('root')!).render(<StrictMode><Site /></StrictMode>)
+countVisit()

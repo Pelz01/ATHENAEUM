@@ -6,7 +6,7 @@ Last full run: 1 January 2027, on Windows 11 with Node 24. Everything below pass
 
 Recall dates, time zones, backup and restore of every kind of record, and refusal of damaged backups. For every lesson: its length, that its reading time matches that length, that its text displays properly, and that its sources and tables are complete. The sums used in the lessons are worked out again.
 
-## In a browser: 68 checks (`npm run test:e2e`, a few minutes)
+## In a browser: 69 checks (`npm run test:e2e`, a few minutes)
 
 | Check | What it does |
 | --- | --- |
@@ -21,6 +21,7 @@ Recall dates, time zones, backup and restore of every kind of record, and refusa
 | publishing | The site still opens after an update removes the old files from the host. Files that arrive wrong are refused. A damaged offline copy repairs itself |
 | update | A new version keeps the lessons already saved and fetches only what changed |
 | weakConnection | A lesson that can't be fetched says so, and opens on the next try |
+| counter | A visit is counted once at the real address, without saying which lesson is open, and never on a copy. The site works if the counter is blocked |
 | offline | The site reloads, saves and moves between pages with the network off, including lessons that were never opened before |
 | layout-size-course, 30 in all | 597 page views: every page and every lesson at three sizes. The phone view is 360 px wide with the largest text. Nothing is cut off, drawings included, and the automatic accessibility checks (WCAG AA) find no violations |
 
