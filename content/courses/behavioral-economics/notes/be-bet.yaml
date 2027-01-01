@@ -1,0 +1,287 @@
+id: be-bet
+week: 3
+day: 3
+title: "Nearly won"
+question: "Why do people bet when they know that the shop wins?"
+why: "The rules are on the wall, the odds are on the ticket, and nobody’s lying. And still, on Saturday, there’s a queue. Today you’ll go into the betting shop with open eyes: you’ll work out what a ticket’s really worth, find out what “nearly” does in your head, and meet people in Uganda for whom betting’s something quite different from what you think. By the end, you’ll know what you’re buying."
+minutes: 23
+sources: [misbehaving-book, near-miss-2009, near-miss-replication, near-miss-w, uganda-lump, kenya-gamblers, warnings-kenya, scratch-near-miss, house-edge-w, parlay-w, gamblers-fallacy, hot-hand-2018, ldw-2010, lottery-w, illusion-control-w, gambling-disorder-w, near-miss-pisklak]
+parts:
+  - title: "The ticket"
+    body: |
+      Saturday, half past two. The shop’s green, it smells of shoes and of cold air. Six televisions. Behind the glass sits somebody who’s got no feelings about any of it.
+
+      A young man’s holding a slip of paper. Eight matches. Arsenal to win, Barcelona to win, over 2.5 in Dortmund… He’s put on **200 naira**. In the bottom right-hand corner, it says: *possible winnings: 64,000.*
+
+      Look at what he’s doing with his thumb. He’s stroking the 64,000.
+
+      By twenty to six, seven are right. *Seven!* He’s standing there with his hand over his mouth. One’s still running: in Dortmund, it’s 2–0. One more goal. The 89th minute. A header. **The post.**
+
+      He bends over as though somebody had punched him. Then he straightens up. And now something happens that I’d like you to notice. He isn’t thinking, “I’ve lost 200 naira.” He’s saying to everybody round him, with shining eyes, “Did you see that? *I was THAT close!*”
+
+      And he goes to the counter.
+
+      If he’d got only two right, he’d have gone home.
+
+      Why’s he being drawn back there by the loss that was *worst*? That’s one of today’s questions. The other one’s what’s really in that ticket. Let’s start with that.
+  - title: "What’s a ticket worth?"
+    body: |
+      You toss a coin. Heads: you get 200. Tails: nothing. How much would you pay for it at most, if you were to do it a thousand times? *A hundred.* That’s what it’s worth. It’s called the **expected value**: what comes out on average.
+
+      A shop that offered it for 100 would earn nothing. So it doesn’t do that. It pays out 185 instead of 200. Now it’s worth 92.50, and it costs a hundred. *The seven and a half are the rent for the shop, the screens, and the owner’s house.*
+
+      You can work it out from the odds with football as well. A match: home win 2.00, draw 3.20, away win 3.60. Turn each one round. 1 divided by 2.00 is 50 per cent. 1 divided by 3.20 is 31. 1 divided by 3.60 is 28. Together: **109**.
+
+      But there are only 100 per cent in a match! *The nine that are too many are the shop’s.* It’s been built into the odds, very quietly, on all three sides. It doesn’t mind who wins.
+
+      So there isn’t any deception. It’s written on the wall, only not in this form. For each 100 naira, on average about 92 come back.
+
+      “Ninety-two? *That isn’t bad at all!*” Wait a moment.
+  - title: "Eight times is not eight times"
+    body: |
+      The young man hadn’t bet on one match, he’d bet on **eight at once**. All of them have to come in.
+
+      With each one, there are 92 naira out of 100 left over. With two on the same ticket: 92 per cent of 92. That’s 85. With four, 72. *With eight:* 0.92 times itself eight times over…
+
+      **Fifty-one.**
+
+      So of his 200 naira, 98 were gone the moment he’d paid. He’d have been as well off throwing half of it into the bin and putting the other half on a coin.
+
+      And there’s something else. Suppose that he’s really good! He picks only matches in which his team wins with a probability of 70 per cent. Eight of them. 0.7 times itself eight times. **Not quite 6 per cent.** So 94 times out of a hundred, at least one goes wrong. *And it’s always “only one”!* “That stupid Dortmund!”
+
+      So now you know why there’s such a lot of advertising for the long tickets. “Bonus for ten matches or more!” They look like more chances. They’re more *rent*.
+
+      But I don’t think that he’s never been told. If you explain it to him, he’ll nod. He’ll say, “Yes, yes, I know.” He isn’t buying 92 naira. *So what’s he buying, then?*
+  - title: "What two hundred naira buys"
+    body: |
+      Let’s not take the easy way out. Two hundred naira. What do you get for it otherwise? Half a drink.
+
+      And what’s he got from it? *From half past two till twenty to six, he was rich.* He’s thought about what he’d do. First of all, his mother’s roof. Then the phone. Then he’d have gone up to that girl. He was sitting in there with others, everybody was shouting, every match mattered to him, even Dortmund, where he’s never been. **That’s three hours of cinema in which he had the leading part.**
+
+      If he sees it like that, it’s perhaps the best-spent 200 of the week. I mean that seriously. Economists have racked their brains for three hundred years over why people buy lottery tickets, and the simplest answer’s this: *they aren’t buying a chance. They’re buying permission to dream till Saturday.* Nobody can dream of 64,000 without a ticket. It’d be silly.
+
+      So the ticket’s fine as long as it says on the inside, “**Cinema: 200.**”
+
+      It tips over when it says something else. “**Rent.**” “**Getting back what I lost on Wednesday.**” “**It’s got to work out some time.**”
+
+      It’s the same piece of paper. It’s Wednesday’s envelope again: *what it’s called decides what it does.*
+  - title: "The post"
+    body: |
+      Back to the header. Why does “nearly” pull so hard?
+
+      In 2009, some researchers in Cambridge put people in a brain scanner and let them play on a simple fruit machine. Two rollers. If the same picture stops on both, then you win. Sometimes it stops exactly there. Sometimes quite somewhere else. And sometimes **one place next to it**.
+
+      One next to it is *nothing*. It’s as much of a loss as every other. People even said themselves that it was more unpleasant.
+
+      But asked if they’d like to go on playing, they said yes **more often** than after a clear loss. And in the brain, a region stirred that otherwise lights up *when you win*.
+
+      You can understand it. If you throw stones at a tin and just miss it, that really means something! “A bit further to the left.” With things that you can **learn**, “nearly” is good news. *It’s the best there is.* Your head’s right to jump up when that happens.
+
+      But the roller doesn’t know where it nearly stopped. The post doesn’t know anything about you. On the next Saturday, you won’t be any “closer to it”. Your head’s taking a sign from the world of stone throwing **and reading it in a world where nobody’s learning anything**.
+  - title: "The receipts"
+    body: |
+      Whoever builds the machines knew it long before the scanner did. In some places, there were machines that showed “nearly” more often than would’ve come about by chance. *It cost nothing. It isn’t a win, after all.* Many authorities have forbidden it since.
+
+      And now, as always: how firm is it?
+
+      It’s a mixture. In several repetitions, people did **not** play on for longer after a near miss. In one, with scratch cards, the *urge* went up, but in the end, they didn’t buy any more of them. In 2024, another group found that people pressed the button a little faster afterwards and bet a little more. And to the researchers’ own surprise, they even found “nearly” *nicer* than quite wrong.
+
+      So I’d put it like this. The post warms you. If it really drives you back to the counter depends on you, on the place, and on how much you’ve already got in there.
+
+      There’s another trick on modern machines, and it’s better documented. You play on twenty lines at once and pay 200. You win back 60. *Lights! Music! “WIN!”* **You’ve lost 140.** It’s called a “loss disguised as a win”. Measured by the sweat on people’s skin, it’s rather like a real win.
+
+      A betting app does it, too. “Congratulations! You’ve won 340!” In small print: stake, 1,000.
+  - title: "“It’s got to turn round some time”"
+    body: |
+      On the 18th of August 1913, in the casino at Monte Carlo, the ball fell on **black**. Then on black again. After ten times, people came running. “Now red’s *got* to come!” They put on more and more. Fifteen times. Twenty. They put their hotels on red.
+
+      It fell on black **twenty-six times** in a row. The casino earned millions.
+
+      The ball’s got no memory. With each spin, it’s as if it were the first one. After 25 blacks, red’s just as likely as before. But it doesn’t *feel* like that to us. We think that chance has got a book in which it keeps accounts, and that it’s in debt to us.
+
+      You know it in the family: “Five girls! *Now it’ll be a boy!*” No.
+
+      And the mistake has got a twin. “He’s scored three times in a row, he’s **hot**, give him the ball!” For thirty years, people said that this was superstition as well. It was one of the favourite examples in all the books. *Then in 2018, two economists found an error in the sums of the original study.* If you calculate it properly, there really is a bit of a hot hand in the old data.
+
+      I like that more than I can say. **Whoever laughed at the basketball fans for thirty years had miscounted, and the fans hadn’t.** With people, something may be going on. With balls and coins, there isn’t.
+  - title: "The hand on the dice"
+    body: |
+      Watch somebody at a game of ludo. If he needs a one, he throws *gently*. If he needs a six, he flings it.
+
+      In the 1970s, the psychologist Ellen Langer sold lottery tickets in offices, for a dollar. Half of the people were simply given one. The others were allowed to **choose** theirs. Before the draw, she asked, “Would you sell me yours again?”
+
+      Whoever’d been given one wanted about 2 dollars. Whoever’d *chosen* one himself wanted more than **eight**.
+
+      (It was a small study from long ago. I wouldn’t bet on the “eight”. But look at any lottery booth: they let you choose.)
+
+      It’s called the *illusion of control*. As soon as we’re allowed to do something, press, choose, fill in, study the form, it feels like skill. And with football, it’s got a particularly strong hold, since you really do **know something**! You know who’s injured. You’ve been following the league for eleven years.
+
+      It’s true. *And the man who sets the odds knows it, too*, and he’s got a computer with every match since 1993 in it. The question isn’t if you know more than your friends do. It’s if you know more than the odds. There are people who can do that. **The shops recognise them quite quickly, and then they’re only allowed to bet very small sums.**
+
+      Think about that sentence for a moment. A shop that throws you out as soon as you can do it.
+  - title: "Uganda"
+    body: |
+      Now somebody comes with quite another idea.
+
+      Sylvan Herskowitz sat in Kampala for a long time, and he asked 1,700 men there who bet. He thought he’d find people who couldn’t calculate, or who were looking for a thrill. *He asked them what they’d do with a win.*
+
+      They didn’t say, “A party.” They said: **a motorbike. Tools. Land. School. Stock for my shop.**
+
+      And then he understood something. These men earned something every day, a little. For what they needed, a little was no good. *There’s no such thing as half a motorbike.* They’d have had to put something by for two years. At home, it doesn’t last; you know that. The bank doesn’t lend them anything.
+
+      So how do you get a **large sum in one go**, if nobody lends you one and you can’t hold on to one? The betting shop was the only place in the whole street that sold something like that. Small money in, large money out. *Rarely, but it was possible.*
+
+      He tested it. When he showed people how they could save up for their aim and gave them a little box for it, they bet less. When somebody had just had a win, he spent it on just what he’d said.
+
+      **For them, betting was a savings account.** A dreadful one, with enormous fees. But the counter was open.
+  - title: "What follows from that"
+    body: |
+      Compare it with the ajo circle. Ten people, 10,000 each, once a month one of them gets 100,000. *Small money in, large money out!* It’s the same product. Only that with the circle, **everybody has a turn**, and nobody stands behind the glass taking eight per cent.
+
+      So if somebody in your family bets because he “wants to get something going at last”, then don’t tell him about probabilities. He knows them. Ask him, “**What do you need the money for?**” And then, “How much is it?” And then the two of you sit down and work out how you get to a lump of that size *without Dortmund*.
+
+      A place in a circle. A tin with a label on it. A brother who’ll hold it.
+
+      That’s what I like about this field when it’s good. It doesn’t stop at, “They’re making a mistake.” It asks, “What are they solving with it?” **People’s worst habits are nearly always bad answers to a good question.** If you take the answer away without having heard the question, they’ll find another one, and it isn’t always better.
+
+      This isn’t an excuse for the shop. It’s living off the fact that nobody else in the street sells lumps.
+  - title: "Kenya, with a notebook"
+    body: |
+      There’s something else that people always say: “They don’t learn from it! They lose and lose and simply carry on.”
+
+      Two researchers looked at that in Kenya. They had data from the phones of more than **50,000** people, with every payment in and out. What do people do after a loss? And after a win?
+
+      *They do learn.* After a bad result, they were less likely to bet again. After a good one, more likely. Both to about the same extent, just as you’d do it if you were sensibly trying to find out if you can do something. And they weren’t getting deeper into debt because of it, either, at least not on average.
+
+      So people aren’t machines with a coin slot. That deserves to be said, for hardly anybody does say it.
+
+      “On average”, though. You know the word. And somebody who learns from *every* result also learns from the header that went in. **After a win, he’s got the wrong idea of himself.** The shop knows that. That’s why it’s so fond of giving new customers a free bet.
+
+      If you’d like to learn something true, then you need all of the results, not only those that you remember. *Write it down.* On paper, every ticket, in and out, for three months. Not so as to make yourself feel bad. Just so that you’re looking at your own book, and not at the lit-up shop window in your memory.
+  - title: "The sign on the wall"
+    body: |
+      “**Gamble responsibly.**” It’s written at the bottom of every advert, small, in white on light green. Who’s that helping?
+
+      You could think: nobody. It’s sludge the other way round, a fig leaf. *We did tell you!* You learned on Monday what happens when somebody puts up a poster next to a canal with no bin.
+
+      In Kenya, somebody tested it, with 1,500 people who were betting for real money in groups. Some were shown a clear warning for ten seconds before they bet. *They bet about 8 per cent less.* That isn’t a lot. But it’s a sentence, and it’s ten seconds.
+
+      And then something odd. Another group saw the same warning, **and was allowed to chat with each other beforehand**. They bet *more rounds* than without anything at all.
+
+      Why? Nobody knows exactly. I imagine it like this. “Gambling can be harmful.” Silence. Somebody grins. “*Well then, gentlemen, let’s harm ourselves!*” Everybody laughs, and now it’s a dare.
+
+      A warning that you read alone’s a piece of information. The same warning among lads is a line in a comedy. So if you want to say something serious to your brother, then **not in front of his friends**. You aren’t only talking to him then. You’re giving the whole room something to play with.
+  - title: "When it isn’t cinema any more"
+    body: |
+      For most people, it’s 200 on a Saturday, and that’s that. For some, it’s something else. I’d like to speak quite plainly here.
+
+      In Great Britain, some researchers were allowed to look at the accounts of 6.5 million bank customers, with no names on them. *The more somebody gambled, the worse nearly everything went*: rent not paid, more loans, less sleep, less saved. For the top one per cent, more than half of what they had went on it. In the five years after that, people who gambled a great deal were more likely to have died.
+
+      It doesn’t prove that the one thing causes the other. Somebody in despair gambles more, too. But the two hold hands.
+
+      And look where the shop’s money comes from. In several countries, it’s been counted: **the greater part of it comes from a small part of the customers.** Those who can’t stop aren’t the accident of this business. They’re a good deal of the business.
+
+      There’s a list for finding out where you’re standing. Do you bet more than you wanted? *Do you go back in order to win back what you’ve lost?* Have you borrowed for it? Have you told somebody a lie about it? Do you get restless if you can’t?
+
+      With two or three yeses, it isn’t a question of character any more. **It’s got a name, and there’s help for it.** It’s a disorder like others, and talking to somebody works better than swearing you’ll stop on Monday.
+  - title: "Chasing"
+    body: |
+      On that list, there’s one point which is worth more than all the others: *going back in order to win it back*.
+
+      You know precisely why it’s so strong. You’ve got Tuesday’s bend. You’re 5,000 down. You’re **below the point**. There, everything pulls you upwards, and risk tastes of rescue. “One good ticket, and I’ll be back at zero!” You’ve got Friday’s lagoon. The 5,000 are at the bottom, and you’re going down after them with another 5,000.
+
+      On racecourses, some researchers thought they’d noticed it long ago: in the *last race of the day*, people seemed especially fond of outsiders. Others don’t find it in newer data. But anybody who’s ever stood there will recognise the feeling. Most people are down by then. They don’t need a small win any more. They need **one that turns the day round**.
+
+      So if you only want to make a single rule for yourself, then not “I’ll never bet again”. This one: “**What’s gone today is gone. I never play against yesterday.**” Decide on the amount beforehand, while you’re still up in the clouds. It’s in the envelope. When it’s empty, the film’s over.
+
+      Nobody stays in the cinema for a second showing because he didn’t like the first.
+
+      It’s got nothing to do with willpower. It’s Odysseus. *Leave your card at home and take the 200 in cash.* It’s hard to go under with 200 naira in your pocket.
+  - title: "The free bet"
+    body: |
+      “*Sign up now and get a 5,000 bonus!*” Let’s read what’s written underneath, seeing that nobody ever does.
+
+      You get 5,000. But not in cash. You can only bet with it. And you can only pay out what you’ve won with it once you’ve put on **ten times** the amount, 50,000. On tickets with at least three matches. Within thirty days.
+
+      Work it out with what you know. With three matches, about 78 of every 100 naira are left over on average. If you push 50,000 through that, you’ve lost around *11,000* on the way. For a present of five.
+
+      Nobody’s lied to you. It’s all there, in grey. **But do you notice what it’s really for?** It isn’t meant to give you money. It’s meant to get you to come back every day for thirty days. After thirty days, it isn’t a bonus any more. *It’s a habit*, and it was cheap for them at 5,000.
+
+      It’s Thursday’s bell from the first week: free! It’s the target from that Saturday: “Only 12,000 to go!” And it’s yesterday’s small try.
+
+      You could go through the whole shop like that, with this course in your hand, and stick a label on every corner. I think that somebody already has. **He just stuck them on the plans, before it was built.**
+  - title: "The same thing with a tie on"
+    body: |
+      Before you feel superior now: *there are other shops, and they aren’t green.*
+
+      “I trade in currencies.” On his phone, at night, with borrowed money, a hundred times what he’s got. In most European countries, the firms that offer that are obliged to write how many of their customers lose. You’ll see it right at the bottom of the page: “**74 to 89 per cent of retail investors’ accounts lose money.**”
+
+      *Three-quarters and more.* With the betting shop, nobody’s ever been that honest.
+
+      “I buy a coin that’s going to go up.” Because it’s got a dog on it. “I’ve got a system.” It’s got the same post, the same thumb on the same number, the same “I was THAT close”. Only that here, nobody laughs. You can say it at a party. It’s called investing.
+
+      I’m not saying that it’s all the same. If you’ve got a small share in many real firms for thirty years, then something’s *being made* there. Bread, cement, phones. That’s a different animal, and tomorrow you’ll see how even that animal goes mad now and again.
+
+      But the question’s always the one from the fruit machine. **Is there something here that I can get better at? Or do I only feel as if there is?** And, “Who pays the rent for this lovely screen?”
+  - title: "Being fair to chance"
+    body: |
+      I’d like to say something in favour of betting that has nothing to do with money.
+
+      People have always thrown lots. For land, for offices, for who’s got to go first. In ancient Athens, most officials were *drawn by lot*, since you can’t bribe a lot. In a world in which everything depends on whom you know and what your father’s name was, there’s something wonderful about it: **the ball doesn’t ask where you went to school.**
+
+      Perhaps that’s part of what’s hanging in the air in the shop. At last something’s fair! For three hours, the boy from Ajegunle’s got exactly the same chance as the governor’s son.
+
+      It’s sad that it’s *there*, of all places, that he can feel it.
+
+      And in life, too, much more’s luck than we like to say. If somebody’s got to the top, he’ll tell you about his getting up early. He’ll leave out the header. A teacher who happened to be nice. A bus that he happened to miss. *Quite a few people hit the post and got up just as early as he did.*
+
+      If you’ve understood that, then you’re a bit less proud when it goes in, and a bit less hard on yourself when it doesn’t. **That’s the best thing you can win in a betting shop. And it doesn’t cost anything.**
+  - title: "What we’ve got so far"
+    body: |
+      The shop takes a little of each bet. On a single match, eight per cent or so. On a long ticket, it adds up, and half’s gone before the whistle’s even been blown.
+
+      That isn’t a secret. People buy something else: *three hours of being somebody whose turn it is*. As cinema, it’s all right.
+
+      “Nearly” feels like a sign because with real skills, it is one. With a roller, it says nothing. The ball’s got no book. And whoever chooses for himself, thinks that he’s steering.
+
+      For quite a few people, betting’s a way of getting hold of a lump of money, because no one else gives them one. It’s a bad way to a sensible goal. **Whoever wants to help should start with the goal.**
+
+      It gets dangerous where somebody plays against yesterday. That’s the bend. And it’s where a good part of the shops’ money comes from.
+
+      So ask, before you put your 200 down, one single thing: *“What does it say on this envelope?”* If it says “cinema”, have fun. If it says “roof”, then keep it in your pocket. **There are better roofers.**
+  - title: "Something for the road"
+    body: |
+      If you go past a betting shop today, stop for a minute and look at the faces instead of the screens. Look at someone just after the end of a match. *Is he looking at what he lost, or at what he nearly had?*
+
+      And the next time that you nearly manage something yourself, ask: is it a tin or a roller? *With a tin, throw again.* You’re learning. With a roller, go home. You know enough.
+
+      The big one of the woman from Mushin was in there as well, in October. He’s seventeen, he isn’t allowed to. She found the ticket in his trousers when she was washing them. Eight matches.
+
+      She didn’t shout. She laid it on the table in the evening and sat down. “**What do you need it for?**”
+
+      He looked at the floor for a long time. “*A laptop*”, he said. “For the course. I know you haven’t got it.”
+
+      They worked it out. 180,000, second hand. It was a long column of figures. Then she got up, went across the yard and knocked at Iya Risi’s door, although it was already dark.
+
+      He’s got a card of his own now. With 31 little boxes.
+
+      Tomorrow: a gardener who paid the price of a house for a tulip bulb. Did he? And the cleverest man of all time, who wrote something bitter on a piece of paper. *It isn’t about what one person does in a shop. It’s about what happens when everybody does it at once.*
+plain:
+  - "With each bet, a share stays with the shop. On a ticket with many matches, these shares multiply, and about half can be gone from the start."
+  - "A near miss feels like progress. That’s right for skills, and wrong for chance."
+  - "Chance has got no memory. After many blacks, red isn’t any more likely."
+  - "In Uganda, many people bet in order to get hold of a larger sum for something useful, because nothing else offers them one."
+  - "It gets dangerous when you’re trying to win back what you’ve lost. Fix the amount beforehand and take only that with you."
+terms:
+  - { term: "Expected value", meaning: "What comes out on average if you did something very often." }
+  - { term: "Near miss", meaning: "A loss that looks nearly like a win." }
+  - { term: "Gambler’s fallacy", meaning: "The belief that chance has to even things out, for example that red’s due after a lot of black." }
+  - { term: "Illusion of control", meaning: "The feeling that you can influence something that only depends on chance, for instance because you were allowed to choose." }
+questions:
+  - { q: "Why’s a ticket with eight matches so much worse than one match?", a: "The shop keeps a share of every match, and those shares multiply. And all eight have to come in." }
+  - { q: "Why does “nearly” draw people back?", a: "With things that you can learn, a near miss is a good sign. The head carries that over to pure chance." }
+  - { q: "What did the study in Uganda find out?", a: "Many people wanted a large sum for a motorbike or tools. When saving was made easier for them, they bet less." }
+  - { q: "What did the data from 50,000 phones in Kenya show?", a: "Most people do learn from their results: after losses, they bet less, and after wins, more." }
+recall:
+  - { prompt: "What do you ask somebody who bets a lot?", answer: "What do you need the money for?" }
+  - { prompt: "What’s the most important rule in the shop?", answer: "Never play against yesterday." }

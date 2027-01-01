@@ -1,0 +1,314 @@
+id: be-loss
+week: 1
+day: 2
+title: "Losses are louder"
+question: "Why does losing a thousand naira feel different from finding one?"
+why: "Two friends in Jerusalem asked each other riddles for years and noticed that they both kept making the same mistakes. Out of that came the best-known idea in this whole field. Today you’ll learn how your head really adds up wins and losses, how one word can turn a decision round, and why some people now say that the idea’s been told too loudly."
+minutes: 24
+sources: [misbehaving-book, prospect-theory, loss-aversion, kahneman-w, tversky-w, kahneman-nobel, framing-w, prospect-2020, loss-meta-2024, loss-remeta-2025, tiger-woods, teacher-loss, bag-tax, disposition-w, tversky-kahneman-1981]
+parts:
+  - title: "Heads or tails"
+    body: |
+      I’ve got a coin. It’s fair. I’ve looked.
+
+      *Heads, I’ll give you 15,000 naira. Tails, you give me 10,000.*
+
+      One throw. Now. Real money.
+
+      Take your time. What does your stomach say?
+
+      If you’re like most people, then it says, “No, thanks.” And now look at what you’ve just turned down. On average, you’d be 2,500 better off with every throw. If somebody offered you that a hundred times, you’d be stupid not to take it. It’s a *good* bet! A bank would lend you money for it.
+
+      And your stomach says, “But if it’s tails, ten thousand’s gone.”
+
+      Now I’ll make it better. For tails, you still give me 10,000. How much would you have to get for heads before you’d say yes? Seventeen? Eighteen?
+
+      Most people land at around **20,000**. The win’s got to be about twice as large as the loss before the two of them weigh the same.
+
+      So there’s a pair of scales in you, and it isn’t set properly. *Or perhaps it’s set exactly right, only for something else than money.* Today we’ll take it to pieces.
+  - title: "A walk in Jerusalem"
+    body: |
+      The two people who found it couldn’t have been more different.
+
+      Daniel Kahneman worried about everything. As a child, he’d lived in Paris, under the Germans, with the yellow star on his jumper. One evening, he’d stayed too long at a friend’s, and it was after curfew. He turned his jumper inside out and set off for home. A man in a black SS uniform called him over. The boy was terrified that the man would see the star. *But the man picked him up and hugged him.* He showed him a photo of his own little boy, gave him some money, and let him go. Kahneman went home and was more certain than ever that his mother was right: **people are endlessly complicated and interesting.**
+
+      Amos Tversky worried about nothing. He was an officer of the paratroopers, he’d been given a medal for bravery, he laughed the loudest and was usually right. Somebody invented an intelligence test about him. “*The sooner you notice that Tversky’s cleverer than you, the cleverer you are.*”
+
+      From 1969 on, they met every day. They went for walks, they drank coffee, they laughed so loudly that people opened the door. And they asked each other questions. “Would you rather have this or that?” When both of them gave the same silly answer, they knew that they were on to something.
+
+      They tossed a coin to decide whose name came first on their first paper. After that, they took turns.
+  - title: "What matters to you?"
+    body: |
+      Before them, people had thought about it like this. A person’s got so-and-so much money. With each further naira, he’s a bit happier, though always a bit less than with the one before. When he’s got to decide, he looks at how rich he’d be *at the end*, and takes what’s best.
+
+      It sounds sensible. A Swiss man had written it down in 1738, and for more than two hundred years nobody had looked twice.
+
+      Now take two women. Last night, both of them looked at their accounts. This morning, *both of them have got exactly one million naira*.
+
+      Yesterday, Ngozi had 500,000. Yesterday, Halima had 4 million.
+
+      Same sum at the end. By the old theory, they’re equally happy. **Does anybody believe that?** Ngozi’s dancing through the kitchen. Halima’s sitting on the edge of the bed.
+
+      It’s so simple that you’re almost ashamed of it. Kahneman said later that it was only because he *wasn’t* an economist that he’d seen it at all.
+
+      We don’t feel how much we’ve got. We feel what’s **changed**. And to say what’s changed, you need a point from which you count. They called it the *reference point*. It’s the most important thing in the whole theory, and it isn’t written anywhere. It’s in your head. And it can be moved.
+  - title: "Three bowls of water"
+    body: |
+      You can try it out in the kitchen. Take three bowls. Cold water on the left, hot on the right, lukewarm in the middle. Put your left hand in the cold one and your right hand in the hot one. Wait a minute. Then put *both* in the middle one.
+
+      The left hand calls, “Hot!” The right hand calls, “Cold!” **It’s the same water.**
+
+      Your hand doesn’t measure degrees. It measures the difference from what was there before. Your eye does it like that, too. If you come in out of the sun, the room’s black. After five minutes, it’s bright. *You know that from the second course: the head doesn’t report how things are. It reports when something’s not as expected.*
+
+      Why should it be any different with money? It’s the same head.
+
+      And there’s a second thing that you can feel in the bowls. Between 20 and 25 degrees, you notice a difference. Between 60 and 65, it’s simply hot. The further you are from the middle, the less another step counts.
+
+      From 0 to 1,000 naira is a leap. From 100,000 to 101,000? You wouldn’t even bend down for it.
+
+      That holds in both directions, and that’s where it gets interesting. *The second thousand that you win gives you less pleasure than the first.* And the second thousand that you lose hurts less than the first. Somebody who’s already lost ninety thousand hardly feels the next ten.
+
+      Remember that one. It explains what happens at midnight in a betting shop.
+  - title: "The bend"
+    body: |
+      So now we’ve got two things. We count from a point. And each further step counts for less.
+
+      The third’s the one that made them famous. *The two sides aren’t equally steep.* From the point downwards, it goes down faster than it goes up on the other side. If you draw it, there’s a bend in the middle, like a knee.
+
+      They called it **loss aversion**. We hate losing more than we love winning.
+
+      You’ve felt it already with the coin. And yesterday with the mug! Whoever’s got it stands above the bend. Giving it away means going down, and that’s steep. Whoever hasn’t got it could go up, and that’s gentle. *It’s the same mug and the same distance, only one of them’s going downhill.*
+
+      How much steeper? They themselves measured it in 1992 and got to a bit more than twice. Since then, it’s been measured again and again. In 2024, a group put together **607** such measurements from 150 papers. On average, losses counted for not quite **twice** as much as wins. 1.955, to be exact.
+
+      You could see that as an odd quirk of ours. Or you could think, “Somebody who lives on the edge had better see it like that.” If you’ve got just enough to eat, then twice as much is nice, and *nothing* is the end. It isn’t the same distance. It only looks like it on paper.
+  - title: "A word turns it round"
+    body: |
+      In the third course, you met a disease that threatens six hundred people. *Two hundred will be saved.* *Four hundred will die.* It’s the same sentence, and yet people chose differently.
+
+      Now you can see why! It isn’t magic, it’s the bend.
+
+      “Saved” puts the point down at the bottom, where everybody’s dead. From there, every living person’s a win. Wins you hold on to. “Two hundred for certain? I’ll take that.”
+
+      “Die” puts the point up at the top, where everybody’s alive. From there, every dead person’s a loss. And with losses, we suddenly get brave. “Four hundred dead for certain? *No!* I’d rather risk it. Perhaps we’ll save them all.”
+
+      So we aren’t simply “cautious” or “daring”. **When we’re winning, we’re cautious. When we’re losing, we gamble.** The same person, on the same day.
+
+      You know him. He’s sitting in the betting shop. He was up five thousand and thought, “That’ll do.” Then he lost it. Then he lost ten. *Now* he puts everything on a match that he wouldn’t have looked at this morning. He doesn’t want to get rich. He wants to get back to *the point*.
+
+      And you know her, too, the minister whose project has been a failure for years, and who, instead of admitting it, asks for twice as much again.
+
+      You can’t talk to somebody who’s below the bend as if he were above it. He’s in different water.
+  - title: "Nearly certain"
+    body: |
+      There’s a second thing in that famous paper, and it gets forgotten beside the bend. It’s about how we feel *chances*.
+
+      I’ve got a box for you with a prize in it. How much would you pay for one step more?
+
+      From 0 in a hundred to 5 in a hundred. *Suddenly there’s hope!*
+      From 50 to 55. Well, all right.
+      From 95 to 100. *At last, I can sleep.*
+
+      Each time, it’s the same five. But the first and the last feel like something quite different. “Impossible” turning into “possible” and “nearly certain” turning into “certain” are doors. Everything in between is a corridor.
+
+      Because of the first door, people buy lottery tickets. Because of the last one, they pay far too much for the feeling that *nothing at all* can go wrong. The shop assistant asks, “Would you like to take out the extra guarantee for the kettle?” It costs a third of the kettle. The kettle hardly ever breaks. But “hardly ever” is an itch, and she’s selling you the scratching.
+
+      A lawyer who’s got a 95 per cent chance of winning will still advise you to settle. *You’ll be glad to.* You give up a lot for the last five.
+
+      There’s nothing wrong with paying for your sleep. A roof over the shop, a health insurance: when it’d break you, pay. Only ask first what’d really happen in the bad case. If the answer’s “I’d buy another kettle”, **then you don’t need to insure the kettle.**
+  - title: "Who puts the point there?"
+    body: |
+      If everything hangs on that point, then it’s worth asking who’s in charge of it.
+
+      Sometimes it’s **yesterday**. Rice cost sixty, and now it’s ninety. For your daughter, who’s never known anything else, ninety’s just the price of rice.
+
+      Sometimes it’s **what you’d expected**. You were counting on a bonus of 100,000. There’s an envelope with 60,000 in it. You’ve been given sixty thousand naira, *and you’re down forty*.
+
+      Sometimes it’s **the neighbour**. We’ll get to him in the second week.
+
+      Sometimes it’s **a round number**. And sometimes it’s **what somebody’s told you**. “Normally 45,000. For you, 30,000.” He’s just hammered a post into the ground, and you’re standing fifteen thousand above it.
+
+      Look at how cheap that is! Nobody has to give you anything. He’s only got to move the place from which you count.
+
+      That’s why “manage your expectations” isn’t as boring as it sounds. If you say to a customer, “It’ll be ready on Friday”, and it’s ready on Thursday, then he’s won a day. If you say “Wednesday”, and it’s ready on Thursday, *then he’s lost one*. It’s the same Thursday.
+
+      A good tailor in December knows that. Unfortunately, all of the others do it the other way round.
+  - title: "The best golfer in the world"
+    body: |
+      “Those are students with pocket money”, people said. “When it’s serious, when people know what they’re doing, it stops.”
+
+      In golf, it’s very simple. You have to get the ball into the hole with as few strokes as possible. At the end, everything’s added up. Whoever’s got the fewest wins. A stroke’s a stroke, *no matter on which hole*.
+
+      But each hole’s got a number next to it, called “par”. That’s how many a good player needs. It means nothing for winning. It’s only written there.
+
+      Two researchers had more than **two and a half million** short shots measured by laser. They compared balls that were lying in the very same place. Sometimes the player stood to get *one better* than the number by hitting it. Sometimes he was fighting *not to be one worse*.
+
+      They were better when it was a matter of not being worse! Not by much, by a couple of shots in a hundred. But all of them were, *including Tiger Woods*, who was the best in the world at that time.
+
+      So they try harder when there’s a loss in the air. The best twenty would’ve earned over half a million dollars more a year each if they’d played every shot like that.
+
+      There’s nothing at stake in that number except that somebody’s written it down. And it reaches into the hands of a man who’s hit ten thousand balls a week since he was a child.
+  - title: "A cent on, a cent off"
+    body: |
+      Shops and governments found out long ago that you can use that.
+
+      Near Washington, people were supposed to use fewer plastic bags. Some shops gave you **five cents** if you brought your own. Hardly anybody did anything differently. Then came a law: whoever wanted a bag had to **pay five cents** for it.
+
+      Five cents is five cents. *But the one’s a present, and the other’s a loss.* Before the tax, more than eight out of ten customers took a throwaway bag. Afterwards, it was about four out of ten. The bonus had changed practically nothing.
+
+      Another one. A petrol station’s got two prices, one for cash and one for card. It can write, “Card costs extra”, or, “Discount for cash”. It’s the same number on the bill. In America, the credit card companies fought for years to have it called a *discount*. They knew why.
+
+      In a suburb of Chicago, teachers were promised a bonus if their pupils got better at maths. It did nothing. With other teachers, it was turned round: they got the money **in September**, and were told, “If the children don’t get any better, then you’ll have to give it back.” The marks went up, and clearly so.
+
+      Would you like to work under that? I wouldn’t. It works *because* it’s unpleasant. **That’s something that you should think of when you hear that something works.**
+  - title: "The share that you can’t sell"
+    body: |
+      Here’s what it costs.
+
+      You’ve bought two shares, each for 100,000 naira. One’s now worth 130,000. The other’s worth 70,000. You need money. Which one do you sell?
+
+      “The good one, of course! With that, I’ve made a profit. If I sell the other, *I’ve made a loss*.”
+
+      But you’ve already made it. It isn’t waiting for your signature. The only question’s which of the two will do better **from today on**, and what you once paid for it doesn’t tell you anything about that. The share doesn’t know that you’ve got it.
+
+      Studies of tens of thousands of accounts have shown that people do just that. They sell the winners too soon and hold on to the losers for too long. One of those studies found that the ones they sold did better in the next year than the ones they kept.
+
+      They’re picking the flowers and watering the weeds.
+
+      It’s the bend again. Selling the bad one means *writing down* the loss. As long as it’s still there, it’s only a paper cut. “It’ll come back!” It’s got to get back to the point where you’re quits, and then you’ll sell. But that point only exists in you.
+
+      It isn’t only about shares. *How many things are lying round at your place, waiting to get back up to the price at which you bought them?*
+  - title: "Now for the doubt"
+    body: |
+      You should know by now that there comes a moment in every lesson when I pull the rug a little.
+
+      In 2018, two researchers wrote a paper with the title “The Loss of Loss Aversion”. Their point was: much of what we call loss aversion could simply be **sluggishness**. The one with the mug keeps the mug. The one without it stays without it. *Nobody does anything.* For that, you don’t need any pain. You only need to be too lazy to change anything.
+
+      If you build the test in such a way that doing nothing isn’t an option, then the effect gets smaller, sometimes a lot.
+
+      And it depends on the sums. With *small* amounts, it often isn’t there at all. If I offer you heads 60 naira, tails minus 50, you’ll shrug and say yes. It only starts hurting when it’s about something.
+
+      You’ve heard of the large collection with the 607 measurements that got to almost two. In 2025, another two researchers went through that very collection again, with other rules about what may be counted. The title of their paper was “**Loss aversion is not robust**”.
+
+      So whom do you believe? *I’d say: both, a little.* That losses can weigh more heavily has been seen too often to be nothing. That they *always* weigh *twice* as much, everywhere and for everybody, is a bumper sticker.
+
+      If somebody tells you, “Science has proved that losses hurt twice as much”, then you may now smile politely.
+  - title: "What did hold"
+    body: |
+      There’s something that I find just as important, for it’s easy to come away with the feeling that nothing’s true any more.
+
+      The great paper by Kahneman and Tversky is from 1979. The people whom they’d asked were students and professors, mostly in Israel. In 2020, researchers in **nineteen countries** did it all over again, with more than four thousand people, in thirteen languages, with the same questions and with the sums converted.
+
+      Nearly everything came out as it had then. The preferences pointed in the same direction almost everywhere. In some places, it was a bit weaker.
+
+      That’s rare! You know from the third course how many famous findings have fallen over when somebody kicked them. This one’s been kicked in nineteen countries, and it’s still standing.
+
+      What holds: *we count from a point.* We get tired of more. When winning, we like it safe, and when losing, we take risks. We make too much of small chances. (We’ll come to that when it’s about the lottery.)
+
+      What wobbles: the exact *size* of the bend, and if there’s always the same reason behind it.
+
+      It’s like with a house that’s been standing for forty-five years. *The walls are sound.* They’re quarrelling about the colour of the roof.
+  - title: "In a relationship"
+    body: |
+      It’s supposed to be about money. But I can’t keep it in the money drawer.
+
+      You’ve been told seven nice things today and one bad one. What are you lying awake over?
+
+      Your partner does the washing-up every evening. On one evening, he doesn’t. *What do you notice?* The three hundred evenings have become the point. You no longer count from “nobody washes up”, you count from “it’s been washed up”. From there, it can only go down.
+
+      That’s the mean thing about the reference point: **it follows you.** You get a rise. For three weeks, you’re up in the clouds. Then it’s your salary. If somebody took it away from you again now, you’d be furious, though you’d only be back where you were quite content a year ago.
+
+      Everything good that stays turns into the floor.
+
+      Some old people know a remedy for that, and it isn’t very scientific. They put the point back. “When we were your age, we’d got one light bulb.” You’ve rolled your eyes. *They were moving the post.* They weren’t doing it to annoy you. They were doing it so that the light bulb went on shining.
+  - title: "How to say something bad"
+    body: |
+      If you know about the bend, you can be a little kinder with it.
+
+      **Bad news in one go.** Two losses on one day hurt less than one today and one tomorrow, for the second falls on the flat part. If the car’s got to go in for the brakes, then let them do the tyres as well. Whoever gives somebody notice in slices isn’t sparing him anything.
+
+      **Good news in bits.** Two little presents give more pleasure than one big one. Wrap them up separately. *That’s why children understand Christmas better than adults do.*
+
+      **A small win for a big loss.** “The roof’s gone, but they’ve found the cat.” It sounds like nothing, but it’s got its own steep first step. Don’t add it up. Say it separately.
+
+      **A small loss into a big win.** You’ve earned 300,000 and there are 4,000 of fees. Don’t mention them as a loss of their own. Say “296,000”, and everybody’s happy.
+
+      Thaler worked out these four rules when he was young, on paper, out of the shape of the curve. Then he went and asked people. For the most part, they agreed.
+
+      You could swindle people with that. Or you could remember it the next time you’ve got to tell your mother something.
+  - title: "What to do with it yourself"
+    body: |
+      And for yourself?
+
+      **Look for the post.** When something feels like a loss, ask, “*Measured against what?*” Against last year? Against your cousin? Against something that a man with a price gun has made up? Often enough, the pain’s real and the post isn’t.
+
+      **Widen the frame.** Do you remember the coin? One throw: “No.” A hundred throws: “Yes, please!” But your life isn’t one throw. It’s full of small, good bets: a phone call, an application, a “Would you like to have a coffee with me?” Every single one feels as if it’s *the one*, and each time your stomach says, “But if it’s tails…” It’s all one long game. Over the year, the good bets come out right. Only you’ve got to be able to afford the losses. *Never stake what you can’t get up again from.*
+
+      **Turn it round.** “If I do it, I may lose 50,000.” Good. And if you don’t do it? That’s also got a price, only nobody sends you the bill.
+
+      **Don’t decide anything while you’re down.** Below the bend, you’re a gambler. That goes for matches, for shares and for quarrels. Sleep on it. In the morning, the point’s moved a bit, and you’re back to being yourself.
+  - title: "Two sellers of the same thing"
+    body: |
+      Let’s try it out on one case, so that it doesn’t remain theory. Two women are selling the same course in tailoring. It costs 60,000 naira, takes three months, and both of them are honest.
+
+      The first says, “With this course, you could earn 15,000 a month more.”
+
+      The second says, “Every month that you put it off costs you 15,000.”
+
+      *It’s the same 15,000.* But at the second one’s stall, you get warm. She’s put the post up on the hill, where you’ve already got the money, and now you can see it running away.
+
+      Is she a cheat? If the 15,000 are true, then no. She’s only told you the truth from its steeper side.
+
+      And here’s what you can do so as not to be pushed about by it. Say the sentence once *in the other direction*, aloud. “I’m losing 15,000 a month” becomes “I could be earning 15,000 more”. “Only three left!” becomes “they’ve sold a lot of them”. “Don’t miss it!” becomes “you may buy it”. “90 per cent fat-free” becomes “a tenth of it’s fat.”
+
+      If you want it just as much afterwards, then it’s a good offer. **If it goes flat, then you didn’t want the thing. You only wanted not to lose it.**
+
+      It works with fear as well as with advertising. Try it on a headline.
+  - title: "What an old trader does"
+    body: |
+      Somebody who’s been selling at the same stall for forty years doesn’t count each thing on its own. A bad Tuesday, a crate gone off, a customer who never came back to pay: she knows all of that, and it hardly makes her blink. “*I look at it at the end of the month*”, she says.
+
+      That’s cleverer than it sounds. If you look every hour, you’ll see a loss nearly every other time, and each one’s loud. If you look once a month, most of the small ones have already cancelled one another out. **It’s the same money. She’s only chosen a bigger window to look through.**
+  - title: "The other side of fear"
+    body: |
+      I don’t want you to go away thinking that it’s a fault that’s got to be got rid of.
+
+      A creature that weighed wins and losses equally would’ve jumped over the ravine every time there was a fifty-fifty chance of a fig on the other side. *We’re not descended from it.*
+
+      Firms with a bit of fear check the brakes. Mothers who think, “What could happen?” have still got all of their children. And somebody who’s got four mouths to feed and turns down “a good bet” isn’t bad at maths. He knows something that isn’t in the sum: that *there isn’t any second throw* if this one goes wrong.
+
+      So perhaps it isn’t the bend that’s the mistake. The mistake would be not to know about it. It’s meant for the ravine. It goes off just as loudly when it’s about five naira for a bag, about a golf ball, about an old opinion, about a share that doesn’t know you.
+
+      **It’s an alarm that can’t tell a thief from a cat.** You don’t throw it out. You go down, put the light on, and see which one it is.
+
+      Mostly it’s the cat.
+  - title: "Something for the road"
+    body: |
+      Kahneman lived to be ninety. Tversky died in 1996, at fifty-nine. When the Nobel Prize came in 2002, it could only go to one of them, for the dead don’t get it. Kahneman always said that it was a joint prize. *He’d lost more than he’d won that day*, one of the few cases where the curve’s surely right.
+
+      Today, listen for the sentences with a post in them. “That used to cost…” “I should’ve got…” “She’s got a new one.” Each time, there’s a point there, and somebody’s standing above it or below it.
+
+      And if something annoys you: how much is it, *if you leave out the point*?
+
+      Tomorrow, we’ll go into the kitchen. There are four envelopes on the shelf there: rent, school, food, church. The food one’s empty. The school one’s full. There’s nothing for dinner.
+
+      Why don’t you just take it from there? *It’s all the same money, isn’t it?*
+plain:
+  - "We don’t feel how much we’ve got, but how it’s changed, counted from a point in our heads."
+  - "Losses usually weigh more than wins of the same size. On average, studies find not quite twice as much, but it varies a lot and it’s disputed."
+  - "When we’re winning, we like to play safe. When we’re losing, we take risks to get back to the point."
+  - "The point can be moved: by yesterday, by expectation, by neighbours, by a made-up “normal price”."
+  - "The most useful question when something feels like a loss is: measured against what?"
+terms:
+  - { term: "Reference point", meaning: "The point from which you count whether something’s a win or a loss." }
+  - { term: "Loss aversion", meaning: "Losses weigh more heavily than wins of the same size." }
+  - { term: "Prospect theory", meaning: "Kahneman and Tversky’s description of how people really decide when something’s uncertain." }
+  - { term: "Framing", meaning: "The way in which a choice is worded, which can change the decision though nothing about the matter has changed." }
+questions:
+  - { q: "Two women each have a million. Why aren’t they equally happy?", a: "Because one’s come up from 500,000 and the other’s come down from 4 million. We feel the change and not the total." }
+  - { q: "Why does somebody who’s just lost suddenly bet more?", a: "Below the reference point, we take more risks. He wants to get back to where he started." }
+  - { q: "The bonus of five cents did nothing, the charge of five cents did a lot. Why?", a: "The bonus was a small win, the charge a small loss, and losses are felt more strongly." }
+  - { q: "What do critics say about loss aversion?", a: "That some of it may only be sluggishness, that it’s small or missing with small sums, and that the famous “twice as much” isn’t a law." }
+recall:
+  - { prompt: "What do you ask when something feels like a loss?", answer: "Measured against what?" }
+  - { prompt: "When do people play safe and when do they gamble?", answer: "Safe when they’re winning, daring when they’re losing." }

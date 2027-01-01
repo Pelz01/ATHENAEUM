@@ -89,7 +89,7 @@ parts:
     body: |
       What is it that a number like that leaves out? I’d like to show you with something that sounds quite harmless.
 
-      “There were 412 robberies in the city last year. The year before, there were 290. **Crime’s up by 42 per cent!**“
+      “There were 412 robberies in the city last year. The year before, there were 290. **Crime’s up by 42 per cent!**”
 
       What’s really been counted there? *Robberies* haven’t. What’s been counted is *pieces of paper*. Somebody was robbed, went to a police station, met an officer who had the time and felt like it, and got it put down. At each of these steps, a few drop out.
 
@@ -147,7 +147,7 @@ parts:
       Do it yourself with the next big number that comes along. It takes ten seconds. You take away three zeros here and three zeros there, and what’s left is something that you can hold in your hand. The journalists who do it before they write are rarer than you’d hope.
   - title: "A sentence with a hole in it"
     body: |
-      “**Nine out of ten dentists recommend our toothpaste.**“
+      “**Nine out of ten dentists recommend our toothpaste.**”
 
       Let’s take that apart, since you now have what you need.
 

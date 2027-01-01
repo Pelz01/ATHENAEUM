@@ -1,0 +1,311 @@
+id: be-price
+week: 1
+day: 4
+title: "The first number"
+question: "Where does your feeling for “expensive” come from?"
+why: "You know what a loaf of bread costs. But what’s a photo shoot worth, a plot of land, a perfume, an hour of your work? Today you’ll see how a number that has nothing to do with it can slip into your answer, what happens when something’s free, and what an American shop found out when it decided to be honest. At the end, you’ll be harder to haggle with."
+minutes: 24
+sources: [misbehaving-book, anchoring, tversky-kahneman-1974, coherent-2003, dice-judges, estate-agents, many-labs, decoy-w, zero-attraction, zero-price, jc-penney, wine-price, jam-2000, choice-meta-2010, veblen-good, ariely-w]
+parts:
+  - title: "The wheel"
+    body: |
+      Two researchers have brought along a wheel of fortune. It’s got numbers from 0 to 100 on it. They spin it in front of you. *It stops at 65.*
+
+      Now a question that has nothing to do with it. “How many of the countries in the United Nations are African? In per cent. Is it more or less than 65? And what would you say it is?”
+
+      You haven’t got a clue. You think, “65’s far too much.” You go down a bit. “45?”
+
+      Next to you, somebody else has had his turn. With him, the wheel stopped at **10**. He thinks, “10’s too little.” He goes up a bit. “25?”
+
+      That’s what came out. Whoever’d seen a 65 guessed 45 on average. Whoever’d seen a 10 guessed 25. *And they’d all watched a wheel being spun.* There was no hint in it. The researchers had even rigged it, so that it could only stop at those two.
+
+      You met that in the second course, when it was about shortcuts. There, it was a question of how the head guesses. They called it the **anchor**: you throw it out somewhere, and after that you only swing round on the length of your chain.
+
+      Today, I want to know what it does when it isn’t about Africa, but about *your money*. For in shops, there are wheels standing everywhere. They’ve only got other names. “Original price”, for example.
+  - title: "What’s a wireless keyboard worth?"
+    body: |
+      In a lecture hall in Boston, some objects are lying on a table. A wireless keyboard. A bottle of wine. A box of chocolates.
+
+      The students get a sheet. “Please write the last two digits of your social security number at the top.” That’s a number that every American has got, drawn more or less by lot. “And now, would you buy each of these things for that number in dollars? And what’s the *most* that you’d pay?”
+
+      It’s completely obvious that the one’s got nothing to do with the other.
+
+      Those with a high number at the end were ready to pay around 56 dollars for the keyboard. Those with a low one, **around 16**.
+
+      I’ve got to tell you something about it straight away. One of the authors of this study is called Dan Ariely, and in the third week you’ll hear why one has a closer look at everything that he had a hand in nowadays. Others have repeated this kind of test. *The effect was there, but mostly a lot smaller.* Threefold is probably far too much.
+
+      With guesses, as with the African countries, it’s another matter. There, the anchor’s as firm as hardly anything else. When 36 groups of researchers all over the world repeated thirteen well-known effects at the same time, the anchor was **among the strongest**.
+
+      So we’ll say, “Anchors pull. With prices, they pull, too, but nobody knows quite how hard.”
+  - title: "The more you know?"
+    body: |
+      “Those are students. An expert wouldn’t fall for that!”
+
+      In 1987, two researchers borrowed a real house in Arizona. They had it valued by estate agents. The agents could walk round in it, measure, look at the pipes. They got a folder of ten pages with everything in it that you need. There was only one difference between the folders: *the price that the owner was supposedly asking*. For some, it was a bit too high. For others, too low.
+
+      The ones with the higher number valued the house **thousands of dollars higher**.
+
+      Laypeople were taken in as well. But they admitted it. “Yes, I did look at the asking price.” The agents said firmly, “*That played no part.*” They pointed to the pipes.
+
+      In Germany, it was even worse. Experienced lawyers were given a case: a woman’s been caught shoplifting for the twelfth time. Before they gave their verdict, they had to throw *two dice*. The dice were loaded. For some, they always came to 3. For others, to 9. “Would you give her more or fewer months than that? And how many exactly?”
+
+      After a 3, they gave an average of five months. After a 9, **eight**.
+
+      They’d thrown the dice themselves! I don’t believe that a real judge in a real court works like that. But the prosecutor’s always the first to say a number.
+
+      The main point: knowledge didn’t help. *It only helped them to explain it better.*
+  - title: "Why it works"
+    body: |
+      What’s going on there?
+
+      Partly it’s what I said about the chain. You start at the number and move away from it until it gets *halfway plausible*. Then you stop. You always stop too soon, on the near edge.
+
+      But there’s something else as well, and it’s cleverer. Somebody asks, “Is this car worth more or less than 5 million?” For a moment, you try it on. *What would it have to be like if it were worth 5 million?* You see the leather. You see that it’s hardly been driven. “Well, the tyres are new.”
+
+      If he asks, “More or less than 2 million?”, then you see the dent.
+
+      It’s the same car, and all of it’s true! **The number’s a torch.** It doesn’t tell you what to think. It shines on something, and then you’re the one who’s seen it. That’s why you’re so certain afterwards. You aren’t following any number. You’ve got reasons!
+
+      The estate agents had reasons. The lawyers had reasons.
+
+      And that’s why “I simply won’t let myself be influenced” doesn’t help. The people in the tests were partly warned. *It made hardly any difference.* You can’t unsee what’s been shone on. You can only do one thing, and we’ll get to it: *take another torch.*
+  - title: "At Balogun"
+    body: |
+      Now we’re going to the market. You need cloth. You pick up a piece. “How much is it?”
+
+      “**Twelve thousand.** For you, eleven five.”
+
+      You laugh. You go through the motions of leaving. “Five!” “Ah-ah, madam, do you want to kill me? Ten!” “Six!” It goes back and forth, somebody’s grandmother gets a mention, and at eight, you both sigh. You go off with it, pleased with yourself. *You’ve beaten him down by a third!*
+
+      And what was it worth? He’d have given it to you for five and a half.
+
+      What happened? You hadn’t an inkling what it cost. **He threw out the anchor.** After that, you were only pulling on the chain.
+
+      But look, *you* threw out one, too: “Five!” You did it quite by instinct, and that wasn’t stupid. A second anchor pulls against the first one. If you’d said, “Three and a half”, you’d perhaps have ended up at seven.
+
+      Whoever names the first number has mostly got the advantage. In studies of negotiations, it comes out again and again. It’s only different when the other one knows much more than you. Then you give yourself away. “Two hundred thousand for the job.” *He’d reckoned with five hundred.*
+
+      So here’s the oldest rule in the market, and now you know why it’s right: **ask three other women first.** Then you’re bringing your own anchor along.
+  - title: "The thing that nobody wants"
+    body: |
+      There’s another trick that doesn’t work with a number but with a neighbour.
+
+      You want to subscribe to a magazine. There are two offers. *Online only: 59 dollars. Paper and online: 125 dollars.* Most people think, “59’s enough.”
+
+      And now there are three. *Online only: 59. Paper only: 125. Paper and online: 125.*
+
+      The one in the middle’s nonsense! Who’d take paper only, if he can have both for the same money? Nobody. In a class of a hundred, not one did. **But now 84 took the dear one.** Without the middle one, it had been only 32.
+
+      It’s called a **decoy**. It isn’t there to be bought. It’s standing there to make the one next to it look good. “Compared with *that*, it’s practically free!”
+
+      That’s the story as it’s told in all the books. (It’s by Ariely again.) And now the small print. In 2014, some researchers tried it out with things that you can *see and taste*, instead of with numbers in a table. With grapes, with films, with popcorn. **It hardly ever worked.** Others looked in 2021, with a large number of tests. Average effect: *zero*.
+
+      With clear numbers lying next to each other, it may work. In real life, you’ve got other things to look at than a third offer.
+
+      So if somebody sells you a course called “The secret of the decoy” for 125 dollars, *have a look at whether there’s one for 124*.
+  - title: "Free"
+    body: |
+      There’s one number that isn’t a number. It’s a bell.
+
+      A small table with sweets on it. A fine Swiss chocolate truffle for 15 cents, and a simple little Hershey’s Kiss for 1 cent. Only one per person. Nearly three out of four took the truffle. *It was a very good price for it.*
+
+      Next day, both of them are a cent cheaper. The truffle, 14. The Kiss, **0**.
+
+      The gap’s the same! 14 cents. Whoever thought yesterday that the truffle was 14 cents better ought to think so today as well. But now about seven out of ten took the simple one.
+
+      A cent less, and it all turned round.
+
+      You know that bell. That’s why you stood in the sun for forty minutes on a Saturday for a free burger that costs 1,500. That’s why you’ve got four caps with the names of banks on them. That’s why you put things worth another 6,000 in the basket so that the delivery *doesn’t cost anything*. It’d have been 1,200.
+
+      Why’s it so strong? Perhaps because of the bend. Whenever you pay something, you can lose something. *With zero, you can’t go wrong.* There’s nothing on the scales any more.
+
+      Except that there is. There’s always something: your time, your number, your data, your “yes, all right, just send me the messages”. **“Free” doesn’t mean that it doesn’t cost anything. It means that they haven’t told you the price.**
+  - title: "The honest shop"
+    body: |
+      Now I’ll tell you about somebody who wanted to put an end to it all.
+
+      J. C. Penney was an old American chain of department stores, a bit dusty. It worked like many of them do. A shirt costs 40 dollars. *Crossed out.* 30! *Crossed out.* And with the voucher from the newspaper, 20. Hardly anybody ever paid the price that was on the label. It only stood there.
+
+      In 2011, a new man arrived. He’d built up Apple’s shops. He thought it was undignified. “Why are we lying to our customers? The shirt costs **20**. Every day. For everybody. Finished.” No vouchers, no crossing out, no numbers with 99 at the end. In 2012, it started.
+
+      Isn’t that what everybody’s been wanting? The customers paid roughly the same as before, without collecting bits of paper.
+
+      **They stayed away.** By the middle of the year, takings were down by more than a fifth. A year and a half after he’d begun, he was out. The new boss brought the crossed-out prices back.
+
+      From yesterday, you know why. With a purchase, there are two pleasures. He’d left them the shirt, and he’d taken the *deal* away from them. Somebody who’d paid 20 instead of 40 was clever. Somebody who pays 20 has bought a shirt.
+
+      I don’t tell that story because it’s funny. It makes me a little sad. *He’d told them the truth, and nobody had asked him for it.*
+  - title: "The end is a nine"
+    body: |
+      Since we’re on the subject of labels: 4,999. Who came up with that?
+
+      Nobody really knows. You read left to right. The 4’s already sat down before the 9 comes in. **4,999 is “four thousand and something”.** 5,000 is “five”.
+
+      In one test, an American mail order firm sent out the same catalogue in different versions. The same dress was at 34, at 39 or at 44 dollars. *At 39, it sold best.* Better than at 34!
+
+      That’s got nothing to do with sums any more. We’ve learned that a 9 at the end means “reduced”. It’s an accent. The round price speaks another language, too: “4,000 naira” on the menu at a good restaurant, without any 9 and sometimes even without the word naira. It says, “*We don’t do that sort of thing here.*”
+
+      In a country with inflation, the game’s got an extra twist. As soon as you’ve got used to an anchor, it’s lying on dry land. “A bag of rice costs so-and-so much” is true for three weeks. Old people live in a world of anchors from 1985, and everything seems like robbery to them.
+
+      And there’s a trick for shopkeepers that’s the other way round: the price stays, *and the bag gets smaller*. The biscuits have got more air in them. The bread’s got lighter. Your eye watches the number, since that’s what it’s learned to do. **Nobody’s ever told it to watch the loaf.**
+  - title: "Does it taste of money?"
+    body: |
+      Here’s one where you’ll begin to have doubts about your tongue.
+
+      Twenty people lay in a brain scanner and got sips of wine through a little tube. “Now comes the five-dollar wine.” “Now comes the ninety-dollar one.” They were to say how good it was.
+
+      The ninety-dollar one was better. And it wasn’t only that they *said* so. In a region behind the forehead that has to do with pleasure, there was more going on.
+
+      You’ve guessed it. **It was the same wine.**
+
+      They weren’t lying. They were enjoying it more! Your head mixes what it’s expecting into what it’s tasting. You know that from the guessing machine in the second course. The price is a promise, and the tongue does its best to keep it.
+
+      But careful in both directions. It was twenty people. And if you give ordinary people wine *without* a price, then on average they like the dear one no better than the cheap one. Some studies even found the opposite.
+
+      So the price is part of the drink. You can use that. If you’re having guests, don’t tell them that it was on offer. And if you’re the guest, you may ask yourself, “Would I like it as much if it came out of a cardboard box?”
+
+      *If yes, you’ve got an excellent wine. If no, you’ve got an excellent label.* It’s fine either way. You should only know which of the two you’re paying for.
+  - title: "Dear means good"
+    body: |
+      With some things, the price isn’t an obstacle at all. It’s the reason.
+
+      A tailor in Surulere tells people that he takes 15,000 for a dress. Nobody comes. He gets annoyed and puts it up to 45,000. *The phone rings.* I’ve made him up, but you know him.
+
+      Why? The customer can’t tell how good he is. She can’t look inside a seam. So she takes the only thing that she can see: the number. “If he’s so cheap, there must be something wrong.”
+
+      That’s often quite sensible. Good tailors really do cost more. It’s a shortcut, and shortcuts aren’t bad, *unless somebody’s sitting at the end of it who knows that you’re taking it*.
+
+      It’s worst with what you can’t check at all. Medicine. Advice. Lawyers. Schools. Perfume. Prophets. With them, the price does something like a testimonial. If you set up in business yourself, then please don’t set your price too low out of modesty. People don’t read it as modesty.
+
+      But if you’re buying, turn it round. “**How would I notice if it’s good, if I didn’t know the price?**” With shoes, you look at the sole. With a photographer, you look at the pictures. With a lawyer, you ask somebody who’s lost with him.
+
+      If nothing occurs to you, then you’re buying the number.
+
+      There are even things that people want *more* the dearer they get, since not everybody can have them. We’ll do them next week. *They’re worn on the wrist.*
+  - title: "Too much jam"
+    body: |
+      In a fine grocery in California, there’s a little table with jam to taste. On some days, there are 6 kinds. On others, there are 24.
+
+      With 24, more people stopped. *But look what they bought.* With 24 kinds, about 3 in a hundred went to the till with a pot. With 6 kinds, about **30 in a hundred**. Ten times as many!
+
+      “Too much choice paralyses people!” You must’ve read it a hundred times. It was in every newspaper. Firms cleared out their shelves.
+
+      Then others wanted to see it for themselves. In 2010, somebody collected fifty of these experiments, with more than five thousand people. Sometimes more choice was bad, sometimes it was good. **On average, there was nothing.** Practically zero.
+
+      Does that mean that you’ve only imagined it, standing in front of the shelf with 40 shampoos? No. It means that it depends. If you know what you like, then you’re glad that it’s there. If you don’t know anything about it, if everything’s similar, and if it matters, *then* it gets hard. A pension plan with 60 funds is another matter than 24 jams.
+
+      I’m telling you that because it’s got the same shape as so many things here: a wonderful story, a simple rule, ten years of advice. And then somebody adds it all up. **The more easily a finding can be told at a party, the more you should ask if it’s still alive.**
+  - title: "What are you worth?"
+    body: |
+      There’s one thing that you sell where you’re on the wrong side of every trick on this list: *yourself*.
+
+      “What would you be expecting in the way of salary?”
+
+      Your stomach turns over. You name something. Usually it’s **what you’ve been earning up to now**, and a bit more. Why? Because that’s your anchor. Perhaps somebody set it six years ago, when you were happy to get anything at all. *You’ve been swinging round on his chain ever since.*
+
+      Two people with the same work and the same marks. One began at 80,000 and one at 120,000. Each gets ten per cent more a year. After ten years, the gap hasn’t closed. It’s grown from 40,000 to more than 100,000. *Nobody ever decided that!* It’s an old number that nobody’s pulled up.
+
+      So before you go in there, take another torch. What does somebody get who does it elsewhere? What would it cost them if nobody did it? What does somebody charge for it by the hour? *Write three numbers on a piece of paper that don’t come from your own past.*
+
+      And say it first, if you know a bit about it. A friendly, rather high, precise number. “340,000.” It sounds as if you’d calculated it. “300,000” sounds as if you’d wished for it.
+
+      They’ll go down. That’s all right. **They’re starting from yours.**
+  - title: "Is anything worth anything, then?"
+    body: |
+      Perhaps you’re feeling a little giddy. If wheels and dice and crossed-out numbers decide what we’d pay, *is there any real price at all?*
+
+      There are two things that calm me.
+
+      The first’s *the comparison*. Even in the test with the keyboard, everybody was quite sure that the keyboard was worth more than the mouse, and the good wine more than the ordinary one. **The order was right.** Only the height was drawn by lot. It’s as if somebody had hung a well-made ladder on the wrong hook. We know that this is better than that. We just don’t know *how much* that is in naira. Who would’ve told us?
+
+      The second’s *repetition*. Nobody can sell you a sachet of water for 1,500 by first saying, “Normally 3,000.” You’ve bought it a thousand times. Where you buy something again and again, you’ve got your own anchor, and it’s a heavy one.
+
+      That tells you where the danger is. **With what’s rare, large and can’t be compared.** A wedding. A plot of land. A funeral. A wedding photographer. An operation. A first car. *Those are just the things where the most money changes hands.*
+
+      With tomatoes, you’re a professional. With land, you’re a tourist. The unlucky thing’s that we feel like professionals there, since we haggled so well over the tomatoes.
+  - title: "Harder to anchor"
+    body: |
+      So what can you do? Knowing about it doesn’t help much. The estate agents knew a lot.
+
+      **Have a number before you hear theirs.** Write it down before you walk into the shop. “Up to 30,000.” It sounds childish. *It’s a second anchor, and it’s yours.*
+
+      **If theirs is absurd, don’t haggle.** Don’t counter with half. Put the number itself away. “I don’t think we’re talking about the same thing. What did you sell the last one for?” As long as you’re pulling on his chain, he’s won.
+
+      **Look for the opposite.** With a high number, ask, “What speaks for its being *worth less*?” With a low one, “What speaks for *more*?” That’s the other torch. In studies, that was one of the few things that helped, even with experts.
+
+      **Think in things.** Not “it’s 40 per cent off”, but “it’s 18,000, and that’s three weeks of lunch.” Lunch has never been crossed out.
+
+      **Leave.** In your own bed, there’s no wheel standing around. If it’s still a good price tomorrow, then it was one today, too. “*This offer’s only valid today*” means, in translation, “tomorrow, you’d notice something.”
+
+      And with things that you only buy once in your life: *go there with somebody who’s already done it*. Not because he’s cleverer. Because he’s been burnt at the same stove.
+  - title: "A number in court, a number at home"
+    body: |
+      The most expensive first numbers aren’t in shops at all. They’re in sentences that hardly anybody notices.
+
+      “How long will it take you?” “*Two weeks.*” You said it without thinking, because he was standing there. From now on, those two weeks are the anchor. When it turns into five, you’ve been “three weeks late”, although it was never going to be anything but five.
+
+      “How much pocket money do the others get?” “*Two thousand.*” You know perfectly well who picked that example, and why.
+
+      “How many people should we invite? *Three hundred?*” Your mother-in-law’s said it quite casually, with her mouth full. You fight like a lion and get it down to two hundred and twenty. You’d wanted sixty.
+
+      In each case, nobody lied. Somebody was simply **first**. So if something matters to you, don’t wait for the question. Say, “I’m thinking of about sixty people”, before she’s swallowed. And when it’s you who’s being asked for a number on the spot, there’s a sentence that costs nothing and saves you a great deal: *“I’ll tell you tomorrow.”*
+  - title: "And if you’re selling?"
+    body: |
+      You may be the one behind the table. Then all of this is in your hand, too, and I don’t want to act as if I hadn’t noticed.
+
+      You may put your best work first. *That’s an anchor, and there’s nothing wrong with it.* You may show the large package before the small one. You may name your price first. If you do something for a friend for half, then you may write the full price on the bill and cross it out, so that he knows what he’s got. That’s all true.
+
+      What you may not do, if you’d like to be able to look at yourself, is **invent a post**. “Normally 90,000”, when nobody’s ever paid 90,000. In quite a few countries, that’s even illegal. “Only two left”, when there are forty in the back.
+
+      There’s a simple test. *Would it still work if you explained it to the customer?* “I’m showing you the good one first, so that you can see what’s possible.” She’ll nod. “I’ve written a price here that I’ve made up, so that you’ll feel clever.” She’ll go.
+
+      J. C. Penney shows that honesty alone doesn’t sell anything. *But he forgot something.* He took the game away, and he didn’t tell a new story. “We’ve asked our customers for twenty years what annoys them. Here’s the answer.” Perhaps that would’ve worked. Perhaps not. **There’s something in between lying and saying nothing, and that’s telling.**
+  - title: "What we’ve got so far"
+    body: |
+      Most prices don’t come from inside you. You know what’s better and what’s worse. You mostly don’t know *how much* it’s worth, and in this gap, there’s room for a number.
+
+      The first number pulls. It pulls even if it comes from a wheel. It pulls experts as well as beginners, only experts have better excuses.
+
+      It doesn’t just hold you. It *shines* on something. After a high number, you see the leather. After a low one, the dent.
+
+      “Free” rings a bell that drowns the sums. The crossed-out price sells you a victory. The price itself changes how it tastes.
+
+      And you’ve seen that some famous things have got thinner: the decoy, the jam, the keyboard. *The anchor for guesses has held.* Anyone who sells you all of them in one packet hasn’t read on since 2008.
+
+      If you want to take only one thing with you into the shop, take this. When you say “That’s expensive!” or “That’s cheap!”, add two words: “**…compared with?**”
+
+      If the answer’s on the same label, *then it’s the wheel*.
+  - title: "Something for the road"
+    body: |
+      Today, listen for who names the first number. On the bus, at the market, at home. “Mum, can I stay up till eleven?” *She’s never thought of eleven.* She’d like half past nine. Look at how clever that is.
+
+      And if you’ve got a few minutes: take something that you own and write down what it’s worth, before you look it up. Then look it up. How far out were you? *And where did your number come from?*
+
+      The woman from Mushin’s been to Balogun today. She got the cloth for seven. On the way home, she sees the same one hanging at another stall. “How much is it?” she asks, although she shouldn’t have.
+
+      “Four and a half.”
+
+      She walks on for a while. She’s angry. Not because of the 2,500, or not only. *This morning it was a bargain.* Nothing about the cloth has changed.
+
+      She’ll have it made up anyway. She’s already paid for the thread, and the tailor’s got the money for the first fitting. “I can’t stop now”, she thinks.
+
+      *Can’t she?* That’s tomorrow. We’re going to need an aeroplane for it, and a steelworks.
+plain:
+  - "We often don’t know what something’s worth to us in naira. That’s why the first number that we hear pulls our own towards it."
+  - "The number works like a torch: it shows us the reasons that suit it. That’s why even experts don’t notice it."
+  - "“Free” is stronger than its value. There’s nearly always a price, only nobody’s told you."
+  - "Some famous findings have shrunk: decoy offers, too much choice, and very large anchor effects on prices."
+  - "It’s most dangerous with things that are rare, large and hard to compare. Bring your own number along."
+terms:
+  - { term: "Anchor", meaning: "A first number that pulls the guess or the price towards it, even if it’s got nothing to do with the matter." }
+  - { term: "Decoy", meaning: "An offer that nobody’s meant to take, and that’s only there to make another look better." }
+  - { term: "Transaction utility", meaning: "The pleasure in the deal itself. Without the crossed-out price, it’s missing." }
+  - { term: "Reference price", meaning: "The price that you compare with when you say “expensive” or “cheap”." }
+questions:
+  - { q: "Why did the loaded dice change the lawyers’ verdict?", a: "The number that they’d thrown worked as an anchor. They looked for reasons in its neighbourhood and stopped too soon." }
+  - { q: "Why did customers stay away from the honest shop?", a: "They’d lost the pleasure in the deal. The crossed-out prices had given them the feeling of having been clever." }
+  - { q: "How firm is the finding that too much choice stops people from buying?", a: "On average over fifty experiments, there was practically no effect. It depends on whether you know what you like and how similar the things are." }
+  - { q: "What helps against an anchor?", a: "Your own number beforehand, looking for reasons that point the other way, and leaving." }
+recall:
+  - { prompt: "Which two words do you add to “that’s expensive”?", answer: "Compared with?" }
+  - { prompt: "With what kind of purchase are you most easily anchored?", answer: "With large, rare ones that are hard to compare, such as land, weddings, funerals." }

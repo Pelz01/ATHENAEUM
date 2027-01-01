@@ -1,0 +1,292 @@
+id: be-cab
+week: 1
+day: 6
+title: "Why there’s no taxi in the rain"
+question: "Do people work less when they could earn more?"
+why: "This is the story of a beautiful idea about taxi drivers, of the man who doubted it, and of the receipts of every single trip in New York. Today you’ll learn what a daily target does to you, for good and ill. And you’ll watch a famous finding being taken apart by people who all behave decently. That’s rarer than it should be."
+minutes: 24
+sources: [misbehaving-book, uber-tricks, wells-fargo, camerer-1997, farber-2005, farber-2015, kenya-bikes, marathon, fehr-goette, thakral-to, tiger-woods]
+parts:
+  - title: "Rain"
+    body: |
+      It’s six in the evening, and it’s pouring. You’re standing under a petrol station roof with one arm out. Every yellow car that goes past has got somebody in it.
+
+      “*When it rains, there’s never a taxi!*” Everybody knows that. In Lagos, in London, in New York.
+
+      The simple explanation is: when it rains, everybody wants one. Only that can’t be all of it. For on such a day, a driver hardly ever has to look for passengers! He earns more per hour than ever. He ought to be ringing his wife, “Don’t wait up for me. *Today’s the day!*”
+
+      In the 1990s, four economists had another idea, and it was a very lovely one. Three of them, you’ve met or will meet: Richard Thaler was one, Colin Camerer another, George Loewenstein a third. The fourth was Linda Babcock.
+
+      What if the drivers don’t stay longer, but **go home earlier**? What if they think, “I need 150 dollars today”? On a bad day, they sit in the car till midnight for it. On a good day, *they’ve got it by four*. Then they put their feet up. And you stand in the rain.
+
+      It’d be absurd. It’d be the wrong way round. **And it’d be so very human.**
+  - title: "What an Econ in a taxi does"
+    body: |
+      To see why it’s the wrong way round, let’s put our Econ behind the wheel.
+
+      He rents the car by the day. He’s got to work around 60 hours a week, he doesn’t mind which. *Some hours are fat and some are thin.* When there’s a trade fair in town, when it’s raining, when the trains have broken down, the money’s lying in the street. On a sunny Tuesday, he drives round empty.
+
+      What does he do? On the fat days, he works till he drops. On the thin ones, he goes home at three and takes his daughter swimming. At the end of the month, he’s worked just as many hours as his colleagues *and has got more in his pocket*. And he’s been swimming.
+
+      It’s so clear that you can put it into one line: **make hay while the sun shines.** Or in this case, when it doesn’t.
+
+      And whoever does it the other way round, fourteen hours on the thin day and six on the fat one, is giving away twice over. He gives away money, and he gives away sleep. He’s picking the days on which his time’s worth nothing in order to work a lot.
+
+      Nobody would plan it like that. But then, nobody does plan it like that. *It just happens, if you look at each day by itself.*
+  - title: "The slips of paper"
+    body: |
+      The four of them got hold of slips. New York drivers had to write down each trip: from, to, when, how much. A few hundred to a couple of thousand such days came together, from different years.
+
+      They worked out for each day what the driver had earned per hour, and how many hours he’d driven.
+
+      If the Econ’s right, then the hours should go up when the hourly wage goes up. *They went down.* The better the day, the earlier home.
+
+      With beginners, it was especially strong. For them, it was nearly as if they really had a fixed sum in their heads and turned the key when they’d got it. **With the old hands, it was much weaker.** In one of the samples, it wasn’t there at all. Perhaps the experienced ones had learned it. Or the ones who’d never learned it had given up driving.
+
+      They even worked it out: with the same number of hours, only better spread, a driver could’ve earned around ten per cent more. *Without any more work!*
+
+      The paper came out in 1997. It was dedicated to Amos Tversky, who’d just died. It’s told in nearly every book about behaviour and money, because it’s got everything: rain, taxis, a mistake you understand at once, and a punchline.
+
+      You know what’s coming.
+  - title: "The man who read it again"
+    body: |
+      At Princeton, there was an economist called Henry Farber. He’d worked on wages and hours all his life. He read the paper and thought, “*It’s too good.*”
+
+      He didn’t write an angry letter. He got himself slips, too, and thought about where it might be going wrong. And he found a weak spot that you’ll like if you got through the third course.
+
+      How do you work out the wage per hour? *Takings divided by hours.* And what are you comparing it with? *With hours.* So the hours are on both sides!
+
+      Imagine that one driver writes his hours down wrongly. He’s driven eight and puts down ten. Then his wage per hour’s *too low*, and his hours are *too high*. The next one puts down seven instead of eight. Wage too high, hours too low. If you now draw it, then it looks **as if people drove less when the wage was high**. And nothing of the kind’s happened. It’s only sloppy handwriting.
+
+      The four of them had known about that and done something about it. Farber thought it wasn’t enough.
+
+      So in 2005, he asked another question: not, “How long was the day?”, but, “*At each trip: will he stop now or go on?* And what does it depend on?”
+
+      Answer: mainly on **how long he’d already been sitting there**. How much was in the till played hardly any part.
+
+      They stopped because they were tired.
+  - title: "Every trip in New York"
+    body: |
+      Then it went back and forth for ten years. One said this, the other said that. Each had a few hundred slips and a good reason.
+
+      And then a new law came along. All yellow cabs in New York had to have a device that *recorded everything*. When, where from, where to, how much. By itself, without any handwriting.
+
+      Farber got **all the trips from five years**. Not a few hundred. Hundreds of millions.
+
+      I think that’s one of the moments that you’d have to put in a film. An older man, a computer, and an answer that hasn’t been there before in all the history of humankind.
+
+      It came out in 2015. *When there was more to be earned, the drivers on average drove more, and not less.* Both when they’d known it beforehand and when it came as a surprise. Only a small part had something like a daily target. And with beginners, there was some of it at the start. Then they either got better at it or left.
+
+      And the rain? He’d taken the weather along as well. When it rained, there really were fewer taxis free. But the drivers **weren’t earning more per hour** in the rain at all! There were more passengers, but the traffic crawled. So they had no reason to stay longer. And quite simply, a few didn’t like driving in it.
+
+      *You can’t get a taxi in the rain because it’s raining.*
+  - title: "So it was all wrong?"
+    body: |
+      That’d be the easy ending. “Ha! They were wrong.” I’d ask you not to go home yet.
+
+      First: Farber said himself that a small part of the drivers do behave in the way that the four had described. *Average* means that there are different people in it. You know that from the third course.
+
+      Second: others took the same giant heap of data and asked more finely. What if the target isn’t a sum *for the day*, but moves? What if it’s the money that’s come in **just now**, unexpectedly, that makes you want to stop, and not the money from this morning, which you’ve already got used to? In 2021, two researchers found just that. *A surprise in the last hour made stopping likelier. One in the morning, hardly at all.* That fits what you learned on Tuesday: the point follows you.
+
+      So today’s state of things is something like this. “The drivers have a fixed daily sum and go home when they’ve got it”: **on the whole, no.** “What they’ve just earned affects if they go on”: *yes, a little.*
+
+      That sounds less good than the first version, doesn’t it? You couldn’t tell it at a party. It’s got three commas in it.
+
+      And that’s the thing. **The truth’s often the story with more commas.**
+  - title: "Farmers and bicycles"
+    body: |
+      In 2013, two researchers went to a place where hardly anybody had looked: to the west of Kenya. There are the *boda-boda* there. At that time, a lot of them were still bicycles, with a padded seat behind. The man in front pedals.
+
+      They got 257 of them to write everything down every day for a few months: when I began, when I stopped, how much I earned. And one more thing that nobody had asked the New Yorkers. **“What do you need money for today?”**
+
+      And there it was. *Today, the school fees are due. Today, my wife’s got to go to the clinic. Today, there’s no maize left.* On such days, they pedalled longer. **And when they’d got what they needed, they were clearly more likely to stop**, even if it’d have gone on well.
+
+      So there it was, the target! It wasn’t a whim. It had a face: *the maize.*
+
+      The researchers worked out that they could’ve earned around 5 per cent more if they’d simply driven the same number of hours each day. And the ones whose hours jumped about the most were ill more often.
+
+      But why did they do it? *It’s hard work.* Pedalling uphill, in the heat, with a stranger on the back. There’s always a reason to stop. “It’s enough for today.” To that, you’ve got to be able to say something. And “I haven’t got the money for the maize yet” is a very good answer. **The target wasn’t a mistake in their sum. It was the thing that kept them pedalling.**
+  - title: "A number to hold on to"
+    body: |
+      Now it’s turned right round, and it’s become interesting for you.
+
+      You’ve got targets, too. *A thousand words today. Twenty customers. Fifty press-ups. The kitchen till eight.* Nobody’s making you. You could just as well say, “I’ll do as much as is good for me.”
+
+      You know what comes of that.
+
+      A daily target’s got something that a yearly one hasn’t. It’s **near**. It tells you every evening if you’ve done it or not. It doesn’t allow you to say, “I’ll make up for it tomorrow.” You remember the bend: whoever’s *just below* the target feels each missing bit as a loss, and that hurts, and so you do the last three press-ups. Without the target, they’d only have been “three more”. *Nobody does three more.*
+
+      So the number on its own costs you something and gives you something. It costs you the fat days, for on those you stop too soon. **It gives you the thin ones, for on those you don’t stop too soon.**
+
+      For an Econ, that’s a bad deal. He’s got no need of help on the thin days. He simply does it.
+
+      For somebody who knows himself, it’s often a good one. You’re paying a small fee on the good days *so that there are any bad days on which you keep at it*. It’s the envelopes again. You see how it all hangs together.
+  - title: "The last hundred metres"
+    body: |
+      You can see it with your own eyes, and in ten million people.
+
+      A marathon’s 42 kilometres. Afterwards, there’s a number: 4 hours, 7 minutes. It means nothing. *Nobody’s waiting for you at four hours.* Between 3:59 and 4:01, there’s no difference for your body, for your heart, for your mother.
+
+      Some researchers got hold of the times of nearly **ten million** finishers and drew how many had come in at each minute. You’d expect a gentle hill.
+
+      It wasn’t. *There was a jagged edge in it.* Just before four hours, there was a whole crowd. Just after, a hole. The same at three hours, at three and a half, at five. As if somebody had taken people who belonged at 4:02 and pushed them back in front of the line.
+
+      They’d pushed themselves! They were done in. They saw the clock. They thought, “**Not a four in front!**”, and from somewhere, there was something left.
+
+      The most interesting thing’s who sped up at the end. Hardly anybody does in a marathon. But among those who were just about able to make it under four hours, far more did.
+
+      So a number that somebody’s made up can get something out of a body that wasn’t there before. Or that *was* there. **It had only been waiting for a reason.**
+  - title: "The bicycle messengers of Zurich"
+    body: |
+      There’s one more, and I like it since it shows both sides at the same time.
+
+      In Zurich, there were bicycle messengers who were paid per letter. Two researchers persuaded the firm to raise the pay by a **quarter** for one month, for half of the messengers, drawn by lot. The others got it in another month.
+
+      What would *you* do? Four weeks with 25 per cent more for the same thing.
+
+      First: they took on a lot more shifts, around a third more. *Hay while the sun shines!* So the Econ was right.
+
+      But second: **on each single shift, they delivered a little less.** Around 6 per cent.
+
+      Hm? Perhaps they were tired from all the shifts. Or it was the target. If it’s usually 100 francs that you’re proud of in the evening, then with a quarter more you’ve got there sooner, and you ride home a bit more easily.
+
+      They tested that as well. They’d found out about each messenger beforehand if he shied away from losses with a coin like the one on Tuesday. *Only those who hated losing rode less in the shift.* The others didn’t.
+
+      So **when** we plan (which days, which weeks), we’re a bit of an Econ. In the thick of it, on a wet Thursday at five, we’re the ones with the number in our heads. *It depends on which of you you ask.*
+  - title: "Your own fat days"
+    body: |
+      Let’s take that out of the taxi. When’s it raining money at yours?
+
+      A seamstress in December. A photographer from October to January, when everybody’s getting married. A seller of ram in the week before Eid. A student in the three weeks in which his head’s suddenly clear. *There are fat hours, and they aren’t spread evenly.*
+
+      And what do most people do? They work roughly the same amount every day. A bit too little when it’s fat, since “it’s been a good day”. Far too much when it’s thin, since “it can’t be nothing at all”.
+
+      If you’ve got the choice (many people haven’t), then do it for once like the Econ. When it’s flowing, *stay seated*. Move everything else. Let the washing wait. And on the dry Tuesday when nobody rings and your head’s like porridge: go. With a clear conscience! Sleep, visit your aunt, clear up.
+
+      It’s harder than it sounds. On the thin day, you’ve got the feeling that you haven’t *earned* going home. **We’ve got a target for the day, and no target for the year.** And the day’s a bad accountant. It doesn’t know if it was a December or a February.
+
+      A small trick: count in weeks. In a week, there’s room for a fat day and two thin ones. It’s still near enough to pull. And it doesn’t send you home at four.
+  - title: "When targets do harm"
+    body: |
+      A number to hold on to is a strong thing. And strong things can bite.
+
+      An American bank wanted its staff to sell each customer **eight** products. *Eight, because it rhymes with “great”.* An account, a card, another account. Every day, somebody rang and asked how many. Whoever was below it stayed on in the evening.
+
+      They reached the number. They did it by opening accounts for customers **who didn’t know anything about it**. Millions. It came out in 2016, thousands were thrown out, and it cost the bank billions.
+
+      Nobody had ordered them to cheat. They’d been ordered to hit eight.
+
+      You can see it on a small scale, too. A schoolmaster who’s supposed to get 90 per cent through the exam *doesn’t let the weak ones sit it*. A doctor whose operations are counted likes easy patients. You’re supposed to do 10,000 steps, and at eleven at night you’re walking round the bed.
+
+      As long as the number’s only standing *for* something, it helps. When it’s become the thing itself, then somebody starts to feed the number. *The marathon runner who stops the clock at 3:59 by taking a taxi hasn’t run under four hours.*
+
+      So ask of each target: **if somebody wanted to hit it without doing what it’s meant for, how would he do it?** If you think of something within a minute, then so will he.
+  - title: "The day’s got a lid"
+    body: |
+      There’s something else about targets that’s perhaps the most important for people like you, who want too much.
+
+      *Without a target, you’re never finished.*
+
+      Whoever works for himself knows it. There’s always one more email. One more customer whom you could ring. At ten in the evening, you’re sitting there, not really working and not really free. “I could’ve done more today.” You could’ve done **every** day.
+
+      The driver who goes home at four with his 150 dollars is leaving money lying about. That’s true. But have a look at what he’s got for it: he’s *finished*. He’s sitting on the step. He isn’t thinking, “I should really be driving at the moment.” He can eat without calculating.
+
+      The Econ would never understand that. For him, there’s no such word as “enough”. There’s only the next hour, and what it’s worth.
+
+      I don’t know what those free evenings are worth. You can’t read them off any slip. The four economists counted them as lost, and the fifth said they didn’t exist. *Nobody asked the drivers if they were happy at five.*
+
+      So perhaps a target’s not only a whip. It’s also a lid. **It says when it’s enough, in a world that never says so by itself.**
+  - title: "How to argue properly"
+    body: |
+      Before we clear up, I’d like you to look at something again, for it’s worth more than the taxis.
+
+      Four well-known people published something. *It was elegant, and it was wrong in the main point*, or at least too large. What happened?
+
+      Nobody shouted. Farber wrote, more or less, “I think there’s a problem with how you measured it, here’s why, and here’s what comes out if you do it differently.” The four gave him data. They discussed it with him. Thaler still defends the idea in his book, and he tells there in all fairness what Farber says against it.
+
+      Then somebody went and got **better data**, and not better arguments.
+
+      And afterwards, nobody said, “So the taxi drivers are Econs after all, and all of this behavioural stuff’s nonsense.” They said, “It’s smaller than we thought. It’s to be found *here* and not *there*. It moves.”
+
+      Compare that with the last quarrel that you had. Or the last one that you read under a video. *When did somebody last say, “Let’s go and look at the receipts”?*
+
+      I’m fond of this story for that reason. The finding’s shrunk. **The way there’s grown.** If somebody tells you that science “changes its mind all the time”, then tell him about the man who had the trips of a whole city counted, because something seemed *too good* to him.
+  - title: "What an app does with it"
+    body: |
+      Since then, the yellow cabs have got competition. With the apps, somebody’s sitting somewhere who can see *every* driver, all the time. And he’s read the papers about daily targets as well.
+
+      A few years ago, a newspaper described what some drivers in America saw when they wanted to log off for the evening. A message popped up. “*You’re only 10 dollars away from earning 330 today! Are you sure that you want to go offline?*”
+
+      Why 330? For no reason at all. It wasn’t the driver’s number. The app had **put a finishing line just in front of his bonnet**, and it can do so again after every trip.
+
+      You know now why it works. Just below the line, it pulls. The marathon runner had picked his four hours himself. This one’s been given to him by somebody who earns on every further kilometre.
+
+      You’ll find the same thing in your phone in twenty places. “Only two more lessons!” “Your streak’s in danger!” “Your profile’s 85 per cent complete!” *Complete for whom?*
+
+      So there’s a question to go with every number that turns up just before you wanted to stop: **was that my target when I got up this morning?** If it wasn’t, you can go home. The car won’t mind.
+  - title: "And in Lagos?"
+    body: |
+      Would you like to know how it is with keke drivers in Ojuelegba?
+
+      So would I. *I don’t know of anybody who’s looked.* I only know what you know as well.
+
+      Many of them don’t own the thing. They’ve got to deliver a fixed sum to the owner every day or every week, no matter how it went. Then there’s petrol. Then there are the boys with the tickets at every corner. **Only what comes after that is yours.** So there *is* a target in Lagos, and it’s not in anybody’s head. It’s sitting on a chair in the owner’s yard in the evening.
+
+      That changes everything. Up to four in the afternoon, you’re driving for others. From four on, it’s yours. If you went home at four, you’d have worked the whole day for nothing. *The good hours are the last ones.* So on a good day, there’s every reason to stay.
+
+      If you wanted to check it, you’d need no computer. You’d need twenty drivers, twenty exercise books, and six weeks. *When did I begin? When did I stop? How much? What did I need it for?* The two in Kenya did it just like that.
+
+      You see that a question from New York can be asked here. And the answer may turn out quite differently, **because the world around the head’s different**, and not because the head is. Remember that for all the studies in this course. They mostly asked students in Boston.
+  - title: "What does it say about you?"
+    body: |
+      There’s a small thing in it that you can take home, and it’s got nothing to do with money.
+
+      When you say in the evening, “Today was a good day” or “Today was nothing”, *what are you measuring that by?*
+
+      Most of us have got a number for it that we’ve never looked at. So-and-so many things ticked off. So-and-so much money. So-and-so many hours at the desk. We’re sitting in the taxi and looking at the meter, and if it says 150, we’re allowed to like ourselves.
+
+      Where’s it from? *Who said 150?* Maybe a boss whom you haven’t had for years. Maybe your father, who got up at five. Maybe somebody on the internet with a very tidy desk.
+
+      You can change it. It’s your meter! You could write something else on it. “I explained something to somebody.” “I went out once.” “I began the hard one, even if it was only for twenty minutes.”
+
+      I’m not saying that you should take it easy. I’m only saying that with a target you give somebody power over your evenings. **So have a look at who it is.** The runner with the four in front chose his number himself. For that, he ran faster than he could.
+  - title: "What we’ve got so far"
+    body: |
+      There was a lovely idea: drivers have a daily sum in their heads, and on good days, they go home too soon.
+
+      It was tested with a few hundred slips, and it seemed to be right. Then with hundreds of millions of trips, **and on the whole, it wasn’t**. When there’s more to be earned, most people drive more. What’s left is something finer: money that’s *just now* come in as a surprise makes you a bit more ready to stop.
+
+      With people who live from hand to mouth, there really is a target. It’s called maize. It keeps them pedalling and costs them a little.
+
+      Targets give a pull just before the line. They get people under four hours. *They make you stop too soon on fat days and get you through the thin ones.* If a target gets too strong, people begin to feed the number instead of the thing.
+
+      So the answer to today’s question, “Do people work less when they could earn more?”, is: **mostly not. Sometimes a little. And it depends on whether they’re thinking of the day or of the year.**
+
+      If you find that unsatisfying, then you’ve understood it.
+  - title: "Something for the road"
+    body: |
+      If you take a keke, a bus or a taxi today, ask the man at the wheel: “*When do you go home?*” Only that. Don’t say anything about economists. Some will name a time. Some will name a sum. *Some will laugh.* Every answer’s a data point, and you’ll have met somebody.
+
+      And for yourself: what’s your fat hour? In the morning? At night, when everybody’s asleep? After church? Do you stay sitting in it, or do you get up, *because it’s gone so well*?
+
+      The rain’s stopped, by the way. The man under the petrol station roof’s still standing there. He’s given up putting his arm out. He’s going to walk; it’s only half an hour, and the air smells of wet dust. *He’s saved 2,000 naira*, and he’ll spend it tomorrow, on something that he wouldn’t have bought otherwise. He knows himself.
+
+      Tomorrow’s the last lesson of this week. So far, we’ve acted as if everybody were standing in front of the shelf with the same head. **But what does it do to a head when there’s never enough on it?** There’s a famous answer to that, too. It got a lot of people very excited. We’re going to look at the receipts.
+plain:
+  - "A famous study said that taxi drivers go home sooner on good days, because they’ve got a daily target."
+  - "With the data of all the trips from five years, it turned out that most of them drive more on good days. Only a small part has something like a target."
+  - "Money that’s only just come in as a surprise does make people a little more ready to stop."
+  - "For bicycle taxi drivers in Kenya, the day’s need was a real target. It kept them at it and cost them a little of their income."
+  - "Targets pull hardest just before the line. They help on bad days and cost on good ones. When they get too strong, people feed the number."
+terms:
+  - { term: "Income target", meaning: "A sum that somebody wants to get together in a day, after which he stops." }
+  - { term: "Labour supply", meaning: "How much people work, for example how it changes when the pay does." }
+  - { term: "Bunching", meaning: "When a striking number of people land just on one side of a line, as with marathon times just under four hours." }
+questions:
+  - { q: "What would be the sensible thing for a driver to do on a good day?", a: "Drive for longer, and stop sooner on bad days. That way, he’d earn more with the same number of hours." }
+  - { q: "What was the problem with working out the hourly wage from hours and then comparing it with hours?", a: "Mistakes in the hours show up on both sides. That can make it look as if people worked less when wages were high." }
+  - { q: "Why were the bicycle riders in Kenya different from the New York drivers?", a: "They had a real need for that day, such as maize or school fees, and it gave them a reason to go on with the hard work." }
+  - { q: "How did a number change how the marathon runners ran?", a: "Just before round times such as four hours, many sped up once more, so that many come in just before the line and few just after." }
+recall:
+  - { prompt: "What do daily targets give you and what do they cost?", answer: "They get you through bad days, and they make you stop too soon on good ones." }
+  - { prompt: "What do you ask of every target?", answer: "How would somebody hit it without doing what it’s meant for?" }

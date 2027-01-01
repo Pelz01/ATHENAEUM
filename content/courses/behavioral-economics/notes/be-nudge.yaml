@@ -1,0 +1,298 @@
+id: be-nudge
+week: 3
+day: 1
+title: "The box that’s already ticked"
+question: "May somebody push you if it’s for your own good?"
+why: "There’s a small fly painted in a urinal in Amsterdam, and it’s saved thousands of people from wet shoes. That’s a nudge. Today you’ll see how a tick in a box can move millions, how much of it was left when somebody counted properly, and how the same trick’s being used against you. By the end, you’ll have four questions to ask of anyone who’s pushing."
+minutes: 23
+sources: [misbehaving-book, wansink-w, nudge-w, nudge-theory-w, madrian-shea, organ-donors, organ-optout, nudge-units, mertens-2022, maier-2022, smaller-than, dark-patterns-w, dark-patterns-2019, sludge-w, paternalism-w, fafsa-2012, chater-loewenstein, luguri-2021]
+parts:
+  - title: "The fly"
+    body: |
+      Schiphol Airport in Amsterdam. In the gents’, there was a problem that nobody likes to talk about. Men don’t aim. *They’re thinking about their gate.*
+
+      You could’ve put up a sign. “Please aim.” You could’ve employed somebody to watch. (Who’d want to do that?) Somebody had another idea. He had a **fly** baked into the porcelain. Small, black, lifelike, just to the left of the drain.
+
+      They say that there was 80 per cent less on the floor after that.
+
+      Nobody can show you a decent study for that number; it came from the man who’d had the flies put in. But flies have been seen in urinals all over the world since then, so somebody must be content.
+
+      Look at what happened. Nobody was forbidden to do anything. Nobody was paid. Nobody was *taught* anything, either. A man’s standing there, he sees a fly, and something very old in him says, “**Got you.**”
+
+      Thaler and the lawyer Cass Sunstein called something like that a *nudge*: a small push with the elbow. That was the title of their book in 2008. The idea’s this simple: if you know how people misbehave, then you can build the world so that it’s easier to do the right thing. And in five years, governments all over the world had a department for it.
+
+      Today I’d like you to see how strong it is. *And who’s got his elbow in your ribs at the moment.*
+  - title: "There’s no empty wall"
+    body: |
+      “I don’t want anybody nudging me!” That’s understandable. Unfortunately, it isn’t possible.
+
+      Imagine that you run a school canteen. There’s fruit and there’s doughnuts. In which order do you put them out? Fruit first? Then more fruit gets eaten. Doughnuts first? More doughnuts. *You could draw lots.* Then chance would nudge them. You could put them where they’ll earn you most. Then your purse nudges them.
+
+      **There’s no arrangement that doesn’t do anything.** There’s got to be something at the front. A form’s got to say something if nobody ticks a box. A door’s got to have a handle on some side.
+
+      Thaler calls somebody who arranges such things a *choice architect*. You are one, too. If you ask your guests, “You *will* have some more, won’t you?”, you’re one. If you say to your son, “Do you want to do your homework before supper or after it?”, then you’re quite a good one.
+
+      So it isn’t a question of whether we’re being nudged. We’ve been nudged ever since somebody put the first two things side by side. The question’s only **by whom, where to, and whether he’d tell us if we asked**.
+  - title: "The tick"
+    body: |
+      The strongest push of all is one that you don’t see. *It’s what happens when you do nothing.*
+
+      In an American firm, new people could put money by for old age, with the firm adding something to it. It was a present! You only had to fill in a form. After a year, **not quite half** had done it.
+
+      Then the firm turned the form round. Whoever didn’t do anything was *in*. Whoever didn’t want to had to fill in a form. Everything else was the same. After the change, **86 out of a hundred** new people were in.
+
+      Nobody had convinced anybody. They’d moved a tick from the one box to the other.
+
+      You know the reasons for it. It’s Monday: “I’ll do it tomorrow.” It’s the mug: what I’ve got, I don’t like to give up. It’s the first number: “They’ll have thought about it, I suppose.” And very often it’s simply this: *nobody likes forms*.
+
+      But there was a catch in it, too, and it’s just as instructive. The firm had set 3 per cent as the standard. That was really a minimum. And most people **stayed at three**. Even those who’d otherwise have taken more! The tick had pulled up those at the bottom and *held down* some of those at the top.
+
+      A tick isn’t a present. It’s a hand on your shoulder. It depends on where it’s steering you.
+  - title: "Kidneys"
+    body: |
+      The most famous picture about it is a bar chart from 2003. You see countries in Europe, and how many people there have agreed to give their organs after they die.
+
+      Denmark 4 per cent. Germany 12. Great Britain 17. Netherlands 28.
+      And next to them: Austria **99.98**. France 99.9. Hungary 99.99. Sweden 86.
+
+      *Germany 12, Austria 99.98!* The same language, the same mountains, the same schnitzel. Are Austrians holy?
+
+      No. **They’ve got another form.** In Germany, you’ve got to say yes. In Austria, you’ve got to say no.
+
+      That chart’s been shown in every lecture hall in the world. “A tick saves thousands of lives!” I found it breathtaking, too.
+
+      And now ask as you did in the third course. *What do the bars measure?* They measure what’s standing on the list. A dead person on a list doesn’t give anything yet. Then there’s a doctor standing in a corridor with a mother who’s just lost her son. **He asks her.** In Austria as well! And if she says, “No, please don’t”, then in nearly every country, nobody touches him.
+
+      So how many more organs were really given? In the same paper, it says: perhaps **16 per cent** more. Later studies are divided. Some find a bit more, others nothing. Spain’s been in first place for thirty years, and they’ll tell you that it isn’t the law. *It’s got to do with people in every hospital who’ve learned how you talk to a mother.*
+
+      From 99.98 to 16. That’s the distance between a tick and a life.
+  - title: "The nudge department"
+    body: |
+      In 2010, the British government set up a small group in Downing Street. Officially, it was called the “Behavioural Insights Team”. Everybody called it the **Nudge Unit**. They did what you know: letters with “nine out of ten pay”. Shorter forms. A text message the evening before the exam.
+
+      And they did something that governments hardly ever do. *They drew lots.* Half get the new letter, half get the old one. Then you see. I’d kiss the ground they walk on just for that.
+
+      It was cheap, it was clever, it made nobody angry. In a few years, there were more than two hundred such teams, from Australia to Kenya.
+
+      How much do nudges bring, then? For years, people looked it up in the scientific papers. If you take all of those that had been published in good journals, then on average, **8.7 more people in a hundred** do what they’re meant to do. That’s huge for a letter!
+
+      Then in 2022, two economists did something quite impudent. They went to two of the largest nudge units in America and said, “Give us **everything**. Not only what was a success. Everything that you’ve ever tried out.” 126 experiments, 23 million people.
+
+      And? *1.4 in a hundred.*
+  - title: "Where did the rest go?"
+    body: |
+      From 8.7 to 1.4. You’ve got an inkling of what happened there, haven’t you?
+
+      Imagine that a hundred researchers each try out a letter. With eighty, nothing comes of it. They put it in the drawer. “Unfortunately, nothing.” With twenty, something does, and with five of those, it’s a lot, a bit by chance as well. *Those five write a paper.* And you go into the library, read the five, and think, “Goodness, letters are strong!”
+
+      It’s like asking after a shipwreck how good people are at swimming, and only asking those who got to shore.
+
+      It’s called **publication bias**, and you’ve met it. The two worked it out: that’s where most of the gap came from.
+
+      In the same year, a large summary came out: over 200 studies about nudges, “effective on average”. A few months later, another group wrote a very short answer to that. They’d taken the missing drawers into account. Their title was about as friendly as a slap: **“No evidence for nudging after adjusting for publication bias.”**
+
+      So is it all over with it?
+
+      *No.* 1.4 isn’t zero. If a letter costs 100 naira and gets 14,000 more out of a million people to go and have their child vaccinated, then it’s the best letter that anyone’s ever written. **It just isn’t magic.** It’s a small thing that you can do cheaply. It was sold as a large thing that you can do cheaply.
+  - title: "And the savings plans?"
+    body: |
+      You remember, from last week, “Smaller than we thought”. That was about exactly this tick, the one with the 86 in a hundred.
+
+      It’s worth going through it slowly, for here you see how something can be true and still trick you.
+
+      After a year, 86 instead of 49. *That’s true.* But people don’t stay with a firm for ever. They leave, and when they do, the money’s paid out to them, and many of them spend it. Then they begin somewhere else, and there’s a tick there, too, and there would’ve been without the first one. And quite a few of those who hadn’t been in would’ve put themselves in later on, in the third or fourth year.
+
+      If you count all of that, then over a whole working life, not a third more’s left over. It’s **not even one per cent of income** more in the savings pot.
+
+      They’d looked at the photo after a year. *The film turned out differently.*
+
+      I’d like you to take that along as a tool. Whenever somebody shows you a success, ask: “**And after five years?**” With diets. With learning apps. With new governments. With the man who gave up smoking on the 1st. *It isn’t meant nastily.* With people, most things grow back.
+  - title: "The other way round"
+    body: |
+      And now let’s change sides. For you aren’t the only one who knows where the tick’s strongest.
+
+      You book a flight. “Yes, I’d like insurance ☑.” It was already ticked.
+      You take a free month. The card’s needed “just to check”. On the 31st day, 6,900 goes off, and from then on every month.
+      You want to refuse something. The button says, “**Yes, please!**” in large green letters. And underneath, in grey, tiny: “*No thanks, I’d rather pay full price.*”
+      You want to cancel. That’s possible “at any time”, by telephone, Mondays to Thursdays between 9 and 12.
+
+      It’s called a **dark pattern**. In 2019, some researchers had a computer go through 11,000 shopping websites. It found over **1,800** such tricks. Clocks that count down and start again when you reload the page. “*Seven people are looking at this right now!*”, which came from a random number.
+
+      In another study, people were offered a pointless extra service. With a neutral page, a few took it. With a mild trick, more than twice as many. With a brazen one, **nearly four times as many**.
+
+      Look at that number! The government’s letters: 1.4 more in a hundred. The brazen page: *nearly four times as many*.
+
+      Why does the wicked one work so much better than the good one? Because the good one sends a letter once. **The wicked one’s got you in his house.**
+  - title: "Sludge"
+    body: |
+      There’s a word for the opposite of a nudge, and it’s one of those where you know at once what’s meant: **sludge**.
+
+      A nudge makes the good thing easy. Sludge makes it tough. Mud up to the knees.
+
+      You’re entitled to money back. You only have to print out the form, attach the original receipt, have it stamped, and hand it in on the fourth floor, before eleven. They haven’t refused you anything! *They’ve only relied on Monday.*
+
+      Sometimes it’s intended. A shop advertises with “10,000 back!” and knows that only a quarter will ever send the coupon in. Sometimes nobody intends it. Somebody added a field to the form nineteen years ago because of a case that’s long forgotten, and nobody’s ever taken it out again.
+
+      And whom does it hit? You remember the 23rd. A form costs the one with an assistant nothing. It costs somebody with three jobs *an afternoon*, a bus ticket and a bit of dignity. So it falls out of the sieve that precisely those don’t get it for whom it was meant.
+
+      The best thing that a government with a nudge department could do is perhaps not to nudge at all. **It could go round with a shovel.** Count for once how many signatures you need in order to register a shop. And with each one, ask, “What’d happen if it weren’t there?”
+
+      Do that in your own life, too. *Where am I sludge for somebody else?*
+  - title: "The spoon and the plate"
+    body: |
+      A little warning story before we get to morals. It’s about a man whom nobody in this field likes to mention any more.
+
+      Brian Wansink had a laboratory at Cornell University that looked like a restaurant. He showed that people eat more off *large plates*. That from a soup bowl which was secretly filled up from below, they simply went on eating and eating. That you take more if the sweets are within reach. It was funny, it was practical, it was in every magazine. The American government made him one of the people in charge of its nutrition advice.
+
+      In 2016, he wrote a friendly blog post about a hard-working young researcher. Her data had shown nothing at first. *So he’d sent her back to the numbers again and again, until something came out.* Out of one failed study, they’d got four papers.
+
+      He’d meant it as praise! Others read it and went pale. You know why, from the third course: whoever looks in a hundred corners will find something in five, even if there’s nothing there.
+
+      They began to check. The sums didn’t add up. In the end, **more than a dozen of his papers were withdrawn**, and he had to leave the university.
+
+      Perhaps large plates do make you eat more. Some later studies say a little, others say no. *We simply know less than we did in 2015.* That’s an odd kind of progress, and it’s one all the same.
+  - title: "May they do that?"
+    body: |
+      Let’s come to the real question. Even if it works, and even if it’s meant well: **is it all right?**
+
+      The one side says: *you’re treating people like children.* Today it’s fruit, tomorrow it’s what they should think. They don’t even notice it! Whoever’s convinced me has at least talked to me. Whoever’s moved a tick has gone round me.
+
+      The other side says: *something’s got to be ticked.* You can say no at any time, it’s one click. We aren’t forbidding anything. We’re only taking care that somebody who’s thinking about something else doesn’t come off badly for it.
+
+      Thaler and Sunstein called their stance “libertarian paternalism”. It’s an ugly pair of words, and the two of them knew it. It means something like, “I’ll push you, *and I’ll leave the door open*.”
+
+      I think both sides are right about something. The first one, that a push that I can’t see isn’t an argument. The second, that “leave it all to people” is mostly a lie. They aren’t being left to themselves. *They’re being left to those who own the web page.*
+
+      You remember Odysseus? He’d asked for the rope. That was the difference. So perhaps this is the test: **if you came out and said openly what you were doing, would people nod or get angry?** “We’ve put the fruit at the front, so that you’ll eat more of it.” They nod. “We’ve made cancelling difficult, so that you’ll give up.” *They get angry.*
+  - title: "Four questions"
+    body: |
+      So that you’ve got something to hold up against the next elbow, here are four questions. I’ve borrowed them from several people and filed them down a bit.
+
+      **Whose good is it for?** Not, “Is he smiling?” Who earns something if I do nothing? With the tick for old age: mostly me. With the tick for insurance: him.
+
+      **Can I see it?** Would he put it in writing on the wall? “Here’s a trick, and it goes like this.”
+
+      **How do I get out?** Just as easily as I got in? One click in, one click out. If it’s one click in and three phone calls out, then it’s a trap with a carpet on top.
+
+      **Is something large being hidden behind it?** I’ll come to that in a moment. It’s the one that people nearly always forget.
+
+      If you get four friendly answers, *let yourself be pushed*. It’s pleasant. It saves you thinking, for things that are worth thinking about.
+
+      And if somebody comes up with, “It’s only for your own good!” without being asked, then put your hand on your purse. Real nudges mostly say nothing. They’re just a fly.
+  - title: "The large thing behind it"
+    body: |
+      In 2022, two well-known researchers, Nick Chater and George Loewenstein, wrote something unusual. Loewenstein’s one of the four with the taxis. Both had been working on nudges for years. They wrote, more or less, “**We’ve been on the wrong track.**”
+
+      Their point goes like this. People are too fat, burn too much oil, save too little, throw their rubbish into the lagoon. There are two ways of looking at that.
+
+      *It’s down to the people.* They’re weak. Let’s help them with a small push.
+      *It’s down to the rules.* Who’s allowed to sell what? What does it cost? Is there a dustbin?
+
+      And who likes the first way of looking at it best? They came upon this: **those who’d have to pay in the case of the second one**. The well-known saying “carbon footprint”, *your* footprint, was made famous by an oil company. The campaign “Keep America Beautiful”, with the man who weeps about rubbish, was paid for by firms that make throwaway bottles. “People start pollution. People can stop it.” *And we’d only been selling the bottle.*
+
+      I don’t think that nudges are therefore bad. A shorter form’s a shorter form. But if somebody puts up a pretty poster by a stinking canal, “**Please think of your canal!**”, and there isn’t a bin for two kilometres, then he’s not nudging you. *He’s explaining to you that it’s your fault.*
+  - title: "Two walls in one street"
+    body: |
+      You can tell the two views apart in any street. (I’ve made this one up out of three real ones.)
+
+      There’s an open drain. Children play next to it. People throw their rubbish in, then it floods.
+
+      *The first team* comes with paint. They paint small feet on the ground that lead to a bin. They paint a smiling fish on the wall. “The fish says thank you!” The newspaper comes. After three months, there’s a bit less rubbish. After a year, the paint’s gone, and the bin’s been stolen.
+
+      *The second team* goes to the local government and asks, “Who’s got the contract for collecting it here? When was he last here? Who signed that he’d been?” That takes fourteen months. Nobody takes a photo of it. In the end, a lorry comes on Tuesdays.
+
+      If the lorry’s coming on Tuesdays, then the feet are a good idea! They get people to use the bin, and the bin gets emptied. **Without a lorry, they’re decoration on a problem.**
+
+      So it isn’t either-or. It’s a question of the order. *First the lorry, then the fish.*
+
+      And there’s a test for it that you can do in your head. Imagine that everybody did precisely what the poster asks. Every single one of them. Would the drain be clean? If yes, then a push may be enough. If no, then somebody’s putting up posters because he doesn’t want to talk about lorries.
+  - title: "If you’re the one who’s pushing"
+    body: |
+      You’ve got people whom you’d like to help. Customers, pupils, your father with his tablets. What would be good to do, after everything that we know now?
+
+      **Take away before you add on.** The first question isn’t, “How can I motivate him?” It’s, “*What’s lying in his way?*” The tax adviser with the student grant form hadn’t said a word about how important education is. She filled in the form. Eight more in a hundred of those children had finished two years of college later on.
+
+      **The right day.** The fertiliser man came after the harvest.
+
+      **One thing.** Not seven tips. “Come on Tuesday at nine. Bring only your card.”
+
+      **A person.** A text message is all right. A voice is better.
+
+      **Then count.** Really count! Do it in one half and not in the other. If nothing comes of it, *then say so*. Most of us never do that. We send out a letter, two people ring up, and we say, “That went well!”
+
+      And with your father: a box with seven compartments, next to the kettle. If-then, on something that exists. It’s nothing new; pharmacists have been doing it for a hundred years. **Most good nudges are grandmothers’ tricks with a lot of paperwork.**
+  - title: "On yourself"
+    body: |
+      Best of all, though, push somebody who’s given you permission. *You.*
+
+      You’re the choice architect of your own flat. You put the biscuits at eye level. You were the one who left the app on the first page. You’ve got more power over the one on Monday than any government in the world, **and he doesn’t even mind**.
+
+      Go through one room today, like a stranger who’s been asked for a report. *What’s easy here? What’s difficult? What happens in here if nobody does anything?*
+
+      The sofa’s facing the television. So what do people do here? The book’s behind the vase. The guitar’s in its case, on top of the wardrobe, behind the suitcase. “I hardly ever play any more.” *Of course you don’t.* It’s four manoeuvres. Put it on a stand in the middle of the room. You’ll trip over it. That’s the point.
+
+      In the phone, too. Which messages may make a noise? Somebody ticked that for you. **All of them.** It was the default setting.
+
+      Half an hour, once. Not in order to become a better person. Just so that the ticks are standing where *you’d* have put them. For most of them were put there by somebody who doesn’t know you and who gets paid by the minute.
+  - title: "What we’ve got so far"
+    body: |
+      Whoever arranges things nudges. There’s no empty wall. The strongest elbow is what happens when you do nothing.
+
+      It works less well than people said for ten years. In the good journals it was nearly nine in a hundred, and in the drawers as well as the journals, it was one and a half. That’s still worth it for something that costs practically nothing. *But it doesn’t replace a hospital, a law or a bin.*
+
+      A tick on a list isn’t yet a life saved, and success after a year isn’t yet success.
+
+      Those who want something from you have had the same idea, and they do it harder: dark patterns that push you in, and sludge that doesn’t let you out.
+
+      So the question isn’t, “Am I being pushed?” It’s, “**Whose elbow is it, would he show it to me, how do I get out, and what’s he hiding behind it?**”
+
+      And the best use for the whole thing’s at home. *There, the architect and the visitor are the same person.* They only ought to be introduced to each other at last.
+  - title: "A fair word for Thaler"
+    body: |
+      Before we go, let me say something in favour of the man whose book is lying beside this course.
+
+      You could think, “There he is, with his Nobel Prize, and it’s 1.4 per cent.” I don’t see it like that. Up to 1980, when a government thought about people, it had only two tools: *forbid it, or make it dearer*. He put a third one next to them, a small screwdriver. Then people sold it as an electric drill. *He wasn’t quite innocent of that himself.*
+
+      But he also said something that’s remained. Before you decide something **about** people, go and have a look at how they really do it. Not how they ought to. Stand in the corridor. Watch where they get stuck.
+
+      When he signs a copy of “Nudge” for somebody, he’s supposed to write three words in it: “**Nudge for good.**” It’s a request. It’s been said to him that this was naive. He knows, for he’d seen by then what others were doing with it.
+
+      It’s like a knife. Every trick in this course can be used for the savings plan or for the insurance that nobody needs. *There’s no way of writing a book that only good people can read.* All you can do is see to it that the others have read it, too.
+
+      That’s what we’re doing here.
+  - title: "Something for the road"
+    body: |
+      Today, look for *three elbows*. One on a screen. One in a shop. One at home. It isn’t difficult; once you’ve seen it, you can’t stop.
+
+      What’s at eye level? What’s already ticked? Which button’s green? What’ll happen if I simply close my eyes?
+
+      The woman from Mushin’s got a new phone. Second hand, the big one set it up for her. Yesterday, she got a message: “*Congratulations! Your free trial of Daily Horoscope Gold has ended. 200 naira have been deducted.*” She’d never ordered any horoscope.
+
+      She showed it to him. He clicked about for a bit. “Mum, it was already ticked. You’ve got to send STOP. To this number here.”
+
+      “What does it cost?”
+
+      “**Fifty.**”
+
+      She laughed so much that Mr Salami came to see what was wrong.
+
+      At least they’d sent her a bill. Tomorrow, there’ll be somebody coming who doesn’t do that. He’s friendly, he goes to your church, he’s already got rich himself, *and he’s got a list on which there’s just one more place*. In 2016, about three million people here are said to have been on it. I’d like you to know how he works before he sits down next to you.
+plain:
+  - "There’s no arrangement without a push. What happens when you do nothing pushes the hardest."
+  - "In published studies, nudges looked large. When all the trials from two nudge units were counted, it was about 1.4 in a hundred."
+  - "A tick on a list isn’t an organ donated, and success after a year isn’t success for good."
+  - "Dark patterns and sludge use the same knowledge against you, and mostly more strongly."
+  - "Ask: whose good is it for, can I see it, how do I get out, and what large thing is hidden behind it?"
+terms:
+  - { term: "Nudge", meaning: "A small change in how a choice is laid out that steers people without forbidding anything or making it dearer." }
+  - { term: "Default", meaning: "What applies if nobody does anything." }
+  - { term: "Dark pattern", meaning: "A page or a form that’s built so that you do something that you didn’t want to." }
+  - { term: "Sludge", meaning: "Needless effort that keeps people from what they’re entitled to or want." }
+questions:
+  - { q: "Why did more people save after the form was turned round?", a: "Now whoever did nothing was in. Putting things off, habit and dislike of forms worked for saving instead of against it." }
+  - { q: "Why don’t the 99.98 per cent in Austria mean that everybody there donates organs?", a: "That’s only the list. In the hospital, the family’s still asked, and the real difference is much smaller." }
+  - { q: "Why were nudges in the journals so much larger than in the units’ own records?", a: "Failures often weren’t published. In the journals, you mainly saw what had worked." }
+  - { q: "What did Chater and Loewenstein criticise?", a: "The view of weak individuals can distract from the rules and prices that would have to be changed." }
+recall:
+  - { prompt: "Which question do you ask of every success story?", answer: "And after five years?" }
+  - { prompt: "What’s the test of whether a push is all right?", answer: "Whether people would nod or get angry if you told them openly." }

@@ -9,7 +9,7 @@ sources: [art-of-statistics-book, p-value, asa-pvalues, bohannon-chocolate, simm
 parts:
   - title: "Slim through chocolate"
     body: |
-      In 2015, it was in newspapers all over the world. “*Chocolate helps you to lose weight!*“ There’d been a real study. Real people, drawn by lot into groups. Those who’d eaten a bar of dark chocolate every day along with their diet had lost weight ten per cent faster. The result was “statistically significant”.
+      In 2015, it was in newspapers all over the world. “*Chocolate helps you to lose weight!*” There’d been a real study. Real people, drawn by lot into groups. Those who’d eaten a bar of dark chocolate every day along with their diet had lost weight ten per cent faster. The result was “statistically significant”.
 
       A few weeks later, the author wrote an article. “I fooled millions of people into thinking chocolate helps weight loss.”
 
@@ -70,12 +70,12 @@ parts:
 
       With a million people, you can prove “highly significantly” that a pill lowers blood pressure by a tenth of a point. It’s true. It’s certain. **And it doesn’t matter to anybody.** With twelve people, a pill that really saves lives may come out as “not significant”, because there were too few of them.
 
-      So whenever you read “significant”, ask at once: “*And how big is the effect?*“ It’s the question that the word’s hiding.
+      So whenever you read “significant”, ask at once: “*And how big is the effect?*” It’s the question that the word’s hiding.
   - title: "Nothing found isn’t nothing there"
     body: |
       Let’s stay with that for a moment, for it does a great deal of harm.
 
-      “The study found *no significant difference*.” In the newspaper, that becomes, “**It makes no difference.**“
+      “The study found *no significant difference*.” In the newspaper, that becomes, “**It makes no difference.**”
 
       I shone a small torch round a dark barn for three seconds and didn’t see a mouse. *So there’s no mouse in the barn.* You see what’s missing. How good was the torch? How long did I look for? Would I have seen one if there’d been one?
 
@@ -96,9 +96,9 @@ parts:
 
       He’d put his money on a coin that comes up heads in six cases out of ten. And if it hadn’t worked with the first eighteen? Then he’d have split them up into men and women. Thirty-six. Then into over and under forty…
 
-      There’s a well-known cartoon about it. Do jelly beans cause spots? No. “But I heard that it was only a certain colour!” So they test twenty colours. Purple: no. Brown: no. Pink: no… **Green: yes! p under 0.05!** The next day, it’s in the newspaper: “*Green jelly beans linked to spots! Only 5% chance of coincidence!*“
+      There’s a well-known cartoon about it. Do jelly beans cause spots? No. “But I heard that it was only a certain colour!” So they test twenty colours. Purple: no. Brown: no. Pink: no… **Green: yes! p under 0.05!** The next day, it’s in the newspaper: “*Green jelly beans linked to spots! Only 5% chance of coincidence!*”
 
-      It’s the funniest and shortest explanation of the thing that I know. So: “**How many colours did you try?**“ You’ll be asking that for the rest of your life.
+      It’s the funniest and shortest explanation of the thing that I know. So: “**How many colours did you try?**” You’ll be asking that for the rest of your life.
   - title: "Without meaning any harm"
     body: |
       You’re thinking of cheats now. But the more serious part of the story’s about *honest people*.
@@ -168,7 +168,7 @@ parts:
 
       You see that the fields differ. Where people test ideas that they’ve got good reasons for, there’s a lot that’s right. Where people test *thousands* of things at random and shout “Hooray!” at the first hit, there’s hardly anything.
 
-      So the more surprising a result is, the more you should ask for. “*A new study shows something that nobody would ever have thought!*“ There’s nearly always a reason why nobody would’ve thought it.
+      So the more surprising a result is, the more you should ask for. “*A new study shows something that nobody would ever have thought!*” There’s nearly always a reason why nobody would’ve thought it.
   - title: "How they’ve repaired it"
     body: |
       A lot has happened since then, and it’s a good story, though it gets into the newspapers less often.
@@ -243,7 +243,7 @@ parts:
 
       (But careful with meta-analyses. If you stir twenty bad soups together, you don’t get a good one.)
 
-      Then the question’s no longer, “True or false?” but, “**Which rung’s it on, and what am I planning to do with it?**“ For a cup of green tea, the bottom one’s enough for me. For an operation, I’d like to see the upper ones.
+      Then the question’s no longer, “True or false?” but, “**Which rung’s it on, and what am I planning to do with it?**” For a cup of green tea, the bottom one’s enough for me. For an operation, I’d like to see the upper ones.
   - title: "The question at the kitchen table"
     body: |
       Let’s bring it down to normal life. You’ll never calculate a p-value. But you’ll have the question every week: *has it worked, or was it luck?*

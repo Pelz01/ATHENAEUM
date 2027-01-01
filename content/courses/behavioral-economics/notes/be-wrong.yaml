@@ -1,0 +1,311 @@
+id: be-wrong
+week: 3
+day: 6
+title: "The study about honesty"
+question: "What’s left of all this if so much of it was wrong?"
+why: "In 2012, a study came out about how to make people more honest. It was in every textbook. Then somebody opened the file with the numbers and turned pale. Today you’ll hear what happened, which parts of this course have shrunk and which are standing firm, and why the critics have a point that goes much further than faked data. By the end, you’ll have a list that you can trust, and a method for the next wonderful story."
+minutes: 24
+sources: [misbehaving-book, deadlines-retraction, kahneman-underpowered, gaze-heuristic, shu-2012, shu-failed, shu-retraction, data-colada-2021, gino-w, ariely-w, many-labs, camerer-2016, osc-2015, ego-depletion-2021, gigerenzer-w, gigerenzer-bias, henrich-2010, prospect-2020, list-2003, wansink-w, replication-crisis, preregistration-w, maier-2022, homo-economicus]
+parts:
+  - title: "Sign at the top"
+    body: |
+      A firm that insures cars sends out a form. “How many miles are there on your clock?” Whoever’s driven a lot pays more. *So some people write a little less than is true.*
+
+      At the bottom, it says, “I promise that all of this is correct”, and a line for the signature.
+
+      Five researchers had an idea. At the bottom, it’s too late! You’ve already lied by then. What if you sign **at the top**? First you promise, then you fill it in. You’ve just seen your own name. You remember who you’d like to be.
+
+      They tried it out with more than 13,000 drivers. Those who’d signed at the top admitted to **over 2,400 miles more** on average.
+
+      A line, moved up by 20 centimetres! No fine, no check. It was in one of the finest journals. Governments heard about it. Tax offices moved their signature lines. It was told in lecture halls, in books, on stages.
+
+      I’d have told it to you, too. It’s got everything. It’s simple, it’s clever, it’s kind to people. It was about **honesty**.
+
+      And in the summer of 2021, three people who check up on other researchers’ numbers on their website for no money opened the file.
+  - title: "The file"
+    body: |
+      It was called “Data Colada”, and the three were called Uri Simonsohn, Leif Nelson and Joe Simmons. A few researchers who didn’t want to give their names had sent them a tip.
+
+      They looked at how many miles people had driven. If you ask thousands of drivers, you get a hill. A lot of people drive a middling amount. A few hardly at all. *A few an incredible amount.*
+
+      There wasn’t any hill. **There was a box.** Exactly as many people had driven 1,000 miles as 10,000, or 40,000. And then, at 50,000 on the dot, nobody at all.
+
+      That doesn’t happen with people. That happens when somebody tells a computer, “*Give me a random number between 0 and 50,000.*”
+
+      Then they saw something else. Half of the rows were in a different typeface. One lot in Calibri, one in Cambria. And for each driver in the one, there was a nearly identical twin in the other, *just with a small random number on top*. Somebody had doubled the file so that there’d be more of it, and had forgotten to change the font.
+
+      A study about honesty. Made-up.
+
+      A year earlier, the authors themselves had already written that they couldn’t find the effect any more in six further experiments. Now the journal withdrew the paper.
+  - title: "Who was it?"
+    body: |
+      You’ve been hearing his name for three weeks, always with a small cough before it. **Dan Ariely.** The data had come from him. He says that he got the file from the insurance company like that and that he should’ve looked more carefully. The company says that it handed over quite different numbers, and far fewer. According to him, an investigation at his university found that the numbers were false, but nothing to show that he’d known it. *Who did it hasn’t been cleared up to this day.* That somebody did it isn’t disputed by anybody, not by him either.
+
+      (In September 2026, while this course was being written, a second famous paper that he’d written with somebody else was withdrawn, a study about people who set their own deadlines. Again there were signs that the numbers had been tampered with, and again nobody’s said by whom. **You see how fresh all of this is.**)
+
+      And then came something that no novelist would’ve dared to write. In the same paper, there was *another* experiment, by another author: **Francesca Gino**, a star at Harvard, her subject was honesty as well. The three looked at that, too. And found signs in it that numbers had been moved about. And in three further papers of hers.
+
+      Two people, independently of one another. **In the same study. About honesty.**
+
+      She’s always denied it, and she sued. In 2025, Harvard took away her permanent post, something it hadn’t done to anybody for decades. In 2026, a judge decided against her.
+
+      I’m not telling you this so that you can enjoy it. It’s sad, for them and for everybody who’d worked with them. I’m telling you *who found it*. Not the police. Not the journal. Three people in the evening, at a kitchen table, with a spreadsheet and the question, “**Hm. Why isn’t that a hill?**”
+  - title: "Faking’s the small problem"
+    body: |
+      Now somebody might say, “Aha! They’re all frauds!” *That’d be the wrong lesson.* Making up numbers is rare. If that were the problem, then you’d throw out two and be done.
+
+      The large problem’s got quite ordinary people in it, honest ones, late at night.
+
+      You’ve got an idea. You ask 40 students. Nothing. You look at only the women. *Hm, there’s something there!* Or without those who took too long. Or you add twenty more. At some point, there it is. You’re delighted. You don’t think, “I’ve cheated.” You think, “**I’ve found it!**”
+
+      Then you write it down as though you’d only been looking there from the beginning. The journal wants something new and surprising. The newspaper does, too. The publisher does. And the other eleven who tried the same thing and found nothing put it in the drawer.
+
+      You know both of those: the shipwreck and the hundred corners. Nobody’s lying, and *something wrong comes out*. Like in the auction with the thousand-naira note.
+
+      In 2015, a large group repeated 100 studies from psychology. In the originals, 97 had found something. **In the repeats, it was around 36.** A year later, somebody did it with 18 experiments from *economics*: 11 of them held up. That’s better, though with only 18, it isn’t a great deal to go on.
+  - title: "The clear-out"
+    body: |
+      So let’s clear up our own house. We’ve got a course behind us. I’ve gone through it once more and made three heaps. *Here you’ve got the first of them: what’s become smaller or gone.*
+    table:
+      columns: ["What people said", "What’s left"]
+      rows:
+        - ["People want exactly twice as much for a mug", "The gap’s there, but it shrinks with practice, and people argue about why"]
+        - ["Losing hurts twice as much", "More, yes, but mostly less than double, and not always"]
+        - ["Two digits treble a price", "With guesses, the anchor’s strong; with prices, it’s a good deal weaker"]
+        - ["A decoy makes people buy the dear one", "Hardly anything with real things"]
+        - ["Too much choice paralyses", "On average nothing; it depends"]
+        - ["Poverty costs 13 IQ points", "Not secure; a few per cent in real work"]
+        - ["Taxi drivers go home when they’ve reached a sum", "Mostly not"]
+        - ["The marshmallow foretells your life", "Largely tells you about the home"]
+        - ["75,000 is enough", "Only for the unhappiest"]
+        - ["Nudges move nine in a hundred", "Rather one or two"]
+        - ["Sign at the top", "Nothing. Made up"]
+    after: |
+      That’s eleven. *Every single one was in bestsellers.* If somebody talks about them today as though nothing had happened, then he hasn’t read anything for ten years, or he’s hoping that you haven’t.
+  - title: "The second heap"
+    body: |
+      And now the good news, for there’s a lot of it. *This is what’s standing firm*, as firm as anything can be when it’s about people.
+
+      **We count from a point.** Whether something’s a loss or a gain depends on what you’re comparing it with. In 2020, a group repeated the original experiments on that from 1979 in 19 countries and 13 languages, with more than 4,000 people. *Nearly everything came out again.*
+
+      **People turn down unfair offers**, everywhere, and at a cost to themselves. What’s “unfair” depends on where you live.
+
+      **What happens when you do nothing makes a big difference** at first. How long it lasts is another question.
+
+      **Now counts extra.** From gym contracts to fertiliser.
+
+      **Most people join in if others join in.** The pot, the wallets, the punishing.
+
+      **Bubbles come about even when everybody knows the value.** It’s been repeated over and over since 1988.
+
+      **Trading a lot costs money.**
+
+      **A guess is pulled by a first number.**
+
+      And from last time: *nets, lentils, cash*. Those experiments were large, drawn by lot, and many of them have been repeated in other countries.
+
+      So the ground isn’t gone. It’s only that the glittering things on it have been swept away. And if you look at what’s left, then you’ll notice: **it’s the plainer half.** You could have learned a good deal of it from your grandmother. She only couldn’t have said how much.
+  - title: "The rule of thumb"
+    body: |
+      Can you tell beforehand which heap something will land on? Surprisingly often, you can.
+
+      In several projects, people were asked to *bet* on whether a study would hold if it was repeated. Quite ordinary researchers, sometimes even laypeople. They only got to read a short description. **They were right clearly more often than chance.** So there’s something in your stomach that knows it.
+
+      What does it notice? I’d put it like this.
+
+      *Is the push tiny and the effect huge?* A line at the top, and everybody’s honest. One word, and you walk more slowly. Be careful. In life, small causes mostly have small effects.
+
+      *Is it a lovely party story?* Then it’s been selected for that. **It got to you because it’s lovely, not because it’s true.**
+
+      *How many people?* Forty is nothing. A few hundred, well. Thousands, by lot: now I’m listening.
+
+      *Has anybody else done it?* Not a friend. Somebody who’d rather it hadn’t come out.
+
+      *Did they say beforehand what they were looking for?* That’s now possible: you put your plan on the internet with a date on it, **before** you look at the first number. It’s Odysseus’s rope for researchers. I’m especially fond of that. They’d found out that they weren’t to be trusted at two in the morning, *so they’d had themselves tied up*.
+  - title: "The tired will"
+    body: |
+      There’s an example of how large a thing can be that isn’t there.
+
+      In 1998, somebody did an experiment with radishes. Hungry students were sitting in front of warm chocolate biscuits. Some were only allowed to eat the *radishes*. After that, everybody had to do a puzzle that couldn’t be solved. Those who’d had to resist gave up much sooner.
+
+      “Willpower’s like a muscle! It gets tired!” It was called **ego depletion**. There were more than six hundred studies on it. There were books, apps, advice: “Do the hard things in the morning.” A president wore only grey and blue suits, so as not to use up his decisions.
+
+      Then in 2016, 23 laboratories did it together, by one plan. *Practically nothing.* In 2021, 36 laboratories did it again, this time with the inventor’s camp helping to plan it, with more than 3,500 people. **Practically nothing again.**
+
+      Six hundred studies.
+
+      You ask yourself how that’s possible. It’s quite easy, if six hundred good people are looking in a hundred corners, and only the ones with a find ever get to be printed.
+
+      And you do get tired in the evening! That’s true. *It isn’t about whether you’re tired.* It’s about whether there’s a tank with willpower in it that you empty by not eating a biscuit. It was a wonderful picture. **We confused the picture with the thing.** You learned in the fifth course how easily that happens.
+  - title: "The man with the frogs"
+    body: |
+      And now for a critic who cuts deeper. He says: *even if every number were right, you’d still be misreading it.*
+
+      **Gerd Gigerenzer**, from Berlin. He’s been fighting with Kahneman’s people since the 1990s, and it wasn’t always polite.
+
+      He says something like this. “You compare people with the Econ. If they don’t do what he does, you write down: mistake. *Who ever said that he’s the yardstick?* In a world in which nobody knows the odds, in which time’s short and half the information’s missing, he’d be standing there calculating till he starved. People have got simple rules. And in the real world, they’re often **better**.”
+
+      One example. How do you catch a ball? You could calculate the curve: speed, angle, wind. *Nobody does.* You look at the ball and run so that the angle of your gaze stays the same. That’s all. You’ll be there when it lands. An absurdly simple rule, and it beats the calculation.
+
+      “Ask three women first.” “Never buy on the same day.” “Don’t lend more than you could give away.” Those are rules like that. They ignore most of what you could know. *That’s their strength.*
+
+      And he says: if you explain something to people properly, a lot of the “mistakes” disappear. Say, “10 of 1,000 women” instead of “1 per cent”, and even doctors can suddenly calculate. **So was the mistake in the head, or on the sheet of paper?**
+  - title: "Both of them"
+    body: |
+      Who’s right?
+
+      I’ve noticed something about it, over the whole of these three weeks. Go back in your mind. With nearly every “mistake”, there was a moment at which I said, “But in *this* world, it’s sensible.” The mug: in the village, whoever gives things away too easily doesn’t last long. The envelope: a wall for the 28th. The maize. The crayons. The folded arms. The lump sum at the betting shop.
+
+      That’s Gigerenzer. *The head isn’t broken. It was built for another street.*
+
+      And the other half: the street that you’re living in *today* has got green buttons in it. It’s got 48 instalments, reels without an end, a page with a clock running down. In that street, the old rules really do lead you to the cliff. **And somebody put the cliff there on purpose.**
+
+      That’s Kahneman and Thaler.
+
+      If you put the two together, then you no longer ask, “Is it a mistake, or is it clever?” You ask, “**What’s it a good answer to? And is that what’s being asked here just now?**”
+
+      It’s the most useful question that I’ve got for you, in this whole course. It works with yourself. It works with your mother and her full freezer. *It works especially well with people about whom you’d just wanted to say that they’re stupid.*
+  - title: "The other cousin"
+    body: |
+      There’s something that belongs here and that hardly anybody says out loud. If a finding falls, who notices?
+
+      The first one, “Sign at the top!”, was in every newspaper. The second one, “It isn’t true”, was on page fourteen, if it was there at all. *Whoever read the first one doesn’t know about the second.* He’s still telling it today. He isn’t lying. Nobody rang him up.
+
+      It’s just like a rumour in the street. “Have you heard about Bola?” That goes round in an evening. “It wasn’t Bola at all, it was somebody else of the same name.” **That one gets stuck at the second house.** It isn’t interesting. There’s nobody to laugh at.
+
+      So bad news about a good story always arrives late, and it arrives on foot. If you’ve got a favourite fact, something that you like telling at parties, then it’s worth going to look every couple of years. *Is it still alive?* It takes three minutes. You type in the name and “replication”.
+
+      I did that with everything here. Eleven times, I had to swallow. The one with the jam hurt me the most. I’d have so liked to tell you that one straight.
+
+      And do you know what’s odd? The lesson got better because of it each time. A story with a crack in it’s more interesting than one without. **You can look inside.**
+  - title: "Who was asked?"
+    body: |
+      There’s a third objection, and in this one, you’re a witness.
+
+      In 2010, three researchers from Canada, among them Joseph Henrich (the one with the Machiguenga), counted up who it actually is that’s behind “People are…”. In the leading psychology journals, **96 per cent** of the people studied came from the West. Most of them were students. *Two-thirds of the American ones were even students of psychology*, who had to take part to get their credits.
+
+      They invented a name for them: **WEIRD**. Western, educated, industrialised, rich, democratic. And with quite a number of tests, it turned out that they weren’t the average person at all. They were the odd ones out.
+
+      It’s as though somebody wanted to know how animals live, and had only ever looked at penguins.
+
+      In this course, I did what I could. Kenya, Uganda, India, Malawi, Indonesia, the Philippines, the Hadza, the Machiguenga. But you’ll have noticed how often I had to say, “Nobody’s looked at how it is in Lagos.” *I didn’t write that out of politeness.* That’s a hole the size of a continent.
+
+      Who’s going to fill it? Not somebody from Boston with a week’s holiday. **Somebody who knows how an ajo works because his mother was in one.** All you need for it is a question, twenty people, chance, and an exercise book. You’ve seen how they did it. It isn’t magic.
+  - title: "Why do we believe it so gladly?"
+    body: |
+      One more question, about us. *Why did we swallow all of that?* Eleven stories! For years!
+
+      I think it’s because they flatter us in a funny way.
+
+      “People are predictably irrational.” How do you hear a sentence like that? You nod. You think of your brother-in-law. *You never think of yourself.* You’re the one who’s reading the book.
+
+      And then there’s the hope in it. **A trick!** Sign at the top, a smaller plate, one word in the right place, and the world will be better, with no quarrel, without its costing anything, without anybody having to give up anything. That’s the lottery ticket for educated people. *You’re allowed to dream till Saturday.*
+
+      And a third thing. It’s so much nicer to talk about mistakes in heads than about wages. If the poor are poor because their brains get tired, then all they need is an app. If they’re poor because somebody’s paying them too little, then it gets unpleasant at the table.
+
+      You had that on Monday, with the canal.
+
+      So take a small step back with every finding that you like at once. Not because it’s wrong. Because **you like it**. That’s the moment at which nobody’s checking. *With stories that annoy you, you’ve got the receipts out in three seconds.*
+  - title: "And me?"
+    body: |
+      Then you’re bound to ask, “And how do I know that *you’re* right?”
+
+      You don’t. That’s a good question, and you shouldn’t stop asking it.
+
+      I can tell you how it was made. Everything here’s been written by a machine that’s read a great deal and has never haggled over a tomato. For the numbers, it looked things up, and the sources are at the end of each lesson. You can click on them. *Sometimes there were two different figures, and then I told you so.* Where I didn’t find anything, I tried to say that, too. The people from Mushin don’t exist. I needed somebody who’d be sitting on the step in the evening.
+
+      But in twenty-one lessons, there’s going to be something in it that’s wrong. I don’t know what. If I did, I’d have taken it out. And some of what’s in the second heap today will be lying in the first one in ten years.
+
+      So don’t treat this like scripture. Treat it like a map that a stranger’s drawn for you at the roadside. *He took trouble over it. He’s never been to your street.* If the map says “bridge”, and you’re standing at the water, **then believe the water**.
+
+      And then draw it in. That’s how maps got better.
+  - title: "What do I do on Monday with a “perhaps”?"
+    body: |
+      Now somebody’s sitting there who sells tomatoes, and says, “All well and good. Smaller, larger, perhaps, it depends. *I’ve got to put up a price tomorrow morning.*”
+
+      He’s right. You can’t live by waiting until the receipts are in. So here’s a way that works for most things.
+
+      **Ask what it costs if it’s wrong.** The box with the 31 squares: if it does nothing, then you’ve wasted a piece of cardboard. Do it! Tie up all your savings for three years because a study says so? *Then I’d like to see four studies.*
+
+      **Try it on a small scale.** You’ve got something that no professor in Boston’s got: your own stall. Two weeks with the price like this, two weeks like that. Write down what’s left in the evening. That isn’t proof, for perhaps it rained in the second fortnight. *But it’s your street.*
+
+      **And decide beforehand what would convince you.** “If fewer than ten more go, I’ll stop it.” Say it to somebody. Otherwise, you’ll stand there afterwards, looking at the figures, and somehow they’ll be good. You know now how that works. You’ve got it in you, too.
+
+      A finding from a book isn’t an instruction. It’s a *suggestion about what you could try next*. If you take it like that, then even a wrong one can’t do you much harm. It cost you two weeks and a bit of chalk.
+  - title: "What an apology looks like"
+    body: |
+      There’s something that I’d like to end the uncomfortable part with, for it does one good.
+
+      You remember Kahneman, how he rang up the young man with the app. That wasn’t the first time. In his famous book from 2011, there’s a chapter about how one word can change people: whoever reads “Florida” and “wrinkle” walks more slowly afterwards. He’d written, “*You’ve got no choice but to accept it.*”
+
+      Then it began to totter. In 2017, some people on a blog did the sums on that chapter. It was made of studies that were far too small.
+
+      Kahneman replied. Underneath, in the comments, like anybody else. He wrote, more or less: **“I placed too much faith in underpowered studies.”** And he pointed out the best bit himself: that he and Tversky had written a paper back in 1971 about how researchers trust small samples too much. *He’d warned everybody about just this mistake and then made it himself.*
+
+      He was 82, he had the Nobel Prize, he could’ve said nothing.
+
+      I know of hardly any better sentence in this field. Not because he’d been wrong. Because of how it sounds. No “but”. No “at the time, you couldn’t have known”. You can practise it. “**I believed that too quickly.**” It’s got five words, and it doesn’t hurt nearly as much as you’d think. *Afterwards, you’ve got a lighter bag.*
+  - title: "The scale in the corner"
+    body: |
+      You could say, “So it was all just a fashion. In twenty years, we’ll laugh about it.”
+
+      I don’t believe that. Think of what there was *before*. There was the Econ, and nobody laughed at him. He was in all of the models. Pensions, banks, taxes were built for him. If people didn’t behave like that, then they were “noise”. In the 1970s, a young man by the name of Thaler stood at the blackboard with a list, more or less “Things that people do and shouldn’t”. Hardly anybody in his field thought that anything would come of it.
+
+      Today, you can say in every ministry, “But people won’t fill that form in.” *And you’re not laughed at.* Economists go to villages and draw lots. When somebody’s got a wonderful idea, there’s nearly always somebody sitting at the back who asks, “Has that been tested?”
+
+      And now somebody even goes and checks the checkers. That isn’t the collapse of this field. **It’s the field.** It turned its own torch on itself and got a fright and tidied up. Astrology’s never withdrawn a paper.
+
+      If you’d like to know if you can trust something, a science, a church, a firm, a friend, then don’t look at whether it makes mistakes. *Look at what happens to the one who points them out.* Is he thrown out? Or does somebody come and say, “Show me. Where exactly?”
+  - title: "What we’ve got so far"
+    body: |
+      A study about honesty was made up. It came to light because somebody asked why a box wasn’t a hill.
+
+      Faking’s rare. What’s common is honest people who look in many corners and only talk about what they found. That’s how eleven lovely stories in this course came to shrink or vanish.
+
+      A good deal’s standing firm. We count from a point. We fold our arms. We put off. We join in if others do. Our prices go mad now and again. *It’s the plainer half, and you can build on it.*
+
+      You can often smell the difference: tiny push, huge effect, wonderful to tell. Then wait for the second kitchen.
+
+      Gigerenzer reminds us that a rule isn’t a mistake only because it isn’t a calculation. Henrich reminds us that “people” was mostly a student in Boston. **Both of them mean you.**
+
+      And the one question that’s left over from it all: *what’s that a good answer to, and is it what’s being asked here?*
+
+      You started three weeks ago with a clean picture of the Econ and the odd people. I’m sorry that it’s got untidy. It’s only that it looks more like your street now.
+  - title: "Something for the road"
+    body: |
+      Which of the stories from this course have you already told somebody? *Perhaps the one with the jam. Perhaps the one with the fine.* If it was one from the first heap, then tell him today, “You know, about that… it isn’t quite right after all.” Watch his face. Most people are astonished, and then they like you a little more.
+
+      The woman from Mushin had told Iya Risi about the study with the signature. Somebody from her church, who works at an insurance company, had been so taken with it. “They’ve moved the line up to the top!”
+
+      Yesterday, the big one read out to her on his phone how it had turned out.
+
+      She was silent for a while. “So somebody told a lie about how you stop people telling lies.”
+
+      “Yes.”
+
+      “And who noticed?”
+
+      “Three people. At home. *They did the sums again.*”
+
+      She nodded slowly, and then she got the blue card out of the drawer, Iya Risi’s with the little boxes, and counted them, one after another, with her finger. Not because she didn’t trust her. “**She likes it when I count**”, she said.
+
+      Tomorrow’s the last lesson. We’ll do nothing new. *We’ll take one evening, one purse and one person*, and look at everything once more that’s standing round the table when she takes out a thousand naira.
+plain:
+  - "A famous study about signing at the top was withdrawn because its data had been made up. Three volunteers found that out."
+  - "The larger problem’s ordinary: people look in many corners, and mostly only finds get printed. That’s why many effects shrink when they’re repeated."
+  - "What’s held up best: comparing with a point, refusing unfair offers, putting things off, joining in when others do, and bubbles."
+  - "Gigerenzer reminds us that simple rules are often clever, and that many a mistake lies in how the question’s put."
+  - "Most studies looked at Western students. For many places, including Lagos, there’s simply a gap."
+terms:
+  - { term: "Replication", meaning: "Doing a study again to see if the same thing comes out." }
+  - { term: "Preregistration", meaning: "Writing down publicly, before you’ve seen any data, what you’re going to test and how." }
+  - { term: "WEIRD", meaning: "Western, educated, industrialised, rich, democratic: the group from which most of the people in studies come." }
+  - { term: "Rule of thumb", meaning: "A simple rule that leaves out a lot of information and still often works well." }
+questions:
+  - { q: "How did people notice that the car data was made up?", a: "The miles weren’t spread like a hill but quite evenly up to 50,000, as if from a random generator. And half of it was a slightly altered copy." }
+  - { q: "Why can honest researchers produce wrong findings?", a: "They look in many places and report what they found. What found nothing stays in the drawer." }
+  - { q: "What does Gigerenzer have against the word “mistake”?", a: "It measures people against the Econ. In an uncertain world, simple rules are often better than calculating." }
+  - { q: "What does WEIRD mean for this course?", a: "Many findings come from a small, unusual group. Whether they’re true in Lagos would have to be looked at there." }
+recall:
+  - { prompt: "What do you ask instead of “is that stupid”?", answer: "What’s it a good answer to, and is that what’s being asked here?" }
+  - { prompt: "How do you see if you can trust something?", answer: "By what happens to somebody who points out a mistake." }

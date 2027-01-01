@@ -1,0 +1,312 @@
+id: be-accounts
+week: 1
+day: 3
+title: "Four envelopes"
+question: "Is all the money in your house the same money?"
+why: "Any economist will tell you that a naira’s a naira. Your kitchen shelf says otherwise. Today you’ll see why people drive across town to save on one thing and not on another, why some money may not be used for a wedding, and when putting money into little boxes is silly, and when it’s the cleverest thing that you can do."
+minutes: 24
+sources: [misbehaving-book, mental-accounting-w, thaler-1985, thaler-1999, tversky-kahneman-1981, hastings-shapiro, winter-fuel, dupas-robinson-2013, zelizer, house-money, credit-card-pay, sunk-w]
+parts:
+  - title: "The shelf"
+    body: |
+      On a shelf in a kitchen in Mushin, there are four envelopes. They’ve been used so often that the paper’s gone soft. On them it says, in blue biro: **Rent. School. Food. Church.**
+
+      On the day when the money comes, she sits down at the table and shares it out. She doesn’t need a pen for that. It takes four minutes.
+
+      Today’s the 23rd. The food envelope’s empty. In the school one, there are 40,000 naira.
+
+      She borrows 5,000 from the woman next door. She’ll give it back on the 30th, with a bit on top, as you do.
+
+      An economist’s sitting on the kitchen chair. He’s an Econ, you know him. He looks at the shelf, he looks at her. “I don’t understand”, he says. “You’ve *got* 40,000 naira. Why are you borrowing any?”
+
+      “That’s for school.”
+
+      “But money doesn’t know what it’s for!”
+
+      “No”, she says. “**But I do.**”
+
+      Who’s right? I’ll tell you now that it isn’t a trick question, and that the answer isn’t “her, of course”, either. It’ll take us the whole lesson.
+  - title: "A naira’s a naira"
+    body: |
+      What the Econ means has got a rather ugly name: money’s **fungible**. It means that you can swap any piece of it for any other. The note from your aunt buys just as much as the note from your boss. A note that you’ve found doesn’t look any different from one that you’ve sweated for.
+
+      If that’s so, then there’s really only *one* pot. Everything goes in at the top, and everything comes out at the bottom. When you’re deciding if you should buy something, there’s only a single question: “Is it worth more to me than anything else that I could do with it?” Where the money’s come from doesn’t matter. What’s written on it doesn’t matter.
+
+      It’s logical. And hardly anybody on earth lives like that.
+
+      Thaler had a name for what we do instead: **mental accounting**. In our heads, we run a little firm with lots of accounts. “Holiday”. “Emergencies”. “Money that I’ve won”. “Money that nobody must know about”. Every account’s got its own rules, and moving something from one to another needs a permit.
+
+      We don’t notice that we’re doing it. But you can make it visible with a few questions. They’re among the prettiest that’ve ever been asked, and most of them come from our two walkers in Jerusalem.
+  - title: "The lost ticket"
+    body: |
+      Imagine that you’re going to a concert. A ticket costs 10,000. You’ve already bought yours. At the entrance, you put your hand in your bag. *It’s gone.* You’ve lost it. There are still some left at the box office. Do you buy another one?
+
+      Think for a moment. Then the second one.
+
+      Imagine that you’re going to a concert. A ticket costs 10,000. You haven’t bought yours yet, you want to get it at the entrance. On the way there, you notice that you’ve lost a 10,000 note. *It’s gone.* You’ve still got enough. Do you buy a ticket?
+
+      When Kahneman and Tversky put it to people, **only 46 out of 100** in the first story would’ve bought another. In the second, it was **88 out of 100**.
+
+      But in both of them, you’re standing at the same door, 10,000 poorer, and you can hear them tuning up inside!
+
+      What’s the difference? In the first, the ticket was in the account “concert”. If you buy another, then the concert’s cost 20,000. *That’s too much for a concert.* In the second, the note was in the account “general bad luck”. The concert’s innocent. It costs 10,000, just like before.
+
+      Nothing about the world is different. **Only the drawer that you threw the loss into.**
+  - title: "Twenty minutes for five dollars"
+    body: |
+      Another one. You want to buy a jacket for 125 dollars and a calculator for 15. The seller whispers to you, “The calculator’s on sale for 10 dollars today at our other branch. It’s twenty minutes by car.” Do you drive there?
+
+      About **two out of three** said yes.
+
+      Now the other way round. The *jacket* costs 15, and the *calculator* costs 125. The seller whispers, “The calculator’s 120 dollars at the other branch.” Do you drive there?
+
+      Now it was **not even one out of three**.
+
+      But look at it! In both cases, you’re buying the same two things for 140 dollars. In both cases, you drive for twenty minutes, and in both cases you save five dollars. “Are twenty minutes of my time worth five dollars to me?” There’s only one answer to that.
+
+      Only we don’t ask that. We ask, “*Is that a lot off?*” Five off fifteen, hey, that’s a third! Five off a hundred and twenty-five, for that I won’t even put my shoes on.
+
+      You know that from yesterday: away from the point, each step counts for less.
+
+      You see it in ourselves at its best when it’s a matter of large things. Somebody’ll haggle for ten minutes over 200 naira for tomatoes. In the afternoon, he buys land, and when the agent says, “Plus 50,000 for the paperwork”, *he just nods*.
+  - title: "The beer on the beach"
+    body: |
+      You’re lying on the beach. It’s hot. Your friend gets up. “I’m going to fetch us something cold to drink. There’s only **the big hotel** over there. It might be dear. What’s the most that I should pay?”
+
+      And the other half of the people got the same story with one difference. It said, “There’s only **the little kiosk** over there.”
+
+      It’s the same bottle. You’ll be drinking it here on the sand. You won’t see the hotel at all. And yet, the people would’ve paid nearly twice as much if it came from the hotel: 2.65 dollars as against 1.50. That was in the 1980s.
+
+      “At the hotel, that’s what it costs. But I’m not having that from a kiosk!”
+
+      Thaler drew something from it that you’ll never be able to unsee. When we buy, we don’t get one pleasure but **two**. The first’s the thing itself: *the cold drink*. The second’s **the deal**: *have I paid less than I ought to have?*
+
+      The second can be bigger than the first. It’s the reason why there are things hanging in your wardrobe that you’ve never worn. *You didn’t buy a blouse. You bought seventy per cent off.*
+
+      And it can spoil the first one for you. You’re dying of thirst, the water’s cold, you’ve got the money. And you put it back, because “at home, that costs half”. You go thirsty out of a sense of justice.
+  - title: "The money that’s fallen from the sky"
+    body: |
+      A man goes into a casino with 100 dollars. After an hour, he’s got 300. And now he starts to play like a madman. He says, “It’s all right, *I’m playing with their money.*”
+
+      It isn’t their money. He could put it in his pocket and go home. It’d pay the rent just as well as any other. But he’s got it in two pockets, the left one with “mine”, the right one with “won”. And the right one’s got holes in it.
+
+      People at casinos call that “the house’s money”, and Thaler and a colleague showed it in experiments: whoever’s just won takes risks with the winnings that he’d never take with his own.
+
+      You don’t need any casino for that. What happens to a thousand naira that you find in an old pair of jeans? *It’s gone by the evening.* And you’ve got something nice for it. What happens to a thousand naira from your salary? It turns into rice.
+
+      Tax refund, birthday money, a bonus, thirteenth month. All of it’s just as much yours as your wages. But it’s come in through another door, so it goes out through another, too.
+
+      And there’s a dark side to that. An inheritance. A sudden payment for land that’s been sold. A footballer at nineteen. **The bigger the miracle, the less it feels like money.** By the time that it does, it’s mostly over.
+  - title: "Salary, or the same thing in bits"
+    body: |
+      Here’s one from ordinary life. Two men earn the same in a year: 2.4 million naira.
+
+      One gets 200,000 every month. The other gets 150,000 every month, and in December there are 600,000 on top.
+
+      *It’s the same money.* Who’s got more left at the end of the year?
+
+      An Econ would say: the first one, if anything, for he’s got it sooner. In reality, it’s often the second. What comes every month moves into the account “for living”, and there it finds something to live on. The rent grows a little, the data grows a little, there’s meat a little more often. The 600,000 come *all at once*. They’re too large for “living”. They get an account of their own: the land, the roof, the generator, the brother’s fees.
+
+      So you can see that it isn’t only the origin that decides which drawer it goes into, but the **size**. Small change gets eaten. A lump gets built.
+
+      That’s one of the reasons why women in the market pay someone to come by every day and take 500 naira off them. In a month, they’ll get it back, less one day’s money. *They’re paying for it to become a lump.* Next week we’ll look at that more closely, for it’s one of the cleverest things that I know.
+
+      And it’s one of the reasons why a pay rise is gone after three months, and nobody can say where to. **It never arrived anywhere. It only made the river a little wider.**
+  - title: "Money that you mustn’t use"
+    body: |
+      Now let’s leave America, where somebody’s found it out, and go to a place where it was never a secret.
+
+      On the Kenyan shore of Lake Victoria live the Luo. In the 1980s, a researcher called Parker Shipton lived with them and noticed that people there talk about something that they call “**bitter money**”.
+
+      Money’s bitter if it’s come in the wrong way. From selling *land*, for the ancestors are buried there. From selling *tobacco* or *cannabis*. From *gold* that somebody’s simply found. From selling a homestead’s *rooster*. Stolen money, of course. And won money.
+
+      You can use it. You can buy sugar with it. **But woe betide you if you use it for cattle for a bride.** Then the wife will fall ill, the cattle will die, the family will go under. Bitter money mustn’t touch anything that’s alive and is supposed to grow. There were ceremonies to clean it.
+
+      You can say, “Superstition.” Look more closely. The land belongs to everyone, to the dead as well and to those who haven’t been born yet. If one man sells it and gets himself a wife with it, then *he’s turned something of everybody’s into something of his own*. The curse says, “That’s not on.” It’s a very effective bit of family law without any court.
+
+      The Econ would’ve said, “But it’s the same shillings.” They’d have answered, “That’s just the problem.”
+  - title: "All over the world"
+    body: |
+      That isn’t something African that has no equal elsewhere. Do you think that Europeans and Americans are any more sensible about it?
+
+      The sociologist Viviana Zelizer looked at what American families did with money a hundred years ago. They had tins and jars and stockings. *Pin money*, that was the wife’s. *Blood money* you were given if somebody had died in an accident, and many a mother couldn’t bring herself to spend it. A waiter got his wages from the boss and his tips from the guests, and the two went to different places.
+
+      And today? Somebody gives you 50,000 for your wedding. You wouldn’t dare to say, “I paid the electricity bill with it.” Try giving your mother-in-law the cash value of her present. *It’d even be more practical for her!*
+
+      Would you take money from a friend for having helped him to move? No, but you’d take a meal. It’s worth just as much.
+
+      Money’s supposed to be the great leveller, the thing that makes everything comparable. And then people come along and stick labels on it again, straight away, everywhere, like mothers putting names in school clothes. **We can’t bear for it to be simply money.** It’s got to have come from somebody and be going somewhere.
+  - title: "When petrol gets cheap"
+    body: |
+      “All right”, says the Econ. “At home, with the jars, for my part. But when it’s a matter of real spending, people get sensible.”
+
+      In 2008, something handy for researchers happened in America. The price of petrol halved within a few months. A family that had been spending so-and-so much on it suddenly had a good bit left over every month.
+
+      What would you do with it? There’s a leaking roof. There are debts. There’s the dentist. *Put it in the pot, and take whatever’s most urgent.*
+
+      Two economists had the receipts of many thousands of households. And they saw: people were filling up with **better petrol**. Premium. For the same old car, which didn’t care.
+
+      It didn’t only happen a bit more, but many times more than you’d expect if they’d simply been a little richer. At the same time, the crisis was in full swing, a lot of people had *less* than before! But the envelope “petrol” had got something left in it. So it was spent on petrol.
+
+      It’s like a department in an office in December. “We’ve still got 200,000 in the budget for paper!” *So paper gets bought.* There’s rain coming through the roof onto it.
+  - title: "What it says on the envelope"
+    body: |
+      If labels are so strong, then you can also do something with them.
+
+      In Britain, old people get a payment every winter. It’s simply *money*. It goes into the account, and nobody checks what it’s used for. But it’s got a name: **Winter Fuel Payment**.
+
+      Researchers looked at what happened to it. If somebody gets a hundred pounds more a year from anywhere, then he spends about three of them on heating. *But of this money, nearly half went on heating.* Just because of the name! Others got to a smaller number later with another calculation, but the direction’s clear.
+
+      In Kenya, two researchers did something that hardly cost anything. Many people there can’t manage to put anything aside for medicines and mosquito nets. Some were given a **metal box** with a lock. *That was all.* You can put money in it. You can take it out again at any time.
+
+      After a year, they were spending around **two-thirds more** on staying healthy.
+
+      Why? You could’ve used any tin for that. They explained it like this, “If it’s in the box, *it’s put away*. When my cousin comes and asks if I’ve got something, then I can say no.” It wasn’t a lie. The money wasn’t “there”. It was in the box.
+
+      So the box didn’t hold the money. **It held the reason.**
+  - title: "When there’s a second lock on it"
+    body: |
+      It got even more interesting. In the same study, others got a box as well, only the researchers kept the key. You could put something in it. But to get at it, you had to be ill or need a net. Then you could ring them, and they’d come and open it.
+
+      You’d think that’d be even better. *Even safer!*
+
+      It wasn’t. Those boxes did much less. Why? “What if I need it for something else? If the roof goes?” People didn’t dare to put much in. **A lock that you can’t open yourself makes you careful about what you put in.**
+
+      And there was something that worked better than any box: *a group*. People who already put money into a pot together every week, the way you do with ajo and esusu, put in a bit more for health, and they all watched. There the effect was very large.
+
+      So there are three stages. A label. A box. People who ask.
+
+      You can remember that when somebody sells you an app. The label can do a surprising amount. The lock can do less than you’d think. And whoever knows your name and will ask on Friday can do the most. We’ll come back to that next week, when it’s about how to tie yourself to a mast.
+  - title: "So who was right?"
+    body: |
+      Let’s go back to the kitchen in Mushin.
+
+      The Econ says, “You’re paying interest on 5,000 naira, though 40,000 are lying next to it. That costs you 500 naira. For *nothing*.”
+
+      He’s right! It’s a mistake in the sum, and with some people, it isn’t a small one. Somebody’s got 300,000 in the account “for the house” and at the same time 200,000 of debts on an app at an outrageous rate of interest per month. That isn’t a cute quirk. *It’s burning money.* If you take anything practical from this lesson, then let it be this: put the savings and the debts next to each other once, on the same table.
+
+      And now she says, “If I take it out of there *once*, then I’ll take it out of there again. And in January, there’ll be 6,000 in it, and I’ll be standing in front of the headmaster. The 500 naira aren’t interest. **They’re what it costs me that this envelope stays shut.**”
+
+      She’s right as well. She knows somebody whom the Econ doesn’t know: *herself, on the 28th, when the little one’s crying.*
+
+      An Econ doesn’t need envelopes. He’s got no 28th.
+
+      So the envelopes aren’t an error in reasoning. They’re a **tool**, and it’s got a price. The question isn’t, “Is it logical?” The question is, “What does this wall cost me, and what does it hold back?”
+  - title: "Plastic doesn’t hurt"
+    body: |
+      And then somebody invented something that goes round all of the envelopes.
+
+      When you pay with notes, you see them go. You count them out. You’re holding the money, the other one’s holding the bread, and for a second, *you’re holding both and have to let go of one*. After yesterday, you know what that is.
+
+      With a card, that’s gone. You hold something up to something, and it goes “beep”. The bread stays, and *so does the card*.
+
+      At a university in Boston, tickets to a sold-out basketball match were auctioned off. Half of the people were told that they’d have to pay in cash, the other half by card. The card half offered roughly **twice as much**. Whether it’s always that much, I doubt. It was a small study with special tickets. But the direction’s been found many times over.
+
+      It isn’t just the card. It’s *everything that puts a gap between having and paying*. A bus card that you’ve loaded. Chips in the casino: they’re not there to make counting easier. “Buy now, pay in four instalments.” Data that you bought on Sunday and that seems free of charge on Wednesday. Coins in a game that’ve got funny names, so that you can’t work out what they cost.
+
+      **The further the hand is from the note, the lighter it gets.** And the envelopes need the hand.
+  - title: "Who’s drawing up your accounts?"
+    body: |
+      You’ve probably noticed something in the meantime. If accounts are in the head, then somebody else can open some there.
+
+      “*That’s only 300 naira a day!*” Less than a sachet of water and a boli. Nobody says “109,500 a year”, for that’d come out of a very different envelope. He’s moved it from “large purchases” to “small change”.
+
+      “*Buy this phone, and the case is free.*” There’s no account for “case”. Now you’ve opened one.
+
+      “*Treat yourself!*” That’s a request for a transfer from “household” to “me, at last”.
+
+      “*It’s an investment.*” The most expensive sentence in the language. It moves a pair of shoes from “spending” to “savings”. Some things really are one. A sewing machine is. *Ask when it’ll pay back, and what it’ll pay back with.*
+
+      “*It’s for the children.*” With that, you can pick any lock.
+
+      You don’t have to be suspicious of everybody. It’s enough to put one small question in between. **“Which envelope does he want me to take this from? And which one would I have taken it from?”**
+
+      If they aren’t the same, then there’s somebody working in your office who isn’t employed by you.
+  - title: "The big one"
+    body: |
+      There’s one account that hardly anybody keeps, although it’d be the most important one: **time**.
+
+      You spend an hour in a queue to save 300 naira. In the evening, you spend two hours watching something that you don’t even like. You take three hours over something that the boy next door would do for 1,500, and you say proudly, “I’ve saved 1,500!”
+
+      No reproach. If you don’t have the 1,500, then it’s right. If you *enjoy* it, then it’s not a cost at all. But most people have never compared the two, because money and time are in separate cupboards, on separate floors.
+
+      The oddest case is the drive for something cheaper. Twenty minutes there, twenty minutes back, 800 naira of petrol, and you’ve saved 1,000. *You feel like the winner.*
+
+      You could say, “My hour’s worth so-and-so much.” Economists love that. I’d be careful with it, for soon you’ll be calculating what it costs you to play with your daughter. It’s enough if you now and then look into the other cupboard. **There’s a pot there that gets smaller every day, and no payday fills it up again.**
+  - title: "The other person’s accounts"
+    body: |
+      There’s one more thing, and it causes quarrels in most homes. *You don’t have the same envelopes.*
+
+      He’s bought a new amplifier for 80,000. She’s speechless. “We need a fridge!”
+
+      “But that was from the job for the wedding”, he says. For him, that’s an account of its own: extra work, extra money, extra fun. For her, there’s only one pot, and there’s a hole in it as large as an amplifier.
+
+      Three weeks later, she sends her sister 50,000. He’s speechless. “We need a fridge!” “But that’s *family*”, she says. For her, that isn’t spending at all. It’s like rent.
+
+      Each of them thinks that the other’s throwing money away. **Neither has seen that they’re keeping different books.** You can shout for hours about the amplifier without ever getting there, since it isn’t about the amplifier.
+
+      It helps to ask, before it’s gone, “What drawer’s that in for you?” It sounds odd. But then he may say, “In the one for things that keep me from going mad.” And she can say, “I need one like that as well.”
+
+      You could go one step further and draw them up together: one for the house, one for him, one for her, and about the last two *nobody has to explain anything*. I’ve read that advice in a dozen different places. I suppose that it’s because it saves so many fridges.
+  - title: "How to do it well"
+    body: |
+      If you’re running accounts in your head in any case, then run them well. Here’s what follows from all of this.
+
+      **Few, and with names that mean something.** “Savings” is weak. “Adaeze’s school fees” is strong. You don’t steal from Adaeze.
+
+      **Write the name on it before the money comes.** On the day, it’s got a thousand uncles.
+
+      **Surprise money gets a rule beforehand.** For example, “A third for fun, the rest where it belongs.” If you decide only when it’s there, then it’ll already be wearing jeans.
+
+      **Keep one envelope called “emergencies”.** Otherwise, each emergency will open one of the others, and then you know that they *can* be opened.
+
+      **Look at all of them together once a month.** Savings next to debts. That’s the Econ’s half hour. Give him a chair and a glass of water, for he’s good at that. After that, he can go again.
+
+      **And one with holes.** One that you may empty without explaining yourself. People who’ve got no such envelope end up getting it out of the others.
+
+      It’s not financial advice. I don’t know your shelf. *It’s only what you see when you look at many shelves.*
+  - title: "What we’ve got so far"
+    body: |
+      Money’s the same everywhere. **In people’s heads, it never is.** It’s got an origin, a name and a drawer.
+
+      Whoever loses a ticket enters it under “concert”. Whoever loses a note enters it under “life”. That’s why the one goes home, and the other goes in.
+
+      We look at how much we save *in relation to the price*, and not at how much it is. So we drive across town for small things and nod through the large ones.
+
+      Every purchase has two pleasures: the thing and the deal. It’s the second one that fills the wardrobes.
+
+      Luo families on the lake and Americans with jam jars do the same thing. They don’t let all money do everything.
+
+      And the walls have a price and a use. They cost interest when debts are lying next to them. They protect you when you’re in the habit of climbing over things on the 28th. *Whoever laughs at the envelopes has never been short on the 23rd.*
+
+      If you’ve got only one sentence left over for somebody today: “Is it really too expensive for me, **or is only this envelope empty?**”
+  - title: "Something for the road"
+    body: |
+      Keep a small eye open today for the accounts. When you say “I can’t afford that”, which one do you mean? When you say “Ah, come on!”, which one’s paying?
+
+      And if some money should come to you today that you weren’t counting on, a bit of change, an old debt that somebody’s paid back, a note in a jacket: *watch what it wants to be*. It’ll have its own ideas straight away.
+
+      That evening, the woman in Mushin puts the 5,000 from next door into the food envelope. She takes 2,000 out of it for tomatoes and oil. And then, before she turns out the light, she looks for a moment into the one with “School” on it. *It’s all there.* She doesn’t count it. She just looks.
+
+      That was worth 500 naira.
+
+      Tomorrow, we’ll go shopping with it. A man will name a price, and you’ll say, “What? Half!” You’ll haggle for a quarter of an hour and be pleased. And all of that time, you won’t notice that the number that did it was the *first* one.
+plain:
+  - "In our heads, money’s sorted into accounts, by where it’s come from and what it’s for. That’s called mental accounting."
+  - "We look at the discount in relation to the price, and so we fight over small sums and wave the large ones through."
+  - "A purchase gives you two pleasures: the thing and the deal. The second one often talks you into buying."
+  - "All over the world, there’s money that you mustn’t use for certain things. Among the Luo, some of it was called bitter."
+  - "Envelopes cost something, above all when debts are lying next to savings. But they protect you from yourself on a bad day."
+terms:
+  - { term: "Mental accounting", meaning: "Sorting money into accounts in your head, each with its own rules." }
+  - { term: "Fungible", meaning: "Every piece can be swapped for any other, such as one naira for another." }
+  - { term: "Transaction utility", meaning: "The pleasure or annoyance about the deal itself, apart from the thing you bought." }
+  - { term: "Bitter money", meaning: "Among the Luo in Kenya, money from a wrong source, which mustn’t be used for a bride or for cattle." }
+questions:
+  - { q: "Why do more people buy a ticket after losing a note than after losing a ticket?", a: "The lost ticket is booked under “concert” and makes it seem twice as dear. The lost note belongs to another account." }
+  - { q: "What’s the similarity between the jacket and the calculator?", a: "Both times it’s 20 minutes for five dollars. People decide by how big the discount is compared with the price." }
+  - { q: "Why did the simple metal box in Kenya help?", a: "The money was put away for something. That made it easier to say no to yourself and to relatives." }
+  - { q: "When’s an envelope a mistake?", a: "When you’re paying high interest on a debt while money for it is lying in another envelope, and there’s no good reason for the wall." }
+recall:
+  - { prompt: "What can you ask when something seems too expensive?", answer: "Is it really too expensive for me, or is only this envelope empty?" }
+  - { prompt: "What are the two pleasures in buying?", answer: "The thing itself, and the feeling of having got a good deal." }

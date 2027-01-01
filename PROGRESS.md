@@ -1,13 +1,14 @@
 # Progress
 
-Read this first when picking the work up again. Last updated 28 December 2026.
+Read this first when picking the work up again. Last updated 30 December 2026.
 
 ## Done
 
 - The site: Today, Courses, Library, Search, Settings, offline use, backup and restore
 - The first group, Thinking: five courses of 21 lessons each (Metacognition, Cognitive science, Statistics and probability, Neuroplasticity, Linguistics). Every lesson has more than 4,600 words, except day 1 of Metacognition, which is short on purpose. A word list, and questions that come back on later days
+- Behavioral economics, the first course of the group People and money: 21 lessons. Day 6 of week 3 says which famous findings have shrunk or were withdrawn
 - Courses are grouped: group, subject, week, lesson. A subject shows up as soon as its folder exists in `content/courses/`
-- Each lesson is its own small file, fetched when it's opened. The first visit downloads about 210 kB of program instead of 1.2 MB, and the rest is saved in the background for reading offline
+- Each lesson is its own small file, fetched when it's opened. The first visit downloads about 240 kB of program instead of 1.2 MB, and the rest is saved in the background for reading offline
 - 10 short pieces, a book chosen for each of the 20 subjects, and a list of every source used
 - Work saved in the first version (answers, notes, recordings) can still be opened from Settings
 - Hosting: live at https://athenaeum.pelz.fyi, see [docs/DEPLOY.md](docs/DEPLOY.md)
@@ -15,14 +16,14 @@ Read this first when picking the work up again. Last updated 28 December 2026.
 
 ## Not done
 
-- Lessons for the other 15 subjects. The site says “Coming later” next to them
+- Lessons for the other 14 subjects. The site says “Coming later” next to them
 - Trying it on a real phone, and in Safari or Firefox
 
 ## Next task
 
-Write the first course of the group People and money, **Behavioral economics**.
+Write the second course of the group People and money, **Evolutionary psychology**.
 
-1. Write `content/courses/behavioral-economics/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it. Read the last lesson of Linguistics first, because it says what comes next.
+1. Write `content/courses/evolutionary-psychology/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it. Read the last lesson of Behavioral economics first, because it promises a question about snakes and cars.
 2. Run `npm run check`. The tests find the new course by themselves.
 3. Look at the pages at phone and laptop size, and update this file.
 

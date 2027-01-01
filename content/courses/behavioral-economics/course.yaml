@@ -1,0 +1,15 @@
+id: behavioral-economics
+version: 1
+title: Behavioral economics
+question: When is my money decision not really about money?
+about: "There's a creature in the economics books that always works everything out. You've never met it, and neither has anybody else. Week one stands in front of the shelf with you: mugs that you won't give up, four envelopes, first numbers, sunk costs, and the 23rd of the month. In week two, more people come into the room: the you of next Monday, strangers with an unfair offer, a shared pot, a fine that backfired, the lace at a wedding, and the question of how much is enough. Week three looks at who's playing with you: ticked boxes, scams, betting shops, bubbles, and people who really do want to help. Some of the most famous studies have shrunk or turned out to be made up, and you'll be told which. On the last day, you follow one purse through one evening in Mushin."
+book:
+  source: misbehaving-book
+  plan:
+    - "Week 1: read the first two parts, on the list on the blackboard and on mental accounts."
+    - "Week 2: read the parts on self-control and on fairness."
+    - "Week 3: read the parts on finance and on helping people choose, and compare the claims with day 6."
+weeks:
+  - { week: 1, title: "The price isn't the price", question: "What am I really comparing when I look at a price?", faculty: Economics, connects: "psychology, shopping and wages" }
+  - { week: 2, title: "Now and later, me and others", question: "What do I owe myself, and what do I owe other people?", faculty: Economics, connects: "ethics, saving and family" }
+  - { week: 3, title: "Who's playing with me?", question: "Who has arranged the choice in front of me, and what for?", faculty: Politics and Economics, connects: "design, law and public health" }

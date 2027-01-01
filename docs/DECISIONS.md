@@ -10,7 +10,7 @@
 | Work saved in the first version can still be opened from Settings | Nothing a reader wrote should disappear because the site changed |
 | No points, streaks or badges | They reward opening the site, not understanding |
 | Progress stored in the browser | Private, free, works offline. The cost is that you must back up |
-| Each lesson is fetched when it's opened, and all of them are saved in the background | With 105 lessons, loading everything first would keep a phone on a slow connection waiting |
+| Each lesson is fetched when it's opened, and all of them are saved in the background | With more than a hundred lessons, loading everything first would keep a phone on a slow connection waiting |
 | Three weeks per subject, with the depth inside the lessons | Longer courses are harder to finish. More detail each day is better than more days |
 | Lessons are text files, not code | New courses can be written without touching the program |
 | Lessons hide the main menu | Nothing on the page competes with the lesson |

@@ -1,0 +1,300 @@
+id: be-bubble
+week: 3
+day: 4
+title: "Everybody’s getting rich"
+question: "How can a price go mad if everybody in the market can do sums?"
+why: "A tulip for the price of a house. Newton, who could calculate the paths of stars and lost a fortune. And in Lagos, in the spring of 2008, taxi drivers were giving tips on shares. Today you’ll see how a bubble’s made in a laboratory, with people who’ve got everything explained to them. You’ll learn what keeps it going, why it bursts, and what you can do if everybody round you is getting rich."
+minutes: 24
+sources: [misbehaving-book, kindleberger-w, ngx-vanguard, railway-mania-w, tulip-w, garber-tulips, south-sea-w, newton-odlyzko, smith-1988, ngx-nairametrics, ngx-businessday, barber-odean-2000, barber-odean-2001, bubble-w, greater-fool-w, efficient-w, disposition-w, keynes-beauty]
+parts:
+  - title: "The tulip"
+    body: |
+      Holland, in the winter of 1637. People are sitting in an inn in Haarlem, with wine and pipes. A bulb’s being auctioned. It isn’t even there; it’s under the snow. *What’s being sold is a piece of paper that says that you’ll get it in the summer.*
+
+      “A thousand guilders!” “Twelve hundred!”
+
+      A good craftsman earned about 300 in a **year**.
+
+      The most beautiful ones had flames on their petals, red on white, no two alike. (Nobody knew at that time that it was an illness. A virus paints them, and it makes the bulb weaker each time.) It’s said that somebody paid over 5,000 for one single Semper Augustus. You could get a house on a canal for that.
+
+      On the 3rd of February, somebody was auctioning in Haarlem. As always. “Twelve hundred and fifty!” Silence. “Eleven hundred?” *Silence.* “A thousand?”
+
+      Nobody.
+
+      By the evening, all of Haarlem knew. Two days later, all of Holland did. The bits of paper were worth nothing.
+
+      What had happened between Monday and Tuesday? No war, no disease, no news. The tulips were just as beautiful as before, and they were still lying under the snow. **Only one thing had changed: somebody hadn’t put his hand up.** And everybody else had seen it.
+  - title: "What’s true about it"
+    body: |
+      That’s the way it’s been told for two hundred years, mostly according to a Scottish journalist. He added people who threw themselves into canals, and a whole country in ruins.
+
+      Then somebody went to the archives. The historian Anne Goldgar read the contracts, the letters and the court cases in the towns. *She couldn’t find anybody who’d drowned himself.* She found hardly anybody who’d gone bankrupt over it. It was a few hundred people, most of them well-off merchants and craftsmen who knew each other. The country didn’t notice anything.
+
+      And the prices? For really rare bulbs, high prices weren’t even so silly. You could breed from them. An economist worked out that new rare flowers always start off expensive and then get cheaper quickly, *to this very day, with every new variety*. What’s really hard to explain are the last few weeks, when even quite ordinary bulbs went up twentyfold.
+
+      So there was something. But it was smaller, shorter and less stupid than on the calendar.
+
+      Why’s it told differently then? Because people *wanted* a sermon. Pamphlets made fun of it straight away in 1637: weavers who thought they were gentlemen! **You can also have a bubble in stories.** Everybody passes it on, each a bit dearer, and nobody asks to see the bulb.
+  - title: "Newton’s paper"
+    body: |
+      “All right, weavers and gardeners. Clever people…”
+
+      **Isaac Newton.** He’d found out why the moon doesn’t fall down. He’d invented a whole new kind of mathematics. And besides that, he was Master of the Royal Mint; he understood something about money.
+
+      In 1720, there was the **South Sea Company** in London. It had been given the right to trade with South America. (It mainly meant selling *enslaved people*. That’s left out in many books.) But there was hardly any trade, and nobody was earning much. The company had another plan: to take on the country’s debts and to pay for it with its own shares. The higher the share, the better for everybody.
+
+      In January, one cost 128 pounds. In May, 550. In June, nearly 900. At its height in the summer, *around 1,000*.
+
+      Newton had bought early. In the spring, he sold and made a wonderful profit. The cleverest thing that he could do! And then he watched. *It went on climbing.* His friends were getting rich. For weeks, he’d been sitting there, with his sensible profit.
+
+      In the summer, he went back in. **With nearly everything he had, near the very top.**
+
+      By the end of September, it was at about 150.
+
+      You often read that he lost 20,000 pounds. Somebody who’s been through the old books of account thinks it was like this: before it all began, he’d had just over 30,000. A year later, about 20,000 was left. *The lovely profit was gone, and a third of everything else with it.* He could calculate the paths of the stars, he’s supposed to have said, but not the madness of people. They say that nobody was allowed to mention the company in his presence after that.
+  - title: "What drew him back?"
+    body: |
+      Look at him for a moment, in that early summer. What was he feeling?
+
+      It wasn’t greed. He was seventy-seven, had no children and lived modestly. It was something else, and you’ve got a name for it: **the point had moved**. In April, he was a man with a wonderful profit. In June, he was somebody who’d *missed out on* something. He hadn’t lost a penny. But he was sitting below the line, and the line was called “what the others have”.
+
+      And there was his mistake that wasn’t one. He’d sold because he’d thought, “It’s too high.” And it’d gone on going up. So had he been wrong? *It looked like that.* Every day, the price said to him, “You didn’t understand it.” If you hear that for ten weeks, you begin to believe it. Even if you’ve explained the moon.
+
+      It’s hard to be right too early. **From the inside, it feels just like being wrong.**
+
+      That’s the first engine of a bubble. It isn’t stupidity. It’s a person sitting at the window who sees his neighbour carrying in a new cupboard. The historian Charles Kindleberger, who wrote *the* book about such crashes, thought that hardly anything clouds people’s judgement as much as **watching a friend get rich**. It ought to be over the door of every bank.
+  - title: "A bubble in a classroom"
+    body: |
+      “If only people *knew* what it’s worth!” That’s what people say. “It’s all rumours.” Good. Let’s see.
+
+      In 1988, Vernon Smith and two colleagues published an experiment. (Smith got the Nobel Prize together with Kahneman.) They put nine or twelve people in a room. Everybody got some money and a few papers. The game’s got 15 rounds. After each one, every paper pays out a small sum, on average **24 cents**. After round 15, it’s worth *nothing*. That’s all.
+
+      So what’s a paper worth in the first round? 15 times 24: 3 dollars 60. In the second: 3.36. In the last: 24 cents. *Each one can work it out. It was explained to each of them.* There were tables.
+
+      It’d have to go down nicely like a staircase.
+
+      It began a little too low. Then it climbed. And climbed. By the middle, it was at **double or treble what it was worth**. Everybody was buying and selling as if they were mad. Shortly before the end, it collapsed.
+
+      It happened in *fourteen out of twenty-two* tries. With students. With business people. With stockbrokers from Tucson.
+
+      There weren’t any rumours. There wasn’t any news. There was no future that you couldn’t know about. **Everything was written on the blackboard. And it still went mad.**
+  - title: "“Somebody’ll take it off me”"
+    body: |
+      Afterwards, they asked. “You knew that it was worth 2.40. Why did you pay 5?”
+
+      “*Because I thought I’d get 6 for it.*”
+
+      That’s the second engine, and it’s cleverer than you think. You can know perfectly well that something’s too expensive and buy it all the same. You only need somebody who’ll buy it from you for more. It’s called the **greater fool** theory. “I may be a fool to pay five. But there’ll be a greater one along.”
+
+      It works! Again and again! Until somebody looks round and there’s nobody standing behind him any more.
+
+      You don’t even need to believe that the others are fools. *It’s enough if you believe that the others believe it of the others.* The economist Keynes compared it in 1936 with a newspaper competition: you’re to pick out the prettiest face from a hundred photos, and whoever’s chosen what most people chose wins. So you don’t choose the one that *you* find prettiest. You choose the one that you think the others will find prettiest. And they’re thinking the same thing. **In the end, everybody’s chosen a face that nobody finds beautiful.**
+
+      So nobody in the room needs to be mad for the room to go mad. You know that already, from the auction with the thousand-naira note. *It’s only sensible steps, one after the other.*
+  - title: "Lagos, 2008"
+    body: |
+      We’ve had one ourselves, and it isn’t long ago.
+
+      After 2004, the banks in Nigeria had to become larger, and to do that they sold shares. A lot of shares. To *everybody*. In 2006, the stock market went up by more than a third, and in 2007, it climbed even faster. In March 2008, the main index was at around **66,000** points at its highest (the exact number depends on the day and on who’s telling it).
+
+      You may still remember it, or your mother does. Civil servants, teachers, drivers, whole congregations were buying. Nobody read a balance sheet. “*Have you got any of the bank ones?*” Shares were a wedding present. And best of all: the banks **lent people the money for it**. “Margin loans”: you bring a hundred, we’ll give you three hundred on top, and you’ll buy for four hundred. If it goes up by a third, you’ve doubled your money and more!
+
+      And if it goes *down* by a quarter, then you’ve got nothing left. Then the bank rings and wants its money back. You’ve got to sell. Everybody’s got to sell. So it falls further. So the bank rings the next one.
+
+      In early April 2009, the index was just under **20,000**. More than two-thirds had gone. In the course of that year, the central bank threw out the bosses of several banks and had to prop the banks up.
+
+      *Many people have never touched a share again since then.* You can’t blame them for it. It’s something like the woman with the crayons.
+  - title: "When the driver’s giving tips"
+    body: |
+      They say that in 1929 in New York, a rich man was having his shoes shined. The boy with the brush gave him a tip for a share. The man went back to his office *and sold everything*. “When the shoeshine boy’s in, there’s nobody left who could still buy.”
+
+      It’s probably made up. But the thought behind it is sound, and it’s the same as with the machine on Tuesday: **a price that only rises because new people come in needs new people.** At some point, everybody’s in it.
+
+      You can turn that into a thermometer. It isn’t the price that tells you that it’s a bubble. *It’s the talk.*
+
+      At first, only a few strange people are talking about it. Then the newspaper. Then your brother-in-law. Then people give up their jobs for it. Then somebody says, “**This time, it’s different.**” Then those who say, “It’s too expensive”, get laughed at: “He doesn’t get it.” And then somebody whom you’ve always thought to be careful asks you, a bit embarrassed, how you open an account.
+
+      I don’t want to be too clever here. *Afterwards*, everybody’s got a thermometer. While you’re in the middle of it, it’s only warm. Quite a few people said in 1996 that the American market was mad. They were right. It took four more years. Whoever had got out then had to watch for four years, like Newton at his window.
+  - title: "Is the market clever or stupid?"
+    body: |
+      There’s a big quarrel about this, and the nicest thing about it’s how it ended.
+
+      The one side, around Eugene Fama from Chicago: *a price is the cleverest thing there is.* Thousands of people with their own money are looking at it. If something were too cheap, somebody would’ve bought it long ago. So you can’t beat the market. There’s a joke about that: two economists are walking along, there’s a 1,000 naira note on the ground. “Look!” “*Can’t be real. Somebody would’ve picked it up.*”
+
+      The other side, around Robert Shiller from Yale: *prices jump about far more than what lies behind them.* People tell one another stories, and stories are catching. He said about both of the big American bubbles, roughly when they were happening, that they were bubbles.
+
+      In 2013, the Nobel Prize committee gave the prize to **both of them**. In the same year. For, as people joked, exactly opposite findings.
+
+      You’re laughing, and it was right! They agree on the thing that concerns you. Fama says, “You can’t beat the market, *for it’s too clever*.” Shiller says, “You can’t beat the market, *for it can stay stupid for longer than you can stay solvent*.”
+
+      **So for you and me, it comes out the same.** “I know better” is an expensive sentence, no matter who’s right.
+  - title: "The plot of land"
+    body: |
+      You don’t need any stock exchange for it. In our country, it mostly grows on the ground.
+
+      “There’s going to be a refinery there!” “The new airport’s coming!” “**Buy now, by December it’ll have doubled.**” And in fact: there are places where somebody bought for 400,000 and sold for 9 million ten years later. You know one of them. *Everybody* knows one of them.
+
+      Nobody knows the ones with the plots that have been sitting there under elephant grass since 2009, and on which three families have got the same receipt. They don’t talk about it. That’s the shipwreck again.
+
+      Land isn’t a tulip. You can build on it, grow something, live there. In a country where money melts, it’s one of the few places to put it, *and lots of people have done better with it than with any bank*. That’s all true.
+
+      But go through the three questions. *What do I get out of it if I can never sell it?* Is there a road? Water? Would I live there? *Whose money is it?* If you’re paying in instalments that you can only manage if everything goes well, then somebody else has got his finger on the bell. *Who’s telling me?* A man in a cap with the estate’s logo on it.
+
+      And a fourth, which only land needs: **who else has got a paper for it?** That’s not a question for the salesman. It’s one for the land registry, and for the old woman who’s been selling groundnuts at the corner for thirty years. *Ask her first.*
+  - title: "Who trades a lot"
+    body: |
+      What does it cost, that sentence?
+
+      Two researchers, Brad Barber and Terrance Odean, were given the accounts of 66,465 households at an American broker’s, from 1991 to 1996. Good years. The market made nearly **18 per cent** a year.
+
+      They sorted people according to how often they bought and sold. Those who traded the most made **11.4 per cent**.
+
+      Six and a half per cent less! Every year! They weren’t choosing worse shares than the others. *It simply cost them something every time*, fees, and the small gap between buying and selling. They were rowing like mad in a boat that was being carried along by the current anyway. And with each stroke, a little water came in.
+
+      The title of the paper’s one of the best there is: “**Trading Is Hazardous to Your Wealth.**”
+
+      A year later, they looked at *who* was rowing the most. Men traded **45 per cent more** than women. It cost them clearly more as well. With men who weren’t married, it was even stronger.
+
+      The authors think that it’s too much faith in oneself. The women weren’t any better at choosing. *They only thought less often that they knew something.*
+
+      That’s one of the few places in life where doing nothing’s a skill. **And hardly anybody pays you for it, since you can’t see you doing it.**
+  - title: "Selling the winners"
+    body: |
+      There’s a little habit on top of that, and you already know it from the first Tuesday. *People sell what’s gone up and hold on to what’s gone down.*
+
+      You’ve bought two things, each for 10,000. One’s at 13,000, the other at 7,000. You need money. Which one do you sell?
+
+      “The one at 13! I’ll take the profit.” It feels good. An envelope closed, with a smile. And the 7? “**It’ll come back.** As long as I haven’t sold it, I haven’t lost anything.”
+
+      You see the lagoon and the bend at once. *The 10,000’s gone from both of them.* The only question’s which of the two will do better from here on. What you once paid isn’t known to the share. It doesn’t know you at all!
+
+      In Odean’s data, those that had been sold did better in the following year than those that people had held on to. People had pulled up the flowers and watered the weeds.
+
+      It isn’t always so in every market. But the question goes with you into quite other rooms, for instance the storeroom of a shop. What’s standing in there? *What nobody wanted.* What sold well is gone. “I’m not giving it away for less than I paid.” So it’s been standing there since 2021, taking up the shelf on which something could be that somebody does want.
+  - title: "They learn it, and then they forget it"
+    body: |
+      There’s something in Smith’s laboratory that makes me hopeful, and something that doesn’t.
+
+      He sent the same people into the same market a second time. There was a bubble again, a smaller one. *And the third time, there was hardly any.* The price went down nicely like a staircase. They’d got it. They’d felt it themselves; no table on the blackboard had managed that.
+
+      So people learn! It takes two burnt fingers.
+
+      But now somebody comes in and changes something. New papers, other payouts, or simply **a few new people in the room** who weren’t there before. *There it is again.*
+
+      And that’s just how it is in the world outside. A generation burns its fingers and tells its children, “Never again!” The children nod. Twenty years later, they’re sitting at the table. It isn’t postage stamps any more, and it isn’t bank shares, it’s something that you can say in English. Father says, “Be careful.” “*Dad, you don’t understand it.*”
+
+      He really doesn’t. He only understands the other half.
+
+      Perhaps that’s what old people are for. Not so that they know which one’s the right share. So that there’s somebody in the room for whom it’s **the third time**.
+  - title: "Stories are catching"
+    body: |
+      Shiller, the one with the stories, later wrote a book about how a price is really a **rumour with a number on it**.
+
+      Facts don’t spread well. “The ratio of price to earnings is at 38.” *Nobody’ll tell that to his wife.* But, “My cousin’s bought a coin with a dog on it, and now he’s got a Benz!” That runs from kitchen to kitchen, on its own feet, like a cold.
+
+      It’s got everything that a story needs. Somebody like you. A small bit of courage. A large reward. And there’s *a door still open*.
+
+      What isn’t in it’s the other cousins. You know that shipwreck. Whoever lost 300,000 doesn’t tell it at the wedding. So what you hear is the sum of all the lucky ones. **You’re not hearing the market. You’re hearing the survivors.**
+
+      And then the story becomes true *because* it’s being told! Everybody hears it, everybody buys, so the price rises, so it was right. There are few things in the world that work like that. If everybody believes that it’ll rain, it still doesn’t rain. But if everybody believes that the bank’s broke and runs there, **then it’s broke by the evening**.
+
+      So with prices, you can’t neatly separate what’s true and what’s believed. That’s what makes it so hard, even for people who know a great deal.
+  - title: "What’s something worth?"
+    body: |
+      There’s one question that keeps you on the ground through all of this, and it’s embarrassingly simple.
+
+      **If I could never sell it again, what would I get out of it?**
+
+      A field: maize. Every year.
+      A house: a roof, or rent.
+      A share in a cement works: a small part of what it earns.
+      A goat: milk, and further goats.
+
+      And a tulip bulb: a flower, in April, for nine days. *That’s worth something.* Not a house.
+      A coin with a dog on it: … a picture of a dog.
+      A plot of land in an area where there’s no road, bought because “it’ll go up”: grass.
+
+      With the things in the first list, you can be mistaken. The rain fails to come, the works closes. But you’re holding *something that does something*. With those in the second, you’re holding a hope that somebody else will hope for even more later on. It can go well for years! **It’s only that you ought to know which of the two you’ve got in your hand.**
+
+      Gold’s a funny one, by the way. It does nothing, and it’s been doing it for five thousand years. If enough people have believed the same thing for long enough, *then you can almost stand on it*. Money’s like that, too.
+
+      I’m not saying, “Never buy the second kind.” I’m saying: label the envelope properly. It says “ticket” on it, and not “old age”.
+  - title: "If everybody’s getting rich"
+    body: |
+      What do you do when it’s happening again? For it will.
+
+      I’m not going to tell you what to buy. I’m not allowed to, and I don’t know. *Nobody who says that he does knows.* But a few things can be said without a crystal ball.
+
+      **Never borrow for it.** That’s the thick line. In every one of those stories, those who suffered worst weren’t the ones who’d bought too high. They were those who’d bought with money that belonged to somebody else. If it’s your own, then you can wait. If it’s borrowed, somebody else decides when you’ve got to sell, *and he always rings at the bottom*.
+
+      **Not with what you need.** School fees aren’t in the market. The rent isn’t in the market.
+
+      **Not all in one place.** Not because it’s exciting. Because it’s boring.
+
+      **Slowly.** Whoever’s got something to put in can do it in ten small parts. Then you’ll never catch the best day. *You won’t catch only the worst one, either.*
+
+      **And if it itches so much that you can’t stand it:** take a small amount that you’d also be able to throw on the fire, and play with that. Seriously! It’s a lightning conductor. Newton ought to have had an envelope with “MADNESS: 200 POUNDS” written on it. He’d have been able to talk about the South Sea afterwards.
+  - title: "What it’s good for"
+    body: |
+      Is a bubble only ever something bad? One more thought, since we like looking at the other side here.
+
+      In the 1840s, people in England went mad about *railways*. Thousands of people lost their savings, clergymen, widows, the Brontë sisters too, a little. The companies went bust. **And afterwards, the tracks were there.** Trains ran on them for a hundred years.
+
+      Around the year 2000, investors buried cables under every ocean because of the internet. It was far too many. The firms went broke. *Because of that, the internet was cheap afterwards.* You’re probably reading this through a piece of glass that some pensioner in Ohio paid for with his savings.
+
+      So sometimes a madness builds something that no sensible person would have paid for. It takes money away from people, and it leaves something behind that belongs to everybody.
+
+      And sometimes it only leaves tulips.
+
+      It’s no comfort to the widow. I’m telling you so that you’ll look at what’s *left lying there* when the music stops. You’ve already asked that at the wedding. **What’ll still be there when nobody’s clapping any more?** If a road’s left over, then it was an expensive road. If only a picture of a dog’s left over, then it was an expensive picture.
+  - title: "What we’ve got so far"
+    body: |
+      A price can go mad without anybody being mad. Everybody just needs to think that somebody else will pay more.
+
+      In a laboratory, it happens even when it’s written on the blackboard what the thing’s worth. In fourteen of twenty-two tries. So it isn’t for want of information.
+
+      What drives it is the neighbour’s cupboard. Whoever’s sitting below the line of “what the others have” goes back in, *even if he’s called Newton*. What spreads it are stories, and you only ever hear them from the survivors. What makes it terrible is borrowed money.
+
+      Some of the famous bubbles are inflated themselves. The tulips ruined hardly anybody.
+
+      If the market’s clever, you can’t beat it. If it’s stupid, you can’t, either. And whoever trades a great deal pays for the rowing.
+
+      What helps isn’t a better thermometer. It’s three plain sentences: **“What would I get out of it if I could never sell it? Whose money is it? And who’s telling me this, the winners or everybody?”**
+
+      They’re not clever sentences. *They only need to be said on the right evening.*
+  - title: "Something for the road"
+    body: |
+      Today, listen for a story in which somebody got rich. At work, on the bus, on your phone. *There’ll be one.* Take it apart in your head: is there somebody like you in it? Is there a door still open? And where are the other cousins?
+
+      And have a look round the storeroom, your own. What’s been standing there since 2021 because you once paid too much for it?
+
+      The woman from Mushin bought shares in 2007. One time in her life. 60,000, of a bank, the pastor had recommended it, from the pulpit, in good faith. She’s still got the paper. It’s got a lovely border.
+
+      “What’s it worth?”, the big one asked.
+
+      “No idea. The bank isn’t called that any more.”
+
+      He looked it up for her. It took a long time, there’d been two mergers in between. “**Eleven thousand**”, he said. “You could sell it.”
+
+      She held it up to the light. “*Leave it*”, she said. “When somebody comes with something wonderful, I take it out and look at it. It’s saved me more than sixty by now.”
+
+      Tomorrow, we’ll turn it round. No tricks, no shops, nobody who wants to get at your purse. **There’s somebody standing there who really does want to help you.** He’s got a net in his hand against mosquitoes. And there’s a quarrel raging behind him about whether he may *give* it to you.
+plain:
+  - "A price can rise far above its value without anybody being mad. It’s enough that each one hopes that somebody will pay even more."
+  - "In laboratory markets, there were bubbles even when everybody could work out what the thing was worth."
+  - "Seeing friends get rich drives people in. Newton got out in good time and went back in near the top."
+  - "Whoever traded a great deal earned clearly less than the market in a large study. Doing nothing was the better skill."
+  - "Borrowed money makes a loss into a disaster. Ask what a thing would bring you if you could never sell it."
+terms:
+  - { term: "Bubble", meaning: "A price that’s risen far above what the thing itself brings, because people expect that it’ll go on rising." }
+  - { term: "Greater fool", meaning: "Whoever buys something that’s too expensive because he’s counting on somebody else buying it for even more." }
+  - { term: "Margin loan", meaning: "Borrowed money for buying shares. If the price falls, the lender wants it back at once." }
+  - { term: "Survivorship", meaning: "You only hear of those who came through. The others are missing from the picture." }
+questions:
+  - { q: "What was so surprising about Vernon Smith’s experiment?", a: "Everybody could work out the true value, and nevertheless the price rose to a multiple of it and then collapsed." }
+  - { q: "Why did Newton go back in, although he’d already made a profit?", a: "The others were still getting richer. Measured against them, he felt as though he’d lost." }
+  - { q: "Why did the margin loans make the crash in Nigeria worse?", a: "When prices fell, people had to sell in order to pay back the bank. That pushed prices down even further." }
+  - { q: "Why do Fama and Shiller come out at the same place for you?", a: "Whether prices are clever or sometimes mad, hardly anybody can beat the market reliably." }
+recall:
+  - { prompt: "What do you ask about something that everybody wants to buy?", answer: "What would I get out of it if I could never sell it again?" }
+  - { prompt: "Whose stories do you hear in a boom?", answer: "Those of the winners. The others keep quiet." }

@@ -1,0 +1,317 @@
+id: be-trust
+week: 2
+day: 4
+title: "The pot in the middle"
+question: "Why does anybody pay in, when he could just as well watch the others do it?"
+why: "The light on the stairs, the drain in the street, the church roof, the group chat: everybody needs it, and everybody hopes that somebody else will see to it. Today you’ll play the game behind that, meet people who punish the good ones, lose 17,000 wallets and read what an old injustice has done to trust in West Africa. By the end, you’ll be able to tell what holds a compound together."
+minutes: 24
+sources: [misbehaving-book, china-wallets, public-goods-w, fischbacher-2001, fehr-gachter-2000, antisocial-2008, wallets-2019, trust-w, berg-1995, slave-trade-trust, ostrom-w, igbo-apprentice-w, commons-w, johnson-mislin, tax-letters]
+parts:
+  - title: "Four people and a pot"
+    body: |
+      Four people are sitting in four rooms. Each has been given 1,000 naira. In the middle, there’s a pot that nobody can see into.
+
+      *You may put in as much as you like. Whatever’s in there at the end will be doubled and shared out equally among all four. No matter who put in how much.*
+
+      Do the sum. If everybody puts in everything, there’ll be 4,000 in it. Doubled: 8,000. Each gets **2,000**. All of them have doubled their money. Wonderful.
+
+      But now think a bit further, just you, alone. If I put in 1,000, it turns into 2,000, and a quarter of that comes back to me. *500.* I’ve lost 500 by doing it! If I keep my 1,000, then I’ve got my 1,000, **and** a quarter of whatever the others put in.
+
+      So for me it’s *always* better not to put in anything. Whatever the others do. And the other three are sitting in their rooms, working out precisely the same thing.
+
+      If all four are clever, there’s nothing in the pot. Everybody goes home with 1,000. **They could’ve had 2,000. They were too clever for it.**
+
+      You know this game. It’s the light on the stairs.
+  - title: "What people do"
+    body: |
+      What do they do now? The Econ puts in nothing. The saint puts in everything.
+
+      People put in **about half**.
+
+      When some researchers tried that out in the 1980s with all sorts of people, they came upon a group that stood out. They only gave *a fifth*. It was students of economics. The paper bears the title “Economists Free Ride, Does Anyone Else?” It isn’t clear if they learned it during their studies or if that’s why they’d wanted to study it.
+
+      But half’s only the *first* round. Now let them play ten rounds. After each one, they’re told how much was in the pot.
+
+      Round two: a little less. Round three: less again. It drops like a tyre with a slow puncture. In round ten, **there’s hardly anything left in it**.
+
+      What happened? Had they understood at last how to calculate? For a long time, people thought so. But if you stop after ten rounds and say, “New game, from the beginning!”, then they *start off with half again*. So they hadn’t forgotten how to give, and they hadn’t learned to be clever, either.
+
+      They’d been disappointed.
+  - title: "Three kinds of people"
+    body: |
+      In 2001, three researchers in Zurich simply asked. “If the others put in nothing on average, how much would you put in? And if they put in 200? 400? Fill in the whole table.”
+
+      Then you can see what sort of person somebody is.
+
+      Around **half** wrote roughly the same thing in each line as was standing at the front. *“If they give, I’ll give. If they don’t, I won’t.”* Mostly a little bit less. They’re called **conditional cooperators**. It’s a clumsy name for the most normal person in the world.
+
+      Around **a third** wrote zero all the way down. Even if all the others gave everything.
+
+      The rest were a mixture. And a saint who always gives everything no matter what: *hardly to be found*.
+
+      Now you can see the puncture. Half of them would like to give! They start off in good faith. Then they see that there’s less in the pot than they’d put in themselves. Somebody’s sitting there and not joining in. “I’m not stupid.” They give a little less. That disappoints the next one. *A few who don’t give anything are enough to get everybody to stop.* And none of the good ones ever wanted that.
+
+      So if there’s a mess in your street, you mustn’t conclude that bad people live there. **It may be that four bad ones and forty disappointed ones live there.**
+  - title: "The red pen"
+    body: |
+      And now one single new rule. After each round, you see what everybody put in. And you may **pay**: for each 100 that you give out, somebody else of your choice loses 300.
+
+      It costs you. You don’t get anything for it. An Econ would never do it, and he’d know that no one else would, either. So for him, nothing’s changed.
+
+      Everything changed.
+
+      In the experiment by Ernst Fehr and Simon Gächter, the contributions didn’t fall any more. **They rose.** Round by round. In groups that stayed together, at the end most were giving nearly *everything*. And the odd thing about it: they hardly had to punish at all by that time. The pen was lying there. That was enough.
+
+      You see why yesterday’s lesson had to come first. The folded arms that seemed so unreasonable, the hundred naira that you threw away, *that* is what holds up the pot. Somebody has to be ready to have an unpleasant evening because of something that’s all the same to him personally.
+
+      Every compound has got somebody like that. She rings at the door. “It’s the 5th. The money for the generator.” People roll their eyes when they see her coming. *She’s the reason why there’s light.*
+
+      I’d like you to say something nice to her this week.
+  - title: "And when they turn the pen round?"
+    body: |
+      Up to there, it’s been a lovely story. It’s in lots of books, and there it stops.
+
+      Benedikt Herrmann, Christian Thöni and Gächter took it round the world. **Sixteen cities.** Boston, Nottingham, Copenhagen, Bonn, Zurich, Seoul, Chengdu, Melbourne, Istanbul, Athens, Minsk, Samara, Dnipropetrovsk, Riyadh, Muscat, St Gallen. The same game, students, the same pen.
+
+      Everywhere, there were people who punished those who gave too little. All right.
+
+      But in some cities, there were also a lot of people who punished **those who’d given a lot**.
+
+      What? They’d put more in the pot, *you’d profited by it*, and you pay to make them pay for it?
+
+      It was called “antisocial punishment”. It could be revenge: “You marked me down last round. That was bound to be you, Mr Perfect.” It could also be, “He wants to make us look bad.” You know the sentence, “*Who does she think she is?*”
+
+      In cities like those, the pen didn’t help at all. In Athens or Muscat, the pot remained as empty as without it.
+
+      What did it go along with? With what people answered in large surveys. Where many said that it was *all right* to dodge taxes or to travel without a ticket, and where people had little trust in the courts, there was more of it. **The pen’s neither good nor bad. It writes what’s in the hand.**
+  - title: "What does the good one get?"
+    body: |
+      Let’s stay with it a moment. For I think that it’s the most dangerous thing in the whole lesson, and it’s got no name in everyday life.
+
+      There’s a new boy in the office. He comes at eight. He finishes what he’s begun. After two weeks, somebody takes him aside. “*Take it easy.* If you go on like that, they’ll expect it of all of us.”
+
+      There’s a girl in the class who does her homework. “Teacher’s pet.”
+
+      There’s a policeman who doesn’t take anything at the roadblock. What happens to him? *It isn’t that he’s admired.* His colleagues ask themselves if he’s going to talk. He gets posted to somewhere where there’s no road.
+
+      In places like those, being good isn’t just tiring. **It’s dangerous.** And then somebody comes from outside and says, “Why don’t the people here simply behave decently?”
+
+      They’ve tried it! They were marked down for it.
+
+      So if you want to change something in such a place, then don’t start with the bad ones. Start by seeing to it that *the good ones aren’t paying extra*. Find the second one. For one alone’s a troublemaker. Two are odd. *Four are a custom.*
+
+      And if somebody in your surroundings is better than he’d need to be, and you notice that you’re getting annoyed about it, then stop for a moment. **What exactly is he taking away from you?**
+  - title: "Seventeen thousand wallets"
+    body: |
+      How honest are people, actually, when nobody’s looking? You could ask them. That won’t get you anything.
+
+      Four researchers had more than **17,000 wallets** handed in. In 355 cities in 40 countries. Always in the same way: someone goes into a bank, a hotel, a post office, a museum. He puts a small see-through wallet on the counter. “I found this on the street. I’m in a hurry. Could you see to it?” And he’s gone.
+
+      In it, there’s a shopping list, a key, and three business cards with an email address. *And in some, there’s no money. In others, there’s about 13 dollars’ worth.*
+
+      Then they waited to see who wrote.
+
+      What do you think? With money or without, when does it come back more often? They asked ordinary people to guess. Most of them said: without. With money, there’s something to be had by keeping quiet. Even professional economists didn’t see it coming.
+
+      **It was the other way round.** Without money, about 40 in a hundred wrote. *With* money, 51. In nearly all of the countries!
+
+      In three countries, they put in even more, around 94 dollars. Then it was **72**.
+
+      You can imagine it. An empty wallet: “Oh, somebody’ll see to it.” A wallet with money in it: if I don’t write now, *then I’m a thief*. It isn’t only the owner that people were thinking about. It was themselves in the mirror in the evening.
+  - title: "The other list"
+    body: |
+      You’ll have heard that there’s a list with it. Which country’s at the top, which one’s at the bottom. Switzerland and the Scandinavians were at the top. China, Morocco, Peru, Kazakhstan were near the bottom. (Nigeria wasn’t in it. *South Africa, Ghana and Kenya were.*)
+
+      It went through the press at once. “The most honest countries!”
+
+      Careful. What did they really measure? **If somebody writes an email.** To an address on a card. Within a hundred days.
+
+      In China, some researchers repeated it soon afterwards and took a closer look. *Hardly anyone uses email there in everyday life.* When they also counted how many had put the wallet aside safely, waiting for somebody to come back, it was **around three-quarters**. Barely more than a quarter had written.
+
+      So with one measure, they’re dishonest. With the other, they’re reliable. *They’d simply got a different idea of what you do with a found wallet.* In the one place, you write to the owner. In the other, you look after it until he comes. (The first group’s objected to a part of this, and the two are still arguing.)
+
+      You already know that from the third course: a number’s always an answer to a question that somebody’s put. The comparison *within* a country, with money and without, stands on firm legs. The one *between* countries stands on one leg.
+
+      If somebody holds a league table of peoples under your nose, then ask first how the ball was counted.
+  - title: "Money for a stranger"
+    body: |
+      There’s a second little game, which you can play through in your head. It’s called the **trust game**.
+
+      You’ve got 1,000 naira. There’s somebody in the next room whom you’ll never see. You can send him as much of it as you like. On the way, it’s *tripled*. And then he can give you some of it back. Or nothing. There’s no rule.
+
+      If you send nothing, you’ll keep your 1,000. If you send everything, there’ll be 3,000 at his end. If he shares it, then you’ve both got 1,500.
+
+      The Econ sends nothing. For he knows that the other Econ will keep everything.
+
+      In the first experiment in 1995, 32 people were sitting there with 10 dollars each. **Thirty of them sent something.** On average, a bit more than half. And a good part of those on the other side sent something back, *although nothing and nobody was forcing them*. On average, it was just about what had been sent. You didn’t get rich from trusting. But you didn’t get any poorer, either.
+
+      By now it’s been played with more than twenty thousand people in some thirty-five countries. On average, people send half and get a bit more than a third of the tripled sum back. In Africa, a bit less is sent and a bit less comes back.
+
+      *Why?* That’s a question where people like to give a quick answer. One pair of researchers gave a slow one.
+  - title: "Who sold your great-great-grandfather"
+    body: |
+      Nathan Nunn and Leonard Wantchekon published a study in 2011. Wantchekon’s from Benin. He grew up there, was locked up as a student, escaped, and became a professor in Princeton.
+
+      They started from the **slave trade**. For four hundred years, millions of people were carried off from Africa. At first by raids, by armies. But the longer it lasted, the more often it was somebody whom you *knew*. A neighbour. A chief who passed sentence so as to be able to sell. An uncle. We’ve got records of people who tell how they came to be slaves: quite a few had been sold by relatives or friends, or tricked.
+
+      What does a place learn in which that’s gone on for ten generations? *Don’t trust anybody. Not even him.* The children who learned that came through more often.
+
+      They took a survey from 17 African countries with more than 20,000 people. “How much do you trust your relatives? Your neighbours? Your local council?” And next to it, they put a list of how many people had been taken from each group back then.
+
+      **The more had been carried off then, the less people trust each other today.** Not only strangers. Neighbours and relatives, too.
+
+      It’s more than a hundred years later.
+  - title: "Can that be right?"
+    body: |
+      You’ve been trained by now. So you’ll ask at once: *Is that really the cause?*
+
+      Perhaps more people were taken from places where people already trusted each other less. Then it’d be the other way round.
+
+      They’d thought of that. So they used something that’s got nothing to do with trust, but does have to do with the slave trade: **how far away the coast is**. The nearer to it, the more was taken. If you’re only looking at that, the same thing comes out. “But perhaps people by the sea are simply more distrustful?” They checked that, too: outside Africa, *where there was no such trade*, there’s no such connection with the coast. If anything, it goes the other way.
+
+      That’s cleverly done. It still isn’t proof. The numbers from back then are estimates. Peoples have mixed, moved, been divided up by borders. And what’s “trust” on a form? I’d say: *that’s a strong hint, with a wide margin around it*.
+
+      But something about it moves me every time. We like to say, “People here just don’t trust each other.” As if it were the weather, or something in our blood.
+
+      And perhaps it’s a **scar**. Perhaps somebody was once right to teach his child that. And she taught it to hers. It was never told why. *It’s only that the sentence is still there, and the reason’s gone.*
+  - title: "Two years in Alaba"
+    body: |
+      Now for the opposite. For from the very same part of the world comes one of the most remarkable systems of trust that I know.
+
+      A boy of fourteen from a village in the east goes to live with a trader in Lagos, in Onitsha or in Aba. He’s called *nwa boi*. He sweeps, carries, fetches, he learns what’s a good price, he learns who lies. Five years, six, seven. **He isn’t paid a wage.** They only have an agreement.
+
+      At the end, the master “settles” him. He gives him money or goods, often a shop as well, and he introduces him to the suppliers. *From now on, he’s his competitor.* And at some point, the boy will take in a boy himself.
+
+      Look at it with the eyes of the Econ! For seven years, one of them works on a promise. Then the other one’s to give away a large sum, for something that he’s already had. **There’s nothing that forces him to.** Often there isn’t even a piece of paper.
+
+      And it works. Not always. There are masters who throw a boy out in the sixth year because of an alleged theft. There are boys who steal. But a great many shops in Onitsha, Aba and Lagos go back to it, without any bank and without any government. *Nobody’s counted them exactly*, and researchers complain about that themselves.
+
+      How? They come from the same area. The mothers know each other. The town union knows. *There’s a village watching, two hundred miles away.*
+  - title: "What it’s made of"
+    body: |
+      So the pot stays full in one place and gets empty in another, *with the same people*. What makes the difference?
+
+      There was a woman who spent her entire life on that question. **Elinor Ostrom.** Up to then, everybody had learned the “tragedy of the commons”: if a pasture belongs to everybody, everybody will put one cow too many on it, until it’s bare. So either the state’s got to run it, or somebody’s got to own it.
+
+      Ostrom said, “*Has anybody actually gone and looked?*”
+
+      She went. Pastures in Switzerland, irrigation canals in Spain and Nepal, fishing grounds in Turkey, woods in Japan. Many were bare. And many had been working for **five hundred years**, without an owner and without a policeman.
+
+      Those that worked were alike in a few things. It was clear *who belonged to it*. The rules fitted the place, and those who had to stick to them *had made them themselves*. Somebody kept an eye on it, and it was one of them. If you broke a rule, you got **a small punishment first**, and only then larger ones. There was a cheap place where you could quarrel. And nobody from above spoilt it.
+
+      In 2009, she got the Nobel Prize for economics, the first woman ever. She’d never taken a degree in it. *They’d turned her down back then because she’d had too little maths.*
+  - title: "Small punishments"
+    body: |
+      I’d like to stay with one point of hers for a moment longer, for hardly anybody does it properly.
+
+      **Small punishment first.**
+
+      We mostly do it the other way round. For weeks, we don’t say anything. It’s awkward. “He’ll notice by himself.” We swallow it and swallow it. *And then we explode.* In front of everybody, with everything since 2019.
+
+      Now he’s got a reason to be offended. Now it’s about your tone, and not about the bin any more. And on top of it, he really hadn’t known. Nobody had told him anything.
+
+      In a village with a canal that Ostrom writes about, whoever takes water out of turn has to pay a small sum. *Ridiculously small.* It’s nothing that would hurt anybody. What it says is only: “We saw it. We know that it can happen. *Next time it’ll be more.*”
+
+      It lets him stay in. That’s the thing! Somebody who’s only had an off day can come back without having lost face. And the half who only join in as long as the others do see: aha, somebody’s keeping an eye on it. **They were the ones it was really for.**
+
+      In a compound, that’s a list on the wall with ticks. *Not with names in red.* Just with ticks. I’ve heard of one where whoever’s late has to buy the biscuits for the next meeting. Nobody’s ever been offended by biscuits.
+  - title: "Tell them what the others do"
+    body: |
+      From the table with the three kinds of people, you can derive something that costs nothing at all.
+
+      Half of them only want to know one thing: *are the others joining in?* So tell them.
+
+      In Great Britain, the tax office tried out letters to people who were behind with their taxes. The usual letter: “Please pay.” And then others with one more sentence. “**Nine out of ten people in the UK pay their taxes on time. You’re currently in the very small minority who haven’t paid us yet.**” Same people, same debts, by lot. With the sentence, clearly more paid up within a few weeks. A few words, millions of pounds sooner.
+
+      And now think about how *we* do it. “It’s a disgrace! Hardly anybody pays the estate dues!” “80 per cent of Nigerians dodge…” “Nobody turns up on time any more!”
+
+      You mean to shake people awake. And what does somebody who belongs to the half hear? “*Aha. Nobody’s paying. So I’d be the only idiot.*”
+
+      Every time you complain in the group chat about how few are joining in, **you’re letting a bit more air out of the tyre**. Write, “Fourteen have already paid. Thank you! There are six to go.” It has to be true, though. If it isn’t true, you’d better write nothing and go and ring at some doors.
+  - title: "How far does your “we” go?"
+    body: |
+      There’s something else about the tidy pots that people prefer to keep quiet about. They’ve nearly always got an edge.
+
+      “It was clear who belonged to it.” That’s a lovely sentence, as long as you belong to it. The canal works so well *because* those from the next valley don’t get any water. The town union settles the boy because he’s *from ours*. Whoever isn’t can sweep for as long as he likes.
+
+      Trust among ourselves and distrust towards those out there are often two sides of one cloth. The Mafia’s got excellent conditional cooperation.
+
+      Yesterday, you saw that rules for strangers are an invention. Here you see why it’s a hard one. With your own people, there are eyes everywhere. With a stranger, there’s got to be something else: a receipt, a court, a badge, a rating with stars. *It’s colder. But it goes further.*
+
+      Perhaps you can judge a country by this. Not by how warmly people treat their brothers. Everybody does that. **By how far you can go from home and still be able to leave your bag standing there.**
+
+      And a person, too. If he’s nice to you, that says little. You belong to it. Look at how he talks to the man at the gate.
+  - title: "The bigger the group, the thinner it gets"
+    body: |
+      Why does it work with eleven families and not with eleven million?
+
+      With eleven, there’s no hiding. You know who’s got a generator of his own. You know whose husband has lost his job and who’s just pretending. You meet on the stairs. *A look’s enough.* With eleven million, you’re a number, and so’s the one who isn’t paying.
+
+      It also has to do with what your bit does. If one in eleven doesn’t pay, the light goes out an hour earlier. You can see it. If one in eleven million doesn’t pay, **nothing happens at all**. “It makes no difference if I do it or not.” With taxes, with voting, with plastic in the lagoon, that’s exactly true for each single person, and it’s fatal for all of them.
+
+      That’s why everything large that works is made of small things. A town has streets, a street has houses. Whoever wants to clean up “Lagos” is going to despair. Whoever wants to clean up from the kiosk to the corner needs four people and a Saturday.
+
+      And that’s why it’s so cunning when somebody says, “You’re only a drop in the ocean!” He’s made the pot so big that you can’t see your own thousand any more. *Make it smaller again.* What’s the smallest pot in which your bit can be seen?
+  - title: "Who goes first?"
+    body: |
+      Suppose that you’re in a place where the tyre’s flat. Nobody’s giving anything any more. Everybody’s waiting for the others. What do you do?
+
+      You know now that most of them would like to. They’re only waiting for a sign. So somebody’s got to put in something first, visibly, **without knowing if it’ll come back**. That’s not calculation. That’s a gift, and it can go wrong. You’ll often have been the idiot.
+
+      But there are cleverer and less clever ways of being the idiot.
+
+      *Small and often* beats large and once. If you clean the whole street, then you’re a saint, and people let you. If you sweep the three metres in front of your door every Saturday at eight, it becomes a time.
+      *Not alone.* Ask somebody beforehand. You remember: two are odd, four are a custom.
+      *So that you can see it.* A clean gutter’s seen by nobody. A line of chalk is seen by everybody.
+      *And with a way back.* “We’ll do it until Easter, then we’ll see.” That way, you’re not trapped, and it doesn’t smell like a sect.
+
+      And if it doesn’t work, then stop, without bitterness. In a place with the pen turned round, it’s not your fault. *You haven’t been stupid. You’ve bought a piece of information*, and it wasn’t even that expensive.
+
+      I don’t know a better investment, though, than being the first to say good morning on the stairs.
+  - title: "What we’ve got so far"
+    body: |
+      There are things that are good for everybody and for which nobody’s got to pay. That’s why they’re always about to fall apart.
+
+      Most people aren’t greedy. About half give as long as the others give. About a third watch. *A few who watch are enough to disappoint the many.*
+
+      It holds if somebody can be told off, on a small scale, by his own people, for rules that he himself helped to make. It doesn’t hold if it’s the good ones who get told off.
+
+      People are more honest than we expect of one another. A wallet with money comes back sooner than one without. **They don’t want to be thieves, not even if nobody sees it.**
+
+      Distrust can be very old and have had good reasons. It isn’t blood, it’s memory. And in the same part of the world, boys work for seven years on a handshake.
+
+      So the question for a group isn’t, “Are they good people?” You’ll always find the same mixture. Ask, “**What do the half see who are only waiting?**” Do they see people giving? Or do they see people getting away with it?
+
+      You’re part of what they see.
+  - title: "Something for the road"
+    body: |
+      Have a look round today for a pot. The kitty in the office. The stairs. The fridge that everybody uses. The children’s school run. *Who’s putting in? Who’s the one with the list?* And what do people say about her when she’s out of the room?
+
+      The woman from Mushin’s got one of those: the compound’s borehole. Eleven families. For three months, nobody’s paid for diesel except her and the man from upstairs. On Saturday, she wrote on the wall next to the pump with a piece of chalk: “**2 of 11. Thank you, Mr Salami.**”
+
+      She didn’t write anything else.
+
+      On Sunday, it said 4. *Somebody had simply rubbed out the 2.* She doesn’t know who.
+
+      This morning, it was 7.
+
+      You’re probably thinking, “Then she should offer a reward! Whoever pays gets a bottle of oil.” It’s an obvious idea. Tomorrow, we’ll go to a nursery school where somebody had an equally obvious one. It cost the parents a small fine, **and after that, they came later than ever**.
+plain:
+  - "With things that everybody uses, it’s worth it for each single person not to pay. If everybody thinks like that, it falls apart."
+  - "About half of people give as long as others give. Disappointment empties the pot, more than greed does."
+  - "Punishment helps when it hits those who don’t join in. In some places, it hits the generous ones, and then it does harm."
+  - "All over the world, wallets with money were reported more often than empty ones. People want to be able to see themselves as honest."
+  - "What works is clear membership, rules of your own, somebody who keeps an eye on it, and small punishments first."
+terms:
+  - { term: "Public good", meaning: "Something that everybody can use, even those who haven’t paid for it." }
+  - { term: "Free rider", meaning: "Somebody who makes use of it and leaves the paying to others." }
+  - { term: "Conditional cooperator", meaning: "Somebody who joins in as long as enough others do." }
+  - { term: "Antisocial punishment", meaning: "Paying so that somebody who’s given a lot loses something." }
+questions:
+  - { q: "Why do the payments sink from round to round without a penalty?", a: "Many only give as long as others do. When they see that some are giving nothing, they give less, too." }
+  - { q: "Why did wallets with money come back more often?", a: "With money, keeping it feels like stealing. People don’t want to think of themselves as thieves." }
+  - { q: "Why should you be careful with the wallet study’s list of countries?", a: "It only counted emails. In some places, people look after what’s been found instead of writing." }
+  - { q: "What did Nunn and Wantchekon find?", a: "Where more people were carried off by the slave trade, people trust neighbours and relatives less to this day." }
+recall:
+  - { prompt: "What’s better to write in the group: “hardly anybody’s paying” or “14 have paid”?", answer: "“14 have paid”, if it’s true. Half of them follow what the others do." }
+  - { prompt: "How does punishment help best?", answer: "Small at first, from their own people, and by rules that they helped to make." }
