@@ -1,0 +1,350 @@
+id: gt-limits
+week: 3
+day: 6
+title: "What isn’t in the boxes"
+question: "When should I put game theory away?"
+why: "There are forty-seven envelopes and there ought to be fifty. Four people could make them fifty with one stroke of a pen, and nobody’d ever find out. Today’s about what this subject can’t do. You’ll hear how one single word changes a whole game, whether studying economics makes you selfish, and why one of the greatest experts in the field says that it’s all just fables. And you’ll be there when Baba Load puts an envelope on the table, although he hasn’t even got a stall."
+minutes: 24
+sources: [liberman-2004, frank-1993, yezer-1996, goeree-holt-2001, rubinstein-w, rubinstein-1991, abeler-2019, covenants-1992, axelrod-book, game-theory-w, chess-w]
+parts:
+  - title: "Midnight"
+    body: |
+      You’ll remember where we left off. There’s a lamp, there are four people, and there are forty-seven envelopes.
+
+      *Who’d find out?*
+
+      Let’s do it properly, as we’ve learned to. What’s in the boxes?
+
+      If they cheat and nobody notices, then the market may be saved. That’s worth a lot. It’s sixty-three families.
+
+      If they’re honest, then it all lapses. Everybody loses.
+
+      The chance of its coming out? Folake’s the only one who knows the names. So it’s small.
+
+      Work it out, and the result’s clear. You’d have to be pretty stupid not to do it.
+
+      Folake’s holding her pencil. She could just open three more envelopes. She’s got some here. It’d take a minute.
+
+      “They *wrote* it”, she says. “Every one of them. ‘It only counts if at least fifty join in.’ They trusted me with that.” She isn’t saying it to anybody in particular. “Mama Risi only put her figure down because there’d be fifty of them to carry it for ten years. If there are fewer, and then one or two drop out, it’ll all start to slide. She’d want to know that. And I’d have to look at her tomorrow morning, when she’s buying my buttons.”
+
+      Nobody says anything.
+
+      Then she takes the pile of empty envelopes, and she gives it to Ese.
+
+      “Take them away”, she says. “I don’t even want to have them on the table.”
+
+      *Did she miscalculate?* **Or was something missing from the boxes?**
+  - title: "What’s missing from the boxes"
+    body: |
+      There’s a good answer to that, and it’s one you can get used to. “It was only that the boxes were filled in wrongly”, it goes. “Folake would’ve had a bad conscience. So put minus ten in there for conscience. And now it works out!”
+
+      You can do that. I’ve told you myself often enough: what people *want* belongs in the boxes, and not only money. And it’s right.
+
+      But watch out. It’s got a trapdoor. If I’m always allowed to put something in afterwards until it comes out right, *then I can’t ever be wrong.* Somebody saves a child from the river: he wanted the glory. Somebody does it in secret: he wanted to feel good. Somebody doesn’t do it: well, it was too cold for him. That’s not an explanation any more. It’s a machine that says “yes” to everything.
+
+      And there’s something else, and I think it’s the more important one. Folake hadn’t *weighed it up*. She hadn’t put the market on one side of the scales and her conscience on the other, and looked to see which went down. There are things that don’t get put on the scales in the first place. You don’t think about whether you’re going to sell your daughter and then decide that the price isn’t high enough.
+
+      There are good mathematical ways of describing that, and there are people who do it. But with an ordinary table with four boxes, you’ll miss it.
+
+      **A table shows you what follows from your wishes. It doesn’t tell you which ones you’re allowed to have.** That’s got to come from somewhere else. It comes from your grandmother, from your church, from what you’ve lived through, and from a pile of buttons.
+  - title: "What’s the game called?"
+    body: |
+      There’s an experiment that I think of every time somebody says, “People simply are like that.”
+
+      Varda Liberman, Steven Samuels and Lee Ross had people play the prisoner’s dilemma, several rounds of it, for money. They all had exactly the same boxes with exactly the same figures. There was only one difference. Half of them were told, “We’re going to play the **Wall Street Game** now.” The others were told, “We’re going to play the **Community Game** now.”
+
+      That was all. *It was one word on a sheet of paper.*
+
+      And it changed everything. In the “Community Game”, far more people worked together, from the first round right up to the last. They tried it with American students and with Israeli pilots.
+
+      And now the second half, and it’s even better. Before that, they’d asked people who knew the players well, flight instructors, for example. “Which of them will cooperate, and which ones won’t?” They were quite sure of themselves. And their predictions were worth **nothing**. Whether somebody had the reputation of being a good comrade or of being an egoist didn’t help at all. What the *game was called* helped a great deal.
+
+      Stamp: **holds**, in these two experiments, and it fits a lot of what you know from *Social psychology*.
+
+      For the theory, it’s embarrassing. There isn’t any box for a name. But people don’t come into a room and see four boxes. They come in and ask themselves, “*What sort of a place is this? How do people behave here?*”
+
+      So you ought to think hard about what you call something. “Battle for the market share” or “looking after our customers”. **You aren’t describing the game. You’re choosing it.**
+  - title: "Does this course make you nasty?"
+    body: |
+      You ought to ask yourself that now, on the twentieth day.
+
+      In 1993, Robert Frank and two colleagues asked, *Does studying economics inhibit cooperation?* They’d collected a good deal. Economics students gave less in games like these. They cheated more often in the prisoner’s dilemma than others did. And there were hints that it wasn’t only because selfish people choose the subject. It got worse with the lectures. If you hear for a year that everybody thinks only of himself, then at some point, you’d feel like an idiot if you didn’t.
+
+      It’s a serious accusation. And three years later came the answer, and it’s a nice one. Anthony Yezer and his colleagues said: don’t look at how people *play*. Look at what they *do*. They left envelopes with money in them lying about in lecture halls, addressed and with a stamp on, as if somebody’d lost them. Who sends them on?
+
+      **The economists did, more often than the others.**
+
+      So what’s right? Stamp: **open.** In games, they do seem to be a bit colder. In life, perhaps not. Perhaps they’d only learned that it was a *game*.
+
+      But I’d still like you to take the warning with you. This way of thinking’s very sharp, and it’s got a taste that you can get used to. You see through people. You think, “Aha, a signal.” “Aha, he’s got a bad way home.” After a while, you can’t sit at a birthday party any more without working something out.
+
+      *Then put it down.* You don’t look at your wife through a microscope, either. It isn’t that the microscope’s wrong. **You just can’t see her face through it.**
+  - title: "Ten treasures, ten holes"
+    body: |
+      How good are the predictions, actually?
+
+      You met Jacob Goeree and Charles Holt on the fourth day, with the travellers and the lost suitcases. They took ten classic games. In each of them, the theory was right, right down to the decimal point. It was a treasure! And then they changed *one single number* that the theory says doesn’t matter. And all of a sudden, people were doing something entirely different. They did it ten times. Ten treasures, ten holes.
+
+      If you look at it from a bit further back, then there’s a pattern to it. Here’s a rough guide. It’s a rule of thumb and not a law.
+    table:
+      columns: ["It usually fits well when…", "It usually goes wrong when…"]
+      rows:
+        - ["People have played the game many times", "It’s the first time"]
+        - ["A mistake hurts a lot", "It hardly matters"]
+        - ["The others are strangers and will stay that way", "They know each other, or would like to"]
+        - ["It’s clear what everybody wants", "Somebody feels insulted"]
+        - ["There are two or three steps", "You’ve got to think ahead a long way"]
+    after: |
+      Penalties, auctions between big companies, lizards and price wars at petrol stations: bring your pencil. A quarrel with your brother about your mother’s house: leave it at home. Or bring it along, but keep it in your pocket.
+
+      That isn’t a weakness that you’ve got to be ashamed of. A map that had everything on it would be as big as the country. It only gets dangerous if somebody forgets that it’s a map. **Then he’ll walk into the river, and say that there isn’t one here.**
+  - title: "The man who calls them fables"
+    body: |
+      Ariel Rubinstein’s been with us for quite a while: the one with the cake, the one with the general’s messages. He’s one of the most important game theorists alive. And he travels around and tells people that his own subject’s no use for anything.
+
+      Well, not quite. He says it like this. Models are **fables**. Aesop tells us about a fox who can’t get at the grapes. Nobody asks, “Is that statistically proven? How many foxes?” And nobody goes up to a real fox afterwards and gives him advice. All the same, you understand something about *yourself* when you hear it. Later on, you’re standing in front of something that you can’t have, and you hear yourself saying, “I didn’t want it anyway”, and you think, “Ah. The grapes.”
+
+      That’s how it is with the two prisoners, he says. They don’t tell you what’s going to happen tomorrow. They give you a *shape* that you can recognise.
+
+      There are others who see it quite differently. Roth’s kidneys aren’t a fable. The people who’ve designed auctions worth billions earn their money with the fact that it really works. I think that they’re both right, and it depends on how tightly you’ve built the room. In an auction, there are rules, and there’s a clock, and nobody can get up in the middle and hug the other one. *Out here, somebody always can.*
+
+      For your everyday life, I’d go with Rubinstein. You won’t ever calculate anything in these boxes. But you’ll be sitting somewhere, and it’ll suddenly come to you: “This is the cloth table.” “That’s a bridge.” “We’ve all got the same umbrella.”
+
+      **Then the fable’s done its work.**
+  - title: "Who you take yourself to be"
+    body: |
+      There’s another thing that isn’t in the boxes, and it’s perhaps the biggest.
+
+      Every table begins with “player one” and “player two”. As if it were clear from the start who that is.
+
+      But *who am I*, when I’m sitting there? Is it Ese? Is it “Mama Ese’s daughter”? Is it “stall 14”? Is it “the cloth shops”? Is it “Bridge Market”?
+
+      Each time, it’s a different game. As long as Mama Ese was “stall 14”, Rauf was her enemy. Since she’s been “the ones from Bridge Market”, he’s been on the same side of the table, and somebody else is sitting opposite. *Not one number had changed.* She’d only counted herself as part of something else.
+
+      Somebody who’d like to divide you can do it without touching a single box. He only needs to tell you often enough who “you” are. And anybody who’d like to bring you together can do the same. That’s why there are flags, uniforms, family names and choirs.
+
+      And you can do it for yourself. In a bad quarrel, try saying “we” for once, where you’d been about to say “you”. Don’t do it as a trick. Do it as a question. “How do *we* get out of this?” Then there are suddenly two of you sitting on one side, and the problem’s sitting on the other.
+
+      It doesn’t always work. Sometimes, there isn’t any “we”, and then you shouldn’t talk yourself into one.
+
+      But it’s strange that it’s in no textbook on page one. Before you ask what game you’re in, and who else is playing, there’s really another question: **who am I when I’m playing it?**
+  - title: "Words that oughtn’t to help"
+    body: |
+      Here’s one more hole, and it’s my favourite, because it’s such a friendly one.
+
+      Imagine a lake again, or a meadow on which everybody’s allowed to graze his animals. Elinor Ostrom and two colleagues built something like that in the laboratory. Each person could take a lot or a little for himself. If everybody took a lot, it was ruined. It’s a prisoner’s dilemma with many people.
+
+      And then they let them *talk*. That was all. They were allowed to sit together for a few minutes and discuss what they’d do. Nothing that they agreed on was binding. Nobody could check who’d kept to it, and afterwards, everybody went back to his own place and decided in secret.
+
+      On paper, that can’t do anything. They’re only words! They don’t change one single box. Somebody who was going to grab will go on grabbing, only with a promise on top.
+
+      And what happened? *It helped, and it helped a great deal*, above all if they were allowed to talk again and again. If they’d also been able to agree on a punishment themselves, then it worked best of all.
+
+      They called the paper *Covenants with and without a Sword*. Thomas Hobbes had written 300 years earlier that covenants without the sword are only words. It looks as though he’d underestimated words.
+
+      Theory’s good at explaining why people *don’t* manage to work together. It’s astonished every time that they do. So if somebody proves to you that your group can’t possibly get anywhere, then perhaps he’s right. But first ask whether **they’ve ever sat down together for ten minutes.**
+  - title: "Chess and people"
+    body: |
+      A chess player always knows what game he’s playing. That’s what’s so restful about it.
+
+      Nobody’s ever sat down at a chessboard and discovered after an hour that it’s been a wedding.
+
+      Real life’s different. Most of the trouble doesn’t come from people playing *badly*. It comes from two people sitting at the same table and **playing two different games**. He’s playing “Who’s right?” She’s playing “Do you still love me?” He wins on every point. He can’t understand why she’s crying.
+
+      Or your boss is playing “Let’s think out loud a bit”, and you’re playing “Exam”. Or you’re bargaining at a market with somebody, and you think it’s about 200 naira. For him, it’s about whether you take him seriously.
+
+      No amount of calculating will help you there. You can only ask. “What’s this about for you, actually?” It’s the same question as Auntie Bisi’s with the orange, just one floor further down.
+
+      And sometimes, the game changes in the middle of it. It begins as a bit of fun, and then somebody laughs in the wrong place, and now it’s about honour. You can feel that in the room, like when a cloud comes across the sun. Somebody who’s good with people notices it straight away. He stops playing the old one. He puts his cards down and says, “*I think we’ve just started talking about something else.*”
+
+      There isn’t any equation for that. You only learn it by being there, by looking, and by getting it wrong. **Mama Risi can do it without ever having heard the word “game”.**
+  - title: "Saturday, eight o’clock"
+    body: |
+      Ese tells everybody.
+
+      She’s got up on the stool, and she says it just as it is. “There are forty-seven. We need fifty. It’s our own rule. If there aren’t fifty by tomorrow evening, then it all lapses, and everybody’ll get his envelope back, unopened as far as the others are concerned.”
+
+      Zainab had been against it. “If you tell them that it’s only forty-seven, they’ll get frightened”, she’d said. “Then somebody’ll take his back, and then there’ll be forty. You know that!” And she’s right. That’s what it says in every book.
+
+      It’s quiet.
+
+      Then the carpenter says, “So it’s only three?”
+
+      “Only three!”, says the sandal woman. “I’d thought that there’d be about twelve of us.”
+
+      “*I’d* thought that I was the only one”, says somebody at the back.
+
+      And then something happens that isn’t in any of the boxes. Nobody takes his envelope back. They start to *count*. Who’s missing? Who’s gone to his family’s for Christmas? Who’s got a cousin who’s got a telephone number? The tailor’s already walking off. Two women go off in the other direction. Somebody calls, “What about the one with the brooms? He was only ill!”
+
+      Ese’s standing on the stool with her sheet of paper, and nobody’s listening to her any more.
+
+      *She’d told them the bad news. And for them, it was good news.* Each of them had been sitting at home with the wrong number in his head.
+
+      **Honesty hadn’t been the expensive way. It’d been the only one that led anywhere.** But she couldn’t have known that last night. And neither could Folake.
+  - title: "The bucket man’s piece of paper"
+    body: |
+      At about ten, the bucket man comes. He isn’t alone. There are three others with him. They’re looking at the ground.
+
+      He puts a sheet of paper on the table. It’s thick paper.
+
+      “We signed on the Friday”, he says. “All four of us. He said that we were the only ones.” His voice is hoarse. “I’ve got three children. I thought, better one sure thing than…” He doesn’t go on. “I’d like to. But I’ve already given him my stall. I can’t give it away twice.”
+
+      Nobody shouts at him. The tailor opens his mouth, and Mama Risi puts her hand on his arm.
+
+      Ibrahim’s pulled the sheet towards him. He reads it as he reads everything: every line, and then the small writing. He reads it a second time. And then he does something that nobody’s ever seen him do before. He *grins*.
+
+      “There’s an *if* in it”, he says.
+
+      “What?”
+
+      “Here. ‘In the event that the company is granted the lease, the undersigned will give up his place, and will receive for it…’ And so on.” He taps it with his pencil. “**In the event that.** If he gets it. If he *doesn’t* get it, then you haven’t signed anything.” He looks up. “It’s the same little word. He’s built himself in the same back door as we have. He didn’t want to have to pay anybody if it goes wrong.”
+
+      It takes a while to sink in. You can watch it. The bucket man’s shoulders, which have been up by his ears for a week, come down very slowly.
+
+      “So I’m *allowed* to?”, he asks.
+
+      Three of the four take an envelope. The fourth one shakes his head. He’s got his reasons. They let him go, and somebody calls after him, “Have a good New Year!”
+
+      *Forty-eight. Forty-nine. Fifty.*
+  - title: "Ese looks at the clock"
+    body: |
+      “*Fifty!*”, shouts Dayo. He throws his cap in the air. It gets stuck in the almond tree.
+
+      But Folake isn’t cheering. She’s opened her book, and she’s running her finger down the column. She does that twice. Her face gets longer.
+
+      “Forty-nine”, she says.
+
+      “What?”
+
+      “The broom man and his brother. They’ve only got *one* stall between them. They each handed in an envelope last night. I’d counted them as two.” She’s very red. “I’m sorry. I’m so sorry. It says *stalls*. It doesn’t say people.”
+
+      You could hear a button drop.
+
+      The tailor comes back. He’s got nobody with him. The women come back. One of them had reached somebody by telephone: he’s in Lagos until the fifth, and he says that he’s got to think about it. Two say no. And from the far end, there’s nobody there at all.
+
+      It’s three in the afternoon. Then it’s four. Then it’s five.
+
+      One’s missing.
+
+      It’s nearly funny. They’ve got the money. They’ve got the plan. They’ve got forty-nine people who mean it. And it won’t work because of one. It’s in the rule that they made themselves, so that nobody would be left all alone.
+
+      “Then we’ll just say forty-nine”, says somebody.
+
+      “Then it’s not the one that I signed”, says somebody else. He’s right, too.
+
+      And into that silence comes a dragging sound. *Tock. Tock.* It’s a stick. Somebody’s getting up from under the tree, and it’s taking a while, because his knees aren’t what they used to be.
+  - title: "I was here as well"
+    body: |
+      Baba Load’s got an envelope in his hand. It’s crumpled. He must have got it from somewhere. He goes to the table, and he puts it down in front of Folake.
+
+      “There”, he says.
+
+      They all look at the envelope. And then they look at their feet. Nobody wants to be the one who says it.
+
+      Finally, Ibrahim does. He’s so precise, he can’t help it. “Baba”, he says gently, “you haven’t got a stall.”
+
+      “No”, says Baba Load.
+
+      “It says *fifty stalls*.”
+
+      “Hm.” He scratches his chin. “How long have you been here, boy?”
+
+      “Three weeks.”
+
+      “I’ve been here for forty-one *years*. When I came, there wasn’t a bridge yet. I’ve carried every sack in this market, and every roll, and every one of *you*”, he points his stick at the sandal woman, the carpenter and Zainab, “on my barrow, when you were too small to walk. I start over there. Every morning at five.” He points at the tree. Underneath it, there’s the crate, and there are the bottle tops. The ground’s been worn quite smooth there. “What’s that, then?”
+
+      Nobody says anything.
+
+      “**What’s a stall?**”, asks Junior in his clear voice. He really wants to know.
+
+      Ibrahim starts to answer. “A stall’s a place that’s…” He stops. He looks at the worn bit of ground. He looks at the barrow. “It’s a place where somebody works every day”, he says slowly, “and where everybody knows that it’s *his*.”
+
+      He thinks about it once more. You can see that it isn’t easy for him.
+
+      “Then he’s got one”, says Ibrahim.
+  - title: "Is that cheating?"
+    body: |
+      Just a moment. Wasn’t that the same as last night? There, they’d been tempted to make fifty out of forty-seven. Now they’ve made fifty out of forty-nine.
+
+      No. And it’s worth getting this clear, because you’ll need it.
+
+      Last night, four people would have decided something in secret that concerned everybody. The forty-seven would never have found out that they were being held to something that they hadn’t signed.
+
+      And today? Ese climbs up on the stool again. She says, “It says *stalls* in our rule. Baba Load hasn’t got one with a number. We’re saying that the place under the tree counts. Is there *anybody* who signed who doesn’t agree with that? Then say so now, or come to Folake by yourself before eight o’clock. Then you’ll get your envelope back, and nobody’ll ask you why.”
+
+      She waits. She really does wait, for a whole minute. It’s a long time.
+
+      Nobody comes.
+
+      So *that’s* the difference. It isn’t the number. It’s that everybody was there when it was changed, and that everybody could have said no. A rule belongs to those who made it. **They’re allowed to change it, together and in broad daylight.** Nobody’s allowed to do it alone at night, not even for a good cause.
+
+      Elinor Ostrom, the one with the lakes, found that with people who’d been managing something together for centuries. Good rules have always got a place where the people themselves can go and alter them. It isn’t a weakness of the rule. It’s what keeps it alive.
+
+      *And what had been in the envelope?*, you’ll want to know. Folake isn’t allowed to tell. But that evening, she had to blow her nose.
+  - title: "What we’ve got so far"
+    body: |
+      Game theory shows you what follows if somebody wants this or that. It doesn’t tell you *what* you ought to want.
+
+      If you’re allowed to put something into the boxes afterwards, you’ll always be right, and you’ll have said nothing.
+
+      The name of the game can change more than the numbers in it. So choose your words.
+
+      People who’ve studied this look a bit more selfish in games. Whether they really are is open. Put it away when you’re sitting with people whom you love.
+
+      It fits well with strangers, with practice, and when a lot’s at stake. It fits badly the first time, with friends, and with wounded pride.
+
+      A good many people call it a collection of fables. That isn’t an insult.
+
+      And a rule can be changed by those who made it, openly.
+
+      *What game am I in, and who else is playing?* Before that, as of today, there’s another one: **who am I when I’m playing it?**
+
+      There’s something that I’d like to say about Folake. If they’d lost on Monday, then people would have said, “If only she’d put those three envelopes with them!” And somebody would’ve been right about that, on paper. You can do the right thing and lose by it. That happens. This time, it came out well, and so it makes a nice story. But it was right *before* anybody knew that.
+
+      **That’s what you’ve got a character for. It’s for the nights on which the boxes say something else.**
+  - title: "Something for the road"
+    body: |
+      “So what’ll we write?”, asks Zainab.
+
+      It’s late. There are four of them at the table again. The gate’s shut. Folake’s told them one single number, and that’s the sum of everything in the fifty envelopes. She’s written it down on a piece of paper, turned it over, and pushed it into the middle.
+
+      Ese picks it up. She looks at it. She passes it on. Ibrahim looks at it, and his eyebrows go up.
+
+      It’s a big number. It’s *much* bigger than any of them had thought. They could write all of it down. Then they’d be as sure as it’s possible to be. But then everybody’d have to pay the very most that he can bear, for ten years.
+
+      Or else they write less. Then it’ll be easier for everybody. And then perhaps somebody else will have a little bit more in his envelope.
+
+      “What’ll *he* write?”, asks Ese. She’s saying it more to herself.
+
+      There it is again. It’s the very first question. It’s the game with the seeds, and the one with the two thirds. He’s sitting somewhere in this city tonight, he’s got a white sheet of paper in front of him, and he’s asking himself what *they’ll* write.
+
+      “He thinks that we’re a handful”, says Zainab.
+
+      “He thinks that we’ll quarrel”, says Ibrahim.
+
+      “He’ll take a *round* number”, says Ese suddenly.
+
+      They look at her.
+
+      “People like him always do. It looks better.” She’s pulled the sheet towards her. Her eyes are shining. “Every one of us would meet at noon. At the tree. Where would *he* meet, if he was all alone with a number?”
+
+      She writes something down. She looks at it. **And then she adds a little bit to it.**
+plain:
+  - "Game theory shows what follows from wishes. Which wishes are right has to come from somewhere else."
+  - "The name of a game and the group you feel you belong to can change more than the numbers in the boxes."
+  - "The theory works best with strangers, experience and high stakes, and worst with first times, friends and hurt pride."
+  - "Many quarrels are two people at one table who are playing two different games. Ask what it’s about for the other person."
+  - "Those who made a rule may change it together and openly. Nobody may do it alone and in secret."
+terms:
+  - { term: "Framing", meaning: "The same situation under a different name or in a different light, in which people behave differently." }
+  - { term: "Unfalsifiable", meaning: "An explanation that fits whatever happens, and so explains nothing." }
+  - { term: "Model", meaning: "A deliberately simple picture of something. It’s useful because it leaves things out, and risky if you forget that it does." }
+  - { term: "Self-interest model", meaning: "The assumption that everybody only looks after his own advantage. Convenient for calculating, and often wrong." }
+questions:
+  - { q: "What was different between the “Wall Street Game” and the “Community Game”?", a: "Only the name. The numbers were the same, but far more people worked together in the Community Game." }
+  - { q: "Why wasn’t the count with Baba Load the same as adding three empty envelopes?", a: "It was decided openly, and everybody who’d signed could object or take his envelope back. At night, four people would have deceived the rest." }
+  - { q: "Why did the news that there were only forty-seven help?", a: "Most had thought that there were far fewer. So the number encouraged them and they began to look for the missing ones." }
+  - { q: "What was in the small print of what the four had signed?", a: "They’d only give up their stalls in the event that the company got the lease. If it didn’t, they were free." }
+recall:
+  - { prompt: "What does a table with boxes never tell you?", answer: "What you ought to want." }
+  - { prompt: "What do you ask when somebody’s crying although you’ve won on every point?", answer: "What’s this about for you, actually?" }

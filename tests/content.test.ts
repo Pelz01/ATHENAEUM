@@ -56,5 +56,12 @@ describe('curriculum', () => {
     near(1 - Array.from({ length: 23 }, (_, i) => (365 - i) / 365).reduce((a, b) => a * b), 0.507, 3); expect(3 * 20 - 10 - 5).toBe(45)
     // Bisi's lunches, and Chuka's land
     expect(40 - 9 - 8).toBe(23); expect(2 + 5 + 4).toBe(11)
+    // Bridge Market: the two cloth stalls, the short cut that slows everybody down, and who rings about the light
+    const earn = (price: number, sold: number) => (price - 4200) * sold; expect([earn(6000, 10), earn(5500, 18), earn(6000, 2), earn(5500, 11), earn(5900, 20)]).toEqual([18000, 23400, 3600, 14300, 34000])
+    expect([20 + 45, 40 + 40, 40 + 45]).toEqual([65, 80, 85]); for (const [n, dark] of [[2, 0.04], [5, 0.13], [40, 0.19]]) near((2 / 10) ** (n / (n - 1)), dark)
+    // Hawks and doves, a vote of 21, 21 and 21 that goes round in a circle, and the envelope
+    near((50 - 100) / 2, -25); near(50 / 100, 0.5); near(50 / 500, 0.1)
+    const votes = ['BAC', 'CBA', 'ACB'], beats = (x: string, y: string) => votes.filter((v) => v.indexOf(x) < v.indexOf(y)).length; expect([beats('B', 'A'), beats('A', 'C'), beats('C', 'B')]).toEqual([2, 2, 2])
+    expect(63 * 60000).toBe(3780000); expect(7140000 / 50).toBe(142800); near(7140000 / 3780000, 1.89)
   })
 })

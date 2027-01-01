@@ -1,0 +1,326 @@
+id: gt-dice
+week: 1
+day: 6
+title: "The boy who can’t be beaten"
+question: "When’s it clever not to know yourself what you’re going to do next?"
+why: "Yesterday, Junior won five times in a row at stone, paper, scissors, and he says that he isn’t doing anything. Today, Ibrahim wants to know how he does it. He’s going to find out, and then he’ll find a way of stopping him, and it’s the strangest piece of advice in this whole subject: roll a dice. We’ll go to the penalty spot, to Wimbledon, to the airport in Los Angeles and to a poker table at which four professionals are losing to a machine that’s lying to them."
+minutes: 24
+sources: [rps-w, wang-rps-2014, rps-imitate-2011, palacios-2003, chiappori-2002, bareli-2007, walker-wooders-2001, pita-2009, kuhn-poker-w, libratus-2018, pluribus-2019, von-neumann-w, nash-1950]
+parts:
+  - title: "Forty games"
+    body: |
+      On Saturday morning, Ese’s gone to the wholesaler with her mother. Dayo and Ibrahim are looking after the stall. That’s to say, Dayo’s looking after the stall. Ibrahim’s playing stone, paper, scissors.
+
+      He’s playing against Junior, and he’s writing it all down. He’s got three columns. They’ve played forty games.
+
+      If it were luck, then each of them would win about a third, and a third would be draws. That’d be about thirteen for each of them.
+
+      Ibrahim’s won six. Junior’s won twenty-three.
+
+      “You’re cheating”, says Ibrahim.
+
+      “How?”, asks Junior.
+
+      It’s a good question. *How do you cheat at that?* They show their hands at the same time. Ibrahim’s watched him very closely. The boy isn’t late. He hasn’t got a mirror. He sits there on his crate, with his legs dangling, and he looks Ibrahim in the face as though he were waiting for a bus.
+
+      “Shall I tell you what you’re going to do next?”, asks Junior.
+
+      “You can’t know that.”
+
+      “No”, says Junior politely. They shake their fists. Ibrahim’s thinking, *I’ve had stone twice, so he thinks that I won’t do stone again, so…*
+
+      He shows scissors. Junior shows **stone**.
+
+      “You always think for a bit longer if you’ve lost twice”, says Junior. “And then you take the one that you haven’t had for a while.” He hops down from his crate. “I’ve got to sell pepper now.”
+  - title: "The game without a best move"
+    body: |
+      Let’s first look at why this game’s so nasty.
+
+      With the cloth, there was a move that was always better. With twenty-one seeds, there was a right number. Here, there isn’t anything. Stone beats scissors, scissors beat paper, and paper beats stone. *Every move can be beaten.* Whichever one you settle on, it’s wrong as soon as the other one knows it.
+
+      Point your finger. I’m showing stone, and you’re showing paper. Would I like to change? Yes! To scissors. Then you’d like to change, to stone. Then I’d like paper. And so it goes round and round, and nowhere do we come to rest.
+
+      So has this game got no equilibrium? But Nash had *proved* that there’s always one.
+
+      There is one. It just doesn’t look like a move. It looks like this: **each of the two picks completely at random, a third each time.**
+
+      Check it with your finger. If you’re truly random, then it doesn’t matter what I do. Stone wins a third of the time, draws a third and loses a third. The same with paper, and with scissors. I can’t do better. And if I’m random, then you can’t either. So nobody wants to change. *There it is.*
+
+      It’s called a **mixed strategy**. You don’t choose a move. You choose *how often* you make each one, and then you let chance decide.
+
+      You should let that sink in for a moment. We usually think that the clever person knows what he’s doing. Here, the cleverest thing that you can do is **not to know it yourself until it’s happened.**
+
+      If you’ve got a plan, then somebody can find it out. Nobody can steal a secret from you that you haven’t got.
+  - title: "What Junior can see"
+    body: |
+      And why doesn’t Ibrahim simply do that? He tries to! He really wants to be unpredictable.
+
+      People can’t. It’s one of the best-proven things that there are about us. If you ask somebody to make up a row of heads and tails, then he switches too often. Three heads in a row doesn’t look like chance to us. So nobody does “stone, stone, stone”, and somebody like Junior notices that after you’ve had stone twice, it’s nearly certain that something else is coming.
+
+      In 2014, three Chinese researchers looked into it thoroughly. They had 360 students play against each other, in groups of six, for three hundred rounds each. On average, it looked wonderful: a third, a third, a third. Just like Nash.
+
+      But if you look at it round by round, there was a pattern underneath. **Whoever had won was inclined to stick with the same thing. Whoever had lost was inclined to switch**, and in a particular direction, too.
+
+      So they weren’t rolling dice at all. They were walking in a circle, and hardly any of them knew it.
+
+      And there’s another thing that’s even odder. Some researchers in London put blindfolds on people, either on both of them or on one. If both of them were blindfolded, then there were exactly as many draws as you’d expect from chance. But if one of them could see, there were *more*. He can’t help it: he sees the hand starting to open, and his own hand imitates it, in a fraction of a second. *Even though it costs him the win.*
+
+      Junior doesn’t know any of these studies. He only knows that **grown-ups are never as surprising as they think.**
+  - title: "The second hand"
+    body: |
+      In the afternoon, Junior comes back. Ibrahim’s ready.
+
+      “Another forty”, he says.
+
+      He’s put his watch on the crate, as if he wanted to know how late it was. Before each round, he looks at the second hand. If it’s in the first third of the face, he takes stone. In the second third, paper. In the third, scissors.
+
+      He doesn’t think. He doesn’t look at the boy. He doesn’t even look at what he had last time.
+
+      After ten rounds, Junior’s stopped chewing. After twenty, his feet aren’t dangling any more. He’s looking Ibrahim in the face more and more closely. *There’s nothing there.* It’s like looking through a window into an empty room.
+
+      After forty, it’s thirteen wins for Junior, twelve for Ibrahim and fifteen draws.
+
+      “You’re doing something”, says Junior.
+
+      “I’m not doing anything at all”, says Ibrahim. “That’s just it.”
+
+      And notice something, because that’s the price. Ibrahim hasn’t *beaten* the boy. He’s only stopped losing. Whoever rolls the dice can’t be read. But he can’t read either. If Junior always showed stone now, out of pure stupidity, then the watch would go on showing scissors every third time, and Ibrahim would be giving points away.
+    table:
+      columns: ["You roll the dice", "You read the other one"]
+      rows:
+        - ["Nobody can take advantage of you", "You can take advantage of him"]
+        - ["You don’t win anything extra", "He can take advantage of you too"]
+        - ["Good against somebody who’s better than you", "Good against somebody who’s got habits"]
+    after: |
+      **The dice is a shield. It isn’t a sword.** Against Junior, you take the shield. Against Ibrahim, Junior didn’t need one.
+  - title: "At the penalty spot"
+    body: |
+      You might remember the penalty from *Statistics*. Now you know which game it is.
+
+      The shooter can go to the left or the right. The keeper can jump to the left or the right. The ball gets there so fast that the keeper’s got to choose before he can see anything. So it’s stone, paper, scissors with a ball.
+
+      If the shooter always goes to his strong side, then the keeper’s already lying there. If he never goes there, he’s giving away his best shot. So he’s got to *mix* them, and he’s got to do it so well that both corners are worth exactly the same to him. Otherwise he’d be taking the better one more often, and then the keeper would notice.
+
+      Ignacio Palacios-Huerta looked at more than a thousand penalties from professional leagues. He asked two questions. Do the players score about as often with one corner as with the other? And does what they did last time tell you anything about what they’ll do next time?
+
+      Yes to the first, and no to the second. **Exactly as it says in the book.** Other researchers came to much the same result with other penalties.
+
+      *That’s really astonishing.* Most of those men have never heard of a mixed strategy. But they’ve been punished for every habit since they were six years old.
+
+      And the keepers? Another study found something they get wrong. They nearly always jump. But quite a lot of balls go into the middle! It’d be worth simply staying put more often. But imagine you’re standing there in front of sixty thousand people, and the ball goes into the corner, and *you didn’t even move*. They’d never forgive you. **His game’s got a second opponent, and it’s sitting in the stands.**
+  - title: "Wimbledon"
+    body: |
+      In tennis, it’s the same thing with the serve. Left or right? If you always serve to the weaker side, then he’ll be standing there.
+
+      Mark Walker and John Wooders looked at ten of the big matches between the best in the world. They wanted to know whether the players win a point about as often with one side as with the other.
+
+      They did. It was spot on. If you put people into a laboratory and have them play something like that, then they aren’t nearly as good.
+
+      But there was one small thing. The professionals **switched too often.** If you look at a long row of their serves, then there are too few stretches with left, left, left, left. Even the best people on earth, with millions at stake, can’t quite manage to look like a coin.
+
+      I find that comforting, and useful too. Somebody who’s trying to look random gives himself away by there being *too little* of the same thing in a row. If somebody makes up numbers, that’s often how you can tell.
+
+      So what do you do if it really matters that nobody can read you? You take the decision away from your head. You don’t need a dice for that. Take the second hand, as Ibrahim does. Take the last digit of the next number plate. Take the page that a book falls open at. *It only has to be something that you didn’t think up.*
+
+      There are people who think that’s feeble. “I make my own decisions!” Yes. That’s just what the other one’s counting on. **There are moments in which the strongest thing that you can do is to leave your own head out of it.**
+  - title: "The man at the gate"
+    body: |
+      At Bridge Market, there’s somebody who understands that particularly well. He’s called Mr Femi, and he checks the tickets for the council.
+
+      Every stall’s got to have a ticket for the day. It costs 200 naira. If you haven’t got one, then you pay 2,000. Now, he can’t check all sixty-three stalls every day. He’s got two other markets.
+
+      So when does he come? If he always came on Mondays, then everybody’d have a ticket on Monday. If he never came, nobody would. So he’s got to mix it, and everybody’s got to be able to imagine that it’s today.
+
+      How often? Let’s work it out, it’s quite easy. Without a ticket, you save 200. If he comes, you pay 2,000. So if he comes more often than *once in ten days*, then it isn’t worth it for you to take the chance. That’s all! He doesn’t have to come every day. He only has to come a little more often than one day in ten, **and nobody’s allowed to know which one.**
+
+      And now look at it from his side. If everybody’s got a ticket, then he’s walking around for nothing. So he comes less often. And then a few people stop buying one…
+
+      In the end, it settles down somewhere in the middle. A few people are always cheating, and he’s always checking a bit. *That isn’t a failure. That’s the equilibrium.* A world in which nobody ever cheats is a world in which nobody checks any more. And it lasts for about a week.
+
+      What can the council do if it’d like less cheating? Most people say: a higher fine. Look at it closely, though, at least in this simple version. If it’s 4,000, then once in twenty days is enough. So he comes half as often. **The traders then cheat just as much as before.** The higher fine’s mainly given Mr Femi a day off.
+  - title: "The airport with the dice"
+    body: |
+      That isn’t only a game for ticket inspectors.
+
+      The airport in Los Angeles is enormous, and it’s got lots of entrances. There are roads on which police can set up checkpoints, and there are dogs that can sniff for explosives. But there are never enough of them to be everywhere at once.
+
+      What does somebody do who wants to get something in there? He sits down for two weeks, drinks coffee and watches. *On Tuesdays, they’re always at gate 3.* People love patterns. Even people with guns and dogs do.
+
+      So a few researchers from a university nearby built a program for the police. It’s been used there since 2007. It’s called ARMOR. It knows which places are important and how much damage could be done where. And then, every day, it *rolls the dice*. It isn’t a simple dice, where every place gets the same. Important entrances come up more often. But nobody can know which one it’ll be tomorrow, because nobody’s decided it yet.
+
+      That’s the nice thing about it. You can *publish* the plan! You can write on a board: “We’re at gate 3 on 40 per cent of days.” It’s no use to anybody.
+
+      If a secret’s only safe as long as nobody finds out how you do it, then it’s a weak secret. This one here stays strong even if everybody knows the method. **The only thing that’s secret is what not even the police know.**
+
+      Since then, similar programs have been used in other places too, for boats, for flights and against poachers. It’s the same problem everywhere. There’s a lot to guard, there are few people, and on the other side there’s somebody who’s got time and a thermos flask.
+  - title: "Lying properly"
+    body: |
+      Now for the grown-up part. Ibrahim’s found out that you’ve got to be unreadable. But what’s that like if you’ve got something to *hide*?
+
+      Take the simplest sort of poker. I’ve drawn a card. I know whether it’s good, and you don’t. I can bet, or I can give up. If I bet, then you can pay to see my card, or you can walk away.
+
+      Suppose I’m honest. I only bet if my card’s good. What do you do? You walk away every time I bet. So my good cards never bring me anything in. *Honesty makes my good hands worthless.*
+
+      Suppose I always bet. Then you pay every time, and you catch me with rubbish.
+
+      So I’ve got to bet with good cards, and **now and then with bad ones too.** That’s called a bluff. And most people think that you bluff so as to win with the bad card. You do, a little. But there’s a much better reason. You bluff so that they’ll *pay you for the good ones.*
+
+      It was John von Neumann who was the first to work that out properly, in the twenties. Bluffing isn’t a weakness of character, and it isn’t a feeling in the belly. There’s a right amount of it. If you never get caught, then you’re doing it too seldom. If you’re always getting caught, you’re doing it too often.
+
+      *I find that sentence quite good for life as well.* Somebody who’s never once been turned down is asking for too little. Somebody who’s never missed a bus spends too much of his life at bus stops. **If it never goes wrong, then you’re paying for it somewhere where you can’t see it.**
+  - title: "The machine that bluffs"
+    body: |
+      For a long time, people thought that computers would never learn poker. Chess, of course. It’s all lying there open on the board. But poker’s about what’s in the other person’s head. You need a nose for it. You need *eyes*.
+
+      In January 2017, four of the best professionals in the world sat down in a casino in Pittsburgh. They played against a program called **Libratus**. It was one against one, for twenty days, and 120,000 hands.
+
+      Every evening, the four of them went to a hotel room and looked for its weak spots. They found a few. The next day, those had gone. At night, the machine had been looking for its weak spots as well.
+
+      They lost. It wasn’t even close.
+
+      And now comes what matters to us. Libratus had never looked at a human being. Nobody’d shown it how people play. It didn’t know any faces. It had played against *itself*, an enormous number of times, until it found a mixture that nobody can take anything off. It bluffed at moments when no human being would have dared to. And it did it at exactly the right rate, without a pulse.
+
+      Two years later, there was Pluribus, from the same people, and that one beat top players with six at the table.
+
+      So it was possible after all without a nose, and that’s what makes you think. *What we call “a feeling for people” is useful because other people make mistakes.* Against an opponent without habits, there’s nothing there to feel.
+
+      But you don’t often sit opposite a Libratus. Most of the time, it’s somebody who touches his ear. **And there, Junior earns more than any machine.** It wins against everybody. He wins *a lot*, against you in particular.
+  - title: "How to read somebody"
+    body: |
+      So how does Junior do it? In the evening, Ibrahim’s finally able to ask him, over a bag of groundnuts. It costs him the bag.
+
+      “First, I let you win”, says Junior. “Once or twice. Then you’re happy, and you do what you always do.”
+
+      He counts on his fingers. It sounds like something that he’s known for a hundred years.
+
+      “If somebody’s *won*, then he mostly does the same thing again. If he’s *lost*, then he takes something else. Big men start with stone. People who think a lot start with paper, because they think that the other one’ll start with stone.” He eats a nut. “And if somebody says out loud, ‘I’m doing stone now’, then he’s either doing stone, or he thinks he’s clever.”
+
+      “And me?”
+
+      “You move your lips”, says Junior.
+
+      It’s quiet for a moment.
+
+      “Only a *bit*”, he says consolingly.
+
+      I can’t swear to you that it’s all correct. The one about winning and losing fits the study from China. The one about big men is Junior’s own research. But look at what he’s doing. He hasn’t got one trick that always works. He’s watching *this* person. He lets him play a few rounds for free and learns where the habit is. And he only ever goes **one step further** than the other one’s thinking. It’s the lesson from the first day, in a nine-year-old with pepper on his shirt.
+
+      You can do that too. You only need patience and a willingness to lose a couple of times at the beginning. *Most people are so keen on winning the first round that they forget to look who’s sitting there.*
+  - title: "When you shouldn’t roll the dice"
+    body: |
+      After a day like that, it’s tempting to put a dice in your pocket and never be predictable again. Please don’t. It’s only for **one** kind of game: for those in which the other one gains if he knows what you’re up to.
+
+      With Ese and Zainab, it was the other way round. If Ese had rolled a dice as to where she’d go at noon, they’d never have met. In a coordination game, being predictable’s a *present*.
+
+      And that’s what most of life’s like. Your children would like to know how you’re going to react if they’ve broken something. Your colleagues want to know whether you’ll be there on Thursday. Somebody who’s in a good mood one day and throws something the next isn’t mysterious. He’s tiring. *There are bosses like that, and people spend half the day trying to read his face*, and the work’s left lying there.
+
+      So ask yourself first: **does he want to catch me, or does he want to find me?**
+    table:
+      columns: ["He wants to catch you", "He wants to find you"]
+      rows:
+        - ["Football, war, poker, tax tricks", "Family, friends, a team"]
+        - ["Mix it up, leave it to chance", "Be as boring as possible"]
+        - ["A habit’s a hole", "A habit’s a handrail"]
+    after: |
+      And there are people who are both at once. In a negotiation, for instance, you shouldn’t be able to see from my face where my limit is. But that I’ll keep what I sign, you should be able to rely on with your eyes shut.
+
+      *Being unpredictable about one thing and rock solid about all the rest* is a good way of being. Baba Load’s one of them. You never know which bottle top he’ll move, and you always know where he’ll be sitting.
+  - title: "Who’s holding what?"
+    body: |
+      In the evening, Ese’s back. She’s tired, and she smells of bus. Dayo and Ibrahim have been waiting for her, and the envelope’s lying on the crate between them.
+
+      “*There’s only room for one*”, reads Dayo. “He wrote that to both of them. So he’s lying.”
+
+      “Not necessarily”, says Ese. “Maybe he means it. He’s talking to two, and he’ll take one.”
+
+      “Or to none”, says Ibrahim.
+
+      They look at him.
+
+      He’s still got the poker in his head. “We don’t know what sort of card he’s got”, he says slowly. “He’s betting. Thick paper, clean shoes, a red light. He’s *behaving* as if the land were already his.” He turns the sheet over, although there’s nothing on the back. “But he’s behaving exactly as he would if he had nothing.”
+
+      It’s an excellent thought. There’s a great deal of talk in the letter about what’s planned. There’s nothing in it about what he’s *got*. There isn’t a contract with the council or a date. It only says: *we’re confident*.
+
+      “So he’s bluffing?”
+
+      “I don’t *know*”, says Ibrahim. “That’s the thing. Perhaps he’s got a good card. If he’s any good, then you can’t see it from the outside.” He puts the letter down. “You’ve got to **pay to see it.** And we’re sitting here thinking about his face.”
+
+      “And what does it cost to see it?”
+
+      None of them knows. But it’s suddenly a different question. Until now, they’d been asking themselves whether they ought to be afraid. Now they’re asking *what it’d cost to find out.*
+
+      Usually, it’s much less than the fear. **Usually, somebody only has to go to an office.**
+  - title: "What the theory can’t do here"
+    body: |
+      As always, there’s a pinch of salt with it.
+
+      The mixed equilibrium’s beautiful and it’s been proved, and hardly anybody plays it, apart from people who’ve been doing the same thing for twenty years and get punished for every mistake. With penalties and tennis, it fits well. With students in the laboratory, it fits only on average. Stamp: **holds for professionals, and wobbles for the rest of us.**
+
+      And there’s something strange about the idea itself, and even the people who invented it haven’t quite got over it. In equilibrium, *it doesn’t matter to you* what you do. Left’s exactly as good as right. So why should you bother to keep precisely to the right proportion? You only do it so that the *other one* can’t make anything of it. Your own best behaviour serves to make him indifferent. You don’t notice anything of it yourself.
+
+      Some people therefore say: nobody’s really rolling a dice in there. It only *looks* like chance from the outside, because you don’t know why that man’s shooting to the left today. Perhaps his toe hurts.
+
+      I think that’s rather a nice way of looking at it. You don’t have to *be* a dice. It’s enough if there’s something in you that decides and that your opponent can’t see.
+
+      And in case you ever have to choose between two things that are really equally good, and you’ve been going round in circles for three days: then toss a coin. You won’t be losing anything. *That’s what “equally good” means.* And if the coin’s in the air and you suddenly notice which side you’re hoping for, **then it wasn’t equally good, and you’ve learned something for free.**
+  - title: "What we’ve got so far"
+    body: |
+      In some games, every move can be beaten. Then the only solution’s a mixture: you choose how often you do each thing and leave the rest to chance.
+
+      People are bad at that. They switch too often, they stay with what’s just won, and their hand imitates what it sees. If it matters, take the decision out of your head, with a watch or a number plate.
+
+      The dice protects you, but it doesn’t win you anything. If you want to win, you’ve got to read the other one, and then he can read you too.
+
+      Professionals at the penalty spot and at Wimbledon come amazingly close to the mathematics. The police at the airport in Los Angeles let a program roll the dice. And the best poker machine bluffs, and it does it at exactly the right rate.
+
+      Bluffing doesn’t serve to win with bad cards. It serves to get you paid for the good ones. If it never goes wrong, then you’re doing it too seldom.
+
+      *What game am I in, and who else is playing?* And as of today: **does he want to catch me, or does he want to find me?**
+
+      I think that second question’s the more valuable one. We often get them mixed up, particularly when we’ve been hurt. Then we go through life like a keeper at the penalty spot, with our knees bent, and we look at every hand that’s coming towards us to see which corner it’s going for. *And sometimes, it’s only somebody who’d like to say hello.*
+  - title: "Something for the road"
+    body: |
+      On Sunday morning, Ibrahim’s sitting under the almond tree before anybody else gets there. He’s playing against himself, left hand against right.
+
+      Baba Load comes along the alley with his barrow. He sits down. He looks at the board for a while.
+
+      “Who’s winning?”, he asks.
+
+      “I can’t surprise myself”, says Ibrahim.
+
+      “*No*”, says the old man, and he sounds as though that were good news. “You can only do that with somebody else.” He sets up the bottle tops. “How did it go with the boy?”
+
+      “Thirteen to twelve.”
+
+      “And was it nice?”
+
+      Ibrahim thinks about that. It’s a question that he hadn’t asked himself. He thinks of Junior’s face, and how it had become more and more serious, and how it had been looking for him and hadn’t found him.
+
+      “No”, he says. “It was like playing with nobody.”
+
+      Baba Load nods, and he moves a green one.
+
+      They’re four moves in when they hear it. It’s coming from the bridge. First, there’s one horn. Then there’s a second one, deeper, and that one doesn’t stop. Then there are about thirty of them at the same time.
+
+      Dayo comes running round the corner. He’s out of breath, and his eyes are shining.
+
+      “Two lorries!”, he shouts. “On the bridge! **Nose to nose!** And neither of them’s going back!”
+plain:
+  - "If every move can be beaten, the answer’s a mixture. You choose how often you do something, and chance does the rest."
+  - "People can’t be random. They switch too often and follow patterns that somebody else can see."
+  - "Chance protects you from being read, but it doesn’t win you anything extra."
+  - "You bluff so that people pay you for your good cards, and there’s a right amount of it."
+  - "Ask whether somebody wants to catch you or to find you. Only in the first case is it good to be unpredictable."
+terms:
+  - { term: "Mixed strategy", meaning: "You don’t settle on one move but on how often you make each one, and then you leave it to chance." }
+  - { term: "Bluff", meaning: "Betting with a bad hand so that nobody can tell from your bets when you’ve got a good one." }
+  - { term: "Reading somebody", meaning: "Spotting a habit in the other person and going one step further than he does." }
+  - { term: "Inspection game", meaning: "A game between somebody who checks and somebody who might cheat. Both mix, and neither of them ever stops entirely." }
+questions:
+  - { q: "Why does Ibrahim stop losing when he looks at his watch?", a: "His choice comes from the second hand and not from his head. So there isn’t a habit that Junior could read." }
+  - { q: "Why should you now and then bet with a bad card?", a: "If you only bet with good ones, everybody walks away when you do, and your good cards bring you nothing in." }
+  - { q: "What did Walker and Wooders find in tennis?", a: "The professionals won about equally often with both sides, as theory says, but they switched sides a little too often." }
+  - { q: "When’s it wrong to be unpredictable?", a: "If the other one wants to find you and not to catch you, as in a family, among friends or in a team." }
+recall:
+  - { prompt: "What can the dice do, and what can’t it do?", answer: "It’s a shield, not a sword." }
+  - { prompt: "Why do you bluff?", answer: "So that they pay you for the good cards." }

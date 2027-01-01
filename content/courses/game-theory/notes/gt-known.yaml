@@ -1,0 +1,342 @@
+id: gt-known
+week: 2
+day: 6
+title: "The same umbrella"
+question: "What’s the difference between everybody knowing something and everybody knowing that everybody knows it?"
+why: "Everybody at Bridge Market has got a letter, and everybody knows that the others have got one too. And nevertheless, nothing happens. Today, you’ll learn what’s missing, and it’s only one tiny thing. It explains why a child was able to bring down an emperor, why two generals can’t agree in spite of a hundred messengers, why there are weddings and national anthems, and why it can make an enormous difference to hear something over a loudspeaker and not on your own. And then it rains. In December."
+minutes: 23
+sources: [common-knowledge-w, emperor-w, two-generals-w, rubinstein-email-1989, thomas-2014, chwe-2001, arias-2019, leipzig-w, lohmann-1994, bursztyn-2020]
+parts:
+  - title: "Saturday morning"
+    body: |
+      It’s the busiest Saturday of the year. In three days, it’s Christmas. The alley’s so full that you can’t see the ground.
+
+      And it’s quiet.
+
+      It isn’t the customers. They’re haggling and laughing and losing their children. It’s the traders. You’ve got to look closely in order to notice it. They don’t shout across to each other any more. Nobody’s borrowing change. The tailor sees that the bucket man’s looking, and he looks away. The bucket man sees that the tailor’s looking away, and *he* looks away.
+
+      “It’s like a house in which somebody’s ill”, says Dayo.
+
+      Zainab’s got a list. She’s been very careful. She’s been buying buttons for two days, one at a time, at eleven different stalls, and chatting a little. And she’s sure of it now: there isn’t a single person here who doesn’t know that the others have got a letter as well.
+
+      “Then it’s all right!”, says Dayo. “Everybody *knows* it! So why don’t they say something?”
+
+      “Because they don’t know that everybody knows it.”
+
+      “But you just said…”
+
+      “Every one of them thinks that he’s found it out by accident”, says Zainab. “The tailor thinks that the others haven’t a clue. He thinks that if he says anything, he’ll be the one who’s given it away. And the bucket man thinks the same about the tailor.”
+
+      Dayo scratches his head. Ibrahim’s shut his eyes. He’s sorting something in there.
+
+      “So there are two sorts of ‘everybody knows’”, he says finally. “And we’ve only got **the first one.**”
+  - title: "The emperor"
+    body: |
+      You know the story, by Hans Christian Andersen, from 1837. Two cheats come to an emperor. They say that they can weave cloth that’s invisible to anybody who’s stupid or no good at his job. They weave nothing. The minister sees nothing, and he praises it. The emperor sees nothing, and he praises it too. And then he walks through the city in his underwear, and everybody claps.
+
+      And then a child says, “**But he hasn’t got anything on!**”
+
+      And now a question that hardly anybody asks. *What did the child tell them?*
+
+      It didn’t tell them anything new! Every single one of them had eyes. They could all see it. The child hadn’t added anything at all to what people knew.
+
+      And nevertheless, everything was different the moment afterwards. Why?
+
+      Before that, each of them was standing there and thinking, “I can’t see anything. But *they’re* all clapping. So it must be me.” Afterwards, everybody knew that everybody else had heard it. And everybody knew that they knew that.
+
+      It wasn’t news about the emperor. **It was news about the others.**
+
+      In *Social psychology*, you had the first half of that: that we’re often quietly mistaken about each other, and that it helps to find out what the others really think. Today, you’re getting the second half, and it’s harder. It isn’t enough that I’ve found out what you think. If I’m supposed to do something *together* with you, then I’ve got to know that you know that I know it.
+
+      It sounds like a riddle from a children’s magazine. It’s one of the most important things that there is for all of us together.
+  - title: "The word for it"
+    body: |
+      The two things have got names.
+
+      If each of us knows something, that’s called **mutual knowledge**. I know it. You know it.
+
+      If each of us knows it, and each of us knows that the other one knows it, and each of us knows that the other one knows that we know it, and so on for ever, that’s called **common knowledge**. It was the philosopher David Lewis who brought that up in 1969, the one with the conventions, and Robert Aumann turned it into mathematics a few years later.
+
+      Nobody can actually think “I know that you know that I know that you know”. After three rounds, you get dizzy. Luckily, you don’t have to. There’s a simple way of recognising it: **could either of us still pretend not to have noticed?**
+
+      Your flatmate’s left the kitchen like a battlefield. You’ve seen it. He knows that you’ve seen it. As long as nobody says anything, you can both act as though it were nothing. *Then he says “Morning” and looks at the sink, and you look at the sink, and your eyes meet.*
+
+      Now it’s there. Nobody can go back. Nobody’s found out anything that he didn’t know before! And still, something’s got to happen now.
+
+      So that’s the difference between knowing and *having it on the table*. And once you’ve seen that, you’ll notice how much trouble people go to in order to keep something off the table. We say “a friend of mine’s got this problem”. We say, “I don’t suppose you’d like to come up for a coffee?” Everybody knows what’s meant. And both of them can still get out of it, **because nobody’s said it.**
+  - title: "Three with pepper on their faces"
+    body: |
+      Here’s the riddle that shows best how strange it is. In the books, it’s about children with mud on them, or about an island with blue eyes. We’ve got pepper.
+
+      Junior and two of his friends have been playing behind Mama Risi’s stall. All three have got red pepper on their foreheads. Everyone can see it on the *others*, but not on himself. Nobody says anything. They only giggle.
+
+      Now Mama Risi comes along, and she says to all three of them: “**At least one of you’s got pepper on his forehead.** I’m going to clap. Whoever knows that it’s *him* puts his hand up.”
+
+      But that isn’t news for any of them! Each of them can see two red foreheads.
+
+      She claps. Nobody puts his hand up. She claps again. Nobody puts his hand up. She claps a third time. **And all three hands go up at once.**
+
+      What’s happened there? Put yourself inside Junior. He’s thinking: *suppose that I’m clean.* Then Tobi can only see one red forehead, and that’s Kola’s. And then Tobi’d be thinking: *if I’m clean as well, then Kola can’t see anybody with pepper, so he knows at the first clap that it’s him.* But Kola didn’t put his hand up at the first clap. So Tobi’d have had to put his up at the second. He didn’t either. So I was wrong. I’m *not* clean.
+
+      They’re three very clever children, I’ll admit that. But look at what did it. If Mama Risi had said nothing, she could’ve gone on clapping until Easter. Her sentence told them something that they all knew. And only because she’d said it *out loud, in front of all three of them*, was there suddenly something to work with.
+  - title: "Two generals"
+    body: |
+      It works the other way round too. Sometimes you can send as many messages as you like, and it’s never enough.
+
+      Two generals are standing on two hills. Down in the valley between them is the enemy. If they attack at the same time, they’ll win. If one of them goes alone, he’ll be wiped out. They can only send messengers, and the messengers have to go through the valley. Some of them get caught.
+
+      The first one sends: *“Tomorrow at six.”*
+
+      He can’t sleep. Has it got through? He isn’t going to attack if he doesn’t know that. So the second one sends back: *“Got it. Six o’clock.”*
+
+      And now *he* can’t sleep. Did his messenger get through? If he didn’t, then the first one doesn’t know that I know, and then he won’t come. So the first one sends: *“Got it that you’ve got it.”*
+
+      And so on. You can send a hundred messengers. The last one can always have got lost, and whoever sent him doesn’t know. It’s been proved mathematically: **they never get there.** There isn’t any number of messages that’d be enough.
+
+      It isn’t just a game for bored officers, by the way. It was the first problem with computers talking to each other of which somebody could prove that it *can’t* be solved. Your phone’s got it too, every time that it’s sending money and the connection drops. *Did it go through? Or not?*
+
+      Ariel Rubinstein, the one with the cake, showed in 1989 that even **nearly** knowing it for certain isn’t the same as knowing it. You can have confirmed it to each other seventeen times, and on paper, you’re still sitting on your hill.
+
+      Luckily, real people aren’t that strict. After two messages, they set off. *But they’d rather have been in the same room.*
+  - title: "By messenger or by loudspeaker"
+    body: |
+      Does it really matter to real people? Or is it just a puzzle for philosophers?
+
+      Kyle Thomas and some colleagues, among them Steven Pinker, tried it out in 2014. You could either work alone for a small, certain amount, or together with somebody else for a larger one. But you only got the larger one if he chose the same. *It’s our stag hunt.*
+
+      And then they played with who knew what. Sometimes, only one of them knew how much there was to be had together. Sometimes, a messenger had told both of them, one after the other. And sometimes, there was an announcement **over the loudspeaker**, and both of them heard it and knew that the other one was hearing it as well.
+
+      In all of the cases, the numbers were the same. In the second and the third, both of them even knew the same thing! But with the loudspeaker, many more people dared to go for the stag.
+
+      People can obviously feel that difference, without ever having heard of it. Nobody thinks, “I know that he knows that I know.” They only think: *now it’s out.*
+
+      Stamp: **holds.**
+
+      So if you ever want to get a group of people to do something together, then don’t talk to each of them on his own. You’ve got a feeling that it’s more personal that way, and that’s true. But afterwards, each of them’s sitting on his own hill. You’ve given them mutual knowledge. **Call them together, and say it once, where they can all see each other’s faces.** It costs ten minutes, and it’s an entirely different thing.
+  - title: "What weddings are for"
+    body: |
+      Michael Chwe wrote a whole book about that, and after you’ve read it, you look at festivals with different eyes.
+
+      Why do people sit in a *circle* so often? In a row, you can see the front. In a circle, you can see that everybody’s seeing it.
+
+      Why’s an anthem sung, and why does it repeat itself so often? Nobody’s listening to the words. You hear that *everybody’s* singing them. And everybody knows it from everybody.
+
+      Why are there weddings? Two people could sign a piece of paper on a Tuesday. But then each of their uncles would know it from somebody else. So you fetch them all into a hall. Now everybody’s seen it, and everybody’s seen that everybody’s seen it. From now on, nobody can act as if he hadn’t known.
+
+      Why does one single advertisement during the biggest football match of the year cost so much more per viewer than in some small programme? It’s mainly certain things that are advertised there, says Chwe: things that are *better if the others have got them too*. A phone that nobody else uses is no good to anybody. So it’s not enough for you to know it. You’ve got to know that everybody’s seeing it at this moment.
+
+      We often say, “It’s only a ceremony.” Only! Somebody gets sworn in, somebody gets buried, or somebody shakes hands in front of cameras. Nobody finds out anything new. *And that’s exactly what it’s for.*
+
+      It makes something that everybody knows into something **that’s there.**
+  - title: "A radio programme"
+    body: |
+      Is that dangerous too? It can be. And it can be used for something good.
+
+      In the mountains in the south of Mexico, Eric Arias tested a radio programme. It was a series about violence against women, and about its not being normal. The question was a simple one. When something like that changes people’s minds, *how* does it do it? Does it convince each one of them? Or does something else happen?
+
+      So he had the same programme heard in two ways. Some people got it on a CD, each one *alone at home*. In other places, it came over the village loudspeakers, so that everybody heard it and knew that everybody was hearing it.
+
+      Listening alone did **nothing** that he could measure. The same words and the same voices!
+
+      But when it was public, something shifted. People said more often that violence wasn’t acceptable. They hadn’t learned anything new about violence. They’d learned that the neighbours had heard it too, and that from now on, it might be embarrassing.
+
+      (It wasn’t all good. They’d also become *less* hopeful that it’d stop soon. He wrote that down quite honestly.)
+
+      It’s one single study in a few places. So stamp: **probably holds.** But it fits what Saudi husbands had shown, whom you met in *Social psychology*. And it makes you think about all those leaflets and good advice that are sent to each of us *individually*.
+
+      We usually ask, “How do I convince them?” Perhaps the better question is often: **“They’re convinced already. How do they find out about each other?”**
+  - title: "Monday evenings"
+    body: |
+      In autumn 1989, there was a country in which nearly everybody knew that it couldn’t go on like that. And nearly everybody kept quiet.
+
+      It was East Germany. There were elections there in which the government got ninety-nine per cent. People clapped. At home in the kitchen, they said what they really thought, and then they turned up the radio.
+
+      In Leipzig, people had been meeting in a church on Mondays for years to pray for peace. In September, some of them stayed standing outside afterwards. It was just a few hundred. The next Monday, there were more.
+
+      Then came the 9th of October. Everybody had heard the rumours. There were eight thousand armed men in the city, and hospitals were said to be getting extra blood ready. *Everybody was afraid of being the only one.* And then they came round the corner, one street after another, and saw it: there were seventy thousand.
+
+      Nobody fired.
+
+      One month later, the wall was open. The political scientist Susanne Lohmann looked at those Mondays one by one. She says that what mattered most wasn’t what was written on the banners. It was that you could *count*. Each Monday told everybody something that the newspapers didn’t: this many of us. And now everybody knew that everybody’d seen it.
+
+      That’s why governments like that are so afraid of squares. They don’t usually mind much what people think in their kitchens. **They mind them seeing each other.**
+
+      Mr Coker’s got no soldiers. He’s only got a sentence at the bottom of a letter. *It’d be a pity if it caused ill feeling among your neighbours.* But it’s the same thing.
+  - title: "Eleven o’clock"
+    body: |
+      It’s rumbling again. This time, it’s close by.
+
+      “That *can’t* be”, says Mama Risi. She looks up. So do all the customers. There’s a cloud there, all by itself, and it’s fat and grey. It’s hanging over the bridge as if it had lost its way.
+
+      It’s the twenty-second of December. It hasn’t rained on this day for as long as anybody can remember. Baba Load’s sitting under his tree with his face turned up to the sky, and he looks very interested.
+
+      The first drop’s as big as a coin. It lands right on the blue cloth with the white birds.
+
+      “*The cloth!*”, shouts Mama Ese.
+
+      And then it comes down.
+
+      It isn’t rain. It’s as though somebody’d turned a bucket over. People are screaming and laughing and running under the roofs. Everybody’s reaching for whatever’s at hand. There’s pepper lying there, and there’s paper and cloth and flour. There isn’t any time to think about it. There are two seconds at most.
+
+      And everybody’s got something at hand. It’s been leaning there for a week.
+
+      Ese’s holding on to the tarpaulin. She looks up because there’s been a strange noise, *flup*, and then another one, *flup, flup, flup*, all down the alley, like a flock of birds taking off.
+
+      She sees it, and she lets go of the tarpaulin.
+
+      Grey. With a fine white edge. One next to the other, from the gate to the river. **Sixty-three umbrellas.** *All of them the same.*
+  - title: "Nobody says anything"
+    body: |
+      It rains for about four minutes.
+
+      In those four minutes, something’s happening that I’d have loved to see. Everybody’s standing under his umbrella, and everybody’s looking along the alley.
+
+      You can practically *watch* it. First they look at their neighbours’ umbrellas. Then up at their own. Then back at the neighbour’s. And then, and that’s the moment, **they see that their neighbour’s looking too.** Their eyes meet. The tailor and the bucket man. The button woman and the man with the sandals. Back and forth, across the whole alley.
+
+      Nobody’s told anybody anything. Nobody’s found out anything that he hadn’t known or guessed for days.
+
+      *But now it’s out.* Nobody can pretend any longer. There’s no corner left in which you could stand and not have noticed.
+
+      Somebody starts to laugh. I think it’s the carpenter, the one with the beans. He’s standing there, as broad as a cupboard, under his elegant grey umbrella, and he’s laughing so much that the water’s splashing off it. Then the sandal man joins in. And Uncle Sunny. And then nearly everybody.
+
+      It isn’t a happy laugh, not entirely. It’s the laugh of people who’ve just noticed that they’ve been sitting in separate cells for two weeks, with the doors open.
+
+      And in the middle of it, there’s a clear, small voice. It’s coming from the top of a crate of pepper. He’s got no umbrella, and he’s wet through, and he says it as though he’d only just noticed it.
+
+      “**Why’ve we all got the same one?**”, asks Junior.
+  - title: "And now?"
+    body: |
+      It’s quiet again. But it’s a different sort of quiet from this morning. It’s the sort in which everybody’s waiting.
+
+      And here comes something that gets left out of the story of the emperor. The child’s said it. Everybody’s laughing. *And then what?* In Andersen, the emperor simply walks on. He holds himself a little straighter, and the chamberlains go on carrying the train that isn’t there.
+
+      Common knowledge doesn’t *do* anything by itself. It only opens a door, and it doesn’t stay open for very long. People look at each other. In a minute, somebody’ll say, “Well, well”, and will go back to his buttons. And then it’d be a funny story about the rain.
+
+      Ese knows that. She can feel it in her stomach. *Now.* She’s twenty, she’s wet, and she’s got a tarpaulin in her hand. There are two hundred people standing there.
+
+      She climbs onto the stool. Her knees are trembling.
+
+      “We’ve all got the same letter as well”, she says. It comes out much too quietly. She clears her throat. “**We’ve all got the same letter!** There’s room for *one* cloth shop in it. Who’s got the one with the bucket shop?”
+
+      The bucket man turns dark red. And then he slowly puts his hand up.
+
+      “I’ve got the one with the *one* tailor”, says the tailor.
+
+      “Only room for one pepper stall”, calls Mama Risi. “He said that it was *mine*!”
+
+      “Mine too!”, shouts the other pepper woman.
+
+      And then everybody’s shouting at once. But they aren’t shouting at each other.
+
+      **It’s the loudest that this market’s been for two weeks.** It sounds lovely.
+  - title: "What she tells them"
+    body: |
+      She tells them about the board behind the door. She holds up the sheet with the blue stamp. She tells them about the line with the dots, forty metres from here.
+
+      “Anybody can bid”, she says. “*Anybody.* Until the 31st, at noon.”
+
+      She doesn’t say any number. Ibrahim’d made her promise. She says, “We don’t know yet how much. And it isn’t certain that it’s going to work. But he’s only got one envelope as well.”
+
+      It’s a good speech because it’s short and because she admits what she doesn’t know.
+
+      And at the very back, by the gate, there’s a man in a grey suit. He hasn’t got an umbrella. He’d given his last one away this morning. His hair’s stuck to his forehead, and there’s water running out of his beautiful shoes.
+
+      He’s heard all of it. Ese sees him, and he sees that she’s seen him.
+
+      *That’s common knowledge too now.*
+
+      He doesn’t smile. He doesn’t look angry, either. For a moment, he looks like somebody who’s sitting opposite Baba Load and has just had five of his pieces taken. And then he does something that Ese will go on thinking about for a long time. He nods to her. It’s only a small nod. It’s the way that one chess player does it to another.
+
+      Then he takes out his telephone, and he walks off through the puddles. He’s talking already.
+
+      “Well”, says Ibrahim next to her. “Now he knows that we’re playing.”
+
+      “Yes”, says Ese. She’s shivering. “**And he’s got nine days left to think about what he’s going to write.**”
+  - title: "How you use it"
+    body: |
+      So how do you get something on the table, and when would you rather not?
+    table:
+      columns: ["If you want…", "Then…"]
+      rows:
+        - ["People to do something together", "Say it once, to everybody, in the same room"]
+        - ["Something to be binding", "Do it in front of witnesses"]
+        - ["To leave somebody a way out", "Hint at it, and only in private"]
+        - ["To find out whether the others think the same", "Ask for a show of hands, or do it in secret and read out the result"]
+        - ["Nobody to feel like the only one", "Let them *see* how many there are"]
+    after: |
+      The third line’s just as important as the others. Not everything belongs on the table. If you’ve seen that your colleague’s been crying, then you can act as though you hadn’t noticed, and you can quietly put a cup of tea down for her. She knows that you’ve seen it. You know that she knows. *And both of you are glad that nobody’s saying it.* That isn’t dishonest. It’s a screen.
+
+      But if something’s wrong, and everybody knows it, and everybody’s quiet, then that same screen turns into a wall. Then it’s holding up something that nobody wants to have any more.
+
+      You can tell with one question: **who’s the silence helping?** If it protects somebody weak, let it be. If it’s protecting somebody strong from everybody else, then it’s time for somebody to ask about the umbrella.
+
+      It doesn’t have to be a speech. Junior didn’t make a speech. He asked a question. And the good thing about a question like that is that you don’t have to be brave for it. You only have to be a bit surprised, *out loud*.
+  - title: "What we’ve got so far"
+    body: |
+      There’s a difference between everybody knowing something and everybody knowing that everybody knows it. The first’s called mutual knowledge, and the second’s **common knowledge**.
+
+      The child in the fairy tale told nobody anything new about the emperor. It told them something about each other.
+
+      Two generals with messengers never get there. One loudspeaker’s enough. In an experiment, many more people dared to work together if they’d both heard the announcement at the same time.
+
+      That’s why there are weddings, oaths, anthems and circles. And that’s why anybody who wants to keep people apart is afraid of squares.
+
+      You recognise it by this: nobody can pretend any more.
+
+      But it doesn’t *do* anything by itself. It opens a door for a minute or two. Somebody’s got to go through it with a sentence.
+
+      *What game am I in, and who else is playing?* And as of today: **does everybody know it, or does everybody know that everybody knows it?**
+
+      If you ever have the feeling that you’re the only one somewhere who finds something odd, then think of the umbrellas. There’s quite a good chance that there’s one just like yours leaning at every stall. You can’t see it as long as it’s dry. *Nobody hides it out of malice. Everybody’s only waiting for the rain.*
+
+      And it very rarely rains in December. **Sometimes, somebody’s got to ask the question while it’s still sunny.**
+  - title: "Something for the road"
+    body: |
+      By four in the afternoon, everything’s dry again. The blue cloth’s hanging on a line across the alley, from stall 14 to stall 15. There wasn’t any other place where it fitted. The birds are moving in the wind.
+
+      There are still little groups standing around everywhere. Everybody’s talking to everybody. People are borrowing change again.
+
+      “We’ll *all* join in!”, says the carpenter.
+
+      “Of course”, says the tailor.
+
+      “Somebody’s got to add it all up”, says the button woman.
+
+      “Yes, somebody’s got to.”
+
+      “And somebody’s got to go to the council.”
+
+      “And somebody’s got to talk to the ones at the far end, they never notice anything there.”
+
+      “Definitely! *Somebody* ought to do that.”
+
+      They all nod. They’re warm and wet and in the best of moods. One after the other, they go home. They clap each other on the back.
+
+      Ese’s sitting on the stool with her folder. She’s listened to it all. At first, she was so happy that she could’ve cried. And then she began to make a list, as she always does. On the left, she’s written what’s got to be done. There are eleven things.
+
+      On the right, she’s written who’s going to do it.
+
+      She looks at the right-hand column. It says the same thing eleven times.
+
+      *Somebody.*
+
+      “**Who’s he?**”, asks Ibrahim, who’s reading over her shoulder.
+plain:
+  - "Everybody knowing something isn’t the same as everybody knowing that everybody knows it. Only the second gets people to act together."
+  - "The child in the story of the emperor told people nothing new about his clothes. It told them something about each other."
+  - "Uncertain messages are never quite enough. An announcement that all hear at the same time is."
+  - "Ceremonies turn what everybody knows into something nobody can deny any more."
+  - "It opens a door only for a moment. Somebody has to step through it with a clear sentence."
+terms:
+  - { term: "Mutual knowledge", meaning: "Everybody knows something, but not necessarily that the others know it." }
+  - { term: "Common knowledge", meaning: "Everybody knows it, everybody knows that everybody knows it, and so on." }
+  - { term: "Two Generals’ Problem", meaning: "Two sides can only send messages that might get lost. So they can never be completely sure of each other." }
+  - { term: "Rational ritual", meaning: "Chwe’s idea that ceremonies mainly let people see what the others see." }
+questions:
+  - { q: "What did the child change, although everybody could already see that the emperor was naked?", a: "Now everybody knew that everybody else knew it too. Nobody could go on believing that he was the only one." }
+  - { q: "Why are a hundred messengers no use to the two generals?", a: "Whoever sent the last one never knows whether he got through. So there’s always a doubt left." }
+  - { q: "What made the difference with the radio programme in Mexico?", a: "It only changed something when everybody heard it in public. People who listened at home alone hadn’t measurably changed." }
+  - { q: "Why did the umbrellas open up everything?", a: "Everybody saw at the same moment that everybody had one and that the others were seeing it too. Nobody could pretend any more." }
+recall:
+  - { prompt: "How can you tell that something’s common knowledge?", answer: "Nobody can pretend any more not to have noticed." }
+  - { prompt: "What should you ask when everybody’s keeping quiet?", answer: "Who’s the silence helping?" }

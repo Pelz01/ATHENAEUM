@@ -1,0 +1,310 @@
+id: gt-hawks
+week: 3
+day: 2
+title: "Why they don’t do it properly"
+question: "How can a game be played by creatures that can’t think?"
+why: "Two small brown birds are fighting over a branch, and nothing happens to either of them. It’s Christmas Day, the market’s empty, and Baba Load and Junior have all the time in the world. Today, you’ll find out how you can do game theory without having a brain: with lizards, butterflies and bacteria. You’ll meet a man who gave away everything he owned because of an equation. And at the end, you’ll know why there are always a few nasty people and why there are never only nasty ones."
+minutes: 24
+sources: [maynard-smith-1973, ess-w, maynard-smith-w, elephant-seal-w, price-w, chicken-w, davies-1978, sinervo-lively-1996, lizard-w, kerr-2002, fisher-principle-w, grafen-1987, rps-w]
+parts:
+  - title: "The empty market"
+    body: |
+      On Christmas Day, Bridge Market’s so quiet that you can hear the dust settling. The shutters are down. There’s a goat walking along the middle of the alley as if it owned the place.
+
+      Only two people are there. Baba Load says that it’s too loud at home. And Junior’s run away from four aunts who all wanted to pinch his cheek.
+
+      They’re lying on their backs under the almond tree, and they’re looking up.
+
+      “There”, says Junior. “Now they’re doing it again.”
+
+      It’s the small brown ones. They puff up, they scream, they flap. Then one of them flies away. It’s been the same for two hours.
+
+      “If I were the big one”, says Junior, “I’d *really* give him one. Then he’d never come back.”
+
+      “Hm”, says Baba Load.
+
+      “Why doesn’t he?”
+
+      “Perhaps he’s nice.”
+
+      Junior looks at him from the side. He’s nine, but he isn’t stupid. “Birds aren’t *nice*”, he says.
+
+      “No”, says Baba Load. “That they aren’t.”
+
+      For a long time, biologists would have answered here, “It’s for the good of the species. If they all killed each other, they’d die out.” It sounds so reasonable. And you already know from *Evolutionary psychology* why it’s wrong: nature doesn’t think about the species. A bird that holds back *for the others* gets pushed off the branch by one that doesn’t, and then that one’s the one with the chicks.
+
+      So it’s got to be something else. **It’s got to pay off for the bird itself, right there on that branch.** But how’s it supposed to work that out? It’s got a head like a hazelnut.
+  - title: "A game without thinking"
+    body: |
+      John Maynard Smith found the answer to that at the beginning of the seventies. He’d been an engineer, and he’d designed aeroplanes in the war. Then he’d gone over to biology, because planes are noisy and old-fashioned, as he put it.
+
+      Here’s his trick, and it’s wonderfully simple. *Nobody has to think.*
+
+      In our games so far, somebody was sitting there, considering what the other one was going to do, and choosing. With animals, you leave all that out. Each one’s born with a way of behaving, like with the colour of its feathers. It doesn’t choose it. It *is* it. And then they meet, and there are points. But the points aren’t money. **They’re chicks.**
+
+      Anybody who gets more points has more children, and they behave as he does. So next year, there are more of his sort. That’s all. Nobody’s calculated anything, and nevertheless, the calculation gets done. It just takes a few thousand years, and the pencil’s called death.
+
+      So you can take all your games and play them with creatures that haven’t got a brain at all. With beetles. With plants. With bacteria.
+
+      And now there’s a new question. It isn’t “What’s the best thing to do?” It’s this: **which sort of behaviour can’t be pushed out any more once everybody’s got it?** If somebody different turns up, a mutant, will he do better than the rest? Then it wasn’t stable. If he does worse, then he’ll die out again.
+
+      Maynard Smith called that an **evolutionarily stable strategy**. It’s Nash, if you like. *But it’s a Nash that nobody knows about.*
+  - title: "Hawks and doves"
+    body: |
+      Let’s do it, with Baba Load’s bottle tops.
+
+      There’s something to be had. A branch, a bit of food, a mate. It’s worth 50 points. There are two ways of behaving. They aren’t two sorts of bird, by the way. They’re only called that.
+
+      The **hawk** fights until he wins or is seriously hurt. An injury costs 100 points.
+
+      The **dove** makes a bit of a show, and if it gets serious, then it leaves.
+
+      If a hawk meets a dove, the hawk gets everything, 50. The dove gets nothing. But it’s in one piece.
+
+      If a dove meets a dove, they stare at each other for a while, and then one of them gets it. That makes 25 on average.
+
+      And if a hawk meets a hawk? Half the time he wins 50, and half the time he loses 100. That’s *minus 25* on average.
+
+      Now let everybody be a dove. It’s paradise! Everybody gets 25. And then one single hawk’s born. What’s he got? He only ever meets doves. He gets 50 every single time. He’s the king of the world. He has lots of children.
+
+      And then everybody’s a hawk. What does each one get? Minus 25. They’re tearing each other to shreds. And now one single *dove’s* born. She never wins anything. She gets zero.
+
+      *But zero’s more than minus 25.*
+
+      She’s the most successful bird in the whole wood, and all she does is go home.
+
+      **So neither of them can take over the whole wood.** Each of them’s best off when it’s rare.
+  - title: "Where it stops"
+    body: |
+      So where does it end up? Somewhere in the middle. With these numbers, it comes to exactly **half and half**. If there are more hawks, then the doves do better and catch up. If there are more doves, then the hawks do.
+
+      Junior’s checked it. He’s lined up twenty bottle tops and pushed them back and forth for half an hour. “It always comes *back*”, he says. He’s pushed it over to eighteen hawks on purpose. It came back.
+
+      And now play with the numbers, because that’s where it gets really interesting. The share of hawks is simply *what it’s worth divided by what it costs*. 50 by 100 is a half.
+
+      If you make the injury worse, 500 say, then there are only 10 per cent hawks left. And if you make the prize bigger, then there are more.
+
+      So that’s Junior’s answer. The little brown birds haven’t got any weapons with which they could finish each other off quickly. But a torn wing’s death out there. And it’s only *one branch*. There are others. Of course they don’t do it properly! **It isn’t worth it.**
+
+      And where does it get really bloody? Where there’s everything at stake. Male elephant seals ram each other with chest and teeth until the blood runs. But there, one single bull can have as many as fifty females around him, and the ones who lose are left with nothing. If there isn’t a second branch, then the sum’s different.
+
+      You can take that as a rule of thumb for people, too, with a good deal of care. If you’d like people to fight less, *don’t preach to them.* **Make sure that there’s more than one branch.**
+  - title: "The third sort"
+    body: |
+      Junior’s discovered something. “What if somebody’s a hawk when he was there *first*?”, he asks. “And a dove if he wasn’t?”
+
+      Baba Load sits up. He looks at him as though he’d just pulled a rabbit out of his shirt.
+
+      Maynard Smith had had that idea too. He called it the **bourgeois**, the property owner. *If it’s mine, I fight. If it’s yours, I go.*
+
+      Try it. If two of them meet like that, then one of them was always there first. He stays. The other one leaves. There’s never a fight! And nobody’d be better off if he did it differently. If you attack, you’ll run into somebody who’s defending himself. If you don’t defend, then you lose your branch.
+
+      So that’s stable too. And this time, it’s without any injuries.
+
+      Do you see what just happened? Two birds have invented **property**. Without a land registry and without a judge. It doesn’t even matter whether it’s fair that the first one gets it. It’s only got to be something that *both of them can see and that they agree on*. It’s the almond tree, the noon, and the focal point. You could just as well take “the bigger one gets it” or “the one on the left gets it”.
+
+      There’s a small, famous story about that, with a butterfly. In a wood near Oxford, Nicholas Davies watched them fighting over patches of sunlight. Whoever’d been sitting there first always won. Always! And when he managed to get each of two males to think that *he* had been the first, the fight lasted ten times as long.
+
+      *Both of them thought that they were right.* **Those are always the long ones.**
+  - title: "How do they know who’s stronger?"
+    body: |
+      Junior isn’t satisfied yet. “But *how* does the small one know that it’s the small one?”, he asks. “It’s never seen itself.”
+
+      It’s a good question, and the answer is: it finds out by screeching.
+
+      Look at what the two of them are doing up there. First they only look at each other from a distance. That’s cheap. If it’s clear by then, one of them goes. If it isn’t, they come closer and puff themselves up. That costs a bit more, and you find out a bit more. Then they scream. *Only if they’re still not sure after all that does it get rough.* It’s like an examination that gets harder and harder, and it stops as soon as both of them know the result.
+
+      So the long, ugly fights aren’t the ones between a strong one and a weak one. They’re over in two seconds. The worst ones are between two who are **nearly the same**.
+
+      You’ll recognise that. Nobody quarrels with the king. You quarrel with your brother, with the colleague at the next desk, and with the neighbour whose garden’s just as big as yours.
+
+      And there’s some help in it, too. If you’ve been going round in circles with somebody for months, then perhaps it’s not because one of you’s so bad. Perhaps it’s simply that neither of you can see who’d win. Then you need some other way of settling it. Toss a coin. Ask a third person. Take turns. *The birds would be glad of it if they had coins.*
+  - title: "Is that true about the butterflies?"
+    body: |
+      It was too good to be true, or nearly.
+
+      Others took a closer look later on. With the same kind of butterfly and with others, it turned out that it isn’t simply a polite rule. Those sitting in the sun are often *warmer*. They fly better. Or they’re simply the stronger ones, and that’s why they were sitting there in the first place. Then the first one wins because he’s better, and it’s got nothing to do with having been first.
+
+      Alan Grafen pointed out something else. Imagine you never get a patch. You always come second, and you always politely leave. Your whole life long! *What have you got to lose then?* For somebody like that, it’d be worth fighting after all. He called it the **desperado effect**. A rule like “first come, first served” only holds if somebody who goes away today can be first somewhere else tomorrow.
+
+      I think that’s one of the cleverest objections there is. And it isn’t only about butterflies.
+
+      Stamp: that animals often sort out fights through who was there first **holds**, that’s been seen in many species. That they’re following a pure agreement: **wobbles.** Mostly, there’s something behind it after all.
+
+      But remember the desperado. You’ll meet people who keep to all the rules, and wonder why others don’t. Before you get angry, ask yourself whether *he’s* ever been first anywhere. **Property’s a good agreement between people who’ve all got a branch.** Somebody who’s never had one doesn’t see an agreement. He only sees a fence.
+  - title: "The man who gave everything away"
+    body: |
+      There are two names on that first paper. One of them’s Maynard Smith. The other one’s George Price, and I don’t want to just pass over him.
+
+      Price was an American chemist who’d tried all sorts of things and had quarrelled with a good many people. In the late sixties, he moved to London. He read about evolution there, on his own, without a job. And then he wrote down an equation. It describes how any trait at all spreads or disappears. He couldn’t believe that nobody’d found it before him. He walked into a university, and they gave him an office.
+
+      He’d also sent a paper on why animals don’t fight properly to a journal. Maynard Smith had to assess it, and he saw that there was something big in it. Price never got round to finishing it. So Maynard Smith worked it out, *and he put Price’s name on it.* In science, people don’t always do that.
+
+      But Price couldn’t leave one thing alone. In his equation, he could see when kindness pays. *Only then.* Is there really no other sort?
+
+      He became very religious. He began to give away what he had, to homeless people whom he met on the street. First his money, then his coat, and then he took them into his flat. In the end, he was living in an empty building himself. At the beginning of 1975, he took his own life. He was 52.
+
+      He’d been ill, and you can’t say that the equation killed him. But I’d like to tell you something that he perhaps didn’t see. **An equation explains how something came about. It doesn’t tell you what it’s worth.** What he did for those people was real. It didn’t need to pay off for that.
+  - title: "Orange, blue and yellow"
+    body: |
+      Now for the strangest game of stone, paper, scissors in the world. It’s played by lizards in the mountains of California.
+
+      With these lizards, the males have got coloured throats, and there are three sorts.
+
+      The **orange** ones are big and aggressive. They’ve got huge territories with lots of females.
+
+      The **blue** ones have got small territories. They guard one female very closely.
+
+      The **yellow** ones haven’t got a territory at all. They look rather like females, and they sneak in.
+
+      Who beats whom? The orange one just chases the blue one off. *Orange beats blue.* But he’s got so much land that he can’t keep an eye on everything. The yellow one slips in at the back. *Yellow beats orange.* And the blue one’s got so little that he notices everything. He catches the yellow one straight away. *Blue beats yellow.*
+
+      Barry Sinervo and Curtis Lively counted them for six years. And it really did go round! First there were lots of blues. Then the oranges took over. Then the yellows. Then it was the blues’ turn again.
+
+      Nobody *wins* there. There isn’t any best throat. There’s only ever one that happens to be good **at the moment, because of what the others are wearing.**
+
+      I often think about that when somebody writes a book about “the secret of success”. He’s describing orange. He’s right! It was a good year for orange. *And everybody who reads it dyes his throat orange.* You can guess who’s coming next.
+  - title: "Three sorts in a dish"
+    body: |
+      Can you check that? You can’t wait for six years every time. But there are creatures with which a day’s as long as a whole life.
+
+      Benjamin Kerr and his colleagues took three sorts of the same bacterium. One of them makes a poison. The second one’s immune to it, but that costs it something, so it grows a bit more slowly. The third one’s got neither. It grows the fastest, but it dies of the poison.
+
+      So: the poisonous one kills the fast one. The fast one outgrows the immune one. The immune one outgrows the poisonous one, because it needn’t make any poison. *Stone, paper, scissors, in something that you can’t even see.*
+
+      And then they let them live in two different ways. In the first, they shook everything in a bottle, so that everybody met everybody. After a few days, there was only one sort left. In the second, they let them grow on a plate, where each one only ever had to do with its **neighbours**.
+
+      There, all three survived. There were patches, and the patches were chasing each other slowly round the plate. But nobody disappeared.
+
+      Isn’t that remarkable? It was the same three, with the same weapons. *The only difference was how well stirred it was.*
+
+      I don’t want to squeeze too much out of a dish of bacteria. But it’s a nice picture to keep. If everybody’s competing with everybody, everywhere and at the same time, then one sort can win and the rest disappear. **Variety needs corners.** It needs places that aren’t all the same place.
+
+      Sixty-three small stalls are quite a good plate. One glass building would be a bottle.
+  - title: "Why there are as many boys as girls"
+    body: |
+      Here’s the oldest game of this sort, and it’s about you.
+
+      With very many animals, half of the newborns are male, and half are female. *Why, actually?* For a herd of cows, one bull would do. All the other males just stand around and eat. Somebody who was planning it for the good of the species would make nine females and one male.
+
+      Ronald Fisher explained it in 1930, and you can do it in your head now.
+
+      Imagine there are far more girls than boys. Then each boy has, on average, more children than each girl. After all, every child’s got one father and one mother, and there are fewer fathers to share them. So if you’ve got *sons* now, you’ll have more grandchildren. Anybody who tends a bit towards sons does well. So there are more sons.
+
+      Until there are as many as there are girls. And if it goes too far, then it turns round.
+
+      It’s the hawks and doves again. **Whatever’s rare is worth more, so it gets more common.** And so it swings back to the middle, without anybody steering it, with lions, with pigeons and with people.
+
+      There’s an exception, and it fits the rule nicely. Where brothers only ever compete with their own brothers, such as with some tiny wasps in a fig, there are just a handful of males and lots of females. There, a second son would only be taking something away from the first one. *If you change the game, you change the number.*
+
+      “So I’m a *boy*”, says Junior slowly, “because there were enough girls?”
+
+      “Something like that”, says Baba Load.
+  - title: "Can you do that with people?"
+    body: |
+      Now we’ve got to be careful. You’ve been through this in *Evolutionary psychology*. Here’s the short version for today.
+
+      **What you can take with you:** that there are mixtures. In nearly every group, there are a few hawks, and they live off the fact that the rest aren’t. If you’ve ever wondered why there are still cheats, although most people are decent: it’s *because* most people are decent. In a town full of locked doors, burglars do badly. In one where nobody locks up, one of them does very well.
+
+      So you’ll never be entirely rid of them, and you don’t have to despair of humanity because of that. And it’ll never be *only* them either. A town that’s full of cheats is paradise for the first two honest people who find each other.
+
+      **What you can’t take with you:** that somebody *is* one. With lizards, it’s in the throat. With us, the very same person’s a dove at work and a hawk on the motorway. We can change our behaviour by lunchtime. We learn, we copy, we’re ashamed, and we make laws.
+
+      With us, it’s less about genes and more about what gets *copied*. Who’s standing there in such a way that others would like to be like him? If it’s the one with the elbows who gets promoted, then in five years’ time, you’ll have a firm full of elbows. Nobody’s become worse. It’s only that the others left.
+
+      **If you’d like to know what sort of people there’ll be somewhere, then don’t look at what’s written on the wall.** Look at who’s having chicks.
+  - title: "The long look"
+    body: |
+      There’s something in this lesson that’s easily overlooked, and it’s about patience.
+
+      Here’s a strange thing with these games. For a very long time, nothing happens. A mixture’s stable. There are five per cent of this and ninety-five per cent of that. And then a tiny thing shifts: the winter’s a bit milder, or a fence has got a hole in it. And within a few years, everything’s different.
+
+      If you’re living in the middle of it, you think, “That’s how it is. That’s how people are.” But it was never how they *are*. It was only where the marble happened to be lying.
+
+      And the other way round: if you change something small, and the next day, nothing at all has happened, then that doesn’t mean that it didn’t work. The first dove among all those hawks doesn’t look like much. She’s sitting all alone on her twig, and everybody’s taking her branches away. Only, she’s got a few more chicks than the others.
+
+      That’s why I find it so silly when somebody says, “What difference does *one* make?” With things that pay off best when they’re rare, the first one makes the biggest difference of all. Uncle Sunny’s got the only slip of paper in the whole street. It works *because* nobody else has got one.
+
+      And when everybody’s got one, then it’s nothing special any more. Then it’s just how you buy phones here. He’ll have lost his advantage. **And the street will have gained one.** That’s how it ought to be.
+  - title: "What to take from the branch"
+    body: |
+      Here’s a small table for the next time you’re watching two people who are blocking each other’s way.
+    table:
+      columns: ["What you see", "What might be behind it"]
+      rows:
+        - ["Two people are shouting, and nothing happens", "Both of them know that a real fight isn’t worth it"]
+        - ["Two people are fighting to the last", "There’s only one branch, or both think that they were first"]
+        - ["A few cheats among many honest people", "They’re living off being rare"]
+        - ["Something “best” that everybody’s copying", "It’s a good year for orange"]
+        - ["Somebody never keeps to the rules", "Perhaps he’s never had a branch"]
+    after: |
+      Keep the left column and the right one apart, please. On the left, there’s something that you can *see*. On the right, there’s a guess. It’s a good one, but you’ve got to check it every time.
+
+      There’s one thing that I’d like you to do differently from tomorrow on, and it’s quite small. If two people are standing opposite each other and puffing themselves up, in the office, in a car park or in politics, then don’t be frightened straight away. And don’t say, “How childish!” either. It’s one of the oldest and cheapest inventions in the world. *They’re comparing, so that they don’t have to fight.*
+
+      It gets dangerous when somebody interrupts them. When somebody says, “Well, go on then!” Or when a crowd gathers, and now neither of them can get off the branch any more without looking small.
+
+      Then you know what’s needed. You had it on the bridge. **Somebody’s got to have a flat tyre.**
+  - title: "What we’ve got so far"
+    body: |
+      You can play game theory without thinking. Ways of behaving compete, and the points are children. What’s left over at the end is what can’t be pushed out any more.
+
+      Hawks live off doves. Doves do better than hawks when there are too many hawks. So it settles in the middle, and where the middle is depends on what it’s worth and what it costs.
+
+      “It belongs to whoever was there first” can be stable all by itself, as long as everybody can be first somewhere. Otherwise, there are desperados.
+
+      Some games go round and round: orange, blue, yellow. There isn’t any best, only a best *at the moment*. And variety needs corners.
+
+      There are about as many boys as girls because whatever’s rare is worth more.
+
+      *What game am I in, and who else is playing?* And as of today: **what’s common here, and what’s rare?**
+
+      I like that question because it frees you a bit. You don’t always have to do what the best ones are doing. *You could look at what nobody’s doing.* If everybody’s shouting, then somebody who’s quiet can suddenly be heard by everybody. If everybody’s in a hurry, then somebody who takes his time is worth his weight in gold.
+
+      It isn’t always right. Sometimes nobody does it because it’s nonsense. But it’s astonishing how often there’s simply a branch free. **And everybody’s sitting on the one next to it and screeching.**
+  - title: "Something for the road"
+    body: |
+      In the afternoon, there are sounds from the other end of the alley. There’s somebody there after all.
+
+      It’s Alhaji Rauf. He doesn’t celebrate Christmas, and it’s too quiet for him at home as well. He’s sitting on his nice floor, and he’s got a sheet of paper in front of him. He’s doing sums.
+
+      He doesn’t notice that Junior’s standing behind him.
+
+      “What are you working out?”, asks Junior.
+
+      Alhaji Rauf puts his hand over the paper, a bit too quickly. “Nothing”, he says. “Just… what if.”
+
+      But Junior’s already seen it. He’s very good at numbers. At the top, it says 5,900, and it’s been crossed out. Next to it, it says 7,000. And there are two columns under that, and above them, there are two letters. *R* and *E*.
+
+      “Is that for the auction?”, asks Junior.
+
+      “Something like that”, says Alhaji Rauf. And because he’s an honest man, his ears go red. He really can’t help it. “Or no. It’s for afterwards. You know… if there are only two people who’ve got something, and they both… if they *agree*…” He breaks off.
+
+      Junior thinks about it. He’s spent the whole day with hawks and doves. He tilts his head to one side, just like Baba Load does.
+
+      “And who’s the branch?”, he asks.
+
+      Alhaji Rauf opens his mouth. He closes it again.
+
+      It’s a strange question. He’ll be lying awake over it tonight. In his two columns, there’s him and there’s her. It all adds up beautifully.
+
+      *There isn’t a column for the people who are buying the cloth.*
+plain:
+  - "In evolution, nobody has to think. Behaviour that brings more offspring becomes more common, and the rest becomes rarer."
+  - "Hawks do well among doves and doves do well among hawks. So a mixture settles in, depending on the prize and the cost."
+  - "“Whoever was there first” can avoid fights, but only as long as everybody can be first somewhere."
+  - "In some games, there’s no best strategy, only one that’s good at the moment because of what the others are doing."
+  - "Cheats live off being rare. That’s why they never disappear completely and never take over completely."
+terms:
+  - { term: "Evolutionarily stable strategy", meaning: "A way of behaving that can’t be pushed out by a different one once nearly everybody has it." }
+  - { term: "Hawk and dove", meaning: "A model of fights: hawks fight until somebody’s hurt, doves only threaten and then leave." }
+  - { term: "Desperado effect", meaning: "Whoever never gets a place of his own has little to lose and will break the rule that the first one keeps it." }
+  - { term: "Frequency dependence", meaning: "How good something is depends on how many others are doing it." }
+questions:
+  - { q: "Why don’t all birds become hawks?", a: "Among nothing but hawks, each gets hurt often. Then a dove that leaves in time does better than they do." }
+  - { q: "Why do the lizards go round in a circle?", a: "Orange beats blue, yellow beats orange and blue beats yellow. So each one gets common until its rival catches up." }
+  - { q: "What did the bacteria show in the bottle and on the plate?", a: "Well stirred, only one sort was left. On the plate, where each met only its neighbours, all three survived." }
+  - { q: "Why are there about as many boys as girls?", a: "If one sex gets rare, each of its members has more children on average. So parents who have more of it do better, until it’s even again." }
+recall:
+  - { prompt: "What decides how many hawks there are?", answer: "What the prize is worth, divided by what an injury costs." }
+  - { prompt: "What did Junior ask Alhaji Rauf?", answer: "And who’s the branch?" }

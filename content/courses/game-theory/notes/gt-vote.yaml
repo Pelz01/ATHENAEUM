@@ -1,0 +1,356 @@
+id: gt-vote
+week: 3
+day: 4
+title: "Round in a circle"
+question: "Is there a fair way of finding out what a group wants?"
+why: "Today, they’re going to vote, and it’s supposed to settle everything. By half past eleven, they’ll know less than they did before. You’ll see how a majority can go round in a circle, why whoever writes the list of items often decides more than all the voters put together, and what was so shocking about a proof from 1950. We’ll be in France in 2002, and in Nigeria in 1979, where a whole election hung on how much two thirds of nineteen is. And nevertheless, you’ll be voting again afterwards, and a bit more cleverly."
+minutes: 23
+sources: [condorcet-w, condorcet-life-w, arrow-1950, arrow-w, arrow-life-w, gibbard-1973, gibbard-satterthwaite-w, shapley-shubik-1954, banzhaf-w, elections-nigeria-w, nigeria-1979-w, awolowo-shagari-w, france-2002-w, borda-w, approval-w, hotelling-w, dalbo-democracy-2010]
+parts:
+  - title: "Ten o’clock under the tree"
+    body: |
+      Everybody’s come. They’re sitting on crates, on buckets and on rolls of cloth. Folake’s got three baskets, and there’s a letter on each of them.
+
+      **A: Everybody pays the same.** It’s one stall, one price.
+
+      **B: The bigger your stall, the more you pay.**
+
+      **C: Whoever earns more pays more.**
+
+      There’s one vote per stall. Sixty-three pebbles. It couldn’t be simpler.
+
+      The pebbles click. Folake counts out loud. Everybody’s leaning forward.
+
+      “A: twenty-one.”
+
+      There’s some clapping.
+
+      “B: twenty-one.”
+
+      It gets quieter.
+
+      Folake tips out the third basket. She doesn’t need to count it. She does it all the same, she’s a proper bookkeeper. “**Twenty-one**”, she says.
+
+      Nobody laughs. Then everybody’s talking at once.
+
+      “All right, all right!”, calls Dayo. He’s got up on a crate. “Then we’ll just do them *two at a time*! First one against another, and then the winner against what’s left! That way, there’ll always be a majority!”
+
+      It sounds excellent. It’s how football does it. A murmur of agreement goes through the rows.
+
+      Only Ibrahim isn’t murmuring. He’s been asking around a little since yesterday evening. He hasn’t asked people what they *want*. He’s asked what they’d want if they couldn’t get that. So he doesn’t only know their favourite. He knows the whole order.
+
+      He’s looking at his three slips of paper. “You shouldn’t do that”, he says quite softly. **“Or else you should first decide which one of you is allowed to choose the order.”**
+  - title: "The circle"
+    body: |
+      Here’s what he’s found out. I’ll write it down for you, and please take a moment over it, because it’s one of the strangest things in the whole course.
+    table:
+      columns: ["Who", "Would like it best", "If not, then", "Worst of all"]
+      rows:
+        - ["21 with small stalls that do well", "B", "A", "C"]
+        - ["21 with big stalls that do badly", "C", "B", "A"]
+        - ["21 in the middle, with a bit of everything", "A", "C", "B"]
+    after: |
+      Everybody knows exactly what he wants. Nobody’s stupid or contradicts himself. Now let them vote two at a time.
+
+      *A against B?* The first group wants B rather than A. The second one wants B rather than A as well. That makes 42 to 21. **B beats A.**
+
+      *B against C?* The second group wants C. The third one wants C. 42 to 21. **C beats B.**
+
+      So C’s the best then? C’s better than B, and B’s better than A. So C’s got to be better than A by miles. Let’s check.
+
+      *A against C?* The first group wants A rather than C. The third one wants A too. 42 to 21. **A beats C.**
+
+      Read that again.
+
+      B beats A. C beats B. *And A beats C.*
+
+      It’s Junior’s game. It’s the lizards. It goes round in a circle and never stops. Whatever they choose, there’s always a big majority, two thirds of them, who’d rather have had something else.
+
+      Every single one of them has a clear opinion. **And all together, they haven’t got one.**
+  - title: "The marquis"
+    body: |
+      The man who saw that first in such a clear way was called **Marie Jean Antoine Nicolas de Caritat**, Marquis of Condorcet. It was in France, shortly before the Revolution. He was a mathematician, he was against slavery, and he was in favour of women having the vote. He believed in reason as other people believe in God.
+
+      And of all people, *he* had to find that.
+
+      He’d wanted to show that majorities are a good way of getting closer to the truth. And in many cases, they are. You had that in *Statistical thinking*, with the many guesses that even each other out. But if there are more than two things to choose from, then that circle can come up. It’s called the **Condorcet paradox** today.
+
+      How often does it really happen? It isn’t rare on paper. The more options there are, the likelier it gets. In real votes, it turns up less often than you’d fear, because opinions are usually lying more or less along a line, from left to right, for instance. Then there’s somebody in the middle, and the middle beats everything. You’ve met that as well, with the two drinks carts on the beach.
+
+      But if it’s about *sharing something out*, then the circle’s almost always there. Three people with one cake: two can always get together and say, “We’ll take the third one’s share.” And then the third one comes to one of the two and offers him more.
+
+      So it’s no accident that it’s happened to our traders. **They aren’t voting on what’s true. They’re voting on who pays.**
+  - title: "Whoever writes the list"
+    body: |
+      Now look at what Dayo had suggested. Two at a time, and the winner goes on.
+
+      Let’s say that they begin with A against B. B wins. Then B against C. C wins. So it’s C!
+
+      And if they begin with B against C? C wins. Then C against A. A wins. So it’s **A**!
+
+      And if they begin with A against C? A wins. Then A against B. B wins. So it’s **B**!
+
+      It’s the same people, the same wishes and the same honest counting. And *whoever decides the order decides what comes out of it*. He doesn’t need to threaten or to bribe anybody. He only has to say, in a friendly way, “Shall we begin with A and C?”
+
+      It’s called **agenda power**, and it’s one of the quietest kinds of power there are.
+
+      You’ve sat in meetings like that. “Let’s first clear up whether we want to do it at all.” “We’ll leave that point until the end, if there’s time.” “I’ve narrowed it down to two suggestions.” *Who* narrowed it down? That was the election! You only got to clap.
+
+      So whenever you’re voting on something, keep an eye on what comes before it. Who wrote the list? What isn’t on it? Why in that order? And is “none of them” on it?
+
+      Ibrahim’s seen all that. He could have whispered something to Dayo. He’s in favour of B himself. He says so, out loud, in front of everybody. *And that’s why I like him so much.* He says, “If you do it in such and such an order, then you’ll get what I want. **So you shouldn’t let me choose.**”
+  - title: "The proof from 1950"
+    body: |
+      “Then we’ll just find a better way”, you’ll say. “There must be one!” Three baskets with points, perhaps. Or several rounds. Somebody clever will think of something.
+
+      Somebody clever thought about it. Kenneth Arrow was a young economist, not yet thirty. He wrote down what you’d want at the very least from any decent voting system. They’re tiny, harmless demands.
+
+      If *everybody* likes X better than Y, then X has got to come out ahead of Y.
+
+      Nobody’s a dictator. So there isn’t one single person whose will always decides.
+
+      And if it’s about X and Y, then it should only depend on what people think of X and Y. It shouldn’t suddenly come out differently because somebody’s brought up some Z as well.
+
+      Would you sign that? Of course.
+
+      And then he proved that **there isn’t anything that can do all that**, if there are three or more options and people are allowed to want what they like. It’s not that nobody’s found it yet. *It can’t exist.*
+
+      It’s called Arrow’s impossibility theorem. He was given the Nobel prize in 1972, when he was 51.
+
+      Some people took it very hard. Is democracy nonsense, then? No. Read it carefully. It doesn’t say that all ways are equally bad. It only says that none of them’s perfect. You’ve got to choose *which* weakness you’d like to live with. And that’s a question that people can talk about quite sensibly.
+
+      *It’s like with shoes.* There aren’t any that are right for dancing, for mountains and for the rain. **But nobody goes barefoot because of that.**
+  - title: "Voting for somebody you don’t want"
+    body: |
+      And there’s another one. You’ve probably done it yourself.
+
+      There are three candidates. You really like the smallest one. But she hasn’t got a chance. If you vote for her, then in the end, the worst one might win, just because your vote’s missing from the second best one. So you grit your teeth and cross the second one.
+
+      It’s called **strategic voting**. You don’t say what you want. You say what *helps*.
+
+      Couldn’t somebody invent a system in which that never pays? In which you can always simply tell the truth, like with Vickrey’s second-highest bid? In the seventies, Allan Gibbard and, independently of him, Mark Satterthwaite showed that **there isn’t one of those either.** If there are at least three options, and there isn’t a dictator, then there’ll always be a situation in which somebody does better by lying.
+
+      So in every election, there are some who vote with their hearts and some who vote with a pencil and a sheet of paper.
+
+      I think that both of them are respectable. Somebody who votes strategically isn’t a traitor. And somebody who votes for the one who hasn’t got a chance isn’t wasting anything. He’s sending a letter. Next time, others will see that there were eleven per cent of them.
+
+      **You’re an umbrella too, after all. If nobody opens his, then nobody’ll ever see how many there are.**
+  - title: "The trick with the points"
+    body: |
+      “Then we’ll give points!”, says the sandal man. “Two for your favourite, one for the next one, and nothing for the last. Then everything’s in it.”
+
+      It’s an old idea, and it isn’t a bad one. It’s named after a French naval officer, Jean-Charles de Borda, who proposed it at about the same time as Condorcet was doing his sums. The two of them were in the same academy. Lots of clubs and prizes do it like that.
+
+      Let’s look at where it breaks. Say you’re choosing a place for a wedding, and there are three of them. You’d love the garden. The hall’s nearly as nice, and it’s the only serious rival. And then there’s the car park behind the petrol station, which nobody in his right mind would want.
+
+      If you’re honest, you’ll give the garden two points, the hall one and the car park nothing.
+
+      But you aren’t stupid. That one point for the hall might be just what it needs to beat the garden! So you write: garden two, *car park one*, hall nothing. You’ve buried your rival.
+
+      And now imagine that the friends of the hall are just as clever as you are. They write: hall two, **car park one**, garden nothing.
+
+      You’ll be dancing between the petrol pumps.
+
+      *Nobody wanted that.* Everybody’d only wanted to help a little. It’s the dilemma from the third day, with a ballot paper in its hand. So points are fine as long as people aren’t very keen on winning. The more there is at stake, the less you should rely on them.
+  - title: "The one who could have beaten them all"
+    body: |
+      What that can look like when it’s about a whole country was something that France got to see on the 21st of April 2002.
+
+      There, the president’s elected in two rounds. In the first, everybody can stand. The two strongest go into the second. Everybody knew how it was going to turn out: Jacques Chirac, the president, on the right, against Lionel Jospin, the prime minister, on the left. The first round was regarded as a sort of a warm-up. So on the left, a lot of people voted for one of the many small candidates. There were sixteen of them altogether. *It doesn’t matter yet, after all.*
+
+      In the evening, the figures came up on the screen. Jospin was **third**. He was out. Into the second round along with Chirac came Jean-Marie Le Pen, from the far right.
+
+      People went out into the streets to protest. Two weeks later, the left voted for Chirac, whom they couldn’t stand. He got **82 per cent.**
+
+      Look at what had happened there. Perhaps Jospin would have beaten Chirac one against one. Nobody knows, the polls had them close together. He’d certainly have beaten Le Pen. But he never even got to play. *He’d lost to his own friends*, because they’d shared themselves out among so many.
+
+      That’s not fraud, and nobody made a mistake in counting. It’s simply the weakness of this particular pair of shoes.
+
+      **Every system’s got a place where it breaks. You ought to know beforehand where it is in yours.**
+  - title: "Two thirds of nineteen"
+    body: |
+      You don’t have to go to France for it. The most famous voting puzzle in Nigeria is from 1979, and every older person in this market can tell you about it.
+
+      It’s a big country with very many peoples. So somebody’d thought of something clever. A president isn’t just supposed to get the most votes. He’s also supposed to have a bit of support *everywhere*, and not only at home. That’s why it said that he had to have at least a quarter of the votes **in two thirds of the states** as well.
+
+      It’s a good rule! It makes candidates travel, listen and build bridges. It’s still in force today, in a slightly different form.
+
+      There were nineteen states at the time. And now work it out. *Two thirds of nineteen is twelve and two thirds.*
+
+      Shehu Shagari had the most votes, 33.8 per cent. Obafemi Awolowo came second with 29.2. Shagari had his quarter in twelve states. In the thirteenth, Kano, he only had about a fifth.
+
+      So is that enough? “You can’t have two thirds of a state”, said one side. “So it’s thirteen.” “Oh yes, you can”, said the other. “You take two thirds of the votes in the thirteenth one, and then it’s enough.”
+
+      It went right up to the Supreme Court. On the 26th of September 1979, it decided in Shagari’s favour. Five days later, he was sworn in.
+
+      People are still arguing about it. I’m not going to tell you who was right. But I’d like you to see something else: **nobody’d thought of it when they wrote it down.** It was one little fraction. Somebody ought to have tried it out once, with a pencil, on a quiet evening.
+  - title: "Who’s got how much say?"
+    body: |
+      “One stall, one vote”, Folake had said. But what if not everybody’s got the same number?
+
+      Let’s say there’s a company with three owners. Ada’s got 49 per cent, Bola’s got 49 per cent, and Chidi’s got 2. Who’s got the most say?
+
+      You’d think that Chidi’s a joke. But work it out. You need more than half. Ada alone can’t do it. Bola alone can’t do it. Ada and Bola together can, and so can Ada and Chidi, and Bola and Chidi. *Any two of them can do it.* So all three of them have got exactly the same amount of power! Chidi, with his two per cent, gets to decide just as often as the others do.
+
+      And now Ada buys two more per cent. She’s got 51. And at once, the other two have got **nothing** left at all. Bola’s got 47 per cent, and he may as well stay at home.
+
+      Votes and power are two different things. Lloyd Shapley and Martin Shubik, the one with the dollar, worked out in 1954 how you can measure that: you count how often somebody’s the one who *tips the scales*.
+
+      It’s important wherever groups are voting as blocks, in parliaments, in the United Nations or in a coalition. That’s why a tiny party sometimes gets three ministries. It isn’t a mistake. They’re Chidi.
+
+      And it happens in families, too. There’s an aunt who never says anything. But if the others are split down the middle, then everybody goes and looks for her.
+
+      **So don’t count how many votes somebody’s got. Count how often they can’t do it without him.**
+  - title: "So what should you take?"
+    body: |
+      If nothing’s perfect, which one’s the best for your club, your family or your flat share? Here are the most common ones, with their weak spots.
+    table:
+      columns: ["How it works", "Good", "Weak spot"]
+      rows:
+        - ["Everybody’s got one vote, the most wins", "Quick and simple", "Friends take votes away from each other"]
+        - ["Two rounds", "The winner’s got a majority at the end", "The best compromise can be out in the first"]
+        - ["Points for first, second and third place", "Counts everybody’s whole order", "You can trick by putting your rival last"]
+        - ["Tick everything that you could live with", "Nobody’s afraid of wasting his vote", "Doesn’t say how *much* you’d like it"]
+        - ["Talk until everybody agrees", "Everybody’s behind it", "One single person can block it all"]
+    after: |
+      There’s one that I’d like to recommend for everyday use, and it’s the fourth. It’s called **approval voting**. Where shall we go and eat? Don’t ask, “What do you want?” Otherwise, you’ll have five people and five restaurants. Ask: “*Which of these would be all right for you?*” Everybody can put his hand up as often as he likes. Then you take the one with the most hands.
+
+      It doesn’t necessarily find anybody’s favourite. It finds the one that most people are *all right* with. And for a meal, a holiday or a meeting, that’s usually exactly what you’re looking for.
+
+      It isn’t free from Gibbard either, mind you. You can play tricks with it as well. But it’s hard, and it’s hardly worth it.
+
+      And there’s something even more important than the system. **Decide on it *before* you know who it’ll help.** Afterwards, it’s nearly impossible.
+  - title: "A quarter past eleven"
+    body: |
+      Under the tree, it’s got loud.
+
+      Since everybody’s understood the circle, it’s got worse. Now everybody knows how you’d have to do it for your own plan to win. “We’ll start with A and C!” “You’d like that, wouldn’t you?” The sandal man’s stood up. The tailor’s shouting something about buttons. It’s only a question of time until somebody says something that can’t be taken back.
+
+      *Mama Ese’s seen it, and so has Alhaji Rauf.* They look at each other. They know what it looks like when it begins.
+
+      And Folake’s sitting there with her three baskets, and she’s close to tears. She’d only wanted it to be fair.
+
+      Ese’s thinking. She’s got her pencil in her mouth. She’s thinking about the cloth in the Talmud. *Only divide up what you’re actually arguing about.* So what are they arguing about?
+
+      Not about whether they want to bid. They all want to. Not about how much they need either. They’re arguing about a *rule* that’s supposed to be right for all sixty-three.
+
+      Why does it have to be the same one for everybody, actually?
+
+      Why do *we* need to know what the button woman can pay? She knows that herself. Nobody here knows it better than she does. And why do *we* have to decide whether a floor or a turnover counts for more? Alhaji knows what his stall’s worth to him. Mama Risi knows what hers is worth to her.
+
+      They’re trying to vote on something that **every one of them could simply tell them.**
+
+      If only they’d say it honestly.
+
+      *If only they’d say it honestly!* She’s got up. Her pencil’s fallen down.
+  - title: "The thing with the envelope"
+    body: |
+      “Wait!”, she calls. “Wait, wait! What if we don’t vote at all?”
+
+      It gets a bit quieter. They’re curious, after all.
+
+      “What if each of you just writes down what it’s worth to *you*? In secret. On a slip of paper. Whoever’s got a big stall will write a lot. Whoever’s got a small one, a little. Nobody tells anybody what’s fair. Each one just says at what price he’d still be *glad* to have it.”
+
+      “Then everybody’ll write too little”, says the bucket man at once. “And hope that the others will pay.”
+
+      “Yes”, says Ese. “I know. That’s the problem.” She’s talking very fast. “But what if there was a rule by which it’s *no use* to you to write too little? In which the best thing for everybody’s simply to say what’s true?”
+
+      “There isn’t such a thing.”
+
+      “There is”, says Ese. “Not for everything. Not for voting. That’s been proved. But for *some* things, there is. There was a poet, and he had an envelope…”
+
+      She sees their faces, and she leaves out the poet.
+
+      “Give me until tomorrow evening”, she says.
+
+      It’s a strange moment. She’s twenty. She’s got ink on her chin. Two weeks ago, nobody would have listened to her.
+
+      “*Who’s in favour*”, asks Mama Risi into the silence, “of us all going home now, having something to eat, and not saying anything to each other that we’d have to apologise for?”
+
+      Sixty-three hands go up.
+
+      *There you are.* **That’s the clearest result that there’s been all day.**
+  - title: "Is democracy silly, then?"
+    body: |
+      You might get that impression after today, and I don’t want to let you go like that.
+
+      Let’s look at what voting’s really good for. It doesn’t always find the best thing. Sometimes there isn’t even one. But it can do three things that nothing else can do as well.
+
+      **It gets rid of people without anybody getting shot.** For thousands of years, a change of ruler usually meant a funeral. Now it means a removal van. That alone’s worth every badly designed ballot paper in the world.
+
+      **It makes people put up with it.** Pedro Dal Bó and two colleagues gave groups of people in a laboratory the same rule. Some had voted for it, and others had had it put in front of them. Where they’d *chosen* it, it worked better. It was the very same rule! You’ll see that again tomorrow.
+
+      **It forces people to talk before it.** Folake’s three baskets were a failure. But since this morning, everybody’s known that there are people for whom a flat price would be the end, and people who’ve got a big floor and hardly any customers. They hadn’t known that yesterday.
+
+      And what it can’t do is *think for us*. “The people have spoken” sounds as if there were one person standing there with one opinion. But you’ve seen that there’s sometimes only a circle there. So be careful with anybody who says, “*The* people want…” Ask him who made the list.
+
+      **Voting’s a good way of ending an argument. It’s a bad way of having one.** That’s why you ought to have it out first. And eat something in between.
+  - title: "What we’ve got so far"
+    body: |
+      A group can contradict itself, although nobody in it’s contradicting himself. B beats A, C beats B, and A beats C.
+
+      In such a circle, whoever decides the order decides what comes out of it.
+
+      Arrow proved that there’s no way of voting that’s free of every fault as soon as there are three options. Gibbard and Satterthwaite showed that there’s always an opportunity for a white lie.
+
+      That isn’t a reason to despair. It’s a reason to know where your system breaks, and to choose it beforehand.
+
+      Votes aren’t power. What counts is how often they can’t do it without you.
+
+      And for everyday use: ask what people could *live with*.
+
+      *What game am I in, and who else is playing?* Here’s today’s addition: **who wrote the list?**
+
+      It’s worth asking that even when nobody’s voting. You’re standing in front of a shelf with two sorts of something: who decided that it’d be these two? You’re asking yourself, “Should I take the job or not?”: who said that there are only two possibilities? A very large part of what we regard as our decisions is ticking a box. The real one was made earlier, by somebody who was very friendly and had a pencil.
+
+      Sometimes it was you, by the way. You wrote that list years ago, and since then, you’ve only been ticking it. **You’re allowed to write something underneath it.**
+  - title: "Something for the road"
+    body: |
+      In the evening, there’s still a light on at number 14.
+
+      Ese’s sitting at the table. There are crumpled bits of paper all round her on the floor. She’s written a rule, and she’s found a hole in it. She’s written another one, and there was a hole in that one too.
+
+      Zainab’s brought her something to eat. Ibrahim’s there. His job’s to be nasty. Each time that she’s got something, he says, “Good. I’m the bucket man. I only think about myself. What’ll I write?” And then he finds the hole.
+
+      It’s now nearly midnight. Ese’s staring at what she’s got. It’s only three sentences.
+
+      “Well?”, she says.
+
+      Ibrahim reads it. He shuts his eyes. You can see his lips moving. *If I write less… If I write more… If the others don’t… If everybody…*
+
+      It takes a long time. Outside, a dog’s barking.
+
+      He opens his eyes. He looks almost offended.
+
+      “I can’t find one”, he says.
+
+      “Really?”
+
+      “There’s nothing in it for me if I lie. And it can’t happen to me that I’ve got to pay on my own.” He reads it once more, from the bottom to the top, as if it might be hiding something there. “*Who thought of that?*”
+
+      “I did”, says Ese. “I mean… a bit of Goethe. A bit of Mama Risi. A bit of the insurance.” She rubs her eyes. “I’ve only built the room.”
+
+      “What room?”
+
+      She pushes the sheet of paper across to him.
+
+      “The one in which the truth”, she says, “**is the laziest thing that you can do.**”
+plain:
+  - "A group can go round in a circle even if each person in it knows exactly what he wants."
+  - "Whoever decides what’s on the list and in what order often has more power than the voters."
+  - "With three or more options, no way of voting meets even a few modest demands. Choose which weakness you can live with."
+  - "The number of votes and the amount of power are different things. What counts is how often a majority needs you."
+  - "For everyday choices, it helps to ask what everybody could live with, and not what each one wants most."
+terms:
+  - { term: "Condorcet paradox", meaning: "B beats A, C beats B, and A beats C. There isn’t any option that wins against all the others." }
+  - { term: "Arrow’s theorem", meaning: "With three or more options, no voting method can meet a handful of reasonable demands all at once." }
+  - { term: "Strategic voting", meaning: "Voting not for what you like best but for what helps most." }
+  - { term: "Approval voting", meaning: "Everybody ticks everything he could live with. Whatever gets the most ticks wins." }
+questions:
+  - { q: "How could Dayo’s idea of voting on two at a time be abused?", a: "In a circle, the order decides the winner. Whoever chooses which two come first can get any of the three." }
+  - { q: "Why did Jospin miss the second round in France in 2002?", a: "The voters on the left had spread themselves over many small candidates. So he came third, just behind Le Pen." }
+  - { q: "What was the quarrel about in Nigeria in 1979?", a: "The winner needed a quarter of the votes in two thirds of the states. Two thirds of nineteen is twelve and two thirds, and nobody had settled what that meant." }
+  - { q: "Why has somebody with 2 per cent got as much power as two with 49 per cent each?", a: "Any two of them make a majority. So each of the three is needed equally often." }
+recall:
+  - { prompt: "What question do you ask before any vote?", answer: "Who wrote the list?" }
+  - { prompt: "What do you ask a group that can’t agree on a restaurant?", answer: "Which of these would be all right for you?" }

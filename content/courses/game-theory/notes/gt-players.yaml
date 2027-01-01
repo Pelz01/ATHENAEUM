@@ -1,0 +1,360 @@
+id: gt-players
+week: 1
+day: 1
+title: "Who else is playing?"
+question: "How do I notice that I’m in a game, and who else is sitting at the board?"
+why: "Welcome to a new subject. It’s the holidays, and Ese’s taken two friends home to Ibadan to help at her mother’s cloth stall. Over the next three weeks, you’ll watch a price war, a traffic jam with two lorries, a boy who can’t be beaten at stone, paper, scissors, and a polite man in a grey suit who’s measuring the market. They’re all games, and nobody in them is playing for fun. Today, we’ll begin with the smallest step there is, which most people never take. It’s to look up from your own cards."
+minutes: 26
+sources: [game-theory-w, guess-w, keynes-beauty, bosch-domenech-2002, camerer-ho-2004, duffy-nagel-1997, axelrod-book]
+parts:
+  - title: "Under the almond tree"
+    body: |
+      There’s an almond tree in the middle of Bridge Market. Underneath it there’s a crate, and on the crate there’s a board. Behind the board sits Baba Load.
+
+      He’s somewhere over seventy. For fifty years, he’s been pushing other people’s goods through the alleys on a barrow. If nobody needs him, he plays draughts. The pieces are bottle tops, green ones against red ones.
+
+      Ibrahim’s been watching him for ten minutes. Ibrahim’s good at draughts. In the hostel, nobody’s beaten him since October. *He’s so precise.*
+
+      “Sit down”, says Baba Load, without looking up.
+
+      Ibrahim sits down. He plays carefully. He can see three moves ahead, and sometimes four. After eight minutes, he takes two of the old man’s pieces in one go, and a few people who’ve stopped to watch go, “Ooh.”
+
+      Baba Load nods politely. Then he moves one single green bottle top, and takes five.
+
+      Ibrahim stares at the board. He goes back through it. He hadn’t made a mistake! Every one of his moves had been good. *He’d checked each one.*
+
+      “You play very nicely”, says Baba Load. “You’ve got a good plan.” He’s already putting the pieces back. “Only, you were playing against the board.”
+
+      “Against whom should I have been playing?”
+
+      The old man looks up for the first time. He’s got very light, amused eyes.
+
+      “**I was here as well**”, he says.
+  - title: "A subject about other people’s heads"
+    body: |
+      That’s the whole subject, really. You could close the page now. *I was here as well.*
+
+      Most of what you’ve learned about deciding so far was about one person. Should I buy the yams? Should I wait? You look at the world, you work out what’s likely, and you choose. The rain doesn’t care what you decide. It falls or it doesn’t.
+
+      But there’s another kind of decision. In that one, what happens to you depends on what *somebody else* does. And that somebody’s also got a head. He’s looking at you, and he’s wondering what you’ll do, and he knows that you’re wondering about him.
+
+      You can’t treat that like the rain. If you take an umbrella, then it doesn’t make the rain think again.
+
+      The subject that deals with this is called **game theory**. It’s a bad name. It sounds like a hobby. It deals with prices, wars, marriages, queues, traffic, votes, and it deals with the question of who finally washes the pot. A “game” is simply the word for *any situation in which several people decide and everybody’s result depends on everybody’s decision.*
+
+      As a subject, it began in 1944 with a fat book by the mathematician John von Neumann and the economist Oskar Morgenstern. Since then, people have been handed a whole row of Nobel prizes for it.
+
+      And it’s got a reputation. People say that it’s cold, that it’s only about tricking others. You’ll be able to judge for yourself in three weeks’ time. I’ll give you my opinion already: it’s one of the best ways there are of *taking other people seriously*. You’ve got to imagine that they’re just as clever, just as worried and just as much in the middle of their own life as you are.
+
+      **It’s a subject for people who want to look up.**
+  - title: "Where we’ll be staying"
+    body: |
+      You ought to know where you are. Bridge Market’s invented, and so is everybody in it. It’s in Ibadan, between a river that’s mostly dry and a road that’s always full. It’s got sixty-three stalls.
+
+      *The studies aren’t invented.* If a real person or a real experiment turns up, then I’ll say so, and you’ll find it in the list at the end.
+
+      **Ese** is twenty, and you might know her from *Social psychology*. She’s the one with the big folder. She likes to know how things are put together. It’s her mother’s stall, number 14, and everybody calls her mother **Mama Ese**. She sells cloth, and she can tell with two fingers and her eyes shut whether it’s going to lose its colour.
+
+      **Ibrahim** ought to be on the bus to Kano. But it takes twenty hours and costs as much as a month’s food, and so he’s counting Mama Ese’s stock for three weeks and getting paid for it. **Dayo**‘s from here. He carries things, gets lost, and asks the questions that the others are too proud to ask.
+
+      Opposite, at number 15, there’s **Alhaji Rauf**. He sells cloth too. He and Mama Ese have been standing face to face for nineteen years, four steps apart. His daughter’s called **Zainab**. She and Ese used to share everything when they were ten. Now they nod.
+
+      There’s **Mama Risi** with the pepper, and her boy **Junior**, who’s nine and knows everything. There’s **Uncle Sunny** with the phones.
+
+      And there’s a man in a grey suit who was here this morning. He had a little device with a red light, and he was holding it up against the walls. He said good morning to everybody.
+
+      **Nobody’d asked him what he was measuring.** *Each of them thought that one of the others knew.*
+  - title: "What belongs to a game"
+    body: |
+      Before we start playing, we need four words. They’re quite simple, and they’re worth gold, because most quarrels come from somebody having forgotten one of them.
+
+      **The players.** Who decides something here? It isn’t only the people you can see.
+
+      **The moves.** What can each of them do? It’s often more than you think. Doing nothing’s also a move, and so is walking away.
+
+      **What they know.** Does he see what I’ve done before it’s his turn? Does he know what I paid for it?
+
+      **What they want.** And that’s the one where it nearly always goes wrong. It isn’t what you’d want in their place. It isn’t what they ought to want. *It’s what they really want*, with everything that belongs to it: money, peace and quiet, being proved right, not looking stupid in front of their brother-in-law.
+
+      Take a simple example. You’re selling a used fan. Somebody comes to look at it.
+    table:
+      columns: ["Question", "You", "He"]
+      rows:
+        - ["Who’s playing?", "You", "He, and his wife, who told him how much he’s allowed to spend"]
+        - ["What can you do?", "Name a price, wait, say no", "Name a price, leave, come back tomorrow"]
+        - ["What do you know?", "That it rattles", "That there’s one for 9,000 two streets away"]
+        - ["What do you want?", "For it to be out of the house by Friday", "Not to be laughed at when he gets home"]
+    after: |
+      Look at the right-hand column. If you only think about the fan, then you’ll talk about the fan. But if you’ve seen his wife, then you’ll say, “Plug it in and listen for yourself. If it’s too loud for your wife, bring it back tomorrow.”
+
+      *You haven’t tricked him.* You’ve answered the question that he really had.
+
+      **Four questions: who, what, what do they know, and what do they want?** If you don’t take anything else with you from this course, take those.
+  - title: "The most beautiful face"
+    body: |
+      Now it gets interesting. What happens if everybody’s thinking about everybody?
+
+      In 1936, the economist John Maynard Keynes described a strange newspaper competition. There are a hundred photos of faces. You’ve got to pick the six most beautiful. And whoever’s choice comes *closest to what most people pick* wins a prize.
+
+      Which faces do you pick?
+
+      If you’re still new to it, you pick the ones that *you* find beautiful. That’s nice and honest, and you’ll lose.
+
+      If you’ve thought about it for a minute, then you’ll pick the ones that *most people* find beautiful. That’s better.
+
+      But hang on! The others have thought about it for a minute as well. They aren’t picking what they find beautiful either. They’re also picking what they think most people will pick. So you’ve got to guess *what people think that people will think*.
+
+      And you can take that further, one step at a time, until you get dizzy.
+
+      Keynes wasn’t interested in faces. He was writing about the stock market. He said that lots of people there don’t buy a share because they believe in the firm. They buy it because they believe that *others* will believe in it tomorrow.
+
+      You don’t need a stock market for that. Why does everybody want a flat in that one area? Why does everybody say that you’ve got to study this or that? Some of it’s because it’s good. And some of it’s because everybody knows that everybody knows that it’s supposed to be good.
+
+      *You had that in* Social psychology, with the white shoes. There, it was about why we copy. Here, it’s about something else: **what if they’re all trying to work each other out at the same time?**
+  - title: "Two thirds"
+    body: |
+      You can measure it, and it’s a wonderful game. You could play it this evening with your family.
+
+      Everybody secretly thinks of a number from 0 to 100. Then the average’s worked out, and you take two thirds of it. Whoever’s closest to that has won.
+
+      Think of a number before you read on.
+
+      Let’s go through it. If people just pick anything, then the average’s about 50. Two thirds of it is 33. So 33 would be clever!
+
+      But if *everybody’s* that clever, then the average’s 33, and two thirds of it is 22. So 22.
+
+      And if everybody’s that clever? About 15. And then 10. And then 7. If you take it right down to the bottom, then there’s only one number that’s left: **zero.** If everybody thinks it through to the end, and everybody knows that everybody does so, then everybody’s got to say zero.
+
+      Ese plays it with the traders in the lunch break. Nineteen people join in. Ibrahim writes down a *0* straight away and folds his arms. He’s so precise.
+
+      The average’s 36. Two thirds of it is 24.
+
+      “Who’s got 24?”
+
+      “I had 25”, says Mama Risi. She sells pepper, and she left school at twelve. “I thought: most of them aren’t paying attention anyway. And a few of them think they’re clever.”
+
+      Ibrahim’s got the worst result of them all, together with a man who’d written down 100 because it’s his lucky number.
+
+      “But zero’s *right*”, says Ibrahim.
+
+      “Yes”, says Ese. “**If you’d been playing against eighteen Ibrahims.**”
+  - title: "How deep do people really think?"
+    body: |
+      It’s been done with real people for a long time, and not only in lunch breaks. In 1981, a French games magazine used it to settle a tie among thousands of readers. Later on, newspapers in Britain, Spain and Germany let their readers play. And in the laboratories, students have been doing it for thirty years.
+
+      And the results look surprisingly similar every time. There’s one pile at about 33. They thought one step ahead. There’s another pile at about 22. They thought two steps ahead. A few go further. And then there are always some at zero, and most of them have studied it.
+
+      Colin Camerer and two colleagues calculated how many steps people take on average, across lots of different games like that. It came out at **about one and a half.**
+
+      One and a half! I think that’s the most useful number in this lesson. It means that most people do think about you. But they think about you for one step, and maybe two. Nobody’s sitting there with a plan that’s got seven corners in it. If you’re lying awake at night and working out what he could have meant by what he could have thought that you meant, then you’re probably on your own up there.
+
+      If you let the same people play it several times in a row, then the numbers go down, round by round. *They don’t get cleverer.* They see what the others do, and they adjust.
+
+      So the trick isn’t to think as deep as possible. Ibrahim thought the deepest and came last. The trick’s to be **exactly one step further than the others really are.** And for that, you’ve got to know them.
+
+      Mama Risi has been looking people in the face for thirty years. She doesn’t need any theory. She’s got something better: *a good idea of who’s standing in front of her.*
+
+      Stamp: **holds.** It’s been seen with thousands of people in several countries.
+  - title: "Thinking isn’t the same as knowing"
+    body: |
+      There’s something in there that I’d like to hold on to, because it’s going to go with us through all three weeks.
+
+      Game theory’s got two halves, and people like to mix them up.
+
+      One half asks: *what would perfectly clever people do who know that the others are perfectly clever too?* That’s mathematics. You can sit in a room and prove it. It’s zero, and nobody can argue with that.
+
+      The other half asks: *what do Mama Risi, the man with the lucky number and your brother-in-law do?* You can’t prove that. You’ve got to go and look.
+
+      Both are useful. The first’s like a map with straight lines. It shows you where the whole thing’s being pulled to. And it really is being pulled there: play ten rounds, and the numbers go down and down. The second one tells you where you are at the moment.
+    table:
+      columns: ["The theory says", "And people?"]
+      rows:
+        - ["Everybody says zero", "Most of them land between 20 and 35"]
+        - ["Nobody ever gives a stranger anything", "Plenty of people do"]
+        - ["A promise that doesn’t cost anything’s worth nothing", "It’s worth quite a lot"]
+        - ["Everybody’s working it out", "Lots of them are going by their gut, and it isn’t stupid"]
+    after: |
+      There are people who’ve only read the first column, and they go through the world and think that everybody’s a cheat. And there are others who’ve only read the second, and they’re surprised again and again that good people do daft things together.
+
+      *You’ll get both of them here.* When I tell you what the theory says, then I’ll also tell you what happened when somebody tried it out.
+
+      And when the two don’t fit together, it’s nearly always worth looking at the gap. There’s usually something in it that the theory forgot to ask. **Mostly, it’s the fourth question: what do they really want?**
+  - title: "Mine, yours and the cake"
+    body: |
+      When most people hear “game”, then they think that one of them wins and the other one loses.
+
+      There are games like that. In draughts, if you win, then I’ve lost. With two goats and one owner, it’s the same thing. Everything that you get comes off my side. It’s called a **zero-sum game**, because what’s won and what’s lost always come to nothing if you add them up.
+
+      And here’s perhaps the most expensive mistake in everyday life: *people treat nearly everything as if it were that.*
+
+      They go into a pay talk as if it were a boxing match. They go into a marriage as if there were points. If the other one’s happy, then something must have been taken away from them.
+
+      But look around at the market. Somebody’s got cloth and needs money. Somebody’s got money and needs a dress for Saturday. They swap. And afterwards, *both* of them are better off than before, or else they wouldn’t have done it. The sum isn’t nothing. Something’s grown there.
+
+      And it works in the other direction too. Two neighbours go to court over a wall that isn’t worth the lawyers’ first letter. Both lose. There, the sum’s less than nothing.
+
+      So most games in life are *mixed*. There’s a part in which you’re against each other: I’d like it cheap, and you’d like it dear. And there’s a part in which you’re in the same boat: both of us would like the deal to happen at all.
+
+      Ask yourself that early on, whenever things start getting loud: **could we both lose here?** If the answer’s yes, then it isn’t a boxing match. Then you’ve got something in common, even if you can’t stand each other.
+  - title: "The player whom nobody saw"
+    body: |
+      At three in the afternoon, Mama Ese’s quarrelling with a supplier. It’s about eleven rolls of cloth that were supposed to come last Thursday.
+
+      He’s very sorry. It’s the road. It’s the driver. He spreads his hands.
+
+      She gets louder. He gets sorrier. It goes on for a quarter of an hour, and the cloth doesn’t get here any sooner.
+
+      Ese’s listening with her folder on her knees. She’s drawn a line down the middle of the page. On the left, it says *Mama*. On the right, it says *him*. She looks at it for a while. Then she draws a third line.
+
+      “Who did you deliver to last Thursday?”, she asks.
+
+      It goes quiet.
+
+      “I beg your pardon?”
+
+      “You had eleven rolls. You don’t leave them lying in the rain. Somebody got them.” She says it in quite a friendly way. “Who was it?”
+
+      The man looks at his shoes. Then he looks, very briefly, across the alley.
+
+      Mama Ese turns round slowly. Opposite, at number 15, there’s a stack of cloth, neatly folded. *It’s blue, with small white birds on it.*
+
+      Alhaji Rauf’s just busy with something at the back.
+
+      “He pays straight away”, says the supplier quietly. “With you, I have to wait for three weeks.”
+
+      And look at what’s just happened. For fifteen minutes, she’d been playing against the wrong man. The supplier wasn’t her opponent. *He was the board.* The one who was really making the moves was standing four steps behind her, and he was coughing.
+
+      If you don’t understand why somebody’s behaving so strangely towards you, then that’s often because **he’s playing another game at the same time, at another table, and you can’t see it from where you’re sitting.**
+  - title: "How to draw it"
+    body: |
+      Ese’s got a method for that. It isn’t in any textbook, but there’s nothing in it that isn’t in the textbooks too. You only need a piece of paper, and you don’t have to show it to anybody. You can do it in your head as well.
+
+      **First, a circle for you in the middle.** And then a circle for everybody whose decision makes a difference to what you get. Start with those who are in the room.
+
+      **Then ask about everybody in the circles: who’s standing behind you?** The supplier’s got a boss. The boss has got a bank. The civil servant’s got a superior who doesn’t like complaints. Your sister’s got a husband who doesn’t say anything, and you can see from her face that he’s said something.
+
+      **Then put one word next to each of them: what does he want?** Only one. *Peace and quiet. Money on Friday. To be thanked.* If you can’t think of a word, then you’ve found the place where you’ve got to ask.
+
+      **And then the last one, and nearly everybody forgets it:** which game does *he* think this is?
+
+      You think that you’re talking about a date. He thinks that it’s about whether you respect him. You think that you’re helping her with her homework. She thinks that she’s being tested. *You can be sitting at the same table and be playing two different games*, and then every one of your good moves is a strange move in his.
+
+      Ese’s page for today has seven circles on it. An hour ago, she’d have said that there were two.
+
+      There’s one circle that’s still empty. She’s written next to it: *grey suit*. And next to that, there isn’t a word yet. **There’s only a question mark.**
+  - title: "Is it cold to think like that?"
+    body: |
+      Dayo doesn’t like it.
+
+      They’re sitting on the crates behind the stall and eating oranges. He’s looked at Ese’s circles for a long time. “My mother isn’t a player”, he says. “And I don’t want to have to work out what she wants. I know what she wants. She wants me to eat.”
+
+      It’s a good objection, and you shouldn’t brush it aside. There’s really something ugly about somebody who calculates everybody. You know people like that. They’re friendly, and you’ve got the feeling that you’re being weighed.
+
+      But look at it from the other side for a minute. When did somebody last hurt you badly without meaning to? It was probably somebody who *hadn’t* thought about it. He’d only seen his own side. He had a good plan, and you were simply standing in it, like a chair.
+
+      Thinking about what somebody wants isn’t cold. It’s what we do with people we love, all day long. Your mother does it. She sees you coming through the door, and she looks at your shoulders, and she’s already worked out what sort of day it’s been and that she’d better not ask until after the food. *She’s three steps ahead of you.*
+
+      It’s only what you do with it afterwards that’s warm or cold.
+
+      You can learn what somebody’s afraid of so as to frighten him with it. And you can learn it so as to go round the spot. **It’s the same knowledge.** There’s nothing in the mathematics that tells you which. You’ve got to bring that with you.
+
+      “So she *is* a player”, says Ese. “And what’s more, she’s better than all of us.”
+
+      Dayo thinks about that and peels another orange. “And she always lets me win”, he says.
+  - title: "Who isn’t in the picture?"
+    body: |
+      There’s one thing that’s wrong with every game that’s ever been drawn: somebody’s missing from it.
+
+      When two firms agree on a price, there are two players, and the customers aren’t asked. When a father and an uncle decide who’s marrying whom, then there are two players, and the one who it’s about is in the kitchen. When a town’s being planned, then there are the council and the builder, and the woman with the pepper hears about it from her nephew.
+
+      Game theory counts as a player whoever *makes a move*. Somebody who can’t make a move doesn’t turn up in the table. But he does have to live with the result.
+
+      It isn’t a mistake in the calculation. It’s a gap in the picture, and you’ve got to fill it yourself. So write one more line under every drawing, all by itself: **whom does it happen to, without their being asked?**
+
+      You’ll find two sorts there. The first ones really have got no move, such as the children, the river, and those who aren’t born yet. Somebody’s got to speak for them.
+
+      And the others only *think* that they’ve got no move. They’ve always been told that it’s being decided somewhere else. They stand at the edge and watch how it turns out.
+
+      This morning, the traders at Bridge Market saw a man with a red light. Sixty-three stalls. Every one of them had thought, *I wonder what he’s up to.* And then a customer came.
+
+      They were standing on the board. They thought that they were the audience.
+
+      *Remember that feeling. Remember how quiet it is.* Later on, in the third week, you’ll wish you could go back to this morning and ask him a single question. It’d have been so easy! It’s always easiest at the beginning. **It’s only that nobody knows yet that it is one.**
+  - title: "The book that comes with it"
+    body: |
+      There’s a book that goes with every subject here. For this one, it’s *The Evolution of Cooperation* by Robert Axelrod, from 1984.
+
+      It’s thin, and you can read it in a weekend. It begins with a very simple question: when should somebody cooperate, and when should he look after himself, if he’s going to be meeting the other one again?
+
+      You’ve already met Axelrod briefly in *Evolutionary psychology*. He’s the man who wrote letters to clever people and asked them for computer programs, and then let them play against each other. We’ll take that tournament apart properly in the third week, screw by screw.
+
+      You don’t *have* to read the book. Everything that you need is here on the page. But if you’d like to, then take the first chapters in the first two weeks, and the part about the trenches just before the third.
+
+      I’d like to tell you one thing about it beforehand, because that’s why I chose it. In those days, when he was working on it, there were two countries with thousands of atomic bombs pointing at each other. Lots of clever people were working out how to *win* that. Axelrod asked something else. He wanted to know how two sides who don’t trust each other, who don’t like each other and who’ve got no policeman above them, can still get along.
+
+      And he found an answer that didn’t need anybody to be a good person. *They only had to know that they’d be seeing each other again tomorrow.*
+
+      You can keep that in the back of your mind while we’re at the market. Mama Ese and Alhaji Rauf have seen each other on six thousand mornings. **You’d think that they’d have worked it out by now.**
+  - title: "What we’ve got so far"
+    body: |
+      Here’s the first day, all in one go.
+
+      A game’s every situation in which your result depends on what others do, and theirs on what you do. The rain isn’t a player. Your brother-in-law is.
+
+      Ask four questions: who’s playing? What can they do? What do they know? What do they really want? And then one more on top: *which game do they think it is?*
+
+      Most people think about one and a half steps ahead. So you don’t have to be seven steps ahead. You’ve got to know where the others really are, and then go one step further. Ibrahim’s zero was perfectly right, and it came last.
+
+      Most games aren’t boxing matches. If both can lose, then you’ve got something in common.
+
+      And there’s always somebody missing from the drawing. It might be somebody who’s at another table, as with the supplier. Or somebody whom it only happens to. Or you yourself, because you thought that you were in the audience.
+
+      Our question for the three weeks is: **what game am I in, and who else is playing?**
+
+      It sounds as if there’s an answer to it that you find once. But you’ll see that it’s more like looking in the mirror when you’re driving. You don’t do it once. You do it again and again, for half a second, and then you look back at the road. People who drive well don’t even notice it any more.
+
+      *And the bad accidents nearly all happen to people who’ve got a really good view straight ahead.*
+  - title: "Something for the road"
+    body: |
+      In the evening, the shutters are coming down one after the other. It sounds like a very slow, very large piano.
+
+      Ibrahim’s sitting under the almond tree again. He’s lost four times. He isn’t angry. He’s got the look on his face that he gets with a difficult sum.
+
+      “Again”, he says.
+
+      Baba Load sets up the bottle tops. This time, Ibrahim doesn’t look at the board straight away. He looks at the old man. He looks at his hands, and at how he’s sitting. He notices that his thumb’s rubbing over one of the bottle tops at the edge, just for a moment. *Why that one?*
+
+      He holds on for eleven minutes longer than before. Then he loses.
+
+      “Better”, says Baba Load.
+
+      “How do you do that? How many moves ahead can you see?”
+
+      The old man laughs until he coughs. “My eyes are bad”, he says. “I can’t see far at all.” He puts his finger on an empty square, right at the end of the board, next to Ibrahim’s knee. “**I start over there**”, he says. “And then I come back to us.”
+
+      Ibrahim looks at the empty square for a long time.
+
+      Dayo’s leaning against the tree. He’s noticed something else. Somebody’s drawn a small cross on the trunk with white chalk, at about the height of a man’s chest. There’s one on the corner of stall 14 as well. *And on 15.* He follows them with his eyes, all the way down the alley, one after the other.
+
+      They’re at exactly the same height everywhere. Somebody was being very precise.
+
+      “**Ese**”, he says. “Did you do that?”
+plain:
+  - "A game is any situation in which everybody’s result depends on what everybody does. Most of them have nothing to do with playing."
+  - "Ask who’s playing, what they can do, what they know and what they really want. Then ask which game they think it is."
+  - "Most people think one or two steps ahead. It’s enough to go one step further, if you know where they are."
+  - "In few games does one lose what the other wins. If both can lose, you’ve got something in common."
+  - "There’s always somebody missing from the picture, and sometimes it’s you."
+terms:
+  - { term: "Game", meaning: "A situation in which several people decide, and each one’s result depends on the decisions of all of them." }
+  - { term: "Zero-sum game", meaning: "A game in which one side wins exactly what the other loses, as in draughts." }
+  - { term: "Steps of thinking", meaning: "How many times somebody asks himself what the other one’s thinking about him. On average, people do so about one and a half times." }
+  - { term: "Payoff", meaning: "What a player gets out of a result, counting everything that matters to him and not only money." }
+questions:
+  - { q: "Why did Ibrahim come last with zero, although zero’s the right answer on paper?", a: "Zero’s only right if everybody thinks it through to the end. Real people stop after one or two steps, so the winning number lies higher." }
+  - { q: "Which four questions do you ask about every game?", a: "Who’s playing? What can they do? What do they know? What do they really want?" }
+  - { q: "Why was Mama Ese arguing with the wrong man?", a: "The supplier was only passing on somebody else’s move. Alhaji Rauf had got the cloth because he pays straight away." }
+  - { q: "What’s the mistake of treating everything as a zero-sum game?", a: "You overlook that both could win or both could lose, and you fight with somebody who’s in the same boat as you." }
+recall:
+  - { prompt: "How many steps ahead do people think on average?", answer: "About one and a half." }
+  - { prompt: "What did Baba Load say to Ibrahim?", answer: "I was here as well." }

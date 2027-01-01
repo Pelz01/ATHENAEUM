@@ -9,6 +9,7 @@ Read this first when picking the work up again. Last updated 1 January 2027.
 - Behavioral economics, the first course of the group People and money: 21 lessons. Day 6 of week 3 says which famous findings have shrunk or were withdrawn
 - Evolutionary psychology, the second course of that group: 21 lessons. Every claim gets a stamp, from “holds” to “gone”. Day 6 of week 3 is about how the field was used to rank and harm people
 - Social psychology, the third course of that group: 21 lessons, told through one hostel corridor. Many famous studies in this field didn't hold up, and day 6 of week 3 is about how that came out
+- Game theory, the fourth course of that group: 21 lessons, told through one market whose lease runs out. Day 6 of week 3 is about what the subject can't do
 - Courses are grouped: group, subject, week, lesson. A subject shows up as soon as its folder exists in `content/courses/`
 - Each lesson is its own small file, fetched when it's opened. The first visit downloads about 240 kB of program instead of 1.2 MB, and the rest is saved in the background for reading offline
 - 10 short pieces, a book chosen for each of the 20 subjects, and a list of every source used
@@ -18,14 +19,14 @@ Read this first when picking the work up again. Last updated 1 January 2027.
 
 ## Not done
 
-- Lessons for the other 12 subjects. The site says “Coming later” next to them
+- Lessons for the other 11 subjects. The site says “Coming later” next to them
 - Trying it on a real phone, and in Safari or Firefox
 
 ## Next task
 
-Write the fourth course of the group People and money, **Game theory**.
+Write the fifth course of the group People and money, **Network science**.
 
-1. Write `content/courses/game-theory/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it. Read the last lesson of Social psychology first, because it ends on the question the next course asks: what game am I in, and who else is playing?
+1. Write `content/courses/network-science/`, following [docs/WRITING-LESSONS.md](docs/WRITING-LESSONS.md). Open and check each source before using it. Read the last lesson of Game theory first, because it ends on the question the next course asks: how do chances reach some people and miss others?
 2. Run `npm run check`. The tests find the new course by themselves.
 3. Look at the pages at phone and laptop size, and update this file.
 

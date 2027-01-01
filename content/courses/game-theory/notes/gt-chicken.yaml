@@ -1,0 +1,346 @@
+id: gt-chicken
+week: 1
+day: 7
+title: "Two lorries on the bridge"
+question: "How do you give way without losing?"
+why: "There are two lorries standing nose to nose on the bridge next to the market. The bridge has got room for one. Behind each of them, there’s half the city. Today, you’ll learn what makes this game different from all the others: here, the worst thing isn’t being cheated. It’s that both of you stay hard. We’ll go from the bridge to Cuba, where two men with atomic bombs were playing exactly this, and to a submarine in which one man said no. And then there are four steps across an alley, and they’re the hardest of all."
+minutes: 24
+sources: [chicken-w, brinkmanship-w, schelling-w, cuba-w, arkhipov-w, hotline-w, maynard-smith-1973]
+parts:
+  - title: "Nose to nose"
+    body: |
+      The bridge over the river’s as old as the market. It’s got one lane. Normally, you look whether there’s somebody coming. If there is, you wait. It’s been working for sixty years.
+
+      Today, there’s a yellow lorry with cement on it, coming from the left. And there’s a blue one with onions, coming from the right. They met in the middle. There’s about a hand’s breadth between the bumpers.
+
+      The yellow driver’s switched off his engine. He’s folded his arms.
+
+      The blue one’s got out, and he’s sat down on his own bonnet.
+
+      Behind the yellow one, there are eleven minibuses, a hearse and a man with a fridge on a handcart. Behind the blue one, you can’t see the end of it. Everybody’s hooting. Somebody’s selling water already. Somebody else has brought out a bench.
+
+      “I was on the bridge first!”, shouts the yellow one.
+
+      “I’ve got *onions*!”, shouts the blue one.
+
+      Dayo’s climbed onto the railing so as to see better. “They only need to go back twenty metres”, he says. “Either of them! It’d take two minutes!”
+
+      “Yes”, says Ese.
+
+      “They’ve been standing there for *half an hour*!”
+
+      “Look at where they’re looking”, says Ese.
+
+      Dayo looks. The two of them aren’t looking at each other at all. Each of them keeps glancing behind him, at the minibuses, at all those faces. **There are two hundred people there who’ll be able to say tomorrow which one it was.**
+  - title: "A game with a cliff"
+    body: |
+      Let’s draw the table. Again, I’ve invented the numbers. It’s about how the day goes for each of them.
+    table:
+      columns: ["Yellow / blue", "Blue gives way", "Blue stays hard"]
+      rows:
+        - ["**Yellow gives way**", "5 / 5", "3 / 8"]
+        - ["**Yellow stays hard**", "8 / 3", "0 / 0"]
+    after: |
+      Go through it. If you *know* that he’s giving way, then stay hard. Eight’s better than five. But if you know that he’s staying hard, then **give way!** Three’s better than nothing.
+
+      Can you see the difference from the cloth? In the prisoner’s dilemma, grabbing was right in any case. Here, it isn’t. Here, you’ve got to do the *opposite* of what he does. And the worst corner isn’t the one where you’re the fool. It’s the one in which there are two hard ones.
+
+      It’s called **chicken**. It’s from America, from the fifties. Two young men drive straight at each other, or towards a cliff. Whoever swerves first is the chicken. If neither of them swerves, then neither of them’s anything any more.
+
+      Put your finger on it. There are two places where it comes to rest: he gives way and I don’t, or I give way and he doesn’t. Both of them are stable, and each of them’s unfair. *And of course, each of us knows which one he’d prefer.*
+
+      So everybody’s got the same plan. It goes: **I’ll stay hard until he sees that I’m staying hard, and then he’ll give way.** It’s a good plan. It’s got one single weakness.
+
+      He’s got it too.
+  - title: "How to win at chicken"
+    body: |
+      If it’s only a question of who believes whom, then you win by convincing the other one that you *can’t* go back any more.
+
+      There’s a famous picture for that, and it comes from the time of the atomic bomb. Imagine that you’re driving towards the other car. You unscrew your steering wheel. You hold it up so that he can see it, and then you **throw it out of the window.**
+
+      Now look at his situation. You can’t swerve any more. It isn’t a question of courage now. If he keeps going, then you’ll both be dead. So he’s got to do it.
+
+      You’ve made yourself *weaker*. You’ve got one possibility less than before. And because of that, you’ve won. It’s one of the oddest things that this subject’s got to offer: sometimes, whoever’s got less choice is the stronger one.
+
+      The blue driver’s found that out by himself. He’s taken the key out of his ignition. He holds it up, and everybody can see it. Then he puts it into his shirt pocket, and he buttons the pocket up.
+
+      It makes an impression. There’s a murmur in the crowd.
+
+      And then the yellow one leans out of his window, grinning, and holds up *his* key. He whistles for his boy, who’s sitting on the cement. He throws it to him. “Go and get some breakfast!”, he shouts. “**Take your time!**”
+
+      And the boy runs off.
+
+      *Now there are two cars without a steering wheel.* That’s the bit that they leave out when people tell you that nice story. It only works if you’re the first one, if the other one sees it, and if he hasn’t thought of it himself.
+  - title: "Going up to the edge"
+    body: |
+      Politicians have got a grand word for it: **brinkmanship**. It comes from the fifties. The American foreign minister of the time, John Foster Dulles, was proud of being good at it. He said that you’ve got to be able to go right up to the edge of war without falling in.
+
+      The philosopher Bertrand Russell thought that it was madness. He was the one who compared it with the boys in their cars. He said that in the case of the boys, we call it decadent and immoral. But when elderly statesmen do it, with hundreds of millions of people on the back seat, we call it statesmanship.
+
+      Thomas Schelling, the man with the clock at the station, thought about it more coolly. How can you threaten with something that’d kill you as well? If I say, “Give me that, or else I’ll blow us both up!”, then you’ll laugh. You know that I don’t want to die.
+
+      His answer’s a bit scary. I don’t say, “I’ll do it.” I say: **“If we go on like this, then it could happen to us.”** I start to rock the boat. I don’t *want* it to tip over. But with every time it rocks, the danger gets a little bigger, for both of us. I’m not in complete control of it any more. And I’m hoping that you’ll get scared before I do.
+
+      He called it *the threat that leaves something to chance.*
+
+      You’ll know it from home. Nobody says, “I’m getting divorced because of the dishes.” But the voices get louder, something gets slammed, and somebody gets the car keys out. Nobody wants it to tip over. Everybody’s just rocking it a bit. **And it’s the boat that decides, and it isn’t paying attention.**
+  - title: "Thirteen days"
+    body: |
+      In October 1962, the whole world was sitting in that boat.
+
+      The Soviet Union had secretly taken atomic missiles to Cuba, right outside America’s front door. American planes took photographs of them. From the other side, it looked like this: America had put missiles of its own in Turkey and Italy, outside the Soviets’ front door.
+
+      President Kennedy’s generals wanted to bomb straight away. He did something else. He put ships round the island and said that nothing else would be let through. That isn’t a shot, but it isn’t nothing either. It’s a *lorry on the bridge*.
+
+      And then the two of them stood there, nose to nose. Soviet ships came towards the line. Everybody was watching on television. Children in America practised hiding under their desks. Many people on both sides thought that they wouldn’t be there the following week.
+
+      One evening, a long letter came from Khrushchev, the man on the other side. It was quite different from the speeches. He compared it to a rope with a knot in the middle, with both of them pulling at the ends. The harder they pull, the tighter it gets. And at some point, it’s so tight that neither of them can undo it any more, and then it’s got to be cut. *And what that means, we both know.*
+
+      I think that’s one of the cleverest things that anybody’s ever said about this game. He’d understood that his opponent wasn’t Kennedy.
+
+      **It was the knot.** And the two of them were holding it together, one at each end.
+  - title: "The man in the submarine"
+    body: |
+      While the two men at the top were writing to each other, there was something happening under water that neither of them knew about.
+
+      It was the 27th of October. A Soviet submarine was lying near Cuba, **B-59**. It was being hunted by American ships. They were dropping small depth charges, as a signal: *come up!* But down there, nobody knew that it was only meant as a signal. They hadn’t had any contact with Moscow for days. It was terribly hot. The air was bad. There were bangs to the left and the right.
+
+      They had one torpedo with a nuclear warhead on board. The Americans didn’t know that.
+
+      The captain thought that the war had already started up there. He wanted to fire. The political officer agreed. On most submarines, that’d have been enough.
+
+      But by chance, there was a third man on this one whose word was needed. He was called **Vasili Arkhipov**, and he was the chief of staff of the whole group of submarines. A year earlier, he’d been on a boat whose reactor had had an accident, and he’d seen what radiation does.
+
+      He said no.
+
+      There was an argument. Nobody knows exactly what was said down there. In the end, the captain let himself be persuaded. They went up to the surface.
+
+      *That’s what Schelling meant by “chance”.* Kennedy didn’t want a war. Khrushchev didn’t want one. Both were sitting in their offices and believed that they were the ones playing. And it came down to a tired man in a metal tube and to **whether he happened to be on that boat or on another one.**
+  - title: "How they got out"
+    body: |
+      And how did it end? For a long time, people told it like this: Kennedy stayed hard, and Khrushchev swerved. He had his missiles taken down and shipped home. America had won at chicken!
+
+      It wasn’t like that. It only came out in full many years later.
+
+      On the evening of that same 27th of October, the president’s brother had met the Soviet ambassador in secret. He’d told him that America’s missiles in Turkey would disappear too, in a few months’ time. But nobody must ever say that it was part of a deal. If it got out, then it’d be off.
+
+      So *both of them* had gone back twenty metres. But one of them had done it where everybody could see, and the other one where nobody could.
+
+      Think about why that was so important. Kennedy could give up the missiles in Turkey. They were old anyway. What he couldn’t give up was **his face.** And Khrushchev understood that and kept the secret, although it made him look like the weaker one.
+
+      It’s a strange kind of greatness. He let himself be called the loser, and because of that, the two of them are the reason why your grandparents lived to grow old.
+
+      And the following year, they set up something that they’d been missing: a direct line between the two capitals, so that you can talk to each other *before* it tips over. During the crisis, it had taken hours and hours for one message to get across.
+
+      People usually say about a crisis like that, “What matters is who’s got the stronger nerves.” **I’d say that what matters is whether there’s a door on the side that nobody can see from the street.**
+  - title: "What Dayo’s onto"
+    body: |
+      On the bridge, it’s been an hour and ten minutes.
+
+      There’s a policeman there now. He’s shouted at both of them. That hasn’t made anything better, because now each of them’s also got to show that he isn’t afraid of a policeman.
+
+      “Somebody ought to decide who was first”, says Ibrahim.
+
+      “Neither of them’s going to believe him”, says Ese.
+
+      Dayo’s climbed down from the railing. He’s thinking. You can see it, because he’s standing still. “They *both* want to go back”, he says. “Really. Look at them! The one with the onions is sweating. He’s got to be at the other end by eleven, or else they’ll go off. And the other one hasn’t even got his key any more.” He scratches his head. “They only don’t know how. If one of them goes back now, then he’s… well, then he’s the one who *went back*.”
+
+      “Yes”, says Ese. “That’s chicken.”
+
+      “But what if he didn’t go back because of the other one?”
+
+      Ese looks at him.
+
+      “What if he went back because of something *else*?”, says Dayo.
+
+      It’s sometimes a great advantage not to know the word for something. Ese’s got the table in front of her, with four boxes. She’d been looking for a way of changing the numbers. Dayo isn’t looking at the boxes. He’s looking at a man who’s sitting on a bonnet and who’d like to get down.
+
+      **He’s asking himself what that man could tell his wife this evening.**
+  - title: "The flat tyre"
+    body: |
+      Mama Risi doesn’t ask anybody. She’s got pepper to sell, and nobody’s getting through to her.
+
+      She pushes her way through the crowd with a bowl on her head. She goes straight up to the blue lorry. The driver’s just about to shout something at her.
+
+      “My son”, says Mama Risi, and she says it loudly enough for the first three rows to hear. “*You’ve got a flat tyre at the back.*”
+
+      He stops. “What?”
+
+      “At the back. On the right. It’s been losing air the whole time. I saw it.” She looks him firmly in the eyes. “You can’t stay on the bridge with that. With that weight! It’s dangerous. The whole thing could break.”
+
+      The blue driver looks at her. For a very long moment, nothing happens.
+
+      He *knows* that his tyre’s all right. He checked it this morning. And she knows that he knows.
+
+      “At the back”, he says slowly. “On the right.”
+
+      “You poor thing”, says Mama Risi. “And with onions, too!”
+
+      He slides down from his bonnet. He walks to the back, past all of the faces. He crouches down. He shakes his head, very seriously. He says something to the nearest minibus driver, and that one shakes his head too. Then he comes back.
+
+      “**It’s the tyre**”, he calls over to the yellow one. He spreads his arms. “What can I do?”
+
+      “Well, if it’s the *tyre*!”, calls the yellow one. He sounds really sympathetic. “Somebody help the man!”
+
+      And forty people help him to roll back. It takes two minutes. The yellow one’s boy comes running with the key. When the two lorries pass each other, both drivers raise their hands.
+  - title: "Build him a bridge"
+    body: |
+      There’s an old piece of advice that’s told about all sorts of generals: build your enemy a golden bridge to retreat across.
+
+      Mama Risi’s built one for him out of a tyre. And it’s worth looking at how well it’s made.
+
+      **It’s got nothing to do with the quarrel.** She didn’t say, “You’re right”, or, “Be sensible.” If somebody’s told to be sensible in front of two hundred people, then he *can’t* be any more. She brought something in from outside.
+
+      **It makes him look good.** He isn’t giving way. He’s being responsible!
+
+      **It was said out loud.** Everybody heard it. So everybody’s got a story that they can tell, and it’s the same one for all of them.
+
+      **And nobody checks.** The yellow one could have gone to the back and had a look. He didn’t. He was glad. That’s how you can tell that he’d been looking for the door as well.
+
+      You can do that every day. You only need to ask yourself: *what could he say about it this evening without feeling small?* If you can’t think of anything, then he can’t do it, however right you are.
+
+      “You must’ve been really tired yesterday.” “I think I explained that badly.” “Nobody could’ve known that.” They’re all tyres.
+
+      It isn’t a lie if both of them know it. It’s more like a screen that you put up so that somebody can change his clothes. **If you’re strong, then you don’t have to see how he does it. You only need to look the other way for a moment.** Plenty of quarrels would be over in two minutes if somebody did that.
+  - title: "Hawks and doves"
+    body: |
+      Animals have got this game too, and a lot more of it than we have.
+
+      Two stags want the same place. Two birds want the same branch. Each of them can fight properly, until the blood flows, or he can only threaten and leave if it gets serious. Biologists call the first one a **hawk** and the second one a **dove**, even if they’re both stags.
+
+      If a hawk meets a dove, then he gets everything. If a dove meets a dove, they share it. And if a hawk meets a hawk, then one of them wins and the other one’s half dead.
+
+      What’s better, hawk or dove? *It depends on how many of each there are.* Among lots of doves, a hawk lives like a king. Among lots of hawks, he spends his life in hospital, and there, the dove’s doing well, because she flies away in time.
+
+      So neither of them ever dies out. It settles down at a mixture. John Maynard Smith and George Price worked that out in 1973, and a whole branch of science came out of it. In the third week, we’ll spend a day on it.
+
+      For today, I only want you to take one thought from it. We say, “That’s a hard person”, and “That’s somebody who always gives way”, as if it were their blood type. But in this game, whether it pays to be hard depends on *who you’re surrounded by*. In an office full of doves, somebody’ll soon turn up who shouts. And in one full of hawks, whoever can keep quiet’s suddenly worth his weight in gold.
+
+      **If you notice that you always have to be hard, then perhaps it isn’t you. Perhaps you ought to have a look round at where you’re standing.**
+  - title: "A rule is worth more than courage"
+    body: |
+      Why did that bridge work for sixty years?
+
+      There’s a rule. Nobody’s written it down, but everybody knows it: *whoever’s on the bridge first goes across.* It’s not particularly fair. The one who’s waiting might be in a greater hurry. But it’s **clear**. And that’s why nobody has to be brave there.
+
+      It’s the same with a traffic light. It doesn’t make anybody go back on his own account. It says, “You, and not you”, and it says it to both at the same time. You could imagine it as a third player who whispers in both your ears. Nobody feels like a chicken at a red light.
+
+      So a stupid rule’s often better than none at all. The elder one goes first. The one who’s going uphill has right of way. We’ll toss a coin. It hardly matters what it is. It’s just got to be there *before* you meet.
+
+      And today? What went wrong? They both got onto the bridge at the same moment. Each of them had honestly seen that he was first. *There was a rule, and it had a hole in it*, and both of them fell into it.
+
+      That’s the spot to look at in your own life. People hardly ever quarrel where there’s no rule at all. There, they look out. They quarrel where each of them thinks that he’s got the rule on his side.
+
+      “I thought that was *my* parking space.” “But Christmas is always at our place.” “You said that I could decide it.”
+
+      If you notice something like that, then don’t fight about who’s right this time. **Mend the hole.** That’s best done on a quiet evening, when nobody’s sitting on a bonnet.
+  - title: "When you shouldn’t give way"
+    body: |
+      All that sounds as though giving way were always clever. It isn’t.
+
+      If the other one finds out that you *always* swerve, then he’ll drive straight at you tomorrow. And the day after that. It may be that you’re being sensible each single time and that you lose your whole life that way, bit by bit, in portions of three.
+
+      So there are spots where you’ve got to stand still. But then do it properly. There are three questions that help.
+
+      **Is it really chicken?** So would I be better off giving way if he stays hard? If I’d be just as badly off, then there isn’t any reason to swerve. Sometimes, people only *tell* you that there’s a cliff.
+
+      **Will we be seeing each other again?** If not, then let him have it. A stranger at a crossing can have my three minutes as a present. But if it’s your flatmate, then you’re also deciding about all the Saturdays to come.
+
+      **Can I say it early?** That’s the most important one. Don’t wait until you’re nose to nose. “I can’t do Sunday. I’m saying so today, so that you can plan for it.” It’s quite friendly. And it’s a steering wheel out of the window, *only there isn’t any car coming yet.*
+
+      Most people do it the other way round. They don’t say anything for a long time. They hope that he’ll notice by himself. And then they’re on the bridge, they’ve got two hundred people behind them, and all at once, they’re very, very hard.
+
+      *Say it early and say it softly.* The ones who are good at it hardly ever have to be loud. **You can recognise somebody with a firm limit by the fact that you’ve never heard him shout about it.**
+  - title: "Four steps"
+    body: |
+      It’s Sunday evening. The sun’s going down behind the bridge.
+
+      Ese’s shown her mother the letter, the other one, Zainab’s. She didn’t say anything with it. She only put it down next to theirs.
+
+      Mama Ese’s read them both. She’s held them up to the light, as if they were cloth. Then she went on folding for quite a while.
+
+      On the other side, Alhaji Rauf’s sitting on his chair. He’s got a sheet of paper in his hand too. He isn’t looking up. But he hasn’t turned the page for ten minutes.
+
+      They both know. And they both know that the other one knows.
+
+      *It’s four steps.*
+
+      Whoever goes across first’s the one who began it. Whoever goes first’s the one who’s sorry. She’s got eleven days at his stall. He’s got a daughter who’s standing behind him and saying nothing, very loudly.
+
+      Dayo’s holding his breath. Ibrahim’s counting something.
+
+      And then Mama Ese gets up. She takes something off its nail. She goes across the alley, and it’s so quiet that you can hear her sandals. She stops in front of his nice floor.
+
+      She takes off her shoes.
+
+      “Alhaji”, she says. Her voice is a bit rough. “I’ve only come because of the **scissors**. I thought that you might be needing them. Yours are blunt. They’ve been blunt for years.”
+
+      He looks at the scissors. He looks at her.
+
+      “They are”, he says. “They’re *terribly* blunt.” And he moves his chair to one side, so that there’s room. “Zainab! Get something for our neighbour to drink!”
+  - title: "What we’ve got so far"
+    body: |
+      That was the first week. Let’s put it all on one cloth.
+
+      In chicken, you’ve got to do the opposite of what the other one does, and the worst thing’s two hard ones. You can win by tying your own hands, if you’re the first and if he sees it. If both do it, then you’re standing there without a key.
+
+      Whoever threatens to rock the boat isn’t in control of it any longer. In October 1962, that came down to one man in a submarine. And it ended because *both* gave way, one of them in secret.
+
+      So build him a golden bridge. Give him something that he can tell them this evening. And mend the hole in the rule while it’s quiet.
+
+      And the whole week? You’ve now got six kinds of games in your pocket:
+    table:
+      columns: ["Game", "What’s the trouble?", "What helps"]
+      rows:
+        - ["Prisoner’s dilemma", "Temptation", "Other numbers, seeing each other again"]
+        - ["Coordination", "Not knowing where", "Something that sticks out"]
+        - ["Stag hunt", "Not being sure of each other", "News, small steps"]
+        - ["Stone, paper, scissors", "Being read", "Chance"]
+        - ["Chicken", "Pride", "A bridge, a clear rule"]
+        - ["Turns, one after another", "Not seeing the end", "Starting at the end"]
+    after: |
+      Don’t learn it by heart. Only notice that each time, *something else* helps. If you take the medicine from one and give it to another, you’ll make it worse. Whoever’s unpredictable with a friend loses him. Whoever’s trusting in a dilemma gets robbed.
+
+      *What game am I in, and who else is playing?* That’s why this question comes **before** every piece of advice. And most of the advice that you’ll get in your life leaves it out.
+  - title: "Something for the road"
+    body: |
+      Later on, the two price signs are leaning against the wall, face down. Nobody’s put up any new ones yet. They’re going to sleep on it. But they’ve agreed on one thing already, and that’s that they’re both idiots, and there was laughter.
+
+      Mama Ese’s come back across the alley. She hasn’t got her scissors with her. That’s a good sign.
+
+      “He says that he talked to the man about money”, she says. “He says that he’s very polite. He also says…” She stops. “He says that the man’s given him until Friday.”
+
+      “Until Friday for *what*?”, asks Ese.
+
+      “To sign. And whoever hasn’t signed by then…” She sits down, rather heavily. “He says that they’ll start building in January in any case. With us or without us. There’ll be a fence. Dust. Noise, from six in the morning. He said that he’d be *sorry* about it. He said that nobody’d want to buy cloth there any more.”
+
+      It’s quiet. You can hear the river, the bit that there is.
+
+      “Can he do that?”, asks Dayo.
+
+      And Ese’s about to say, “I don’t know.” But then she thinks of a steering wheel. She thinks of somebody who’s driving towards them, slowly, in a grey suit, with very clean shoes.
+
+      “That’s the wrong question”, she says. She’s got that line between her eyebrows that her mother’s got too.
+
+      “What’s the right one, then?”
+
+      “**Would he *want* to do it**”, says Ese, “**if we said no?**”
+plain:
+  - "In chicken, the worst thing isn’t being the one who gives way but both staying hard."
+  - "You can win by visibly giving up the possibility of going back. It fails if both of them do it."
+  - "The Cuban crisis ended because both sides gave way, one of them in secret."
+  - "If you want somebody to give way, give him a reason that he can tell others without feeling small."
+  - "A clear rule that’s there beforehand is worth more than courage. Say early and quietly where your limit is."
+terms:
+  - { term: "Chicken", meaning: "A game in which each one would like the other to give way, and the worst thing happens if neither does." }
+  - { term: "Brinkmanship", meaning: "Deliberately letting a shared danger grow so that the other one gets scared first." }
+  - { term: "Golden bridge", meaning: "A way out on which somebody can give in without losing face." }
+  - { term: "Hawk and dove", meaning: "Two ways of behaving in a fight. Which one’s better depends on how many of each there are." }
+questions:
+  - { q: "How does chicken differ from the prisoner’s dilemma?", a: "In the dilemma, grabbing’s better in any case. In chicken, it’s better to give way if the other one stays hard." }
+  - { q: "What did the Americans keep secret at the end of the Cuban crisis?", a: "That they’d take their own missiles out of Turkey. So both sides had given way." }
+  - { q: "Why did Mama Risi’s sentence about the tyre work?", a: "It had nothing to do with the quarrel, it made the driver look responsible, and everybody had heard it." }
+  - { q: "Why does a clear rule help, even if it isn’t quite fair?", a: "It settles in advance who goes first, so nobody has to show courage and nobody loses face." }
+recall:
+  - { prompt: "What do you ask yourself if you’d like somebody to give way?", answer: "What could he say about it this evening without feeling small?" }
+  - { prompt: "What’s the order of the day with a limit of your own?", answer: "Say it early and say it softly." }

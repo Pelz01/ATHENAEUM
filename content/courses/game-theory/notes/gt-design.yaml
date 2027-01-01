@@ -1,0 +1,319 @@
+id: gt-design
+week: 3
+day: 5
+title: "The room in which the truth’s the laziest thing"
+question: "Can you build a game so that people do the right thing by themselves?"
+why: "Up to now, you’ve been finding out what games you’ve landed in. Today, you’re going to build one yourself. There are people who do that for a living. They’ve made sure that young doctors find the right hospitals, that people get kidneys from strangers, and that children can be honest about which school they’d like to go to. You’ll learn how they do it, and how badly it can go wrong if you reward the wrong thing. And in the evening, Ese will read out three sentences under the almond tree."
+minutes: 24
+sources: [mechanism-w, gale-shapley-1962, gale-shapley-w, shapley-w, nrmp-w, roth-w, kidney-w, roth-kidney-2004, abdulkadiroglu-2005, pathak-sonmez-2008, prendergast-2017, hassidim-2021, li-obvious, divide-choose-w, adjusted-winner-w, assurance-w, tabarrok-1998, free-state-w, perverse-incentive, hanoi-rats, dalbo-democracy-2010]
+parts:
+  - title: "One cuts, the other one chooses"
+    body: |
+      Two children, one piece of cake. You know how that ends. “*Hers* is bigger!”
+
+      You can stand there with a ruler. You can hold speeches about sharing. You can eat the cake yourself.
+
+      Or you say one sentence: “**One of you cuts it, and the other one chooses.**”
+
+      Have you ever watched how a six-year-old cuts a cake under those conditions? He’s a surgeon. His tongue’s hanging out. He isn’t being fair because he’s good. He’s being fair because he’ll be getting *the smaller one*.
+
+      And the other one can’t complain. She picked it, after all.
+
+      The trick’s so old that it’s in the Bible. Abraham divides up the land, and his nephew Lot’s allowed to choose.
+
+      Look at what happened there. Nobody was told off. Nobody had to be convinced. You don’t even need to know how hungry they are, or whether one of them prefers the side with the cherry. *You’ve only changed the rule, and now greed’s doing the work for you.*
+
+      That’s what today’s about. So far, we’ve been reading the boxes and asking, “What’s going to come out of this?” Now we turn the thing round. We start at the end: **what ought to come out of it?** And then we look for the boxes that’ll lead there.
+
+      It’s called **mechanism design**. Leonid Hurwicz, Eric Maskin and Roger Myerson were given the Nobel prize for it in 2007. You could also say that it’s game theory for people who’d rather be architects than weather forecasters.
+  - title: "Who belongs to whom?"
+    body: |
+      In 1962, two mathematicians published seven pages with a strange title. It was about admission to colleges, and about how you can make marriages last. David Gale and **Lloyd Shapley** were asking themselves this.
+
+      There are ten women and ten men. Each one’s got a list in his or her head: whom I’d like best, second best, and so on. How do you pair them up so that *there aren’t two people who’d both rather have each other than the one they’ve got?* If there are, they’ll run off. Then it isn’t stable.
+
+      Does that always exist? You’d think that there’d always be some unlucky pair.
+
+      It always exists. And you can find it like this. All the men go to their first choice and ask. Each woman looks at who’s standing there, keeps the best one *for the time being*, and sends the others away. “Perhaps” is all that she says. Those who’ve been turned down go on to their second choice. If somebody comes along there whom she likes better, she’s allowed to swap. And so on, until nobody’s being sent away any more.
+
+      And the crucial thing’s the word *perhaps*. Nobody’s got to decide in a hurry. Nobody can be too late.
+
+      It doesn’t matter what it’s about, by the way. It could be women asking and men choosing. But it isn’t the same! It was proved that **whoever does the asking comes out of it better.** Each asker gets the best one whom he could get in any stable arrangement. And each one who waits gets the worst.
+
+      *If you’ve been waiting for somebody to ask you, you might like to think about that.*
+  - title: "The young doctors"
+    body: |
+      It sounds like a game for a rainy afternoon. But America had been doing practically the same thing for ten years by then, without knowing any mathematicians.
+
+      It was about young doctors. Every year, thousands of them were looking for their first job in a hospital, and every hospital was looking for good young doctors. And everybody wanted to be a little quicker than the rest. So hospitals were making offers half a year before the end of the course. Then a year. In the end, it was *two whole years* before it, when nobody had any idea who was going to be a good doctor.
+
+      They tried to agree on a date. So the offers all came then, and they had to be answered within a few hours, sometimes before you’d even hung up the telephone. “Yes or no, *now!* Otherwise, the next one gets it.” You had to take the third-best because you didn’t know whether the best would still be ringing up.
+
+      It’s the market getting itself into a mess. You’ll recognise it. *Everybody’s reaching, because everybody’s reaching.*
+
+      In 1952, they built a central office. Everybody sends in a list, the hospitals do too, and then it gets worked out. It’s still going today. Later on, Alvin Roth looked at what the people there had put together by trial and error. It was nearly exactly what Gale and Shapley had proved. And then he rebuilt it in the nineties, among other things so that couples can find jobs in the same city.
+
+      Shapley and Roth were given the Nobel prize for it in 2012. Shapley was 89, and he’d been doing mathematics for its own sake his whole life long. **Somebody’d got a job out of it every year.**
+  - title: "A kidney from a stranger"
+    body: |
+      And now for the most beautiful machine that anybody’s ever built with this.
+
+      If both your kidneys fail, then you need a new one. You’ve got two, and you can live with one. So your sister says, “Take one of mine!” And then the doctors test it, and it *doesn’t match*. She’d give it to you, and you’d take it, and it doesn’t work.
+
+      And two hundred kilometres away, there’s another pair sitting there. It’s a husband and wife. It’s exactly the same with them. And her kidney would be right for you. And your sister’s would be right for him.
+
+      You can’t buy it. In nearly every country, that’s forbidden, and most people think it’s right that it is. But can you *swap*?
+
+      Roth and two colleagues worked out in 2004 how you could organise that so that everybody can be honest and nobody loses anything by it. And then they actually *did* it, together with doctors.
+
+      Sometimes, there’s somebody who simply gives a kidney away to nobody in particular. Then a chain begins. The stranger gives to you. Your sister gives to somebody else. His wife gives to the next one. In 2012, a chain like that had **60 people** in it, thirty of them with a new kidney. In 2014, there was one with seventy.
+
+      Nobody in it had to be a hero, apart from the first one. They all only wanted to save somebody whom they love. *And the rule turned that into thirty strangers who are alive.*
+
+      If anybody ever tells you that game theory’s only about selfish people, **then tell him about the kidneys.**
+  - title: "The school in Boston"
+    body: |
+      It doesn’t always go so well, and you can learn even more from the time when it didn’t.
+
+      In Boston, parents were allowed to say which school they’d like for their child. First choice, second choice, third choice. Then it was worked out: *first*, everybody who’d put a school in first place got a place there, as long as there were any left. Then it was the turn of the second choices.
+
+      It sounds fair. Look for the hole. Be nasty, like Ibrahim.
+
+      Let’s say that you’d like the best school of all, and so would everybody else. If you write it in first place and don’t get in, then you’re looking at your second choice. But by then, *that’s already full* of people who’d put it first! So you’ve lost both. Anybody who knows his way around doesn’t write down what he wants. He writes down the best one that he’ll *get*.
+
+      There were parents who knew that. They met and explained to each other how to do it. And there were others who’d simply done what it said on the form. They’d been honest. They’d told the city the truth, and their children were punished for it. Parag Pathak and Tayfun Sönmez showed who the winners were: the ones who knew the trick, *at the expense of those who didn’t.*
+
+      Together with Roth and others, they changed it. Since 2005, Boston’s been using a procedure of the Gale and Shapley sort. It’s simply best to write down what you want.
+
+      I think that’s the most important sentence in this lesson: **a bad rule’s a tax on honesty.** And it isn’t the cheats who pay it. It’s the ones who believed the form.
+  - title: "Potatoes for everybody"
+    body: |
+      One more from America, and it’s about potatoes.
+
+      There’s a big organisation there that collects food which would otherwise be thrown away, and sends it to more than two hundred food banks. It used to go by turns. Whoever was next got a phone call: “We’ve got a lorry full of potatoes for you!”
+
+      And sometimes the answer was, “We’ve got so many potatoes that we could build a house of them.” Somewhere else, they’d have been glad of them. But *nobody in the office could know that*.
+
+      So somebody suggested a market. Not with money, heaven forbid. But with points. Each food bank would get some every day, more if there were a lot of poor people there. And it could use them to bid: for cereal, for nappies or for milk. And for things that nobody wants, the price could even go *below zero*. Then you get points if you take them.
+
+      It’s been running since 2005. They call the points *shares*, and there’s bidding every day, on whole lorryloads. Canice Prendergast, who helped to design it, wrote down what came of it. It turned out that the food banks wanted very different things. And now each of them could go for the lorry that it had the most use for.
+
+      What did it do? It didn’t get people to be kinder. They were that already. **It asked the ones who knew.** And it gave them a way of saying it that wasn’t just complaining.
+  - title: "Rats with no tails"
+    body: |
+      So far, it’s all sounding as if you only needed to think hard for a bit. So now we need the rats.
+
+      In 1902, Hanoi was in French hands, and the city had just had modern sewers built. The rats loved them. Rats mean plague. So the administration paid a small sum for every dead rat. And so that nobody had to cart the whole animal to the office, **the tail was enough.**
+
+      Thousands of tails arrived, and more every day. It was going marvellously!
+
+      Then somebody noticed that there were strange rats running about in the city. They were lively, well-fed rats, *without any tails*. People had been catching them, cutting off the tail and letting them go again. A rat that’s alive has children, after all. And the children have got tails.
+
+      And out on the edge of the city, inspectors found **rat farms**.
+
+      There’s a similar story about cobras in India. It gets told a lot, and nobody’s found any good evidence of it, so I’m leaving it in the drawer. But the rats from Hanoi are in the files.
+
+      You don’t get what you want. **You get what you pay for.** They’d wanted fewer rats. They’d paid for tails.
+
+      You know that from every office. If a hospital’s paid per operation, then there are operations. If a teacher’s paid by marks, there are good marks. If you praise your child every time he says sorry, you’ll get a child who says sorry a lot.
+
+      So before you give a reward for something, be Ibrahim for five minutes. Ask, “How would I get the tail without killing the rat?”
+  - title: "What makes a good rule"
+    body: |
+      If you put all of that side by side, then you can turn it into a small workshop.
+    table:
+      columns: ["Ask", "And if not"]
+      rows:
+        - ["Is the truth the best thing for everybody?", "Then the honest pay for the clever"]
+        - ["Would anybody be worse off if he joins in?", "Then he’ll stay at home"]
+        - ["Does it need anybody to be watching the whole time?", "Then it’ll work until he’s ill"]
+        - ["Can everybody *understand* that he can’t be cheated?", "Then people will use tricks anyway"]
+        - ["What’s the nastiest thing that somebody could do with it?", "You’ll find out, and it’ll be expensive"]
+        - ["Who isn’t at the table?", "The branch"]
+    after: |
+      The fourth line surprised even the professionals. In Israel, the choice of places for studying psychology was changed over to a procedure in which honesty’s guaranteed to be best. They explained it to people. And nevertheless, a good number of them stated in all seriousness that they’d rather have a place *without* a scholarship than the very same place with one. They probably thought that it would look modest. It could only harm them. They simply couldn’t believe that there wasn’t a catch.
+
+      Shengwu Li turned that into a subject of its own. Some rules are honest, and you can only see it after three pages of mathematics. And others are **obviously** honest. In an auction in which the price goes up and you’ve just got to stay sitting there until it gets too much for you, every child can see what to do. With Vickrey’s envelope, it comes to the same thing in theory. But people make more mistakes there.
+
+      *So it isn’t enough for a rule to be good.* The button woman’s got to be able to read it on a dusty piece of paper, standing up, and say: “**Oh. I see. Then I may as well write what’s true.**”
+  - title: "If enough of you do it"
+    body: |
+      So what’s Ese building? Let’s have another look at what she needs.
+
+      Everybody’d do it if *enough* others do it. And nobody wants to be the one who’s paid and then ends up sitting there alone. That’s the stag, with sixty-three hunters.
+
+      There’s an invention for exactly that. It’s called an **assurance contract**, and it consists of one little word: *if*.
+
+      “I’ll pay 50,000, **if** at least fifty people join in. If there are only forty-nine, then it all lapses and I won’t pay a naira.”
+
+      Look at what that little word does. What can go wrong if you sign? If there are enough of you, then you’ve got what you wanted. If there aren’t, then nothing’s happened. *There isn’t any third box any more.* The bad one, the one in which you’re the idiot, has been cut out with scissors.
+
+      It’s the two cells in which you’re allowed to write on the slip of paper: “I’ll keep quiet if he keeps quiet.” And then it isn’t a dilemma any longer.
+
+      You’ve probably joined in with something like that already. Lots of websites where people raise money for a film or a board game work like that: if it doesn’t come together, then nobody pays anything. In the early two-thousands, some Americans had a go at it with a whole state. They wanted to move to New Hampshire, all of them together, so as to have more of a say there. “I’ll move *if* 20,000 sign.” It took them until 2016. Then they had the twenty-thousandth signature. Whether somebody really does move after that is another matter, of course. **A signature that nobody collects on is just ink.**
+
+      The economist Alexander Tabarrok added one more turn to it: if it *doesn’t* come together, then everybody who signed even gets a small present. Then there really is nothing at all to be said against it.
+  - title: "Three sentences"
+    body: |
+      It’s seven in the evening on Friday. It’s dark under the almond tree, and somebody’s hung two lamps in it. Nearly everybody’s there.
+
+      Ese’s standing on the stool. Her knees aren’t trembling this time. She’s got one sheet of paper in her hand.
+
+      “There’s an envelope for everybody”, she says. “Nobody’ll see what’s in it, apart from Folake, and she’s been keeping quiet for the church for twenty years. There are three sentences on it.”
+
+      She reads them out.
+
+      “**One.** I’m writing down the highest amount per year at which I’d still be glad to keep my stall.
+
+      **Two.** It only counts if at least fifty stalls join in and if we win the auction; otherwise, I don’t pay anything.
+
+      **Three.** I’ll never pay more than I’ve written; and if all of it together’s more than we need, then everybody pays less, and by the same amount for everybody, until it comes out exactly.”
+
+      It’s quiet. You can hear the moths bumping into the lamp.
+
+      “Say the last one again”, calls somebody.
+
+      “If we’ve collected more than we need, then it goes down for everybody. You don’t just pay what you’ve written. You pay what you’ve written, *minus* what’s left over.”
+
+      “And what if I write too little?”, asks the bucket man. He asks it suspiciously. He’s got his arms folded.
+
+      “Then there might not be enough”, says Ese. “Then we’ll lose, and you haven’t got a stall any more. And you’d have been happy to pay more for it.”
+
+      “And if I write too much?”
+
+      “Then it might cost you that. So don’t write too much.”
+
+      The bucket man thinks. You can see him looking for the trick. **He’s good at that. He’s been looking for it for a whole minute.**
+  - title: "Why it’s worth telling the truth"
+    body: |
+      Let’s go through it once more, slowly, in the shoes of somebody quite ordinary. The sandal woman, say. She’s been paying 60,000 a year up to now. When she’s honest with herself, the stall’s worth 110,000 to her. She wouldn’t be glad any more above that.
+
+      *What if she writes 110,000?* If it’s enough, she’s got her stall, and she’ll pay 110,000 at the very most, and probably less. If it isn’t enough, then it cost her nothing.
+
+      *What if she writes 70,000, just to be clever?* If the others have brought plenty, then it makes hardly any difference to her, because what’s left over is shared out among all of them, and not only with her. And if it’s just a little short, then she’s lost her stall for good. She’d have paid 110,000 with pleasure, and she’s thrown it away for the chance of a small saving.
+
+      *What if she writes 200,000, so that it looks good?* Nobody’ll see it. There’s nobody there to impress. And if they really need all of it, then she’ll have to pay, and she’ll be sorry every January for ten years.
+
+      So it pulls her towards the truth from both sides. Nobody had to appeal to her conscience.
+
+      And it pulls in secret. That’s important, too. If everybody’d been calling out figures under the tree, then the big ones would’ve been ashamed of being generous and the small ones would’ve been ashamed of being small. *There’s no audience in an envelope.* There’s only you, and a question.
+  - title: "Is it perfect?"
+    body: |
+      We’ve got to be honest here, even if it spoils the mood a bit.
+
+      On paper, there *is* still a little hole in it. If the bucket man were absolutely certain that the others were bringing far more than enough, then he could write a little less and save a few naira. It’s the lake. Somebody who’s very clever and knows exactly what everybody else is writing could make something out of it. There’s even a proof that you can’t get rid of that entirely, if you want everything at once: everybody honest, nobody forced, and the sums coming out exactly.
+
+      Ibrahim had found that as well, at half past midnight. And then he’d said, “But he *doesn’t* know what the others are writing. And if he’s wrong, then he loses his stall for the sake of 2,000 naira.”
+
+      So it isn’t watertight. It’s only so that **fooling around isn’t worth it.** And most of the time, that’s enough.
+
+      I find that more important than the proof. Young people who’ve just discovered game theory are often looking for the perfect rule, in which no one can cheat ever again. It doesn’t exist. Every rule gets a hole at some point, because people have got a lot of time and a lot of imagination. But you don’t need a wall that nobody can climb over. *You only need one that’s more trouble than the gate next to it.*
+
+      And the rest of it’s done by something that isn’t on the sheet of paper. They know each other. They’ll still be seeing each other in January. And it was *them* who chose it. In the laboratory too, one and the same rule works better if people have voted for it themselves.
+
+      **That’s the glue. The rule’s only the board.**
+  - title: "The night of the envelopes"
+    body: |
+      They all take one. Some of them go aside, one of them goes behind the almond tree, and one of them goes as far as the bridge.
+
+      It’s strange to watch. For nineteen years, they’ve been haggling with each other, and they know each other’s every trick. And now each of them’s standing there alone in the dark with a pencil, and he’s got to find out something that he’s never asked himself. Not “How little can I get away with?” But: **what’s it actually worth to me?**
+
+      Mama Risi writes down her figure at once. Then she crosses it out and puts a higher one.
+
+      The button woman’s crying a little. She doesn’t know why.
+
+      Alhaji Rauf writes his with his best pen. He looks across the alley while he does it, at the crate and the scissors. *There are beans in it, and there’s a watch in it.* He thinks about Ese’s jar. He takes the beans out again. What’s left over is still quite a lot.
+
+      And Dayo’s standing around. He hasn’t got a stall. He’s only got his hands. “I’d write something as well”, he says to nobody in particular, “if I had one.”
+
+      Folake’s sitting at the table with the cash box, and next to her, there’s a big cardboard box with a slit in the lid. One after another, they come and drop something in. It makes a soft noise every time. *Plop.*
+
+      The bucket man’s the last one. He’s standing in front of the box. He’s holding his envelope in his hand, and he isn’t dropping it in.
+
+      “I can’t”, he says finally. He’s gone quite grey. He puts it in his pocket. “**I’ve already signed something else.**”
+  - title: "What to build at home"
+    body: |
+      You don’t need sixty-three stalls for that. Here are a few things that’ll fit into a flat.
+
+      **Flat shares.** There are three rooms of different sizes, and the rent’s 90,000. Everybody writes down what each room’s worth to him, so that it adds up to 90,000. Then whoever’s offered the most for a room gets it, and what’s left over’s shared out. There are programs for it. But even if you only do it on a sheet of paper, something amazing often comes out of it: the room that you thought nobody’d want is somebody’s favourite.
+
+      **Inheritances.** For things, there’s a lovely procedure by Steven Brams and Alan Taylor. Everybody gets a hundred points and distributes them over the clock, the sofa and the photographs. Whoever’s put the most on something gets it, and then you balance it out. It doesn’t have to be about what it’s *worth*. It’s about what it’s worth *to whom*.
+
+      **Being late.** Don’t say, “Please be on time.” Say, “We’ll start with the best bit.”
+
+      **Jobs that nobody wants.** Ask how many of the others somebody would take on so as *not* to have to do this one. Somebody’ll swap the bins for three evenings of cooking, and he’ll be happy about it. Somebody else thinks that the bins are a nice little walk.
+
+      They’ve all got the same pattern. Don’t try to make people better. Don’t guess what they want, either. **Build a situation in which they’d like to say it, and in which it doesn’t cost them anything.** The differences between us usually look like a problem. But they’re what you can build with. If everybody wanted exactly the same thing, then there’d never be anything to swap.
+  - title: "What we’ve got so far"
+    body: |
+      You can turn game theory round: first decide what ought to come out of it, and then look for the rule that leads there.
+
+      “One cuts, the other one chooses” makes greed do the work of fairness.
+
+      Gale and Shapley found a way of matching people so that nobody runs away. Young doctors, schoolchildren and kidneys go by it today.
+
+      A bad rule’s a tax on honesty. A good one’s so simple that everybody can *see* that there isn’t a catch.
+
+      And you get what you pay for. So think of the tails first.
+
+      With the little word *if*, you can turn a stag hunt into something that nobody can lose at.
+
+      *What game am I in, and who else is playing?* Today, it was the other way round: **what game ought we to be in?**
+
+      It’s a big step, you know. Until now, you’d been sitting at tables that others had set up. You’ve learned to read the boxes. But nobody’d told you that you’re allowed to *write* them.
+
+      You don’t need anybody’s permission for most of it. It’s your family, your flat, your team and your club. They’ve all got rules. Most of them weren’t made by anybody. They just happened once, and then they stayed. Sometimes, somebody’s suffering because of one, and everybody thinks that it’s because of *him*.
+
+      Have a look. Perhaps he isn’t difficult at all. **Perhaps you’ve only been paying him for tails.**
+  - title: "Something for the road"
+    body: |
+      It’s just before midnight. Folake’s tipped out the box. She’s opened the envelopes one after the other, with a kitchen knife. She’s written down every amount and added it up twice.
+
+      Ese, Zainab and Ibrahim are sitting there. They aren’t allowed to look. They’re only looking at her face.
+
+      Folake puts down her pencil. She takes off her glasses.
+
+      “It’s more than I thought”, she says. “It’s a great *deal* more.” Her voice is a bit shaky. “Some of them have… I’m not allowed to tell you that. But I’d never have thought it. The little ones, above all.”
+
+      “So it’s enough?”, asks Zainab.
+
+      “The money would be enough.”
+
+      It takes a moment before they hear the *would*.
+
+      “How many are there?”, asks Ibrahim.
+
+      She’s counted them three times. She counts them once more. She puts them in piles of ten, and she squares off the edges.
+
+      There are four piles. And next to them, there are seven envelopes.
+
+      “**Forty-seven**”, says Folake.
+
+      Nobody says anything. It’s their own rule. *At least fifty. Otherwise, it all lapses.* Everybody’s read it. That’s the only reason why they signed.
+
+      Three are missing.
+
+      “We could just…”, says Zainab. She breaks off. “I mean, who’d find out? If we said that it was fifty…”
+
+      They’re all looking at the lamp.
+
+      It’d be very simple. There are only four people in the room. It’d be for a good cause. **And nobody in the whole market knows the number.**
+plain:
+  - "Instead of asking what comes out of a game, you can ask what ought to come out and then look for the rule."
+  - "A good rule makes honesty easy. A bad one punishes those who believe the form."
+  - "Gale and Shapley’s method pairs people up so that no two of them would rather swap. It’s used for doctors, schools and, in a similar way, kidneys."
+  - "You get what you pay for. Before you offer a reward, think about how somebody could earn it without doing what you meant."
+  - "The word “if” can take the fear out of a shared effort: I’ll pay, but only if enough others do too."
+terms:
+  - { term: "Mechanism design", meaning: "Building rules so that people’s own interests lead to the result you want." }
+  - { term: "Stable matching", meaning: "Pairs in which no two people would rather be with each other than with the partners they’ve got." }
+  - { term: "Strategy-proof", meaning: "A rule under which nobody can do better by saying something other than the truth." }
+  - { term: "Assurance contract", meaning: "A promise that only counts if enough others make it as well." }
+questions:
+  - { q: "What was wrong with the old school choice in Boston?", a: "Anybody who honestly put a popular school first and didn’t get in lost his second choice as well. Parents who knew the trick gained from it." }
+  - { q: "Why did people in Hanoi let rats go without tails?", a: "The reward was for tails, and living rats have young, which grow new tails to sell." }
+  - { q: "What can’t happen to you if you sign Ese’s three sentences?", a: "You can’t end up paying alone. It only counts with at least fifty stalls and if they win." }
+  - { q: "Why isn’t it enough for a rule to be provably honest?", a: "People have to be able to see it. Otherwise they look for tricks anyway and harm themselves." }
+recall:
+  - { prompt: "What game question do you ask today?", answer: "What game ought we to be in?" }
+  - { prompt: "What do you ask before you offer a reward?", answer: "How would I get the tail without killing the rat?" }

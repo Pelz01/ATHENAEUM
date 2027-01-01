@@ -1,0 +1,15 @@
+id: game-theory
+version: 1
+title: Game theory
+question: What game am I in, and who else is playing?
+about: "It's December, and a man with very clean shoes is measuring Bridge Market. Sixty-three stalls each get a letter on thick paper, and each of them thinks it's the only one. Week one shows you the games that people get into without noticing: the trap, the meeting point, the penalty kick, and the two cars on a bridge. Week two is about who knows what: threats, signals, bad phones and good names, auctions, bargaining, and why it matters so much that everybody knows that everybody knows. Week three is about tomorrow: what changes when you'll meet again, who pays when others agree, why a vote can go round in a circle, and how to build a game in which the truth is the laziest thing. You'll also hear what this subject can't do. Every claim gets a stamp: holds, probably holds, open, wobbles, or gone."
+book:
+  source: axelrod-book
+  plan:
+    - "Week 1: read chapter 1, on the problem of cooperation, and keep the two cloth stalls in mind."
+    - "Week 2: read chapters 2 and 3, on the computer tournament and on how cooperation gets started."
+    - "Week 3: read chapter 4 on the trenches, and then chapters 6 and 7, on how to choose well and how to help cooperation along."
+weeks:
+  - { week: 1, title: "What game is this?", question: "How do two sensible people end up where neither of them wants to be?", faculty: Economics, connects: "mathematics, history and everyday quarrels" }
+  - { week: 2, title: "Who knows what?", question: "What changes when one side knows more than the other?", faculty: Economics, connects: "business, politics and negotiation" }
+  - { week: 3, title: "And tomorrow?", question: "How do people who'll meet again build something that lasts?", faculty: Economics, connects: "biology, law and voting" }

@@ -1,0 +1,304 @@
+id: gt-nash
+week: 1
+day: 4
+title: "Nobody moves"
+question: "Why does something stay the way it is, even though nobody likes it?"
+why: "The price war’s over, and nobody’s won it. Both signs say 4,100, and they’re hanging there as if they’d been nailed down. Today, it’s about places like that: places where nobody can take a step without hurting himself. There’s a word for it, and it’s the most important one in this subject. We’ll meet the young man who found it, we’ll find out why two cloth stalls are always right next to each other, and why a city can get faster when somebody takes a road away."
+minutes: 24
+sources: [nash-w, nash-1950, nash-life-w, hotelling-w, braess-w, braess-2005, goeree-holt-2001, traveler-w]
+parts:
+  - title: "A quarter to nine"
+    body: |
+      Both signs say 4,100.
+
+      Mama Ese’s been looking at hers for ten minutes. If she writes 4,000, she’ll lose 200 on every piece. She doesn’t want that. If she writes 4,500, then everybody’ll go across the alley. She doesn’t want that either.
+
+      So she leaves it.
+
+      Opposite, Alhaji Rauf’s got a cloth over his shoulder and is standing in front of *his* sign. You can see him thinking. He picks up the pen. He puts it down again.
+
+      “They look like two people holding the same door open for each other”, says Dayo.
+
+      “More like two people who are holding it *shut*”, says Ese.
+
+      It’s a strange sort of quiet. Nobody’s shouting any more. Nobody’s planning anything. If you came along now, for the first time, then you’d think that it’s all fine here. There are two stalls, with the same price on both of them. They’ve probably agreed on it!
+
+      They haven’t. Each of them would like to be somewhere else, and neither of them can take a step. Any step that she takes *by herself* makes it worse for her. And it’s just the same for him.
+
+      Ibrahim’s put his head on one side. He’s got that face on again. “Then it’s going to stay like that”, he says slowly. “It isn’t because it’s good. **It’s because nobody can get out on his own.**”
+
+      He doesn’t know it, but he’s just explained what somebody got a Nobel prize for.
+  - title: "The boy with the letter"
+    body: |
+      In 1948, a professor in Pittsburgh wrote a letter of recommendation for a student who wanted to go to Princeton. There’s one sentence in it that became famous: *he is a mathematical genius.* That was more or less the whole of the letter.
+
+      The student was called **John Nash**. He was twenty, came from a small town in West Virginia, and wasn’t easy to get on with.
+
+      Two years later, he’d finished his doctoral thesis. It was very thin. And there was an idea in it that the great von Neumann hadn’t had.
+
+      Von Neumann had mainly solved games in which one wins what the other one loses. Nash asked about *all* the others, the mixed-up ones, the ones you find in life. Is there something there as well that you could call a solution?
+
+      He said yes. In every game with a limited number of players and moves, there’s at least one combination in which **nobody can do better by changing only his own move.** Everybody’s looking round, everybody sees what the others are doing, and everybody says, “All right, then I’ll stay where I am.”
+
+      That’s called a **Nash equilibrium**.
+
+      You ought to know how it went on. At thirty, he became very ill. It was schizophrenia. He spent years in and out of hospitals, and for a long time, he wandered around the university like a ghost, and the students had a nickname for him. Later on, he slowly got better. In 1994, he was given the Nobel prize, for that thin piece of work from 1950. In 2015, he was given one of the biggest prizes in mathematics as well, in Norway. He and his wife Alicia were killed in a taxi on the way home from the airport.
+
+      *He was eighty-six, and he’d only just been to collect it.*
+  - title: "What it is, and what it isn’t"
+    body: |
+      People nearly always get the word wrong. “Equilibrium” sounds like peace and quiet. It sounds like something that’s *good*.
+
+      It isn’t good. It isn’t bad either. It’s only **stuck**.
+
+      Think of a marble that you let go of in a bowl. It rolls back and forth for a while, and then it lies still at the bottom. It isn’t happy there. It’s only that it can’t get out without somebody pushing it.
+
+      With the cloth, 4,100 and 4,100 is a spot like that. Both of them going back to 6,000 would be much better for both of them. But it *isn’t* a place where the marble can lie, because either of them could slide off it.
+
+      So there are four different sorts of place, and you should keep them apart:
+    table:
+      columns: ["What’s it like there?", "Nobody can gain by moving alone", "Somebody can gain by moving alone"]
+      rows:
+        - ["**Good for everybody**", "Everybody drives on the same side", "Everybody keeps the alley clean"]
+        - ["**Bad for everybody**", "4,100 and 4,100", "Two people who each think that the other one wants to go to the cinema"]
+    after: |
+      Top left: wonderful, leave it alone. Bottom right: you only have to open your mouth. Top right’s the sad one. It’s lovely there, and it won’t last if nobody looks after it.
+
+      And bottom left? That’s the most important one for your life, because that’s where *people get used to things*. It’s always been like that. That’s just how it is here. Everybody complains, and everybody does it.
+
+      **If something’s bad and has nevertheless been the same for years, then it’s very rarely because nobody’s noticed.** It’s probably an equilibrium. Then it’s no good telling people that it’s bad. They know that. You’ve got to ask something else: *who’d have to move at the same time as me?*
+  - title: "The test with your finger"
+    body: |
+      You don’t need any mathematics to find one. You need your index finger.
+
+      Point to a situation. Then point to the first person, and ask: *if everybody else stays exactly as they are, would he like to do something different?* If yes, it isn’t an equilibrium. Something’s going to move. If no, then point to the next one. When you’ve gone all the way round and nobody wants to move, then you’ve found one.
+
+      Let’s try it out.
+
+      **A party. Everybody’s standing at the edge, and nobody’s dancing.** Would one person like to dance alone? No. Would the next one? No. Equilibrium! It can go on like that until three in the morning. But if forty of them are dancing, would one of them like to stand at the edge all by himself? No, not that either. *That’s an equilibrium too.* It’s the same people, the same music and the same room. There are two places where the marble can lie.
+
+      **A queue.** Everybody’s standing in a line. Would anybody like to push in? Well, yes. So it isn’t held together by itself. It needs the looks of the others.
+
+      **A family in which nobody ever says “sorry”.** Each of them’s waiting. If I’m the only one who says it, then I’m the one who was wrong. So nobody says it. That one can last for thirty years.
+
+      Did you notice what’s happened with the party? There are often *several* equilibria. Nash only promised that there’s at least one. He never promised that you’d land in the best one. Which one you end up in often comes down to something tiny: who arrived first, who put on that one song, and whether your aunt just pulled somebody in by the arm.
+
+      **So don’t only ask, “Is it stuck?” Also ask, “Is there another hollow nearby?”**
+  - title: "Why the two of them are right there"
+    body: |
+      A customer asks something that nobody at the stall’s ever thought about.
+
+      “Why are you two *opposite* each other?”, she asks. “There are sixty-three stalls here. Nobody else in the whole market sells cloth. You could be at the top and he could be at the bottom. Then you’d both have your peace and quiet.”
+
+      Mama Ese opens her mouth and shuts it again.
+
+      There’s an old answer to that one. In 1929, the economist Harold Hotelling thought about two shops on a long, straight street. People live all along it, and everybody goes to the one that’s nearer.
+
+      Best of all for the people would be one shop in each half. Then nobody would have to walk far. So put them there.
+
+      Now point your finger. The left one thinks: *if I move a bit towards the middle, I’ll still keep all of those on my left, and I’ll get a few of his as well.* So he moves over. The right one does the same. They creep towards each other, step by step, and where do they stop? **Right next to each other, in the middle.** There, neither of them can gain anything any more by moving.
+
+      And now some people have got a much longer walk than before, and neither shop’s got one more customer.
+
+      You see it everywhere once you’ve been told. There are petrol stations on the same crossing. There are four pharmacies next to one hospital. There are ice cream carts on the beach. People also apply it to two big parties before an election: suddenly, both are standing in the middle, and both are saying nearly the same thing.
+
+      *It doesn’t explain everything.* If a third one joins in, then it starts moving and doesn’t come to rest. And often, people stand close together simply because customers like to compare. But now Ese knows that there was some sense in it. Nineteen years ago, her mother had taken the last stall that was free in the middle. **And somebody else had thought of the middle as well.**
+  - title: "The road that makes everybody slower"
+    body: |
+      This one’s my favourite, because it goes against everything that you’d expect.
+
+      Imagine 4,000 cars that want to go from a place called Start to a place called End. There are two routes. Each of them has got one narrow piece and one wide piece.
+
+      The narrow piece takes as many minutes as there are hundreds of cars on it. So with 2,000 cars, it’s 20 minutes. The wide piece always takes 45 minutes, no matter how full it is.
+
+      The drivers split up evenly, 2,000 on each route. Everybody needs 20 plus 45. That’s **65 minutes.** Point your finger: would anybody like to switch? No. Good.
+
+      Now comes the mayor. He’s got money left over. He builds a wonderful short cut in the middle, from one narrow piece to the other narrow one. It takes no time at all. There’s a ribbon, and there are photos.
+
+      What do the drivers do? You look at the first narrow piece. Even if *everybody* uses it, it takes 40 minutes at most. That’s less than 45. So you take it, always. Then you zip across the short cut. Then it’s the second narrow piece. That’s 40 at most, too. Also better than 45.
+
+      Everybody does it. So now there are 4,000 cars on both narrow pieces. 40 plus 40. That’s **80 minutes.**
+
+      The new road’s made every single one of them fifteen minutes slower.
+
+      And now point your finger again: would anybody like to go back to the old route? That’d take 40 plus 45. *85 minutes.* No, thank you. It’s an equilibrium.
+
+      A German mathematician called **Dietrich Braess** found it in 1968. **The short cut’s open to everybody, nobody has to use it, and it makes life worse for everybody.**
+  - title: "And is it really like that?"
+    body: |
+      You’d think that was a game for mathematicians. But there are cities where something very like it seems to have happened.
+
+      In Stuttgart, they’d put a lot of money into the roads in 1969, and the traffic just wouldn’t get better. Then they closed a piece of the new road again, and people got through.
+
+      In Seoul, there used to be a big motorway on stilts right through the middle of the city. Underneath, there was a stream that nobody could remember any more. They tore it down. Everybody expected chaos. And the traffic in the area sped up, and now there are children there with their feet in the water.
+
+      And in New York, on one day in 1990, they closed 42nd Street, one of the busiest of them all. The traffic that day was *lighter* than usual.
+
+      I’d be careful with these stories. If you close a road, lots of things happen at the same time. Some people take the train, some of them stay at home, and some of them go at another time. So you can’t say for certain in each case that it was Braess. Stamp for the calculation: **holds**, it’s been proved. Stamp for the single cities: **probably holds, but it’s muddled up with other things.**
+
+      But the thought that’s behind it goes a long way beyond roads. *More choice isn’t always better if everybody makes use of it at the same time.* An office introduces a chat so that everybody can ask quickly. Now everybody can ask quickly. All day long.
+
+      If something isn’t working, then we nearly always ask, “What could we *add*?” It’s worth asking the other question too, at least once: **“What could we close?”**
+  - title: "The thick paper"
+    body: |
+      At eleven, the man in the grey suit is standing in front of stall 14.
+
+      He takes off his shoes. There isn’t any need to. There’s only a mat there. He does it all the same.
+
+      “Good morning, Madam. My name is Coker.” He’s got a pleasant voice. He admires the cloth, and he knows something about it. He asks how long she’s been here, and he listens to the answer. Then he takes an envelope out of his bag and puts it down on the table with both hands.
+
+      “There’s no hurry at all”, he says. “Read it in your own time.”
+
+      It’s thick paper. Ese’s reading over her mother’s shoulder. Something beautiful’s planned. There’ll be room in it for *one* cloth shop, unfortunately only one. They’re talking to several people.
+
+      And at the bottom, there’s a sentence that looks quite harmless: **We would ask you to treat this offer as confidential. It would be a pity if it caused ill feeling among your neighbours.**
+
+      “That’s very considerate of him”, says Mama Ese.
+
+      Ese reads the sentence a second time. Then a third.
+
+      She thinks of her finger. She points, in her head, at her mother. *If everybody else keeps quiet, would she like to talk?* No. If she talks, people will say: aha, she’s getting something, and we aren’t. So she keeps quiet. Then she points across the alley. *If Mama keeps quiet, would he like to talk?* No.
+
+      She goes on pointing, from stall to stall, in her head. Nobody’d like to be the first one.
+
+      He hasn’t forbidden anybody to do anything. **He’s asked them to keep quiet, and he’s picked the one thing that every one of them would do anyway.**
+  - title: "He’s built a bowl"
+    body: |
+      Look at that once more, slowly, because it’s real craftsmanship.
+
+      Mr Coker could have tried to lock sixty-three people in by force. That costs money, and it makes a noise. Instead, he looked for a place where they’d lie still *all by themselves*. There are sixty-three marbles, each one in its own little hollow. He only had to tilt it slightly.
+
+      That’s the big secret of people who are good with rules, whether they’ve got good or bad intentions. They don’t ask, “How do I make people do that?” They ask: **“How would things have to be so that nobody wants to do anything else?”**
+
+      If it goes well, you get a market in which it’s simply not worth cheating with the scales, because there’s a second pair of scales by the gate. You get a hospital in which it’s easier to wash your hands than not to. Nobody has to be watched. It holds itself up.
+
+      If it goes badly, you get a country in which everybody pays a bit of a bribe. Everybody hates it. Point your finger: would one official like to be the only honest one, if all the others take something, his boss expects his share, and his salary’s been calculated as though he did? Would one citizen like to be the only one who doesn’t pay, and then waits for nine months?
+
+      So no one moves. And then there are speeches about morals. Speeches are good. But a marble doesn’t get out of a bowl because somebody’s given a speech to it.
+
+      *That isn’t an excuse.* There’s always somebody who moves anyway, and it costs him something, and he deserves a monument. But if you want *most* people to move, then don’t look at the marbles. **Look at the shape of the bowl, and ask who made it.**
+  - title: "Does it hold with real people?"
+    body: |
+      The theory says: if there’s an equilibrium, then people will end up there. Do they?
+
+      Well, sometimes. And two researchers once put together a very honest list about it. Jacob Goeree and Charles Holt took ten games, and they called their paper something like “ten little treasures and ten contradictions”. For each game, they had one version in which people did *exactly* what Nash says. Those were the treasures. And then they changed one number in it that shouldn’t make any difference according to the theory. **And suddenly, people did something quite different.**
+
+      Here’s one of them, the one about the travellers. An airline’s lost two suitcases, with exactly the same thing in each. The manager says to the two owners: “Each of you write down what it was worth. If you both write the same, I’ll pay that. If one of you writes less, then I’ll believe him. He’ll get a little reward on top, and the other one will have a little taken off.”
+
+      You write 300. But if he writes 300 too, then you’d do better with 299. He’s thinking that as well. So 298… And so it goes down to the very bottom, to the smallest amount you’re allowed to write. That’s the only equilibrium.
+
+      When the reward was big, most people really did end up near the bottom. But when it was *small*, they wrote down high numbers, nearly all of them, right up at the top!
+
+      And that’s quite sensible, too. Who’d give up 200 for a reward of 5?
+
+      *So the equilibrium’s more like a compass than like a photo.* It shows which way it’s pulling. How strongly it pulls depends on how much is at stake, on how often they play it, and on what they think of each other. **If it’s only pulling a little, people go where they like.**
+  - title: "Who takes the first step?"
+    body: |
+      If everybody’s stuck in the bottom left-hand corner, how does anybody ever get out? There are really only four ways, and it’s good to know which one you’re trying.
+
+      **Move together.** Everybody at the same moment. It sounds simple, but you need somebody to count to three, and everybody’s got to believe that the others will jump as well. We’ll get to that tomorrow.
+
+      **Somebody goes first and takes the blow.** That’s the aunt who starts dancing. It’s embarrassing for two minutes. And then there are two of them, and then five, and then the marble’s over the edge. It works if there’s another hollow *nearby*. It doesn’t if it’s far away. Then you’re just a woman who’s dancing by herself.
+
+      **Somebody changes the numbers.** There’s a fine, a reward, or a second pair of scales. That’s what laws are for.
+
+      **Somebody new comes in who doesn’t know that it’s always been like that.** You shouldn’t underestimate that one. Children do it, new colleagues do it, and so does a daughter-in-law from another town. “Why don’t you just ask him?” And everybody looks at the floor, because there isn’t a good answer.
+
+      What *doesn’t* work is a fifth one, and it’s the one that we like best: waiting for the others to become better people first.
+
+      Ese’s sitting behind the stall and thinking about it. *Move together* would need them to talk. *Going first* would need somebody to dance alone. Her mother certainly won’t. Rauf won’t either.
+
+      But she isn’t her mother. And over there, there’s somebody who’s folding cloth very neatly and isn’t her father. **They’ve both got less to lose.** Perhaps that’s what a second generation’s for.
+  - title: "When it’s you who’s stuck"
+    body: |
+      Here’s something small for you personally.
+
+      Is there something in your life that’s bad *and* has been the same for a long time? I don’t mean a catastrophe. I mean something that grinds. There’s the group where nobody answers any more. There’s the father with whom you only talk about football. There’s the job in which everybody stays until eight because everybody stays until eight.
+
+      Point your finger all the way round. You’ll be surprised how often you come to this: *nobody in here wants it like that.* Not one. Each of them’s only reacting, quite sensibly, to what the others are doing.
+
+      That’s sad. But it’s also the best news that you could get. It means that there’s nobody you’ve got to defeat. You’ve only got to find out who’d be happy to come along.
+
+      And for that, there’s one sentence that can work wonders, because it doesn’t ask anybody to go first. It’s this one: “**If I did it, would you as well?**”
+
+      You haven’t promised anything. You haven’t accused anybody. You’ve only dipped a toe in the other hollow to see whether anybody’s there.
+
+      *Try it out on something small.* “If I went home at six on Thursday, would you come too?” You’ll nearly always see the same thing on people’s faces. They look at you for a moment as if you’d opened a window.
+
+      And sometimes they’ll say no. Then you know that it isn’t a bowl. Somebody does want it that way. That’s worth knowing too, **because then you’ve got a different game in front of you.**
+  - title: "An honest word about the word"
+    body: |
+      Before we go on, here are three things that the word can’t do. There are plenty of people who throw it around at parties.
+
+      **It doesn’t say how you get there.** It only says: *if* you’re there, then nobody’ll leave. How long it takes, or whether people get there at all, that’s another matter. With Hotelling’s third cart, there isn’t any rest to be had for the three of them as long as each of them just keeps picking his best spot.
+
+      **It doesn’t say which one.** If there are several, then the theory shrugs. Then you need habit, history, a loud voice, or a traffic sign.
+
+      **It doesn’t say that it’s fair.** There are equilibria in which one has everything and the others have nothing, and nobody can change it by himself. Slavery held out for centuries. If somebody says, “It must be working, otherwise it wouldn’t be like that”, then he’s mixing up “stable” with “good”. It’s one of the oldest tricks there are, and it usually comes from somebody who’s sitting comfortably.
+
+      And there’s one more thing. It’s always only about what *one person by himself* could do. If two or three people agree to jump together, then a good many “equilibria” break apart straight away.
+
+      *That’s the weak spot in every bowl.* It’s been built for marbles that can’t talk to each other.
+
+      Mr Coker knows that. That’s why there was one sentence about money in his letter, one about the future and three about being quiet. **If you’d like to know what somebody’s afraid of, then look at what he mentions in passing.**
+  - title: "What we’ve got so far"
+    body: |
+      Here’s the day on one page.
+
+      A **Nash equilibrium** is a situation in which nobody can do better by changing something *on his own*. You find it with your finger: go all the way round, and ask each one whether he’d like to do something different if everybody else stays as they are.
+
+      It isn’t the same as good. It’s only stuck. Two cloth stalls at 4,100 are stuck, and so’s a party where nobody’s dancing. There’s often a second hollow right nearby with the same people in it.
+
+      Two shops move to the middle until they’re standing next to each other, and the customers have further to walk. A new road can make everybody slower. In both cases, nobody did anything stupid.
+
+      Real people are pulled there, but not always the whole way. If there’s little at stake, they take it easy.
+
+      And how do you get out? Jump together, have somebody who goes first, change the numbers, or bring in somebody new.
+
+      *What game am I in, and who else is playing?* Here’s what’s been added today: **and if nobody moved, would it stay like this?** That question’s useful, because it shows you where you can save your strength. There’s no need to keep pushing at a marble that’s lying in a hollow. And there’s no need to hold on to one that won’t roll away.
+
+      You only need strength for two things: for keeping something good that could slip, and for lifting something bad out over the edge. **And both of them are hard to do with two hands. It’s easier with four.**
+  - title: "Something for the road"
+    body: |
+      It’s evening. Ese’s folding the blue cloth with the white birds.
+
+      She’s still got yesterday in her head. A flat hand. One finger pointing at the floor, in the middle between the stalls. And then Zainab had pointed to herself.
+
+      “She wants to meet you”, says Dayo. “It’s quite clear.”
+
+      “And *where*? And when?”
+
+      “Well, in the middle.”
+
+      “In the middle of what?” Ese throws the cloth over her shoulder. “In the middle of the alley, where her father’s got his chair?”
+
+      Ibrahim’s thinking. “You can’t ask her”, he says. “And she can’t ask you. You’ve each got to do something, and it only works if you both do the same.” He looks up. “**That isn’t a prisoner’s dilemma at all**”, he says, quite astonished. “You both want the same thing. Nobody wants to cheat anybody. You only don’t know *where*.”
+
+      Ese stops folding.
+
+      If you had to meet somebody tomorrow, somewhere in this market, without a place, without a time, without a word. And you knew that she was lying awake just now as well, and asking herself the very same question. *Where would she think that you’d think that she’d go?*
+
+      She thinks of pepper. She thinks of the gate. She thinks of the tap.
+
+      And then, all at once, she’s ten years old again, and somebody’s counting birds out loud, in the shade.
+
+      **“Oh”**, she says.
+plain:
+  - "In a Nash equilibrium, nobody can do better by changing something on his own. So it stays as it is."
+  - "Equilibrium doesn’t mean good. Plenty of bad things last for years because nobody can get out alone."
+  - "Two shops move towards each other until they’re side by side, even though customers then have further to go."
+  - "A new road can make everybody slower, and nobody has made a mistake."
+  - "You get out by jumping together, by somebody going first, by changing the numbers or through somebody new."
+terms:
+  - { term: "Nash equilibrium", meaning: "A situation in which nobody can do better by changing only his own move." }
+  - { term: "Hotelling’s law", meaning: "Two competitors move closer and closer together so as to have as many customers as possible on their side." }
+  - { term: "Braess’s paradox", meaning: "An extra road can make the journey longer for everybody." }
+  - { term: "Traveller’s dilemma", meaning: "Two people write down an amount, and the lower one gets a small reward. Logic pulls them down to the bottom, but real people often stay at the top." }
+questions:
+  - { q: "How do you find a Nash equilibrium with your finger?", a: "Point at each one and ask whether he’d like to do something different if all the others stay as they are. If nobody does, it’s an equilibrium." }
+  - { q: "Why is “equilibrium” not a compliment?", a: "It only means that nobody can improve things alone. It may be bad for everybody, like both signs saying 4,100." }
+  - { q: "Why do all the drivers take longer after the new short cut’s been built?", a: "It’s tempting for each one, so they all squeeze onto the narrow pieces. And nobody can save time by going back on his own." }
+  - { q: "Why did Mr Coker ask everybody to keep his offer confidential?", a: "Each of them would rather keep quiet anyway if the others do. So they stay apart, and nobody finds out that everybody’s got the same letter." }
+recall:
+  - { prompt: "What does “Nash equilibrium” mean in one sentence?", answer: "Nobody can do better by changing something on his own." }
+  - { prompt: "Which sentence opens a window without anybody having to go first?", answer: "If I did it, would you as well?" }

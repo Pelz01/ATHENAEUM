@@ -1,0 +1,336 @@
+id: gt-lemons
+week: 2
+day: 3
+title: "As good as new"
+question: "What happens to a market in which the seller knows more than the buyer?"
+why: "Dayo’s bought a phone. It was as good as new, and it was from a doctor. Today’s about what happens when one side knows more than the other, and it’s a much bigger matter than one phone. A whole market can die of it, even if most of the people in it are honest. You’ll hear about a paper that three journals didn’t want, about fertiliser without anything in it, about what happened to the best insurance at Harvard, and about what fishermen in India did with the first mobile phones. And at the end, Uncle Sunny does something that nobody would’ve expected of him."
+minutes: 24
+sources: [akerlof-1970, lemons-w, akerlof-w, adverse-selection-w, screening-w, cutler-reber-1998, bold-2017, bjorkman-2021, resnick-2006, jensen-2007, signalling-w]
+parts:
+  - title: "Wednesday morning"
+    body: |
+      The phone lasted until twenty past nine.
+
+      It was a good evening. Dayo had taken eleven photos, one of them of a lamp post. He’d set a ringtone. At night, he’d put it next to his pillow.
+
+      And at twenty past nine in the morning, it got warm. Then it got hot. Then there was a little noise, like somebody clicking his tongue. Since then, it’s been a mirror.
+
+      “Maybe it only needs charging”, says Ibrahim.
+
+      It doesn’t need charging.
+
+      Dayo’s sitting on the crate and turning it over in his hands. He’s paid 18,000 naira for it. He’d been saving since the summer. He isn’t even angry. He looks like somebody who’s greeted a dog and been bitten.
+
+      “He *looked* at me”, he says. “He said, ‘Because it’s you.’”
+
+      “He says that to everybody”, says Ese. She says it gently.
+
+      “But there are *good* ones there! Zainab’s got one from him. It’s been working for two years.”
+
+      “Yes”, says Ese. “That’s just it.”
+
+      And there she’s put her finger on the sore spot. If *all* of Uncle Sunny’s phones were rubbish, then nobody’d go to him, and it’d be over. If all of them were good, there wouldn’t be a problem. But some are good and some aren’t. **Uncle Sunny knows which is which, and Dayo doesn’t.**
+
+      It doesn’t look like much of a difference. It’s enough to ruin a whole market.
+  - title: "The good ones go first"
+    body: |
+      Let’s work it through. I’ve made up the numbers, but the thought’s real.
+
+      There are phones that’ll last for years. To somebody like Dayo, one of those is worth 30,000. And there are some that’ll die tomorrow. They’re worth 5,000, for the spare parts. From the outside, they look the same. Half are good and half are bad.
+
+      What will you pay if you don’t know which one you’re getting? About the average. Say 17,500.
+
+      Now put yourself in the shoes of somebody who’s got a *good* phone and wants to sell it. He knows that it’s good. He’d want at least 22,000 for it. And you’re offering him 17,500.
+
+      He says, “Then I’ll keep it.”
+
+      And the one with the bad phone? He says, “17,500? *With pleasure!*”
+
+      So the good ones leave. And now there are more bad ones than good ones lying on the table. People aren’t stupid. After a while, they notice. So they only pay 12,000. Then the ones who’ve got something halfway decent leave too.
+
+      And so it goes on, step by step, until there’s only rubbish there, and it costs 5,000. There are people who’d love to buy a good phone. There are people who’d love to sell one. They’d *both* be better off. And they can’t find each other.
+
+      Can you see who’s at fault? Nobody cheated in this story! Nobody even had to lie. **It was enough that one of them knew something and couldn’t prove it.**
+
+      The bad ones don’t drive the good ones out because they’re stronger. They do it *because they look the same.*
+  - title: "Three times no"
+    body: |
+      The man who thought of that was called **George Akerlof**. He was in his twenties, and he was wondering why a car that’s three days old is already worth so much less than a new one. In America, a bad car’s called a *lemon*. So he called his paper *The Market for “Lemons”*.
+
+      He sent it to a journal. They turned it down. It was too trivial, they said. They didn’t publish things like that.
+
+      He sent it to the next one. They turned it down too. *Trivial.*
+
+      The third one wrote something much nicer. It was the other way round there. If that were right, they said, then nobody could ever sell anything at all! So it must be wrong.
+
+      Two people had said that it’s too obviously right. One had said that it couldn’t possibly be right.
+
+      The fourth one printed it, in 1970. In 2001, he was given the Nobel prize for it, together with Spence, the one with the certificates, and with Joseph Stiglitz. Today, it’s one of the most famous papers in the whole of economics.
+
+      I’m telling you that because you might be sitting on something yourself. If three people say no, then that can mean that it’s bad. It can also mean that it’s *new*. You can’t tell which from the outside.
+
+      (Yes. He had a lemon problem with his lemon paper. **The editors couldn’t tell from looking at it whether it was a good one.**)
+
+      And what had everybody before him overlooked? They’d always assumed that both sides know what’s on the table. It’d been so obvious to them that they’d never noticed that they were assuming it.
+  - title: "Where else it smells of lemons"
+    body: |
+      When you’ve seen it once, then you notice how much it explains. Look at who knows more than whom.
+    table:
+      columns: ["Where?", "Who knows more?", "What goes wrong?"]
+      rows:
+        - ["Used phones and cars", "The seller", "The good ones get kept at home"]
+        - ["Insurance", "The customer", "Mostly people who need it want it"]
+        - ["A new job", "The applicant", "The boss only pays for middling ones"]
+        - ["Lending money", "The one who’s borrowing it", "At high interest, only the desperate come"]
+        - ["Medicine", "The seller, if he knows himself", "Nobody trusts the real one either"]
+    after: |
+      The fourth line’s particularly nasty. You lend money to strangers. A few of them don’t pay it back. So you put up the interest. What happens? The careful ones say, “It’s too expensive for me.” Who stays? The ones who don’t care about the interest, *because they aren’t planning on paying it anyway.* You’ve put up the price so as to protect yourself, and you’ve driven away exactly the right ones.
+
+      It’s also one of the reasons why it’s so hard for somebody small to get a loan, even if he’s as honest as the day’s long. He isn’t being punished for himself. He’s being punished for the others who look just like him on paper.
+
+      That’s the really bitter thing about lemons. *It hits the good ones.* A cheat loses nothing if nobody trusts anybody. He’s used to it. The one who suffers is the decent trader who can’t sell his decent goods, and who hears all day long, “Yes, that’s what they all say.”
+
+      **Mistrust is a tax, and it’s the honest who pay it.**
+  - title: "The best insurance at Harvard"
+    body: |
+      Now turn it round. This time, it’s the *buyer* who knows more.
+
+      You know how healthy you are. The insurance company doesn’t know it as well as you do. If it costs the same for everybody, then who finds it a good deal? Those who are often ill. And who thinks, “I don’t need it”? Those who are never ill. So the company’s left with the expensive ones, it’s got to put up its price, and then the next healthiest ones leave.
+
+      It’s called **adverse selection**. And it really did happen, at one of the cleverest universities in the world.
+
+      In the nineties, the people who worked at Harvard could choose between several health plans. One was especially good and especially dear. At first, the university paid most of the difference. Then it decided to pay everybody the same amount, and anybody who wanted the expensive plan had to pay the rest himself.
+
+      It sounds fair. David Cutler and Sarah Reber looked at what came of it. The young and healthy left the expensive plan. So it got dearer. So the next ones left. Within a few years, the best plan had *disappeared*. There were people who’d have liked to have it and who’d have paid for it. It didn’t exist any more.
+
+      It’s called a **death spiral**, and it really is called that in the textbooks.
+
+      What helps against it? *Everybody has to join in*, whether they’re healthy or not. That’s why in many countries, you aren’t asked. It sounds like force, and it is. But without it, there often isn’t any good insurance at all, for anybody. **It’s the stag again. It’s only that here, one person running after the hare’s enough for it to get away.**
+  - title: "The fertiliser without anything in it"
+    body: |
+      And now it gets serious, because it isn’t about phones here. It’s about whether somebody’s got enough to eat.
+
+      In many parts of Africa, farmers use very little fertiliser and hardly any improved seed. Experts have been wondering about that for decades. *It pays off, you can prove it!* Are they badly informed? Are they too cautious?
+
+      Tessa Bold and her colleagues had a simple idea. They went to ordinary shops in Uganda, bought the stuff the way a farmer would, and had it tested in a laboratory.
+
+      In the fertiliser, **30 per cent** of the most important nutrient was missing, on average. And in the bags that said “improved maize seed”, there was, by their estimate, *less than half* of the real thing in it.
+
+      Then they planted it, next to some of the genuine kind. The genuine stuff paid off very well. What was in the shops hardly paid off at all.
+
+      So the farmers hadn’t been badly informed. **They’d been better informed than the experts.** They’d tried it once, it hadn’t been worth it, and they’d left it at that.
+
+      And why doesn’t somebody sell good stuff then? Because the farmer can’t see it. If the harvest’s poor, was it the fertiliser? Or the rain? Or the soil? You only notice it after six months, and even then, you don’t know for certain. So somebody with good goods can’t get a better price for them.
+
+      Stamp: **holds**, in this study for these markets. *The next time that somebody doesn’t want something that’s “obviously good” for him, then don’t ask first what’s wrong with him.* Ask **what it was like when he tried it.**
+  - title: "One good one drives out the bad"
+    body: |
+      Is there a way out of it? In the same country, somebody tried one, and with something that’s a matter of life and death: medicine against malaria.
+
+      Fake malaria medicine’s a real plague. You buy a packet for your child. It looks like a real one. And the fever goes on rising.
+
+      Martina Björkman Nyqvist, Jakob Svensson and David Yanagizawa-Drott did the following, together with an aid organisation. In some villages, chosen by lot, there was a new seller. She went from house to house, and she was only selling *real* medicine, a bit cheaper than usual. The other villages stayed as they were.
+
+      After about a year, they bought medicine in the ordinary shops in both sorts of village and had it tested.
+
+      In the villages with the new seller, the share of shops that sold fakes had **dropped by more than half.** And the good medicine had got cheaper, too.
+
+      Think about it. Nobody’d punished the other sellers. Nobody’d checked on them. What had happened? There was suddenly somebody there with whom people could *compare*. Before, there’d only been “that’s how it is with medicine”. Now somebody could say, “The child next door was better after two days. What did you sell me?” And so a good name was suddenly worth something again.
+
+      I think that’s one of the most encouraging results that I can show you. *One single honest stall can change a whole street.* It doesn’t even have to be big. It only has to be **reliably good, every day, right next to the others.**
+
+      It probably won’t always work. But if you’re ever standing there and thinking, “If everybody cheats, what’s the use of my being honest?”, then think of that seller.
+  - title: "What a name’s worth"
+    body: |
+      How much would *you* pay for somebody’s good name?
+
+      Somebody worked it out. On eBay, every seller’s got stars. Paul Resnick and some colleagues found a dealer for old postcards with a very good record. And he did something clever with them. He sold pairs of cards that were the same, one of them under his old, famous name and the other under a brand-new one that nobody knew. It was the same man, the same card and the same envelope.
+
+      The ones with the good name fetched about **8 per cent more.**
+
+      You can think that’s a lot or a little. I think it’s a wonderful number, because now you can work with it. If you’ve got a shop that turns over ten million a year, then your good name’s worth 800,000. *Every year.* And you can lose it in an afternoon.
+
+      It also shows why people are honest even if nobody’s watching. Somebody who expects to go on selling for twenty years isn’t going to swap that for one bad phone.
+
+      And there’s the weak spot. It’s the one that you know from the seeds: **it only works as long as there’s a tomorrow.** Somebody who’s moving away on Friday sells off his name.
+
+      So if you don’t know anything about what you’re buying, then at least ask about *him*. Is he still going to be here next year? Does he know that I know his mother? Does he live from people coming back or from people coming by?
+
+      At the station, the food’s often worse than it is two streets further on. It isn’t that the people there are worse. **It’s that you’ll never see them again.**
+  - title: "Fish and telephones"
+    body: |
+      Sometimes, it isn’t about anybody knowing more than somebody else. It’s that *nobody* knows anything.
+
+      In Kerala, in the south of India, fishermen go out early in the morning. Then they come back and bring their fish to the beach in front of their own village. Every day’s a lottery. Sometimes, there are so many fish that nobody wants them any more, and they throw them back into the sea. And fifteen kilometres along the coast, there are people on the very same morning who can’t get any fish at all. You can’t see that from a boat. And you can’t go and have a look either. By then, the fish would be off.
+
+      Between 1997 and 2001, mobile phones arrived there, one piece of coast after another. Robert Jensen had been writing down the prices every week, before and after.
+
+      It’s one of the most beautiful pictures in economics. As long as there was no network, the prices jumped up and down like mad and were different in every village. Then the mast went up. *And within a few weeks, the lines lay down next to one another.* The fishermen were out at sea and were ringing up: “What are you paying today? And what are they paying over there?” Then they turned the boat.
+
+      Nothing was thrown away any more. The fishermen earned more, **and** the fish got cheaper for the customers. Both at once!
+
+      Nobody’d caught a single fish more. Nobody’d become a better person. *There was only a bit of news where there hadn’t been any.*
+
+      Keep that in your head for this evening. There’s a market with sixty-three stalls, and each of them’s got something in his drawer. And each one thinks that he’s alone on the sea.
+  - title: "What helps?"
+    body: |
+      Let’s collect what there is against lemons. I’ve sorted it by who can do something.
+
+      **If you’re selling something good:** give a *guarantee*. It’s the best signal there is, because it’s cheap for the honest one and dear for the cheat. “If it breaks within three months, you’ll get your money back.” Somebody who’s selling rubbish can’t say that. He’d be ruined in a week.
+
+      **If you’re buying:** let them do the talking, and watch what they don’t say. Bring somebody along who knows about it. Ask about a guarantee, *even if you don’t need one.* You’ll find out more from his face than from the phone.
+
+      **If you don’t know who’s in front of you:** offer a choice that they sort themselves by. That’s called **screening**. An insurance company offers two contracts: one’s cheap, but you pay the first bit of any damage yourself. The other’s dear and pays everything. Who takes which? The careful ones and the others sort themselves out, and nobody had to ask anything embarrassing.
+
+      You can do that too. “We could start with a small job, paid by the hour. Or I’ll give you the whole thing at once, but then you only get paid when it works.” Somebody who knows that he can do it takes the second one.
+
+      **And if you’re all of you together:** set up a scale, a test, a seal. Somebody independent who looks. It costs everybody a bit, and it gives the honest ones back their price.
+
+      Did you notice what these four have in common? None of them consists of preaching to the cheats. *They all make it possible for the good ones to be recognised.* **The rest sorts itself out.**
+  - title: "Why does he want it so much?"
+    body: |
+      There’s one thing left to learn from the lemons, and it’s the one that’s worth the most.
+
+      It’s Wednesday afternoon. Ese, Zainab and Ibrahim are sitting behind the stall with the stamped sheet of paper. They’re talking about how much you’d have to offer. Ten years of rent. Sixty-three stalls. They don’t know. 10 million? 20?
+
+      “What is he going to offer?”, asks Zainab.
+
+      “As little as possible”, says Ese.
+
+      And then Ibrahim asks one of his questions. “What does he know that we don’t?”
+
+      They look at him.
+
+      “It’s the same as with the phone”, he says. “If somebody who knows *more* than you wants something from you very badly, then you ought to ask yourself why.” He’s put his pencil down quite straight. “He’s been round here for weeks. He’s measured everything. He’s hired a car. He’s giving away umbrellas in December! It’s an old market by a dry river. **What does he see in it?**”
+
+      Nobody says anything.
+
+      It’s the lemon backwards. There, you’ve got to be careful if somebody absolutely wants to *sell* you something. Here, somebody absolutely wants to have something *from* you, and he says that it isn’t worth anything. And he knows more about it than you do. Then it’s probably worth more than you think.
+
+      It’s a good rule, and you can remember it: **the wish of somebody who knows better is a piece of news.** It doesn’t matter whether he’s buying or selling. If somebody you don’t know is offering you a surprisingly good price for your grandmother’s old chest of drawers, then don’t be pleased first.
+
+      *First, go and look what’s on the back of it.*
+  - title: "The line on the map"
+    body: |
+      Ibrahim goes there alone. He takes his precise handwriting with him, and he’s there until the office closes.
+
+      There’s another board on the second floor. It’s called “Planning”, and it’s hanging in plain view in the corridor. Nobody looks at it because it’s so boring. There’s a map of the whole district on it, in four sorts of grey.
+
+      He looks for the river first. Then the bridge. Then the market. And then he sees that there’s a thin dotted line running along the edge of it. It isn’t on any other map. He follows it with his finger. It comes from the motorway, crosses the river, and ends in a little circle. There’s a number next to the circle, and the number’s explained at the bottom, in the smallest writing of all.
+
+      *New bus station (planned). Opening: in two years.*
+
+      It’s right next door. It’s *forty metres* from Mama Ese’s scissors.
+
+      Ibrahim stands there for a long time. He can see it. Every morning, thousands of people will be getting out there. They’ll be hungry. They’ll need water and a phone, and a present for an aunt. And the first thing that they’ll come across will be the place where sixty-three people are standing right now and thinking that it’s over for them.
+
+      It isn’t an old market by a dry river. In two years, it’s going to be **the best spot in the whole city.**
+
+      He copies the line very carefully. He even draws the dots.
+
+      *And that hadn’t been kept secret either.* It had been hanging there for everybody, in four sorts of grey.
+  - title: "Who told whom?"
+    body: |
+      When he gets back, it’s nearly dark. He puts the sheet down on the table without a word. It takes them a minute. Then Mama Ese sits down.
+
+      “Two *years*”, she says.
+
+      “So that’s why he’s in such a hurry”, says Zainab.
+
+      Alhaji Rauf doesn’t say anything at all. He takes the thick letter out of his pocket. He reads it again, for the twelfth time. This time, he’s reading it from a different side. *There’ll be room in it for one cloth shop, unfortunately only one. For your signature, there’d be 200,000 straight away.* He’d thought that it was generous.
+
+      It’s the same letter. Not one word’s different. But yesterday, it was a present, and today, it’s a doctor who only ever used it on Sundays.
+
+      And you can see something in that which is easily forgotten. When people get cheated, then afterwards, they usually think that they’ve been stupid. Dayo thinks so. Alhaji Rauf thinks so just at the moment too, you can see it. But they aren’t stupid. He can tell with one finger whether a dye’s going to run. *He only didn’t know something.* There’s a big difference between the two. Against stupidity, there’s not much you can do. Against not knowing, **somebody only has to go up two flights of stairs.**
+
+      “The others don’t know it”, says Ese.
+
+      “No.”
+
+      “They’re sitting there with their letter, and they think that 200,000’s a lot.”
+
+      Mama Ese looks along the alley. Lamps are being lit, one after another. Under every one of them, somebody’s sitting and counting. **Sixty-one boats**, and it’s as if there were no mast anywhere in sight.
+  - title: "Uncle Sunny"
+    body: |
+      And what about the phone?
+
+      In the evening, Dayo goes over there. He hadn’t wanted to. But Ese had said, “Just ask him what he’d do.”
+
+      Uncle Sunny sees him coming. The flamingo shirt seems to get a bit smaller.
+
+      Dayo puts the phone down on the glass counter. He doesn’t shout. He says, “It’s broken.” Then he says what he’d practised. “I don’t want to fight. I only wanted to ask whether you *knew*.”
+
+      Uncle Sunny opens his mouth. You can see that there’s a sentence lying there ready, he’s used it a hundred times. And then it doesn’t come out.
+
+      “I didn’t *know* it”, he says after a while. “I thought that it might.” He picks up the phone and turns it over. “I’ve got a sixteen-year-old as well, you know. He told me yesterday that none of his friends buy here any more. They go to the shop by the university. It’s more expensive, but there’s a slip of paper with it.” He puts it down again. “I’ve got *good* ones. I’ve got really good ones! And nobody believes me any more.”
+
+      *There you’ve got it.* You’ve just heard the whole of Akerlof, from a man in a flamingo shirt.
+
+      “Then give them a slip of paper”, says Dayo.
+
+      “A slip of paper?”
+
+      “With your name on it. Three months. If it breaks, they’ll get their money back.”
+
+      Uncle Sunny laughs. Then he stops. He looks at his glass case. You can see him sorting: that one yes, that one yes, *that* one no, that one definitely not. About a third of them go into the box under the counter.
+
+      “That’d cost me a fortune”, he says.
+
+      “Only for the bad ones”, says Dayo.
+  - title: "What we’ve got so far"
+    body: |
+      If one side knows more than the other, then people only pay the average. The good ones don’t find that worth their while, and they leave. Then the average drops. In the end, there may be only lemons left. Nobody even had to lie for that.
+
+      It works the same with insurance, loans, jobs and medicine. Mistrust is a tax that the honest pay.
+
+      People who leave something “obviously good” alone often know something. In Uganda, 30 per cent was missing from the fertiliser.
+
+      And against it, there are guarantees, names, tests, choices by which people sort themselves, and news. One single honest seller halved the number of shops with fake medicine. A few phone masts saved all the fish.
+
+      And if somebody who knows more than you wants something badly, then find out why.
+
+      *What game am I in, and who else is playing?* The addition for today’s short: **who knows more here, and how can I tell?**
+
+      It’s odd, if you think about it. This week, nobody’s invented anything yet. Nobody’s become braver. Two people read a notice behind a door, and one of them looked at a map in a corridor. *And it’s turned everything upside down.*
+
+      Most of the power that somebody’s got over you doesn’t come from his being stronger. It comes from his having been on the second floor. **And the stairs are open to the public. Mornings from eight to twelve.**
+  - title: "Something for the road"
+    body: |
+      On Thursday morning, there’s a new sign on Uncle Sunny’s stall. He painted it himself, and there’s a flamingo on it.
+
+      **3 MONTHS. IF IT BREAKS, MONEY BACK. SUNNY.**
+
+      There’s nobody there yet. He’s straightening out the slips of paper. He’s written on every one of them by hand, and he’s a bit pale.
+
+      Dayo’s got a new old one in his pocket. It’s less shiny than the first. There’s a crack in the corner, and Uncle Sunny had pointed it out to him himself, before he could ask. *That was the moment at which Dayo knew that this one was going to work.*
+
+      Mama Risi goes past with her basin. She reads the sign. She reads it a second time. Then she puts the basin down.
+
+      “Mine’s been making a noise since Easter”, she says. “Have you got one that’s loud?”
+
+      At number 14, Ese’s got a completely different problem. She’s written a number on a piece of paper, crossed it out, written another one next to it and crossed that out too.
+
+      “Suppose that we really do it”, she says. “Suppose we put an envelope in there. We don’t know what he’s going to write in his. We can’t ask him. And if we write too *little*, then it’s all gone.”
+
+      “Then we’ll write a lot”, says Dayo.
+
+      “And if we write too much, we’ll have won.” She puts down her pencil. “And then we’ll be paying it off for ten years. **Until we wish that we’d lost.**”
+plain:
+  - "If buyers can’t tell good from bad, they only pay the average. Then the good ones leave and the bad ones stay."
+  - "Nobody has to lie for that. It’s enough that one side knows something and can’t prove it."
+  - "Mistrust hits the honest hardest, because nobody believes them either."
+  - "Guarantees, a good name, tests and news help the good ones to be recognised."
+  - "If somebody who knows more wants something from you badly, find out why before you agree."
+terms:
+  - { term: "Market for lemons", meaning: "A market in which bad goods drive out good ones because buyers can’t tell them apart." }
+  - { term: "Adverse selection", meaning: "An offer mainly attracts exactly those people whom you’d least like to attract." }
+  - { term: "Death spiral", meaning: "The price goes up, the good customers leave, so the price has to go up again." }
+  - { term: "Screening", meaning: "Offering a choice so that people show by what they pick what sort they are." }
+questions:
+  - { q: "Why do the good phones disappear first?", a: "Buyers only pay an average price. That’s too little for somebody with a good one, and it’s a gift for somebody with a bad one." }
+  - { q: "What did the study of fertiliser in Uganda find?", a: "About 30 per cent of the nutrient was missing, and less than half of the seed was genuine. The farmers’ caution was sensible." }
+  - { q: "Why’s a guarantee a good signal?", a: "It costs an honest seller little and ruins somebody who sells rubbish." }
+  - { q: "Why did Mr Coker want the old market so badly?", a: "A new bus station was planned right next to it. He knew that, and the traders didn’t." }
+recall:
+  - { prompt: "What’s a tax that the honest pay?", answer: "Mistrust." }
+  - { prompt: "What do you do if somebody who knows more wants something badly?", answer: "Ask yourself why, and go and look." }

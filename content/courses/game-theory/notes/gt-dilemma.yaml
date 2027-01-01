@@ -1,0 +1,336 @@
+id: gt-dilemma
+week: 1
+day: 3
+title: "The blue cloth with the birds"
+question: "How can two sensible people do exactly the thing that harms them both?"
+why: "Alhaji Rauf’s put up a sign. By the evening, the cardboard will have been changed nine times, and two people who’ve known each other for nineteen years will be selling their most beautiful cloth for less than they paid for it. Neither of them’s stupid. Neither of them’s wicked. That’s what makes it so uncanny. Today, you’ll get to know the most famous little table in this whole subject. It’s got four boxes. Once you’ve understood it, you’ll see it everywhere, in petrol stations, in armies and in the kitchen."
+minutes: 23
+sources: [pd-w, flood-w, sally-1995, mengel-2018, khadjavi-lange-2013, golden-balls-w, van-den-assem-2012, balliet-2010, splitting-bill-2004, axelrod-book, commons-w]
+parts:
+  - title: "Four signs"
+    body: |
+      At eight in the morning, it says 5,500 at number 15.
+
+      At twenty past eight, it says **5,400** at number 14. Mama Ese wrote it herself. She pressed so hard that it went through the cardboard.
+
+      There are customers, more than usual. They go from one side to the other, they’re enjoying themselves, and they hold up the cloth to the light. Blue, with small white birds. It’s the same cloth on both sides. It’s even from the same roll.
+
+      At ten, there’s a new sign on the right. 5,000.
+
+      “He’s mad”, says Mama Ese. She’s talking to the scissors. “He’s gone completely mad.” At quarter past, there’s 4,900 on the left.
+
+      Ese’s sitting behind it with her folder and is writing down what she sees. At noon, it’s 4,500 against 4,400. At two, somebody’s brought a stool along to watch.
+
+      At half past four, the left side says **4,100**.
+
+      Ibrahim’s been doing the stock since Monday. He’s got the lists in front of him. He clears his throat. He does it again.
+
+      “Madam”, he says. “What did you pay for that cloth?”
+
+      Mama Ese doesn’t turn round.
+
+      “It says 4,200 here”, says Ibrahim quietly.
+
+      He works it out, because he can’t help it. Today, she’s sold more of it than in the whole of last month. And since half past four, with every single piece, she’s been giving a stranger a hundred naira as well.
+
+      It’s completely still at number 15. Alhaji Rauf’s sitting on his nice floor and looking across. He looks tired. **He’s paid 4,200 as well.**
+  - title: "Into the drawer"
+    body: |
+      Why are they doing that? Let’s leave out the anger for a moment and look only at the numbers. I’ve made them up, but they fit.
+
+      Each of the two can sell at 6,000 or at 5,500. Cloth costs 4,200 to buy.
+
+      If both stay at 6,000, then each sells ten pieces a day and earns 1,800 on each: **18,000**.
+
+      If one goes down and the other doesn’t, then nearly everybody runs over to the cheap one. He sells eighteen and earns 1,300 on each: **23,400**. The other one’s left with two customers who like him: **3,600**.
+
+      If both go down, then a few more people come, eleven on each side, with 1,300 on each: **14,300**.
+
+      Now put that in a table. Mama Ese’s share always comes first.
+    table:
+      columns: ["She / he", "He stays at 6,000", "He goes down to 5,500"]
+      rows:
+        - ["**She stays at 6,000**", "18,000 / 18,000", "3,600 / 23,400"]
+        - ["**She goes down to 5,500**", "23,400 / 3,600", "14,300 / 14,300"]
+    after: |
+      Put yourself in her shoes. You don’t know what he’s going to do tomorrow. So go through both.
+
+      *Suppose he stays up.* Then you’ll get 18,000 if you stay up as well, and 23,400 if you go down. Going down’s better.
+
+      *Suppose he goes down.* Then you’ll get 3,600 if you stay up, and 14,300 if you go down. Going down’s better.
+
+      So whatever he does, **going down’s better for you.** You don’t even have to guess. And he’s sitting over there and working out exactly the same thing.
+
+      And so they both land in the bottom right-hand corner, with 14,300 each. And in the top left-hand corner, there are 18,000 for each of them, and nobody’s sitting there. *They can both see it. Neither of them can get there alone.*
+  - title: "Where it’s got its name from"
+    body: |
+      In January 1950, two mathematicians called Merrill Flood and Melvin Dresher thought up a game like this. They worked at RAND, a research institute in California where people were thinking about atomic war. They had two colleagues play it a hundred times in a row. Both were experts, and both of them ought to have known better. And they chose the friendly move again and again.
+
+      A little later, the mathematician Albert Tucker had to explain it to an audience that didn’t know anything about mathematics. So he made up a story for it, and the story’s stuck.
+
+      Two men have been arrested. They’re sitting in separate cells and can’t talk to each other. The police don’t have enough evidence, so they make each of them the same offer: *if you tell on the other one and he keeps quiet, then you’ll go free, and he’ll get the full sentence. If you both talk, you’ll both go to prison for a good long time. If you both keep quiet, then we can only get you for something small.*
+
+      Whatever the other one does, talking’s better for me. He’s working that out too. So they both talk, and they both stay inside for years. If they’d both kept quiet, they’d have been out in no time.
+
+      It’s called the **prisoner’s dilemma**, and there’s probably no idea in this subject that’s been written about more.
+
+      The word “prisoner” leads you astray a bit, though. You think of crooks, and that it serves them right. But the cloth sellers haven’t done anything wrong. The point’s a different one: **two people can both do the sensible thing, and it still turns out badly for both of them.** Nobody made a mistake. There isn’t anybody whom you could be angry with.
+
+      *And that’s exactly why everybody looks for somebody.*
+  - title: "It’s the boxes, not the people"
+    body: |
+      Say that sentence to yourself once more, because it goes against everything that we feel. If something goes wrong, then we look for the culprit. She started it! He’s greedy! It’s because of the mentality here!
+
+      Sometimes that’s true. But with a prisoner’s dilemma, you can *swap the people*. Put two saints behind those stalls, as long as they’ve both got children who need school fees and only have that table to go on. The signs would take a bit longer. But they’d come.
+
+      You’ll recognise it by three things.
+
+      **First:** there’s something that’d be good for everybody if everybody did it.
+
+      **Second:** for each single one, it’s better *not* to do it, whatever the others are up to.
+
+      **Third:** if everybody thinks like that, they’re all worse off than if nobody had.
+
+      And now walk round with that for a day. At the football match, the first row stands up so as to see better. So the second one’s got to stand up. In the end, everybody’s standing, nobody’s seeing any better, and your legs hurt. At a party, everybody talks a bit louder so as to be heard. At eleven, they’re all shouting, and nobody can hear a thing.
+
+      Two countries would both prefer to spend their money on schools. But if the other one’s got more tanks… So both buy tanks. In the end, they’re just as safe as before, *and there aren’t any schools.*
+
+      And it’s the same when the whole class has private lessons because the whole class is having private lessons.
+
+      Nobody in there is wicked. **They’re standing in the same table, and it’s tilted.** If you want a different result, then it’s no use preaching to them. You’ve got to change what’s in the boxes.
+  - title: "When you split the bill"
+    body: |
+      There’s a very nice little proof of how quickly it gets hold of ordinary, decent people.
+
+      In 2004, Uri Gneezy and two colleagues invited people to a restaurant, in groups of six, who didn’t know each other. Some of the tables were told: everybody pays for his own. Others were told: the bill gets split by six. And what did they order?
+
+      **If it was being shared, they ordered more.** And dearer things, too.
+
+      Work it out. You’d like the big prawns. They cost 6,000 more than the rice. Would you pay 6,000 for that? No. But if it’s divided by six, then it’s only costing *you* a thousand. Well, all right, then!
+
+      And the other five are also looking at the menu. In the end, there are prawns on six plates, and everybody’s paying six times a thousand. *They’ve all bought something that none of them would have bought.*
+
+      And here’s the best bit. They were asked beforehand what they’d prefer. Most of them said that they’d rather pay separately. They’d seen it coming. And when they were put at a shared table all the same, they ordered the prawns as well.
+
+      They weren’t greedy. They didn’t want to be the only one who eats rice and pays for prawns.
+
+      *That’s the sentence on which it all hangs.* Most people don’t grab because they want more. They grab because they don’t want to be the one who’s the fool. You know it from the pot in *Behavioral economics*: about half of people are quite happy to give, **as long as the others do so as well.**
+
+      It isn’t greed that drives the signs down. Look at Alhaji Rauf’s face. It’s fear.
+  - title: "And what do real people do?"
+    body: |
+      On paper, it’s quite clear: everybody grabs, always. So let’s go and have a look.
+
+      It’s been played thousands of times, with students, with money, in laboratories. David Sally added up thirty-five years of it. And people simply don’t do what the table tells them to. **Very many of them choose the friendly move**, even if it’s with a stranger whom they’ll never see again, and even if nobody’s ever going to find out. Roughly speaking, it’s often somewhere near half. Friederike Mengel looked at 96 studies like that, and how many it was depended on the numbers in the boxes. Above all, it depended on *how much it hurts if you’re the only one who’s being nice.*
+
+      And with real prisoners? Somebody did that too! In 2013, two German researchers went to a women’s prison and had them play. You’d expect them to grab. But they cooperated **more** often than the students did when both had to choose at the same time.
+
+      *I do like that.* They named a whole theory after prisoners, and then somebody asks the prisoners.
+
+      And with really big money? There was a show on British television called *Golden Balls*. At the end, two people were left and had to decide about the whole prize, sometimes a fortune. If both said “split”, they shared it. If one said “steal”, he got everything. If both said “steal”, nobody got anything.
+
+      They looked into that as well. **53 per cent said “split”.** In front of the whole country, with their rent at stake.
+
+      Stamp: **holds.** People are more decent in the dilemma than the theory says. But you’ve got to see the other half too: 47 per cent said something else.
+  - title: "What a bit of talking can do"
+    body: |
+      In the table, the two prisoners are in separate cells. That isn’t an accident. What happens if you let them talk?
+
+      On paper: nothing at all. You can promise me anything you like. When the door’s shut, it’s still better for you to grab, and I know it. *Talking’s free, so it’s worth nothing.*
+
+      In real life, it’s about the strongest thing that there is.
+
+      Daniel Balliet put together the studies on it. If people were allowed to talk to one another beforehand, then they cooperated **far more**. It wasn’t a small effect of the kind that you’ve got to search for with a magnifying glass. In this line of work, it’s huge. And it worked much better if they could look at each other than if they were only allowed to send notes.
+
+      Why? Nobody’s got a hold over the other one. Nothing in the boxes has changed.
+
+      But they’ve changed. Before, he was “the other one”. Now he’s the one with the laugh, who said, “I will if you will.” It’s become harder to be the one who breaks it. Most people want to be able to look themselves in the face. And then there’s the second thing: now I know that you’ve *understood* it. You don’t want the bottom right-hand corner either. My fear’s got smaller, and it was the fear that was doing it.
+
+      Alhaji Rauf and Mama Ese have been standing four steps apart since eight this morning. They’ve put up nine signs.
+
+      *They haven’t said one single word to each other.*
+
+      They could each have said one sentence. But both were waiting for the other one to come across. Because whoever comes across is the one who’s afraid. **And so they shouted at each other with cardboard.**
+  - title: "But what about the customers?"
+    body: |
+      Now I’ve got to spoil it for you a bit.
+
+      “Then they just ought to talk to each other and both go back to 6,000”, says Dayo. “Then everybody’d be happy.”
+
+      “Everybody?”, says a woman. She’s standing in front of the stall with a piece of blue cloth over her arm. She’s got four children, and she’s been needing something for the school party since August. She paid 4,100 for it. “**I’m happy right now**”, she says.
+
+      And there we’ve got the gap in the picture from the first day. There were two players in the table. But sixty people bought cloth today, and nobody drew a box for them.
+
+      For the two sellers, the top left-hand corner’s the good one. For the customer, it’s the bottom right-hand one. That’s why in lots of countries, it’s *forbidden* for two firms to have a little chat about their prices. The dilemma there isn’t an accident. The law put them in it, and it wants them to stay in there, in separate cells, for the rest of us.
+
+      So you can’t say, “Cooperation’s good, and grabbing’s bad.” You’ve got to ask: *cooperation against whom?* Two thieves who stick together are an excellent example of cooperation. We’ll spend a whole day on that in the third week.
+
+      But there’s a limit to it as well. The woman with the four children’s happy today. If it goes on like this, then by the end of the month, there’ll only be one of the two left, *and then he’ll write on his sign whatever he likes.* She needs them both to be alive.
+
+      **So the best place for everybody is neither at the top left nor at 4,100.** It’s somewhere in between, and nobody’s drawn it.
+  - title: "How you get out"
+    body: |
+      If it’s the boxes and not the people, then there are also ways out that don’t ask anybody to turn into an angel. There are about five.
+    table:
+      columns: ["Way out", "What it changes", "For example"]
+      rows:
+        - ["See each other again", "Tomorrow’s also in the box", "Neighbours, regular customers"]
+        - ["Somebody punishes it", "Grabbing gets more expensive", "A fine, a contract, a deposit"]
+        - ["Talk, and give your word", "Fear gets smaller", "A handshake, a meeting"]
+        - ["Choose your partner", "You only play with people who’ve kept to it", "The supplier whom you ring first"]
+        - ["Change the game itself", "There’s no temptation any more", "Separate bills"]
+    after: |
+      Look at the last one. It’s the most elegant. *Everybody pays for his own.* There’s nothing to preach, nothing to check. The prawns cost what they cost.
+
+      Or the cigarette firms in America. For years, each of them spent a fortune on advertising, mainly because the others were doing it. Then the government wanted to ban cigarette ads on television. And you’d think that the firms would’ve screamed! But some of them had nothing against it. A ban does for them what they couldn’t do by themselves: it takes the weapon away from *everybody at the same time.*
+
+      It sounds upside down, but lots of people long for a rule that ties their own hands, **as long as it ties the others’ as well.** The football teams want a limit on how much you’re allowed to spend. The students would be glad if nobody was allowed to have private lessons. The mothers in the class group would give anything for a rule about birthday presents.
+
+      If you ever hear somebody say, “I’d stop, but I can’t be the only one”, then prick up your ears. *That’s somebody who’s standing in the bottom right-hand corner and is holding out his hand.*
+  - title: "Which ones only look like it"
+    body: |
+      One warning, because you’re going to see dilemmas everywhere for the next few days. That’s normal. It’s like when you’ve learned a new word.
+
+      Not everything that goes wrong is one.
+
+      If I’d *like* to keep my word as long as you keep yours, then it isn’t a prisoner’s dilemma. Then we only need to be sure of each other, and that’s an entirely different game with an entirely different way out. You’ll meet it on Friday.
+
+      If one of us would rather give in than have a crash, then it isn’t one either. That’s Sunday.
+
+      And sometimes, one of them really is just a crook. Theory doesn’t replace that either.
+
+      You can tell with a simple question: *what would I do if I knew for certain that the other one’s being decent?*
+
+      If the honest answer’s, “Then I’d grab all the more”, then it’s a real dilemma. Promises alone will only help you a bit there.
+
+      But if the answer’s, “Then I would be too, straight away!”, then you don’t have a dilemma. **You’ve only got a misunderstanding with bad lighting.**
+
+      And now comes the surprising thing: in experiments, quite a lot of people give the *second* answer, even in games that were built as real dilemmas. For them, 23,400 with a bad conscience isn’t more than 18,000. In their heads, there are other numbers in the boxes than the ones on the researchers’ sheet.
+
+      So perhaps the most important question about that famous table’s the simplest one. Before you work out what he’ll do, **ask him what’s in his boxes.** You filled them in for him. *You only used your own pen.*
+  - title: "A word for the calculators"
+    body: |
+      Ibrahim’s got something on his mind. You can see it, because he’s straightened the same pile three times.
+
+      “If I know all that”, he says finally, “then what am I supposed to do? If I grab, I’m part of it. If I don’t grab, I’m the fool.”
+
+      It’s the best question of the day. And there isn’t a clever answer that gets you out of it. If it’s really only once, with a stranger, in the dark, without any talking, then the table’s right: whoever’s decent pays for it.
+
+      But count for a moment how often that happens. *Once, a stranger, in the dark, without a word.* Nearly everything in your life’s different. You see people again. They talk about you. You can ask. You can begin small and see what comes back. You can go away.
+
+      The prisoner’s dilemma in its pure form is a bit like a room without air. You can build it in a laboratory, and you learn a lot from it. But hardly anybody lives there.
+
+      And there’s another thing. You aren’t only playing *this* game. By what you do, you’re also practising who you are in the next one. Somebody who’s grabbed a hundred times so as not to be the fool is very good at grabbing by then. And he’s surrounded by people who’ve learned to grab when he comes along.
+
+      There’s a friend of Dayo’s brother who pays his bill in every bar before anybody can reach for it. They call him a fool. He’s never in his life had to sleep outside.
+
+      “So what should I do?”, asks Ibrahim.
+
+      “Be decent first”, says Ese. “And keep your eyes open.”
+
+      She doesn’t know that somebody’s tested that very sentence with computers, against some very clever opponents. **That’ll take us until the third week.**
+  - title: "Nineteen years"
+    body: |
+      In the evening, when the shutters are down, Ese’s sitting at the kitchen table with her mother.
+
+      Mama Ese’s counting. There’s more money in the tin than there’s been for weeks. Then she takes out what she’ll need to buy the same cloth again, and puts it in a second pile. She looks at what’s left. *It’s a very small heap for thirty-one pieces.*
+
+      “He started it”, she says.
+
+      “Yes”, says Ese.
+
+      “After nineteen years! When his wife was in hospital, I looked after his stall. For eleven days. *I sold his cloth for him.*” She wipes the table, although it’s clean. “And now that.”
+
+      Ese’s got the table in her folder, the one with the four boxes. She’s about to show it to her. She’s already got the page in her hand.
+
+      And then she leaves it. Because she’s noticed something. Her mother isn’t angry about the money. If you put the whole thing in the boxes, then it’s 3,600 against 14,300. But what’s really sitting there at the table isn’t in any of the boxes. It’s eleven days at somebody else’s stall.
+
+      “Mama”, she says instead. “Why do you think he did it?”
+
+      “Because he’s greedy!”
+
+      “He wasn’t greedy for nineteen years.”
+
+      It’s quiet. There’s a moth going round and round the lamp.
+
+      “Something must have happened to him”, says Ese. “*On Monday.* Or on Sunday evening. Something that made him think that he needs money quickly. Or that it doesn’t matter any more what we think of him.”
+
+      Mama Ese stops wiping.
+
+      You see what she’s doing? She’s gone to the end, as she did yesterday. **If somebody suddenly grabs after nineteen years, then maybe he believes that there’s no tomorrow.**
+  - title: "What was in the envelope"
+    body: |
+      I’ll tell you what Ese can’t know. We’re allowed to go across the alley.
+
+      Alhaji Rauf’s sitting in his stall. The shutter’s half down. He’s got his reading glasses on, and there’s a letter in front of him. It’s on thick paper. There was a man here on Sunday evening in a grey suit, who said good evening, and he took his shoes off before he stepped on the nice floor. *That had impressed him.*
+
+      It says that the company’s planning something beautiful. It says that there’ll be room in it for *one* cloth shop. Only one, unfortunately. They’re talking to several people. It’d help, of course, if somebody could show that he’s doing good business at the moment.
+
+      **It’d help if he was selling a great deal.**
+
+      There’s no lie in the letter. He’s read it eleven times.
+
+      He thought about going across. He really did. He’d already stood up. And then he thought, *what if she’s got one too? What if she’s had it since Saturday, and hasn’t said anything?*
+
+      She hadn’t had one. She’ll get hers tomorrow. It’ll be on the same thick paper, with the same sentence in it, and he’ll take his shoes off.
+
+      You could be angry with Mr Coker now. But look at it with a cool head first, because it’s really well made. He didn’t threaten anybody. He didn’t even ask them to do anything. *He only built the walls between the two cells.*
+
+      Alhaji Rauf folds up the letter and puts it under the money tin. On the other side of the alley, it’s dark. He can see the scissors hanging on their nail.
+
+      She’d always lent him those.
+  - title: "What we’ve got so far"
+    body: |
+      The prisoner’s dilemma’s got four boxes and one sad sentence: **what’s best for each of them alone is worse for both of them together.**
+
+      You recognise it by this: whatever the other one does, grabbing’s better for me. He thinks the same. And both end up where neither of them wanted to go.
+
+      It’s in the table and not in their character. That’s good news, because you can change tables. You can do it with a tomorrow, with a penalty, with somebody’s word, by choosing who you play with, or with a rule that binds everybody at the same time.
+
+      Real people are better than the theory. Many of them choose the friendly move even with strangers. Talking helps enormously, particularly face to face. And most of them don’t grab out of greed. They do it out of fear of being the only one.
+
+      Cooperating isn’t good in itself. Ask whom it’s against.
+
+      *What game am I in, and who else is playing?* Today, there was a third player who wasn’t in the table at all. He never put up a sign. He’d only made sure that the two of them can’t hear one another.
+
+      So if you ever find yourself in the bottom right-hand corner with somebody whom you’ve actually always got on well with, then before you write the next sign, ask yourself: **who built the wall?**
+
+      Sometimes nobody did. Sometimes it’s just the way the stalls are standing. *But sometimes, there are footprints next to it, and the man had taken his shoes off.*
+  - title: "Something for the road"
+    body: |
+      On Thursday morning, both sides say 4,100. They’ve stopped. There’s nothing left below it, only the floor.
+
+      Ibrahim’s sweeping. Ese’s hanging up her mother’s other fabrics, the ones that nobody looked at yesterday.
+
+      On the opposite side, somebody’s hanging things up too. It’s Zainab. She’s got her hair under a yellow scarf, and she’s standing on exactly the same sort of stool.
+
+      They used to count birds on that cloth when they were ten. Ese would take the ones that were flying to the left, and Zainab the ones that were flying to the right. *There were always the same number.*
+
+      Zainab looks across. It’s only for a second. Ese looks back.
+
+      And then Zainab does something strange. She glances behind her to see whether her father’s looking. She holds one hand flat against her stomach, where nobody can see it from the side, and she points with one finger. She isn’t pointing at Ese. She’s pointing down, at the floor between the stalls. Then she points at herself. Then she’s folding cloth again.
+
+      “What was that?”, asks Dayo.
+
+      “I don’t know”, says Ese. Her heart’s beating quite loudly. She looks down at the alley. There’s dust there, and an orange peel, and a chalk cross that somebody’s half rubbed out.
+
+      **Exactly in the middle**, she thinks. *Two steps from me. Two steps from her.*
+plain:
+  - "In a prisoner’s dilemma, it’s better for each of them to grab, whatever the other one does. And so both end up worse off."
+  - "It’s due to the boxes in the table, not to bad people. So you have to change the boxes."
+  - "Many people choose the friendly move all the same, even with strangers and a lot of money."
+  - "Talking to each other beforehand helps a great deal, most of all face to face."
+  - "Cooperation isn’t always good. If two sellers agree, the customers pay for it."
+terms:
+  - { term: "Prisoner’s dilemma", meaning: "A game in which it’s always better for each one not to cooperate, although both would be better off if they did." }
+  - { term: "Dominant move", meaning: "A move that’s best for you whatever the others do." }
+  - { term: "Arms race", meaning: "Both keep raising the stakes so as not to fall behind, and in the end nobody’s ahead." }
+  - { term: "Way out of a dilemma", meaning: "Something that changes the payoffs: meeting again, a penalty, a promise, choosing your partner or a rule for everybody." }
+questions:
+  - { q: "Why do both sellers go down with their price, although they’re both harmed by it?", a: "Whatever the other one does, going down brings each of them more. So both do it, and both earn less than if they’d stayed up." }
+  - { q: "How often did people say “split” on the television show with a lot of money?", a: "In about 53 per cent of cases, so a little more than half." }
+  - { q: "Why does talking help, although it doesn’t change anything in the boxes?", a: "Most people want to keep their word, and the fear of being the only decent one gets smaller." }
+  - { q: "Which question shows whether it’s a real dilemma?", a: "What would I do if I knew for certain that the other one’s being decent? Only if I’d then grab all the more is it one." }
+recall:
+  - { prompt: "What does a prisoner’s dilemma look like in one sentence?", answer: "What’s best for each one alone is worse for both together." }
+  - { prompt: "Why do most people grab in a dilemma?", answer: "Out of fear of being the only one who doesn’t." }

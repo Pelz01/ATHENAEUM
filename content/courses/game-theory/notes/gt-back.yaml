@@ -1,0 +1,365 @@
+id: gt-back
+week: 1
+day: 2
+title: "I start over there"
+question: "How do I think ahead without getting lost in all the things that could happen?"
+why: "Yesterday, Ibrahim lost five games against a man who says that he can’t see far. Today, you’ll learn what Baba Load does instead. He begins at the end and comes back from there. It’s the oldest trick in this whole subject. With it, you can win a game with twenty-one seeds every time, somebody’s used it to solve draughts completely, and it can save you an awful lot of trouble with promises. And then you’ll see how the same trick takes perfectly clever people by the hand and leads them into nonsense."
+minutes: 25
+sources: [checkers-solved, chinook-w, tinsley-w, baba-sy-w, ayo-w, levitt-list-2011, palacios-volij-2009, mckelvey-palfrey-1992, johnson-2002, embrey-2018]
+parts:
+  - title: "Twenty-one seeds"
+    body: |
+      It’s half past seven, and the alley’s still cool. There’s harmattan dust on everything, as fine as flour. Junior’s put twenty-one melon seeds on the crate, in a long row.
+
+      “You can take one, two or three”, he says. “Then it’s my turn. Whoever takes the last one’s won.”
+
+      “And what do I get?”
+
+      “My respect”, says Junior. He’s nine.
+
+      Dayo takes three. It feels good to take a lot. Junior takes two. Dayo takes one, to slow things down. Junior takes three. And so on. They’re getting on nicely, and Dayo’s got a good feeling about it.
+
+      Then there are four seeds left, and it’s Dayo’s turn.
+
+      He’s about to reach out. He stops. If he takes one, there’ll be three left, and Junior will take all three of them. If he takes two, then two will be left. If he takes three, then there’ll be one.
+
+      *It doesn’t matter what he does.* He’s already lost. He only hadn’t noticed.
+
+      “Since when?”, asks Dayo.
+
+      Junior shrugs. “Since the beginning”, he says.
+
+      They play again. Dayo loses. He changes his plan, he takes a lot, he takes a little, he takes them from the other end of the row. He loses six times. Ese’s stopped folding cloth and is watching.
+
+      “Who taught you that?”, she asks.
+
+      Junior points with his chin to the almond tree. The old man’s sitting there with his eyes closed, as if it were nothing to do with him.
+
+      “He said that I shouldn’t look at the big heap”, says Junior. “**He said I should look at the last four.**”
+  - title: "Look at the last four"
+    body: |
+      Let’s do it the way he does it. Forget the twenty-one. Go to the very end.
+
+      If there are **four** seeds lying there and it’s your turn, then you’ve lost. We’ve just seen that. You take one, two or three, and the other one takes what’s left.
+
+      So four’s a bad place to be. You don’t want to be standing there. You want *him* to be standing there.
+
+      Now come back a little. What if there are five, six or seven there, and it’s your turn? Then that’s good! You take away just enough for four to be left. From five you take one, from six two, from seven three. And he’s in the hole.
+
+      And eight? If you take one, there are seven. That’s good for him. Two, six. Three, five. *Everything’s good for him.* So eight’s a bad place again.
+
+      Can you see it? **Four, eight, twelve, sixteen, twenty.** Those are the holes. Anybody whose turn it is there has lost, if the other one knows how it works.
+
+      And twenty-one? The first one takes *one single seed*. Then there are twenty. And from then on, he always does the same: if you take one, he takes three. If you take two, he takes two. If you take three, he takes one. Every round takes away exactly four.
+
+      Junior had politely let Dayo go first every time. Dayo could have won every single time! He only had to take one seed. *But one seed felt like nothing.*
+
+      You couldn’t have found that by looking at twenty-one seeds and thinking hard. There are far too many possibilities. But from the end, it’s only four small steps. **It’s the same road. It’s only that it’s much shorter from the other side.**
+  - title: "It’s got a name"
+    body: |
+      This way of thinking’s called **backward induction**. It’s an ugly word for something that grandmothers know. You go to the last moment, you ask what somebody would do *there*, and then you take that as given and go back by one step. And then another.
+
+      It works with everything where people take turns and can see what’s been done.
+
+      Take something ordinary. A friend says, “Lend me the money, and I’ll pay you back in March.” You’re looking at today. He’s nice, he needs it, and he means it.
+
+      Now go to March. It’s the 31st. What’s it like there? He’s got a bit of money in his hand for the first time in ages. There’s the rent, there’s the child’s school fees, and there’s you. What happens if he pays the other two and not you? They’d throw him out. And you? *You’d be a bit disappointed.*
+
+      You haven’t found out anything bad about him. He isn’t lying. He’s simply standing at a spot in March where you’re right at the end of the queue.
+
+      Now you can come back to today, and you can decide better. Perhaps you’ll say no. Or perhaps you’ll give it to him and call it a present in your own head, and then you can stay friends. Or else you change March: “Give me a hundred a week from now on. You won’t even notice.”
+
+      **Most disappointments were already lying there on the first day.** We only didn’t go and have a look at them, because it seemed unfriendly.
+
+      And it isn’t unfriendly at all. It’d have been friendlier to both of you.
+  - title: "The preacher who didn’t lose"
+    body: |
+      How far can you take that? Could you start from the end with real draughts too?
+
+      There’s a man you’ve got to meet first. He was called **Marion Tinsley**. He was a professor of mathematics in Florida, a lay preacher at his church, and he was the best draughts player who’s ever lived. I don’t say that lightly. From 1950 until his death in 1995, in *forty-five years*, he lost seven games.
+
+      Seven! There are people who lose seven before lunch.
+
+      In 1989, the computer scientist Jonathan Schaeffer began to build a program in Canada that was supposed to beat him. It was called Chinook. In 1992, they sat down opposite each other. They played thirty-nine games. Thirty-three of them were draws, Tinsley won four, and the program two. The preacher had won.
+
+      Two years later, they met again. Six games, six draws. Then Tinsley had to give up, because he was ill. A week later, it turned out that it was cancer. He died the following spring.
+
+      So Chinook was world champion. But it had never beaten him in a match, and Schaeffer knew that nobody would ever be able to say who’d have won.
+
+      What do you do in a case like that? He could have built a better program, and then another. But the man wasn’t there any more.
+
+      So he did something else. He stopped trying to play better. **He decided to find out what perfect play looks like, once and for all.** And for that, you can’t start at the beginning.
+
+      *You’ve got to start over there, next to Ibrahim’s knee.*
+  - title: "Five hundred billion billion"
+    body: |
+      Draughts on the small board has about five hundred billion billion possible positions. That’s a five with twenty zeros.
+
+      You can’t look at all of them from the front. But from the back, it begins small. First, take all positions with only *one* piece on the board. Who wins? That’s easy. Then all those with two. Then three. You write down for every one of them: won, lost, or drawn. And when you’ve got as far as ten pieces, you’ve got a gigantic list of endings.
+
+      And then you come from the other side, from the opening, and you look for a way into the list.
+
+      Dozens of computers worked on it, with breaks, for eighteen years. In 2007, it was there in a journal, under a title with three words: *Checkers is solved.*
+
+      And what was the answer? If both of them play without a mistake, then it’s **a draw.** Always. It’s been lying there in the rules since the very first day, just as it was lying in the twenty-one seeds that whoever begins wins.
+
+      I find that a bit moving. Tinsley’s thirty-nine and six games against the machine were nearly all draws. *He’d been playing practically perfectly.* He’d had it in his fingers, without a list.
+
+      (On the big board with a hundred squares that people like to play on in West Africa, it isn’t solved. And chess certainly isn’t. It may be that nobody’ll ever know. In the sixties, by the way, one of the strongest in the world on that board was Baba Sy, from Senegal.)
+
+      “So it’s always a draw”, says Ibrahim, when Ese reads it out to him.
+
+      “On the little board”, says Baba Load, with his eyes closed. “**If nobody makes a mistake.** I’ve been sitting here for fifty years, and I’ve never met him.”
+  - title: "Seeds on both sides"
+    body: |
+      Underneath his crate, Baba Load’s got a second board. It’s carved out of a dark piece of wood, with two rows of six holes. **Ayò.** The Yoruba have been playing it for ever so long, and under other names, people play games like it across half of Africa.
+
+      There are forty-eight seeds, four in each hole. You take all the seeds out of one of your holes and sow them round, one by one. If the last one falls in the right place, you can capture.
+
+      It looks like a game for children, until you’ve watched two old men at it. They don’t say anything. They take up the seeds without counting them, *because their fingers know how many there are.* And now and again, one of them makes a move that looks perfectly harmless, and the other one says quietly, “Ah.”
+
+      That “ah” is backward thinking. He’s seen something that’ll happen in five moves’ time, and it’s all over already.
+
+      Dayo’s grandmother used to play it with him. He remembers that he always took the hole that brought in the most straight away. He’d grab three seeds and be delighted. And she’d say, “Eat, eat”, and a little later she’d clear away the whole board.
+
+      *The biggest capture’s very often the bait.* You know that one from life as well. There’s the job with the high starting salary in a firm that everybody leaves after a year. There’s the loan with nothing to pay for the first three months.
+
+      There’s a question that you can put up against it. It’s short, and you can ask it with your hand already reaching out: **and what does it look like afterwards, when it’s his turn?**
+  - title: "Ese and the lift home"
+    body: |
+      You can also use it to make something *happen*.
+
+      Ese wants to go to her cousin’s birthday in Abeokuta on Saturday. Her brother’s got a car. If she asks him, “Will you drive me on Saturday?”, then he’ll say, “Let me see.” She knows that. On Saturday morning, he’ll be lying in bed, and it’ll be nice and warm there.
+
+      So she starts on Saturday morning. What’s in front of his eyes then? Bed, or two hours on the road with his sister. Bed’s going to win.
+
+      *What would have to be different on Saturday morning?*
+
+      There’d have to be something in Abeokuta that he wants. She thinks. There’s Tunde, whom he hasn’t seen for a year and who’s got his old amplifier.
+
+      She doesn’t ring her brother. She rings Tunde. “Are you there on Saturday? He’s talking about the amplifier the whole time.” Five minutes later, her brother’s phone rings.
+
+      On Friday evening, he comes into the room. “Listen”, he says, “I’ve got to go to Abeokuta tomorrow. Do you want to come along?”
+
+      “*Oh*”, says Ese. “Let me see.”
+
+      That’s what it looks like when you lay it out from the back. You don’t push at the front, where he’s saying no. You go to the spot where the decision’s going to fall, and you put something down there.
+
+      Is that sly? A bit. He’s pleased, Tunde’s pleased, and she gets to go to her cousin’s. Nobody was told anything that wasn’t true. But notice how close it is to the other thing. If she’d *invented* the amplifier, it’d be the same move, and she’d be a cheat. **The method doesn’t know the difference. She’s got to know it.**
+  - title: "The pot that grows"
+    body: |
+      So far, it’s looking wonderful. Start at the end, come back, win. Now I’d like to show you how it goes wrong.
+
+      Dayo and Ibrahim are playing a new game. Ese’s thought it up, or at least she thinks she has. There’s a pot with money in it. In the first round, there’s 400 naira in there for whoever takes it, and 100 for the other one. Whoever’s turn it is can say, “**Take**”, and then it’s over. Or he can say, “**Go on**”, and then the pot doubles and it’s the other one’s turn.
+
+      So in round two: 800 for the one who takes it, and 200 for the other. In round three, 1,600 and 400. There are six rounds. In the sixth, it’s 12,800 and 3,200. If nobody’s taken it even then, it gets doubled once more, and the one who didn’t say “go on” last gets the big part.
+
+      It pays to keep going! If both of them just keep saying “go on”, they’ll both be rich compared with the first round.
+
+      Now think backwards. What does Ibrahim do in round six? He takes it. If he doesn’t, then the big part goes to Dayo.
+
+      Dayo knows that. So what does he do in round five? He takes it, before Ibrahim does in round six.
+
+      Ibrahim knows *that*. So he’ll take it in round four…
+
+      And so it runs back, step by step, until the first round. And the logic says: **Dayo’s got to say “take” straight away.** He gets 400, Ibrahim gets 100, and thousands are left lying there.
+
+      “But that’s stupid!”, says Dayo.
+
+      “It’s *right*”, says Ibrahim, and he sounds unhappy.
+
+      *They look at the pot. They look at each other.* It’s the cleverest stupidity that they’ve ever seen.
+  - title: "The centipede"
+    body: |
+      This game’s got a name in the books. It’s called the **centipede**, because it’s drawn with a hundred little legs. Two researchers, Richard McKelvey and Thomas Palfrey, had people play it with real money in 1992.
+
+      Almost nobody took it in the first round. Most of them went on for a few rounds, until it got too exciting for one of them, and then he took it. So both got more than the perfectly logical ones would have done.
+
+      Then somebody had an idea. Perhaps they simply can’t think backwards! Let’s take people who do nothing else. **Chess players.**
+
+      In 2009, two researchers reported that of the chess players, 69 per cent took it straight away. And among the *grandmasters*, it was every single one. There you are! Whoever can think takes the 400.
+
+      But then others did it as well, Steven Levitt, John List and Sally Sadoff, also with top chess players. And there, hardly any of them took it straight away. And plenty of the same players were perfectly able to think backwards in another game, one in which it only comes down to calculating. So they *could*. It looks as though they didn’t *want to*.
+
+      Two studies, both good, and they come out as opposites. Stamp for the question of what masters do: **open.** And the other bit, that ordinary people don’t stop straight away, **holds.**
+
+      What I like about it’s the question that’s behind it. Suppose you’re a grandmaster, and you’re sitting opposite another one. You *know* that he can think it through to the end. Are you going to take the 400? Or do you say, “Go on”, and look him in the eye?
+
+      **And if he says “go on” too, then who was the clever one?**
+  - title: "Where the thread breaks"
+    body: |
+      Why do people get further than the logic does? There are three reasons, and they’re all useful.
+
+      **First: the chain’s only as strong as its thinnest link.** The logic says: he knows that I know that he knows that I’ll take it in round six. But what if he *isn’t* quite sure? If there’s only a small chance that he’s somebody who just keeps saying “go on”, then it’s already worth my waiting for a round or two. And he thinks the same about me. A little bit of doubt’s enough, and the whole chain comes undone. *Doubt makes both of them richer.*
+
+      **Second: people don’t even look there.** Eric Johnson and some colleagues had people bargain on a screen over several rounds, and the sums for the later rounds were hidden. You had to click to see them. So the researchers could watch where people looked. And plenty of them never opened the last round at all. They were busy with what was in front of them. It isn’t that they came back from the end too slowly. *They’d never been there.*
+
+      **Third: they want something other than 400 naira.** Dayo doesn’t want to be somebody who says “take” in the first round. You remember the fourth question.
+
+      So backward thinking’s a torch. It shows you what’s lying over there. But it doesn’t tell you whether the other one’s got a torch as well, or what he likes.
+    table:
+      columns: ["Use it when…", "Be careful when…"]
+      rows:
+        - ["There are few steps and everybody can see everything", "There are lots of steps, and somebody’ll surely trip"]
+        - ["The last moment’s really fixed", "Nobody knows when it’s over"]
+        - ["It only comes down to the calculation", "It comes down to whether you trust one another"]
+        - ["You want to know where the holes are", "You want to know what sort of a person he is"]
+  - title: "The last day poisons the first"
+    body: |
+      There’s one thing about the centipede that you can use straight away. Look at how it gets broken: *from the end.* It’s because everybody knows when the last round is.
+
+      You’ll know this. Somebody’s handed in his notice, and there are two weeks left. All at once, he turns up late. A tenant’s moving out next month, and the flower pots stay unwatered. A politician’s in his last term. A team’s been told that they’ll be split up in June, and by April, nobody’s helping anybody with anything.
+
+      They haven’t turned into bad people. *There’s only nothing coming after it any more.* And the closer the end gets, the further it reaches back.
+
+      People have looked into that with repeated games. If they know that there are exactly so many rounds, they usually work together well at the beginning, and towards the end it falls to pieces. And if they do the whole thing several times, then it begins to fall to pieces a bit earlier each time. They learn to see the end coming.
+
+      So what can you do about it? There are two things.
+
+      You can *hide* the end. Good partners don’t say, “We’ll work together until June.” They say, “We’ll see how it goes.” It isn’t vague. It’s clever. As long as nobody knows which round’s the last one, then there isn’t a round in which it pays to grab.
+
+      Or you can *put something after it*. There’s the reference that you’ll only get at the end. There’s the deposit. There’s the party on the last day at which everybody’ll be there. There’s the old boss whom you’ll be seeing at church for the next twenty years.
+
+      **Never let something just stop.** Put a small piece of future behind it.
+  - title: "Mama Ese’s rent"
+    body: |
+      At lunchtime, Mama Ese’s sitting behind the stall with a piece of paper, and it’s the piece of paper that she only gets out when nobody’s looking.
+
+      It’s the rent. Every January, she pays the council for the whole year. She’s done it for nineteen years. It’s got a stamp on it, and every year there’s a line at the bottom in small print that she’s never read because it’s always the same one.
+
+      Ese reads it. She’s that sort of person.
+
+      “*The council may let the land under new terms at the end of the current period*”, she reads. She turns the sheet over. “When’s the end of the current period?”
+
+      “It’s always gone on.”
+
+      “Mama. When does it *end*?”
+
+      They look for the spot. It takes a while. It’s on the back, in a typeface that’s made for people with good eyes.
+
+      It’s the end of this month. *In three weeks.*
+
+      For nineteen years, it had been a game without a last round. Nobody’d thought about it. People put up shelves that are meant to last. Alhaji Rauf had a proper floor put down. You lend each other scissors, you keep an eye on the other one’s stall when he’s praying, and you quarrel just enough for it to be bearable. *Everybody’d behaved as though there’d always be a tomorrow.*
+
+      And somebody’d read the back. Somebody had gone to the end and looked at what it’s like there, and then he’d come back from it, step by step, until he was standing in the alley one morning with a red light.
+
+      Ese thinks of the chalk crosses. “He didn’t come to have a look around”, she says slowly. “**He came from the other side.**”
+  - title: "What does he need on the last day?"
+    body: |
+      So they do what you do in a case like that. They sit down on the crates, all three of them, and start at the end. They don’t know his name yet, by the way. I’ll tell you: it’s Coker.
+
+      “It’s the last day of the month”, says Ese. “The paper runs out. What happens on the day after?”
+
+      “Somebody gets the land”, says Ibrahim.
+
+      “And who decides that?”
+
+      “The council.”
+
+      “And what does the council want?”
+
+      Nobody says anything for a moment. That’s a good sign. It means that they’ve got to a spot where they know nothing.
+
+      “Money”, says Dayo.
+
+      “And quiet”, says Ese. “They want nobody to shout.” She writes it down. “So if he comes along with money *and* with quiet, then he gets it.”
+
+      “How do you get quiet from sixty-three people?”
+
+      And Ibrahim gives the answer, because he’s been thinking about seeds all day. “You don’t do it on the last day”, he says. “On the last day, there are sixty-three of them, and they’re furious. You do it *before*. One after the other, so that there are only four left at the end.” He looks at his hands. “**And it doesn’t matter what the four do then.**”
+
+      It’s very hot. Somewhere, somebody’s bargaining for tomatoes.
+
+      It’s only a guess. They don’t know whether it’s true. But notice how different it feels compared with yesterday. Yesterday, it was a man who said good morning. Now they know *what they’d have to see* if they were right. If he’s clever, then he won’t come with a bulldozer. He’ll come with envelopes, and he’ll come to one person at a time.
+
+      *You don’t look into the future to know it. You do it in order to recognise it when it comes round the corner.*
+  - title: "And when you can’t see the end?"
+    body: |
+      Maybe you’re thinking: that’s all very well with seeds. But my life hasn’t got a last row.
+
+      You’re right. With big things, nobody can see the end. What’ll I be at fifty? Nobody can work that out backwards, and people who try to often make themselves unhappy.
+
+      But you can nearly always do a small piece. You only need to find a *fixed point*, something that’s surely going to come. There’s an exam on the 14th. There’s the day on which the money runs out. There’s the moment when your mother asks, “And?”
+
+      Put yourself there, and look back. What would you have had to do in the week before? And in the week before that? You’ll find that it usually isn’t the big thing that’s tight. It’s some stupid form that needs a stamp, and the office is only open on Tuesdays.
+
+      There’s a cheerful version of it too. Imagine that it’s a year from now and it’s *gone wrong*. It’s over, everybody’s disappointed. And now tell somebody what the reason was. It’s strange how quickly you can think of it. In our heads, we’ve usually known about the weak spot for a long time. We only weren’t asked from that side.
+
+      And then the last thing. Backward thinking shows you which moves are bad. It hardly ever tells you what you *want*. Baba Load can see the end of every game. And he still sits down at the crate every morning.
+
+      “Why do you still play if you know that you’ll win?”, Ibrahim asks him that evening.
+
+      The old man looks at him as if he’d asked why anybody has breakfast.
+
+      “**I don’t play because of the end**”, he says. “*I only start there.*”
+  - title: "What we’ve got so far"
+    body: |
+      Let’s put the seeds back in their bag.
+
+      If people take turns and can see what’s been done, then don’t start at the front. Go to the last moment, ask what somebody would do there, and come back step by step. The holes were at four, eight, twelve, sixteen and twenty, and one single seed would’ve been enough.
+
+      That’s how draughts was solved on the small board: with two perfect players, it’s a draw. Hardly anybody was ever closer to that than a preacher from Florida.
+
+      The method’s got its limits. In the centipede, it tells clever people to grab in the first round and to leave the money lying. Real people usually go further, because they’ve got doubts about the other one, because they don’t look at the end at all, or because they don’t want to be somebody who grabs.
+
+      A fixed last round reaches back and spoils what comes before it. So hide the end, or put some future behind it.
+
+      And for everyday life, there’s one question: **what does it look like when it’s his turn?**
+
+      *What game am I in, and who else is playing?* Today, we’ve added something to it: **and when does it end?** Mama Ese had been standing in the same game for nineteen years and hadn’t known that it’s got a back page. Have a look at what’s written on the back of yours. It’s nearly always there. It’s just in small print.
+  - title: "Something for the road"
+    body: |
+      Junior’s come by once more before closing time. He’s put out the twenty-one seeds.
+
+      Dayo cracks his fingers. He looks at the row for a long time. Then he bends forward and takes **one**.
+
+      Junior looks at the twenty seeds. He looks at Dayo. He takes two. Dayo takes two. Junior takes one. Dayo takes three. It goes very quickly, and neither of them says a word.
+
+      Four seeds are left, and it’s Junior’s turn.
+
+      He looks at them for a while, with his head on one side. Then he grins, and there’s a tooth missing at the front. “You asked Baba”, he says.
+
+      “I *thought about it*”, says Dayo with dignity.
+
+      “All day?”
+
+      “All day.”
+
+      Junior nods, as one professional to another. He shakes Dayo’s hand. Then he sweeps up the seeds and puts them in his pocket. He’s already on his way when he turns round again.
+
+      “The man with the light was at our place”, he says. “Yesterday evening. He gave Mama an umbrella.”
+
+      “An umbrella? What for?”
+
+      “*Just like that.* He said that it’s going to rain.”
+
+      “It’s December.”
+
+      “That’s what Mama said too.” Junior shrugs. “He asked how many we are. And then he asked who Mama talks to the most.”
+
+      Dayo’s smile goes away slowly.
+
+      Behind him, somebody’s calling out loudly. It’s Alhaji Rauf. He’s standing in front of his stall, and he’s hanging up a big piece of cardboard, where it can be seen from everywhere. *It’s about the blue cloth with the white birds.*
+
+      It says: **5,500**.
+
+      On the other side of the alley, it’s been 6,000 since Easter. Mama Ese’s put down her scissors. She’s put them down very, very slowly.
+plain:
+  - "When people take turns, start at the end and come back step by step. From there, it’s often quite simple."
+  - "Small draughts has been solved like that: with perfect play, it’s always a draw."
+  - "In the centipede, the same logic tells clever people to grab straight away. Most people go on and get more."
+  - "A last round that everybody knows about spoils the rounds before it. It helps to leave the end open or to put some future behind it."
+  - "Many disappointments were there on the first day. Nobody had gone to have a look."
+terms:
+  - { term: "Backward induction", meaning: "Starting with the last move of a game and working out from there, step by step, what’s sensible now." }
+  - { term: "Centipede game", meaning: "Two people take turns to stop or to go on while the pot grows. Logic says to stop at once, and people usually don’t." }
+  - { term: "Solved game", meaning: "A game for which somebody’s proved how it ends if nobody makes a mistake." }
+  - { term: "Last-round effect", meaning: "Cooperation falls apart because everybody knows when it’s over." }
+questions:
+  - { q: "Why does whoever begins win with twenty-one seeds?", a: "He takes one, and twenty are left. After that, he always takes enough for each round to remove four, until the other one’s faced with four." }
+  - { q: "What came out when draughts on the small board was solved?", a: "If both play without a mistake, the game’s always a draw." }
+  - { q: "Why don’t people stop straight away in the centipede?", a: "They aren’t sure that the other one will grab, many don’t look at the end, and some don’t want to be people who grab." }
+  - { q: "How can you stop an approaching end from ruining things?", a: "Don’t fix when it’s over, or put something behind it that still matters, such as a deposit, a reference or meeting again." }
+recall:
+  - { prompt: "Where does Baba Load start?", answer: "At the end. Then he comes back." }
+  - { prompt: "Which numbers of seeds are the holes if you may take one to three?", answer: "Four, eight, twelve, sixteen and twenty." }

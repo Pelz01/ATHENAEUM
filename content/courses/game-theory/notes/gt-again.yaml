@@ -1,0 +1,313 @@
+id: gt-again
+week: 3
+day: 1
+title: "Five thousand"
+question: "What changes if we’re going to meet again tomorrow?"
+why: "There’s a smudge on a price sign, and it could cost them everything. The third week begins with the most important idea in this whole course: most games in life aren’t played once. They’re played again tomorrow with the same people. Today, we’ll take the most famous tournament in game theory apart properly, screw by screw. You’ll hear why such a simple rule won, how you can beat it, what a single mistake can do to two honest people, and how soldiers in the trenches stopped shooting without anybody ever having said a word."
+minutes: 24
+sources: [axelrod-book, evolution-cooperation-w, pd-w, tit-for-tat-w, rapoport-w, nowak-sigmund-1992, nowak-sigmund-1993, fudenberg-2012, press-dyson-2012, hilbe-2013, dalbo-frechette-2018, embrey-2018, live-and-let-live-w, christmas-truce-w]
+parts:
+  - title: "Six o’clock in the morning"
+    body: |
+      It’s Christmas Eve. Alhaji Rauf’s standing in front of the sign with his prayer beads, and he’s stopped praying.
+
+      **5,000.**
+
+      They’d shaken hands on 5,900. It was eight hours ago.
+
+      He looks at his own sign. 5,900. He looks at hers. He takes off his glasses and wipes them, and he puts them on again. It’s still there.
+
+      You can see what’s going on behind his forehead. It’s the best day of the year. Everybody’s going to be coming past here. They’ll see two signs, four steps apart. *She’s waited until the very last evening. She lent me her scissors. She drank my tea.*
+
+      He goes in. He gets the pot of paint.
+
+      He doesn’t know that there was a wind. He doesn’t know about the corner of the blue cloth. He could ask! It’d be four steps. But look at how it feels from the inside. If she really did it, then asking’s humiliating. “Excuse me, are you cheating me?” And what’s she going to say? “Oh no, that was the wind.”
+
+      The brush is in the paint. He’s thinking about **4,900.**
+
+      And now put yourself on the other side of the alley, an hour later. Mama Ese comes along. She sees 4,900. *She doesn’t know anything about her own sign.* She only sees that he’s broken his word on the first morning. She’d go and get her paint.
+
+      At noon, they’d be back at 4,100. And neither of them would have done anything wrong.
+
+      **Let’s leave him standing there for a while with his brush.** We’ve got to fetch something first.
+  - title: "The shadow of tomorrow"
+    body: |
+      In the first week, we had the two cloth stalls in a prisoner’s dilemma. Whatever she does, it’s better for me to go lower. It was all perfectly logical.
+
+      But there was one sentence that we’d skipped over. It was worked out for *one single day*.
+
+      On paper, there aren’t two strangers in two cells there. There are two people who’ve been seeing each other every morning for nineteen years, and who’ll be seeing each other tomorrow. That’s a different game. If I go lower today, then I’ll make a good profit today. And from tomorrow on, I’ll be paying for it.
+
+      So now there are two numbers on the scales. *What does it bring me today?* And: *what’ll it cost me, every single day from now on?* If there are enough days, then the second one’s heavier, without anybody having to be noble.
+
+      Axelrod had a lovely name for it: the **shadow of the future**. The longer it is, the better people behave.
+
+      You know that feeling. You’re politer to the neighbour than to the man in the traffic jam. You tip better in your local than in an airport. You tell the truth to somebody whom you’ll still be seeing in ten years’ time, at least most of the time.
+
+      It isn’t that you’re a better person with your neighbour. **The neighbour’s got a longer shadow.**
+
+      And now you can see straight away what Mr Coker had really been attacking. He hadn’t made anybody greedier. He’d told sixty-three people: *it’ll all be over on the 31st.* He’d cut off the shadow.
+  - title: "The last day"
+    body: |
+      There’s a catch in it, and with Baba Load in your head, you’ll have noticed it already.
+
+      What if they know exactly *when* the last day is? On the last day, there’s no tomorrow. So both of them will cheat there. But if it’s certain that it’ll be cheated on then anyway, then there’s nothing left to lose on the day before. And so on, backwards, until the first morning. On paper, working together’s impossible if it lasts for a hundred days, and it’s possible if it *never* ends.
+
+      Is that right, with real people?
+
+      Partly. In 2018, Pedro Dal Bó and Guillaume Fréchette gathered together everything that had been done on it in laboratories. If people knew that it would probably go on, then more of them worked together. And they did so most of all when there was a lot to be gained by it *and* when it would probably last for a long time. So the shadow works. That part **holds**.
+
+      And with a fixed end? In another collection, with a good many experiments in it, people worked together for quite a long time even so, and then it fell apart shortly before the end. When they played the whole thing again and again, it began to fall apart a little earlier each time, *but very, very slowly*. They were learning Baba Load. Only, they’d have needed half a lifetime for it.
+
+      So here’s a tip that you can use straight away: **don’t ever talk about the last day if you don’t need to.** Somebody who tells his colleagues in January that he’s leaving in December will be having a strange year. It isn’t malice. They’ve only been made to think about the end.
+  - title: "Fourteen letters"
+    body: |
+      In *Evolutionary psychology*, you got the short version. Here’s the long one now.
+
+      In 1980, the political scientist Robert Axelrod was asking himself exactly what we’re asking here: if two people keep meeting, *how should you behave?* You can’t work it out. It depends on what the other one does. So he had an idea that nobody had had before. He asked people who know about such things to send him a computer program each. Then he let them all play against each other, two at a time, two hundred rounds each. In each round, you could be decent or cheat.
+
+      If both are decent, each gets 3 points. If both cheat, 1 each. If one cheats and the other doesn’t, then the cheat gets 5 and the other one gets nothing.
+
+      There were fourteen of them, and he threw in one more that just tossed a coin. There were sophisticated ones there, by professors of economics and mathematicians. There were some that tested the other one a little to see whether he’d put up with it. There was one that was decent the whole time and then tried to get out of it now and again, *very occasionally*, with a sudden little cheat.
+
+      The shortest came from **Anatol Rapoport**. He was born in Russia, had trained as a concert pianist, and had become a mathematician. He spent half his life working against war. His program consisted of four lines.
+
+      *Be decent the first time. After that, do what the other one did last time.*
+
+      It won.
+  - title: "Why it won"
+    body: |
+      Axelrod looked closely at that afterwards. It surprised him so much that he wanted to know whether it was a coincidence. So he published the results, all of them, and invited people a second time. Now there were more than sixty from six countries. *Everybody knew what they had to beat.* It won again.
+
+      He found four things that the good ones had in common. I’d like to go through them slowly, because there’s one of them that everybody forgets.
+
+      **They were nice.** They never cheated *first*. In the first tournament, the eight best were all nice ones, and then there was a gap. And none of the nice ones came below it.
+
+      **They could be provoked.** If you cheated them, then you noticed it straight away. The ones that put up with everything got plundered.
+
+      **They forgave.** If the other one stopped, then it was over. Nobody was still paying for what he’d done in round seven.
+
+      **They were clear.** You understood after three rounds who you were dealing with.
+
+      And now the fifth one, the one that gets left out: **they weren’t envious.** Tit for tat never beat anybody, not once! It *can’t*. It never cheats first, so at best it’s level. The others won some of their matches, and then they got bogged down with the next one.
+
+      *It didn’t try to get more than the other one. It only tried to get a lot.*
+
+      I find that hard to do. We’re always looking across to see whether he’s got more. But in a game in which both of you can win, that’s the surest way to lose. **Ask, “How much have I got?” and not, “Who’s ahead?”**
+  - title: "The wind"
+    body: |
+      So why not simply do it like that, for the rest of your life?
+
+      Because there’s a wind. In Axelrod’s computer, nobody ever pressed the wrong key. If somebody cheated, then he’d *wanted* to.
+
+      In real life, a letter gets lost. Somebody’s in a bad mood because his tooth hurts. Somebody says something, and it sounds different from how he’d meant it. A corner of a cloth brushes over a nine.
+
+      And look at what happens to two people who are both playing tit for tat. Both of them are honest. There’s one single mistake. I think that you’ve cheated. So I hit back, once, as is right and proper. You haven’t a clue what that’s about. You only see that I’ve cheated, and you hit back once, as is right and proper. So *now* I’ve got a real reason…
+
+      They’ll still be doing it in a hundred years’ time. Each of them’s only ever *answering*. Each of them can swear in front of any court that he didn’t start it. And **both of them are telling the truth.**
+
+      It’s called the **death spiral**. And if you think about it, half the great feuds of the world sound like that: between villages, between brothers, between states. “We only defended ourselves.” I believe them, by the way. I believe all of them.
+
+      That’s the great weakness of that wonderful rule. It’s perfect in a world without any mistakes. *In ours, an eye for an eye needs only one single bit of dust.*
+  - title: "Three repairs"
+    body: |
+      People have been tinkering with it ever since. There are three repairs that you should know.
+
+      **Be a bit more generous.** In 1992, Martin Nowak and Karl Sigmund had lots of rules compete in the computer, with mistakes in it. Tit for tat cleared away the cheats. But it didn’t win in the end. What took its place was a softer version: it answers decency with decency always, and it lets cheating go *now and again*, about one time in three. That’s enough to break the spiral. You don’t know when it’ll happen. So nobody can rely on it either.
+
+      **Wait for the second time.** It’s called tit for two tats. If it happens once, then it was the wind. If it happens twice in a row, it’s him.
+
+      **Look at whether it’s going well for you.** A year later, the same two found a rule that did even better under certain conditions: *win-stay, lose-shift*. If things are going well, go on as before. If things are going badly, do the opposite. It repairs mistakes quickly. But it gets exploited by somebody who cheats all the time.
+
+      And what do real people do if there’s noise? Drew Fudenberg and two colleagues looked at that in 2012. Those who earned the most were **lenient**, so they didn’t hit back at the first slap, and **forgiving**, so they came back after a while. *In a world with mistakes, it paid to be slow to anger.*
+    table:
+      columns: ["The rule", "What’s good about it", "What’s bad about it"]
+      rows:
+        - ["Tit for tat", "Clear, can’t be plundered", "One mistake, and it’s war"]
+        - ["Generous tit for tat", "Mistakes die out", "Gets cheated a little"]
+        - ["Tit for two tats", "The first slip’s free", "Somebody can take advantage of that"]
+        - ["Win-stay, lose-shift", "Mends itself quickly", "Helpless against a real cheat"]
+  - title: "How to beat it"
+    body: |
+      I’d promised you that there are ways of beating it. There are two, and both of them tell you something.
+
+      **The first one’s a gang.** In 2004, they held the tournament again, for the twentieth anniversary. A team from Southampton sent in not one program but sixty. They had a secret handshake: a certain pattern in the first few moves. When two of them recognised each other, then one of them *sacrificed* himself. He let himself be plundered by the other one the whole time. And they messed up everybody else’s score. In the end, their best ones were right at the top. Their others were right at the bottom.
+
+      It isn’t cheating, strictly speaking. It’s only a different game. They weren’t sixty players, they were *one*, with sixty hands. You should think of that when somebody’s extraordinarily successful and there are a surprising number of people lying around him who’ve done astonishingly badly.
+
+      **The second one came as a real shock.** In 2012, William Press and the physicist Freeman Dyson found rules that nobody’d seen in thirty years. With them, you can *extort* the other one. You’re decent just often enough for it to be worth his while to be decent as well. But whatever he does, you’ll always be getting a bigger share of it. And the more he tries to improve his own lot, the more he improves yours.
+
+      It’s like a boss who’s just friendly enough for you not to leave.
+
+      But then others went on working it out. In a big group over a longer time, the extortioners don’t last. When *two of them* meet, neither of them gets anything. **They need somebody who’ll give in. Among themselves, they starve.**
+  - title: "The quiet war"
+    body: |
+      Axelrod was looking for an example from real life, and he found one in the last place where you’d look for it.
+
+      In the First World War, the soldiers were lying opposite each other in the trenches, often for weeks on end, the same men opposite the same men. Their orders were quite clear: kill them.
+
+      And in many quiet sections of the front, something strange happened. Nobody was shooting at breakfast time. If they were bringing up food in the evening, then the others let them. The artillery fired *every day at the same time at the same spot*, and everybody knew it, and nobody was standing there. They had to fire, otherwise there’d have been trouble. But they shot so regularly that it was practically a greeting.
+
+      It was called **live and let live**. Nobody’d agreed on it. They couldn’t talk to each other, and it was forbidden. It had crept in. One side hadn’t shot one morning, and then the other one hadn’t either. And if one of them did break it, two or three shells came back. And then it was quiet again.
+
+      *That’s tit for tat, in the mud, with rifles in their hands.*
+
+      The generals hated it. And do you know how they broke it? They didn’t make any speeches. They had the units moved around more often, so that nobody knew his opposite number any more. And they ordered raids at night, with prisoners to be brought back as proof. You can’t fake a prisoner.
+
+      They’d understood the theory before there was one. *If you want people to harm each other, then take tomorrow away from them.* **And see to it that there’s always somebody new lying over there.**
+  - title: "Football at Christmas"
+    body: |
+      It’s Christmas Eve, so there’s got to be room for this.
+
+      On the 24th of December 1914, in Flanders, the Germans put candles on the edge of their trenches. Then they sang. On the other side, they listened, and then they sang something back.
+
+      In the morning, somebody got up. You’ve got to imagine that. He climbed out, without a rifle, into a strip of land where anybody who put his head up had been dead for weeks. And nobody shot. Then somebody climbed out on the other side.
+
+      They met in the middle. They swapped tobacco and buttons and sausages. They buried their dead together. In some places, they kicked a ball about. It’s been called a football match, but it was probably more of a scramble. In some sections, it lasted until New Year. In others, they went on shooting the whole time. You shouldn’t make it prettier than it was.
+
+      A year later, there was hardly anything like it. The commanders had made sure of that, and by then, there’d been gas, and too many dead.
+
+      I think what touches people about that story isn’t that they were good. It’s that it was *so close*. They were the same men on the 23rd and on the 25th. Nobody’d changed his mind about anything.
+
+      **There was only somebody who got up first. And somebody who didn’t shoot.** You need both, and the second one’s nearly as brave as the first. He’d got a finger on the trigger, and he wasn’t sure.
+
+      And with that, we’ll go back to the alley. There’s a man standing there with a brush.
+  - title: "Four steps"
+    body: |
+      The sun’s coming up. Alhaji Rauf’s got the brush in his hand, and there’s a drop hanging from it.
+
+      He’s thinking about nineteen years. It’s strange, what comes into your head. In nineteen years, she’s given him the wrong change once. It was too *much*. She came running after him.
+
+      Then he does something that he himself will find hard to explain later. He puts the brush back into the pot.
+
+      He goes across the alley. Four steps. He looks at the sign close to. And *close to*, you can see it: the paint at the bottom of the second number isn’t painted. It’s been wiped. There’s a thread stuck to it. It’s blue.
+
+      He looks up. Above his head, there are small white birds, fluttering in the morning wind.
+
+      He stands there for a while. He’s got his hand over his eyes.
+
+      When Mama Ese comes, he’s sitting in front of *her* stall, on her crate. He’s got a little pot of paint and his finest brush, and he’s just finished the nine. It’s a beautiful nine. It’s better than hers was.
+
+      “What are you doing there?”, asks Mama Ese.
+
+      “You should let things *dry* properly, Madam”, he says.
+
+      She doesn’t understand it until Dayo takes her round to the other side and shows her the blue thread. Then she goes very quiet.
+
+      “You could’ve…”, she says.
+
+      “Yes”, says Alhaji Rauf. “I’d already mixed it.”
+
+      It was four steps. **They’re the most important four steps in the whole history of this market, and nobody saw them except for you and me.**
+  - title: "What he did right"
+    body: |
+      Let’s look at what he actually did, because you can use it on Monday.
+
+      **He didn’t ask, “What did she do?” first. He asked, “How sure am I?”** Somebody’d been decent for nineteen years. And now there’s one bad number. What’s more likely: that she’s turned into a different person overnight, or that there’s something wrong with the number? You know that question. It’s Bayes, from *Statistical thinking*. *The longer somebody’s been good to you, the more likely it is that the bad thing’s a mistake.*
+
+      **He went to have a look from close up.** From four steps away, it was betrayal. From one step away, it was a thread. An amazing number of insults have got a blue thread on them.
+
+      **He didn’t hit back while he was angry.** He let the brush drip. A rule like tit for tat works just as well if you wait for an hour. In fact, it works better.
+
+      **And he put it right, without making a story of it.** He painted the nine.
+
+      Is he naive, then? No. If it had really been a five, freshly painted and with a smile behind it, then he’d have had to answer. That’s the other half. Somebody who *never* hits back isn’t kind. He’s an invitation. And that isn’t good for the other one either.
+
+      So here’s the whole thing in one sentence, and I think that you could put it up over your desk. **Start off kind. Don’t put up with everything. Ask before you hit back. And when it’s over, let it be over.**
+  - title: "The tape recorder in your head"
+    body: |
+      There’s a small thing that I’d like to give you for quarrels that have been going on for a long time.
+
+      Each of two quarrelling people has got a tape in his head. And both tapes are right. They only *start at a different place*.
+
+      His begins with “First you forgot my birthday”. Hers begins with “First you didn’t come home for two evenings”. His starts before that, with something that she said in the spring. You can go on rewinding for ever. There isn’t any beginning there. There’s only a place at which each of them pressed “Record”.
+
+      That’s why “Who started it?” is such a hopeless question. It *sounds* like justice. But in a spiral, there isn’t an answer to it. There are only two honest people with two tapes.
+
+      The good rules never ask that, by the way. Have a look: not one of them remembers who started it. Tit for tat only knows the last move. It hasn’t got any memory for grudges. That’s why it can stop.
+
+      So if you’re stuck in something like that, and you’d like to get out, then you need one move that doesn’t *fit* the tape. One that isn’t an answer. You do something decent, although it isn’t your turn. And you say so, out loud: “I’m stopping now. It isn’t because you’re right. It’s because I’d like it to be over.”
+
+      Perhaps he won’t join in. Then you’ve lost one round. Out of how many?
+
+      *Somebody’s got to get up out of the trench first.* **It costs more than it ought to. And it’s cheaper than the next ten years.**
+  - title: "What’s it worth?"
+    body: |
+      Here are the stamps for today.
+
+      That people work together more when it’s going to go on, and when there’s a lot in it for both: **holds.** It’s among the best-tested things in this subject.
+
+      That tit for tat’s *the* best rule: **gone**, in that form. It won two tournaments, and you’ve got to know who was taking part. In different company, and with a bit of wind, others win. It’s a good rule of thumb. It isn’t a law of nature, and Axelrod never said that it was.
+
+      That it pays to be slow to hit back where there are mistakes: **probably holds.** It comes out in the computer, and it also did in the laboratory.
+
+      That the soldiers in the trenches had been playing it: **as a story, it fits very well.** But it’s looking back at something, and it’s not an experiment. Some historians say that it explains only part of it. People were tired, and it was cold, and they weren’t murderers.
+
+      And there’s something that I’d like to add. All this is about *two*. Two people who know each other, who can see each other, and who’ve got a tomorrow. With seventy, you can’t hit back at one without hitting the other sixty-eight. And with seven thousand, nobody knows anybody any more. *Then you need something else.* You had the beginnings of that in *Social psychology*, with the rules for the lake, and we’ll be building one ourselves on Friday.
+
+      But most of what makes you happy or unhappy is between two people. **And for that, four lines will take you quite a long way.**
+  - title: "What we’ve got so far"
+    body: |
+      If you’re going to meet again, it’s a different game. The future casts a shadow, and under it, decency pays.
+
+      If everybody knows when it’s over, the shadow gets shorter. So don’t talk about the last day if you don’t have to.
+
+      Axelrod’s tournament was won by the simplest rule: be nice, answer back, forgive, be clear, *and don’t be envious.*
+
+      But one single mistake’s enough to start a war between two honest people. So be a little more generous than the rule. Ask before you hit back.
+
+      There are gangs, and there are extortioners. They need people who give in. Among themselves, they don’t get far.
+
+      *What game am I in, and who else is playing?* And as of today: **are we going to see each other again?**
+
+      If you get a yes there, then a lot becomes possible. You can lend something. You can give way for once. You can let a five be a nine and go and have a look.
+
+      And if you get a no, then it isn’t hopeless either. Then see whether you can turn it into a yes. Ask for his name. Tell him yours. Say, “I’m here every Tuesday.” *You can make a shadow where there wasn’t one*, and it takes half a minute. Market traders do it all day long. You’d thought that they were only being chatty.
+
+      **They were building a tomorrow.**
+  - title: "Something for the road"
+    body: |
+      It’s the best Christmas Eve that the alley’s ever had. By midday, they’ve both sold so much at 5,900 that Dayo’s got to fetch more rolls.
+
+      At some point in the afternoon, Alhaji Rauf’s standing there, and he’s counting his money. He counts it twice. He looks across. Mama Ese’s cutting, and there’s a queue of eleven people.
+
+      He thinks about it. He isn’t a greedy man. But he’s been a businessman for forty years, and there are thoughts that come all by themselves.
+
+      *There are only the two of us. Now we get along. Nobody else for two kilometres around is selling cloth.*
+
+      *They’ve got to come to us.*
+
+      At 5,900, they’re both doing well. And at **7,000**?
+
+      He shakes his head. He puts the money away. It’s Christmas Eve.
+
+      Then the thought comes back.
+
+      And over by the almond tree, two birds are fighting over a place on the lowest branch. They’re those small brown ones. They puff themselves up, they screech, and they flap about. One of them’s a bit bigger. You’d swear that they’re going to tear each other to pieces.
+
+      Baba Load’s been watching them for an hour. He’s got his hands folded on his stomach. “Watch this”, he says to Junior.
+
+      The smaller one looks at the bigger one. It shakes its feathers once. And then it flies off to the next branch, quite calmly, as if it had only ever wanted to sit there.
+
+      Neither of them’s been so much as scratched.
+
+      “**Why don’t they ever do it properly?**”, asks Junior.
+plain:
+  - "If people are going to meet again, decency can pay without anybody having to be noble."
+  - "The good rules in Axelrod’s tournament were nice, answered back, forgave, were clear and weren’t envious."
+  - "One misunderstanding can trap two honest people in endless retaliation. A bit of generosity breaks it."
+  - "Ask how sure you are before you hit back. The longer somebody’s been good to you, the more likely it’s a mistake."
+  - "People who keep asking who started it seldom find a way out. Somebody has to make a move that isn’t an answer."
+terms:
+  - { term: "Shadow of the future", meaning: "The weight that later meetings have for what we do today." }
+  - { term: "Tit for tat", meaning: "Begin by being decent, then do what the other one did last time." }
+  - { term: "Death spiral", meaning: "Two players keep answering each other’s last blow because of one mistake, and neither thinks he started it." }
+  - { term: "Generous tit for tat", meaning: "Like tit for tat, but a bad move is sometimes simply let go, so that mistakes die out." }
+questions:
+  - { q: "Why can tit for tat win a tournament without ever beating anybody?", a: "It gets good results with many partners, while the others wear each other out. What counts is the total, not who’s ahead in one match." }
+  - { q: "How did the team from Southampton win?", a: "Their programs recognised each other by a secret pattern, and some sacrificed themselves for others. They were really one player with many hands." }
+  - { q: "How did generals break up the quiet truces in the trenches?", a: "They moved units around, so that nobody knew his opposite number, and ordered raids that had to produce proof." }
+  - { q: "What did Alhaji Rauf do before he hit back?", a: "He went across and looked at the sign from close up. There he found the blue thread." }
+recall:
+  - { prompt: "What’s the one-sentence version of good behaviour in a repeated game?", answer: "Start off kind, don’t put up with everything, ask before you hit back, and let it be over when it’s over." }
+  - { prompt: "What question do you ask first about any dealings with somebody?", answer: "Are we going to see each other again?" }
