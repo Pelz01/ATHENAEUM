@@ -1,0 +1,332 @@
+id: ep-test
+week: 1
+day: 7
+title: "Six questions for any story about our ancestors"
+question: "How do you find out in five minutes whether an evolutionary story is any good?"
+why: "That’s a week behind us. You’ve got a hammer, some keys and a couple of drawers. Today we’ll put it all into one small box: six questions that you can remember on the fingers of one hand, plus a thumb from the other. Then we’ll take three claims that really have been in the newspaper and run them through: women in red, girls and pink, and the left-handers. Each one comes out differently, and that’s the point."
+minutes: 23
+sources: [hrdy-book, lewis-how-to, elliot-niesta-2008, peperkoorn-2016, lehmann-2018, hurlbert-ling-2007, lobue-2011-pink, davis-2021-pink, del-giudice-2012, faurie-raymond-2005, groothuis-2013, schaafsma-2012, papadatou-2020, handedness-w, richardson-gilman-2019, osc-2015, tinbergen-w, gould-lewontin-1979]
+parts:
+  - title: "Sunday lunch"
+    body: |
+      Sunday, after church. Everybody’s sitting round the big pot. Simi’s got dry bread.
+
+      Kunle’s cousin’s there, Femi, who works for a radio station, a cheerful man with a loud shirt. He’s read something. “Did you know”, he says with his mouth full, “that men find women in red more attractive? *Scientifically proven.* It’s from evolution. With baboons, the bottom goes red when they’re ready. So red means: now!”
+
+      “Ah!”, says Dayo.
+
+      “And that girls like pink because of berries. Women gathered berries, didn’t they, so they had to be able to see the red ones among the leaves.”
+
+      “*Ah!*”, says Dayo.
+
+      “And that left-handers—“
+
+      “Stop”, says Auntie Bisi. She wipes her fingers one by one. She’s got a look on her face that five hundred girls were afraid of. “One at a time. **You’ve got three stories there.** I’d like to see their papers.”
+
+      That’s what we’ll do today. We’ll stand at a border post, and nobody comes through without being asked six things. It isn’t because we’re unfriendly. *It’s because some of them are carrying something in the boot.*
+  - title: "The six questions"
+    body: |
+      Here they are. I’ve been slipping them to you all week, one at a time.
+    table:
+      columns: ["Question", "What it’s about"]
+      rows:
+        - ["Is it even true?", "First the tooth, then the explanation"]
+        - ["Who was asked?", "Ohio, or also Oshodi?"]
+        - ["What would have to be wrong?", "Could it have gone wrong?"]
+        - ["Has it got notches?", "Does it fit one purpose and no other?"]
+        - ["What else could it be?", "Coming along with something, chance, habit, upbringing"]
+        - ["Did somebody do it again?", "Others, more people, with no share in it"]
+    after: |
+      You needn’t learn them by heart. If you only remember one, take the first. If two, then the last one as well. *With those two alone, about half of all the stories stay outside.*
+
+      And now a word about how you use them. They’re **not** for making other people look small. If you put them to your mother when she’s telling you something about her mother, then you’ve learned the questions and not understood anything.
+
+      They’re there for when somebody wants something from you: your money, your vote, your anger, your daughter’s future. Or when you’ve noticed that you’d *terribly like* it to be true. That’s the best time of all.
+
+      So. First passenger, please.
+  - title: "Red: is it true?"
+    body: |
+      “Men find women in red more attractive.” It comes from two American researchers, 2008. They showed men photographs of women. Sometimes the frame round the photo was red, sometimes white, sometimes blue. With the red one, the men gave higher marks. *Only the men.* And only for attractiveness, not for kindness or cleverness. Five experiments. It was everywhere in the papers. Even today, there are dating websites that give it as advice.
+
+      First question: **is it even true?**
+
+      Then let’s take the last one straight along with it: *did somebody do it again?*
+
+      Yes. In 2016, in the Netherlands and America, with over eight hundred men in three experiments, far more than back then. They did everything as exactly as they could. **Nothing.** Not a trace.
+
+      In 2018, somebody collected all of them. About three thousand men altogether, in dozens of experiments. What was left on average was a *small* effect. And it seems to have got smaller over the years. One of the two who’d started it helped with the sums himself. That’s decent of him! In the end, the authors couldn’t agree on what to make of it. Some said, “A small thing, but it’s there.” Others said, “Leave out the careless studies, and nothing will be left.”
+
+      So: perhaps a tiny little bit. Certainly not what’s in the newspaper.
+
+      And you see that we haven’t even got as far as the baboons. *Somebody’s explaining a golden tooth to us, and there’s only a bit of gold leaf on it.*
+  - title: "And the baboon?"
+    body: |
+      But let’s do it anyway, for practice. Suppose it were true. Would the explanation be any good?
+
+      *Notches.* With baboons, the skin gets red and swollen when they can become pregnant. In women, nothing goes red on such days. You can’t see it. We belong to the few animals in which it’s **hidden**, even from the woman herself. So the men would have been taught by evolution to look for a sign that there isn’t one of! And if it’s about red skin, why should it work with a picture frame?
+
+      *What else could it be?* Go through your head. Red on Valentine’s cards. Red lipstick. Red light. Red roses. Red dresses in films, and it’s always *that* woman. Whoever’s grown up with that has seen it ten thousand times. You don’t need a baboon.
+
+      *Who was asked?* That one’s interesting. Somebody asked people in a small village in Burkina Faso, and there, red’s got rather to do with bad luck and death. The men still gave slightly higher marks with the red frame. *But only 42 men.* That’s a thin thread.
+
+      And here you’d have a test that would be worth something: look for a people in which **another** colour stands for love. In parts of Asia, brides wear red. In others, white’s for mourning. *That* would pull the two explanations apart.
+
+      So that you know what a good question looks like: it’s one where the baboon and the lipstick have to give **different** answers.
+  - title: "Stamp number one"
+    body: |
+      What do we write on the paper?
+
+      “Tooth: hardly there. Explanation: doesn’t fit together. **Refused entry, may apply again with new documents.**”
+
+      Femi isn’t having it. “But my wife’s got a red dress, and I can tell you…”
+
+      “I believe you”, says Auntie Bisi. “It’s just that you’d find her lovely in a rice sack.”
+
+      (His wife isn’t there today. It’s a pity. She’d have liked that.)
+
+      One thing’s important here. *Nobody’s lied.* The two from 2008 really did find that. They had few people, and with few people, chance plays along. If you throw a coin twenty times, then you’ll get fourteen heads now and again, without there being anything wrong with the coin.
+
+      A lot of the studies from that time are like that. In 2015, a big group did a hundred studies from psychology again. We’ve met them before. *Fewer than half came out the same.* So a single study with a lovely result is worth about as much as a single witness. You listen to him. You don’t hang anybody on it.
+
+      So here’s a rule of thumb that you can remember: **the nicer the headline and the smaller the number of people, the longer you ought to wait.**
+
+      A year’s usually enough. If it’s really true, it’ll still be true then.
+  - title: "Pink: is it true?"
+    body: |
+      Next, please. “Girls like pink because of berries.”
+
+      First question. *Is it even true that girls like pink?*
+
+      Here: yes. In America, too. Very clearly, even. You only have to go into a toy shop. If you show five-year-olds two things and one of them’s pink, then girls take the pink one, and boys avoid it as if it bit.
+
+      So the tooth’s there! Good. The first one that’s got a proper one. On we go.
+
+      In 2007, two English researchers did it with grown-ups. Two hundred or so, colours on a screen, always two, click on the nicer one. *Everybody liked blue best.* The women leaned a bit more towards the reddish side. And in the last paragraph, they wrote one sentence: **perhaps** that’s to do with the fact that women used to look for ripe fruit.
+
+      One “perhaps”, in one sentence, at the end.
+
+      You can imagine the newspaper the next morning. “SCIENCE PROVES IT: GIRLS ARE BORN TO LIKE PINK.” With a picture of a cave.
+
+      *That’s something you should know about, too.* Often, it’s not the researchers who carry the story through the door. It’s the ones who report on them. There’s a small word lying at the wayside between the laboratory and your phone, and it’s nearly always the same one. **It’s called “perhaps”.**
+  - title: "Berries: what would have to be wrong?"
+    body: |
+      Now the third question. If it’s from berries, what would have to be the case?
+
+      *One. It’d have to be there early.* Somebody tested nearly two hundred children, from seven months to five years. In front of each were two things, one of them pink. “Take one!” With the babies: **no difference**. At one: none. It only starts at two. At two and a half, the girls really go for the pink. And at the same time, *the boys start to avoid it*.
+
+      What happens at two? Not berries. At two, a child finds out, **“I’m a girl. I’m a boy.”** And then it looks round hard: what do those of us do?
+
+      *Two. It’d have to be the same everywhere.* Even more so where there really are berries! In 2021, somebody went to three places where hardly any advertising gets to: a village in the Amazon, one on an island in the Pacific, and the **BaYaka** in the rainforest of the Congo. The BaYaka women really do gather. The children picked between pink and blue.
+
+      *No difference.* Not in any of the three. And in the city in Australia, with toy shops: huge.
+
+      That’s a clean test. It could have come out in favour of the berries. It didn’t.
+
+      *Three*, only for the sake of completeness: what do ripe fruits look like in the forest? Yellow, brown, green, purple. Not bright pink. **Nobody’s ever found a pink mango.**
+  - title: "Stamp number two"
+    body: |
+      “Tooth: there. Explanation: wrong. **Refused entry.**”
+
+      “So it’s just upbringing!”, calls Dayo.
+
+      “Slowly”, says Auntie Bisi. “What have we shown? That *pink* is from us. Not that everything is.”
+
+      That’s an important step, and hardly anybody takes it. The refuser would now say, “You see! And so it’s the same with everything between girls and boys.” No. *That’s one story less, not a new one more.* If you’ve proved that Femi didn’t take the meat, then you still don’t know who did.
+
+      And now look closely at what’s left, for something really interesting’s left. Why do children care *so much* about it at two or three? Nobody ordered them to. They’d fight over a cup. They look for the ones who are like them, and then copy them, hair clip and all.
+
+      **Perhaps that’s what’s old.** Not the colour, but the looking around. “Who are my people, and how do we do things?” A drawer with a label. And what goes in it is whatever’s lying about: pink here, a certain way of tying a cloth there, somewhere else a scar on the cheek.
+
+      And by the way, about a hundred years ago in America, pink really was sometimes recommended for *boys*, because it was a strong colour. (Some say that this has been exaggerated and that it was always a jumble. They’ve counted old newspapers. *You see, somebody checks that as well.*)
+  - title: "The left-handers: is it true?"
+    body: |
+      Third passenger. “Why are there left-handers? Because they win at fighting!”
+
+      First: *does it exist?* Oh yes. It’s one of the most dependable numbers that there is about people. About **one in ten** writes with the left. Someone added it all up: more than two million people, two hundred studies. Ten point six per cent. In no people on earth are there more left-handers than right-handers, and in none are there none at all. You can see from old stone tools and from hands on cave walls that it was already like that tens of thousands of years ago.
+
+      That’s a tooth! A big, strange, golden one that really is made out of gold.
+
+      For it’s odd, isn’t it? If right’s better, then why haven’t the left-handers disappeared? And if left’s just as good, then why isn’t it half and half? *One in ten, all over the world, for ever.* Something’s holding it there.
+
+      And here there are all sorts of people who’ve been hit on the fingers with a ruler because of it. “The left hand’s for the toilet!” My heart goes out to them. Children were forced to change over for generations. That means that the number with us looks smaller than it is.
+
+      So the first question’s been passed. **This one may sit down.**
+  - title: "Fighting"
+    body: |
+      And now the story. It goes like this, and it’s clever.
+
+      If everybody around you’s right-handed, then you’re used to a blow coming from your left. You’ve practised that. Now somebody turns up who does it the other way round. *He’s practised with right-handers all his life. You’ve hardly ever practised with someone like him.* He’s got the advantage.
+
+      But only as long as he’s **rare**! If half were left-handed, then everybody’d be used to it, and the advantage would be gone. So they become more until it stops being worth it, and then it stays there. Because of that, there’d always be a few, and never many.
+
+      *That explains exactly the odd thing.* It explains why there isn’t zero and isn’t half. I find that lovely.
+
+      And it’s got its hand on the table. What would have to be the case?
+
+      *In sports in which you stand opposite each other, there’d have to be a lot of them.* There are! In boxing, fencing, table tennis, cricket. In swimming, not. And somebody went through more than thirteen thousand boxers and other professional fighters: the left-handed ones won a bit more often. That was true of the men and of the women.
+
+      *Where a lot of people die by violence, there’d have to be more of them.* In 2005, two researchers from France looked at eight peoples with few firearms. Among the most peaceful, about three in a hundred were left-handed. Among the ones with the most killings, **twenty-seven**.
+
+      Whoops. That’s a number.
+  - title: "And the hammer"
+    body: |
+      You can feel it, can’t you? You *want* that one to be right. That’s precisely the time for it.
+
+      *Eight peoples.* That isn’t many. If you draw a line through eight points, then one or two decide how it runs. And how do you find out about “left-handed” among people in the forest? With a machete? With a knife? In one place, they’d counted it one way, and in the next, differently. When others looked at the same peoples again, some of the numbers were quite different.
+
+      *What else could it be?* In 2013, a few researchers sat down and went through everything. Their verdict was roughly: the evidence isn’t particularly strong. **But there’s also hardly anything against it.** It’s still possible.
+
+      And there are others standing in the queue. Perhaps it’s only a by-product: something with how the brain’s built up in the womb, with a pinch of chance in it. If two copies of one kind of gene leave it to chance, then you’d also get a steady number. *Not everything that stays stays because it’s useful.*
+
+      And if both parents are left-handed, only about one child in four becomes one. With identical twins, it often happens that one’s left-handed and the other isn’t, although they’ve got the same genes and grew up at the same table. So a lot of it really does seem to be dice, thrown very early on.
+
+      Do you notice that it’s different from the first two? It didn’t collapse. It didn’t pass, either. **It’s sitting on the bench.**
+  - title: "Stamp number three"
+    body: |
+      “Tooth: magnificent. Explanation: clever, has made predictions, some of them came true, the evidence is thin. **Residence permit for two years. Then we’ll see.**”
+
+      Femi’s disappointed. “So you don’t *know* it?”
+
+      “No”, says Auntie Bisi. “Isn’t that lovely?”
+
+      He looks at her as if she’d told him that the soup was from last week.
+
+      But let’s stay with that for a moment, for it’s a hinge in this course. Most people know two stamps, *true* and *rubbish*. And whoever’s only got two stamps has got to press one of them down, even if it doesn’t fit.
+
+      You’ve now got more:
+
+      **It holds.** (There’s evolution. Milk. The sickle gene.)
+      **It probably holds.** (Babies look at snakes. Animals get noticed quickly. Pregnancy sickness isn’t an accident.)
+      **Open.** (Left-handers. The nose for cheats. Wrinkled fingers.)
+      **It wobbles.** (That a fear of snakes can’t be got rid of. Red.)
+      **It’s gone.** (Pink because of berries. A bad smell makes you a stricter judge.)
+
+      *Being able to say “open” is a skill.* It feels like a weakness, and it’s the opposite. Anybody can be certain. A donkey’s certain.
+
+      And there’s something nice about it as well. “Open” means that somebody could still find it out. Perhaps it’s you.
+  - title: "The seventh question"
+    body: |
+      There’s one that isn’t on the list. I left it off on purpose, for it isn’t about whether something’s true. It’s this one: **“And so?”**
+
+      Let’s suppose that everything Femi says were right. Men like red. Girls are born for pink. *What follows from it?*
+
+      Nothing at all! You can like red and still not touch anybody. You can be born with a sweet tooth and still not eat sugar. We were born without clothes on, by the way.
+
+      People like jumping there. “It’s natural that…, *so* it’s right that…” A river lies between those two sentences, and there isn’t a bridge over it. That’s been known for almost three hundred years. A Scotsman wrote it down: you can’t pull an “ought” out of an “is”.
+
+      And it goes the other way round as well! “That’d be unfair, *so* it can’t be true.” That’s the same river, only from the other bank. If something unpleasant about us is right, then it’s right, whether we like it or not. *What we do about it is another matter.*
+
+      It’ll be important next week. It’s about men and women, about jealousy, about who looks after the children. There’ll be quite a crowd on both banks, shouting.
+
+      So get used to asking two questions one after the other and never at the same time. First, *is it so?* And then, with a fresh cup of tea, *what do we want?*
+  - title: "Where they come from"
+    body: |
+      Pay attention for a week to **where** you meet stories like that. It’s odd, but they hardly ever turn up where nothing’s at stake.
+
+      *In adverts.* “Your body’s been longing for it since the Stone Age.”
+
+      *From people who want to explain why they can’t help it.* “I’m a man. It’s how we’re made.”
+
+      *From people who want to explain why you can’t have something.* “Women aren’t made for leading. Look at nature!”
+
+      *Where somebody’s got more than somebody else.* Whoever’s sitting at the top has always liked hearing that it’s in nature. In the past, it was God’s will, and before that, it was the stars.
+
+      You hardly ever hear, “It’s in our nature that we share meat, so I’m paying today.” Although there’s *a great deal more* evidence for that! We’ll be coming to it.
+
+      That isn’t a proof, mind you. A thing can be right even if a scoundrel says it. But it’s a reason to take out the six questions a bit faster. **If a story does something for the one who’s telling it, then it’s got to show its papers twice.**
+
+      And that goes for me as well. I’m fond of stories in which people share, and grandmothers save the world. I’ll be telling you some next week. *Look in my boot.*
+  - title: "The first week in one breath"
+    body: |
+      We’ll put it all together now.
+
+      **Day one.** Snakes and cars. Monkeys learn to fear snakes from a film, and flowers not. Something in us is a drawer with a label, but empty.
+
+      **Day two.** Evolution doesn’t plan, it throws out. Finches, milk, sickle cell, the Bajau. The pumping, the thumping, and the noise.
+
+      **Day three.** Any story can be made to fit. There are four “whys”. The chin, the giraffe and the fence, the fingers in the washing-up.
+
+      **Day four.** There wasn’t one savannah. We’re from all over Africa, a river delta, forest and coast and grass. The question’s what came up *again and again*.
+
+      **Day five.** The four cards. A nose for cheats, perhaps. Not a blank sheet and not a pocket knife. Slopes.
+
+      **Day six.** Disgust: a key with many notches. It protects us, and it can be pointed at people.
+
+      **Day seven.** Six questions, and more than two stamps.
+
+      If somebody were to ask you now, “So what’s evolutionary psychology?”, you could say: “*It’s the attempt to understand the mind from its history. There’s something in it. And there’s a lot of nonsense about it, and I can tell most of it apart from the rest.*”
+
+      I don’t know many people who can say that. Really not.
+  - title: "Three to try yourself"
+    body: |
+      Here are a few that come up at weddings. I’ll give you the border post, and you put the questions. I’ll whisper a bit to you.
+
+      *“We dream of falling because our ancestors slept in trees.”* Does the tooth exist? Yes, lots of people have it. Who’s been asked? Hm. What would have to be wrong? People who sleep on the ground… *We all have for a million years.* What else could it be? Muscles that let go while you’re falling asleep. And how would you ever find out? That’s one in a packet.
+
+      *“Yawning’s catching because the group had to go to sleep together.”* The tooth: there. Dogs do it, too, and chimpanzees. Notches? You catch it a bit more from people who are close to you, some say. Others say that that’s not right. *Bench.*
+
+      *“Babies cry in aeroplanes because back then, whoever was quiet got forgotten.”* Tooth: yes, but do they cry more there than anywhere else? Something else: **their ears hurt.** Finished.
+
+      You see that it doesn’t take long. Two minutes. And you needn’t look anything up. *Mostly, it’s enough to ask the question.* Whoever’s got a good story is pleased about it. And whoever hasn’t gets loud.
+  - title: "What’s coming"
+    body: |
+      That was the toolbox. Now we’ll go into the house.
+
+      **The second week**‘s about the family. Why you’d share your last piece of yam with a brother and not with a neighbour, and what bees have got to do with it. Why it takes more than a mother to bring up a child, and what grandmothers are for. What goes on in a man’s blood when he holds a baby. What people everywhere look for in one another, and what they only *say* that they look for. Jealousy, and why “It’s in my genes” isn’t an excuse for anything.
+
+      On the last day of it, Simi’s baby comes. I’ll skip a few months for that. *You can do that when you’re telling a story.*
+
+      **The third week**‘s about the many. Friends, rank, war, copying, gods. And then the hard one: how this very science was used to measure our great-grandparents’ heads. We won’t walk past that.
+
+      And on the very last day, there’s a party.
+
+      The book that goes with it is by a woman, Sarah Blaffer Hrdy, who started out by looking at monkeys in India and ended up with grandmothers. She’s asked the question, “Who actually helped the mothers?” *For a hundred years, hardly any of the men with the spears had thought of asking that.*
+  - title: "What we’ve got so far"
+    body: |
+      Six questions. Is it even true? Who was asked? What would have to be wrong? Has it got notches? What else could it be? Did somebody do it again?
+
+      **Red**: the tooth’s hardly there. **Pink**: the tooth’s there, and the explanation’s wrong. It only starts at two, and among gatherers in the Congo, there’s nothing of it. **Left-handers**: a real tooth, a clever explanation, thin evidence. Open.
+
+      There are more than two stamps. Being able to say “open” is a skill.
+
+      Between the laboratory and the newspaper, the word “perhaps” gets lost.
+
+      And behind every story, there’s the river: from “that’s how it is”, nothing follows about “that’s how it ought to be”. *Nor the other way round.*
+
+      If a story does something for the one who’s telling it, then have it show its papers twice.
+
+      You don’t need any more than that for the next two weeks. You’ve already got more in your hand than most people who write about it. **Now we’ll use it on things that hurt.**
+  - title: "Something for the road"
+    body: |
+      Femi’s leaving. He’s taken a nylon bag of meat with him. (He contributed. Mama Agba checked.) At the door, he turns round once more. “So what am I supposed to say on the radio tomorrow? That *nothing’s* known?”
+
+      “Say that one in ten’s left-handed all over the world and that nobody knows why”, says Auntie Bisi. “And then let people ring in.”
+
+      He thinks about it. You can see a light going on. “**That’s… actually better.**”
+
+      And it was. On Monday morning, there were forty-one callers. A woman from Ogbomosho told how her teacher used to tie her left hand to the chair. A drummer said that he only got the job because he can play the other way round. An old man said, “I’ve never told anybody…” The programme ran over by twenty minutes.
+
+      *An answer closes a conversation. A good open question opens one.*
+
+      Dayo listened to it on the way to Challenge, on the back of an okada. His hand was resting on his knee. The left one. It occurred to him that he’d kicked the ball with his left ever since he could walk, and that nobody’d ever asked why.
+
+      Tomorrow, there’s an old sum that a biologist is supposed to have worked out in a pub: **“I’d jump into the river for two brothers, or for eight cousins.”** We’ll check whether that’s right. For you, for squirrels, and for Mama Agba.
+plain:
+  - "Put six questions to every story: Is it true? Who was asked? What would have to be wrong? Has it got notches? What else could it be? Did somebody do it again?"
+  - "Red makes women hardly more attractive to men, if it does so at all. Larger and more careful tests found little or nothing."
+  - "Girls only start to prefer pink at about two, and in places without that advertising, there’s no such difference. The berry story’s gone."
+  - "About one person in ten is left-handed, all over the world. That it helps in fighting is a clever idea with thin evidence."
+  - "From how something is, it doesn’t follow how it ought to be, and the other way round."
+terms:
+  - { term: "Replication", meaning: "Doing a study again, best with more people and by others, to see if the same thing comes out." }
+  - { term: "Frequency-dependent selection", meaning: "Something’s an advantage only as long as it’s rare. That way, it neither takes over nor disappears." }
+  - { term: "Naturalistic fallacy", meaning: "The mistake of concluding from “it’s natural” that something’s good or right." }
+  - { term: "Preregistration", meaning: "Laying down beforehand what’s going to be measured and counted, so that nobody can pick out the nicest result afterwards." }
+questions:
+  - { q: "Why does it speak against berries that babies don’t care about pink?", a: "If it’d been chosen for finding fruit, it wouldn’t start at just the age when children learn that they’re a boy or a girl." }
+  - { q: "What did the test with the BaYaka and two other peoples show?", a: "Girls there didn’t prefer pink more than boys did, although some of the women really do gather." }
+  - { q: "Why would left-handers have to be rare in order to win?", a: "Because their advantage is that others aren’t used to them." }
+  - { q: "If pink’s from us, is everything between girls and boys from us?", a: "No. Then only one explanation’s gone. Nothing’s been shown about the rest." }
+recall:
+  - { prompt: "Which two questions keep out most of the bad stories?", answer: "Is it even true? And did somebody do it again?" }
+  - { prompt: "What stamps are there apart from “true” and “rubbish”?", answer: "It holds, it probably holds, it’s open, it wobbles, it’s gone." }

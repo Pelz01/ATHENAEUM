@@ -1,0 +1,15 @@
+id: evolutionary-psychology
+version: 1
+title: Evolutionary psychology
+question: How can I tell an evolved instinct from a good story about one?
+about: "A hosepipe in the grass, and your heart's pounding before you've thought anything. Is that thousands of generations old, or is it only a good story? Week one gives you a hammer to test such stories with: snakes, milk, giraffes, disgust, and the girls who were supposed to have been born for pink. Week two moves in with a family in Ibadan that's expecting a baby, and asks who carries it, what happens to fathers, what men and women really want, and what jealousy is for. Week three goes out into the yard: friends, bosses, war, copying, and gods. One day looks squarely at how this science was used to rank people and to kill them. Every claim gets a stamp: holds, probably holds, open, wobbles, or gone. On the last day, the baby gets her name."
+book:
+  source: hrdy-book
+  plan:
+    - "Week 1: read the first two chapters, on apes on a plane and on why it was us."
+    - "Week 2: read the chapters on the alloparents and on babies, and compare them with days 2 and 3."
+    - "Week 3: read from the chapter on grandmothers to the end, and put the six questions to it."
+weeks:
+  - { week: 1, title: "First the tooth, then the explanation", question: "How do I test a story about our ancestors?", faculty: Psychology, connects: "biology, medicine and statistics" }
+  - { week: 2, title: "Give her to me for a minute", question: "What do blood, love and a baby really do to us?", faculty: Psychology, connects: "family, health and law" }
+  - { week: 3, title: "The others in the yard", question: "How do strangers turn into us, and us into them?", faculty: Psychology, connects: "history, religion and politics" }

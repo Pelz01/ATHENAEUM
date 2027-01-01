@@ -1,0 +1,286 @@
+id: ep-kin
+week: 2
+day: 1
+title: "Two brothers or eight cousins"
+question: "Why do we do things for our family that we wouldn’t do for anybody else?"
+why: "This week’s about the family: the place where all of us are at our best and at our worst. It begins with a puzzle that gave Darwin sleepless nights: how can there be animals that give their lives for others, if only the ones who have children are left? The answer’s a small sum, and it’s one of the most beautiful in all of biology. Then we’ll see how it works in people, and where it doesn’t."
+minutes: 23
+sources: [hrdy-book, hamilton-1964, kin-selection-w, sherman-1977, squirrel-w, haplodiploidy-w, madsen-2007, burnstein-1994, lieberman-2007, westermarck-w, wolf-taiwan, shor-simchai-2009, cinderella-w, daly-wilson-1988, temrin-2000, fosterage-africa, hill-2011-bands, abbot-2011]
+parts:
+  - title: "The squirrel that screams"
+    body: |
+      High up in the mountains of California, there’s a meadow with ground squirrels on it. They stand on their hind legs in front of their holes and look round. They look like people waiting for a bus.
+
+      Then a coyote comes. One of them sees it and *screams*. Shrill and loud. All the others are gone in half a second.
+
+      Do you see what she’s just done? She’s stood up, and she’s shouted, “**Here I am!**” The coyote knows now where to look. A man called Paul Sherman sat beside that meadow for three thousand hours and wrote it all down. The ones that screamed got chased and killed more often than the ones that kept quiet.
+
+      So why does she do it?
+
+      After last week, you know that evolution throws out. A squirrel that keeps its mouth shut and slips away lives longer. It has more children, and they keep their mouths shut, too. After a few hundred years, there’d have to be *perfect silence* on that meadow.
+
+      “She does it for the group!” No. We’ve crossed that one out. The quiet one would be living in the same group, and she’d be laughing.
+
+      Darwin had the same trouble with bees. A worker bee has no children at all. She works herself to death in six weeks, and when somebody gets too close to the hive, she stings and tears out her own insides. He wrote that this was a difficulty that seemed to him at first to be *fatal to his whole theory*.
+  - title: "The sum"
+    body: |
+      It took a hundred years for somebody to work it out properly. He was a shy student in London, his name was **William Hamilton**, and he was so lonely that he often sat at Waterloo Station and did his sums there, so as to have people around him.
+
+      His idea was this. What’s passed on isn’t *you*. It’s what’s in you. And that’s not only in you! Half of it’s in your sister as well. A quarter’s in your half-brother, and in your nephew. An eighth’s in your cousin.
+
+      So something that makes you help your sister **can help copies of itself**. You lose a bit, and she wins. If she wins enough, then in the end, there’ll be more of it in the world.
+
+      How much is enough? More than twice as much for a brother or a sister. More than eight times as much for a cousin.
+
+      People tell the story that an older biologist, Haldane, had once worked it out in the pub and called out, “**I’d jump into the river for two brothers or eight cousins!**” Whether it was really in a pub, nobody knows.
+
+      And now the squirrel. Sherman knew exactly who was related to whom. Among these squirrels, the sons leave home, and the daughters stay living next to their mother. Who screamed? *The females*, above all those with daughters, sisters or a mother living nearby. A female without relatives was quiet much more often. The males, who’d come from somewhere else, were nearly always quiet.
+
+      **It fits.** Nobody had known that beforehand.
+  - title: "What it doesn’t mean"
+    body: |
+      Before we go on, there are three things that people constantly get wrong about this. Really constantly. Professors, too.
+
+      *“But animals can’t do sums!”* No, they can’t. Neither can your heart, and yet it beats at the right speed. The squirrel hasn’t got a table of relatives in its head. It’s enough for it to have a simple rule, such as “scream if Mama’s near”. Those with a rule like that had more relatives left over.
+
+      *“So in truth, it’s selfish.”* No. The squirrel wants to warn its sister. It *really* wants to. A mother who runs into a burning house isn’t thinking about genes. She’s thinking about her child. Why there are mothers like that is one question. What she’s feeling is another. **Those are two of the four “whys”.** Whoever says, “It’s not real love, it’s only genes” has mixed up row one and row three.
+
+      *“We share ninety-nine per cent with everybody anyway, even with bananas half!”* Right. What’s meant is only what’s *different* between people. If you’ve got a rare letter somewhere, then your sister’s got it with a chance of one half, and the man on the bus hardly ever has. That’s all it’s about.
+
+      Take it slowly. It’s a sum that’s got only three numbers in it: what it costs me, what it brings you, and how close we are. But I needed weeks for it. Hamilton’s own teachers thought that he was a bit of a crank.
+  - title: "Squatting for a cousin"
+    body: |
+      “That’s all well and good, but does it work in **people**?”
+
+      Somebody found a wonderfully mean way of testing it. Sit with your back to the wall, without a chair, thighs level, as if you were sitting on air. Try it! After a minute, your legs are on fire.
+
+      The researchers said: *for every twenty seconds that you hold on, we’ll pay some money.* Only not to you. We’ve drawn lots. Today it goes to your cousin. Or your brother. Or your aunt. Or to a charity for children. Or to you yourself.
+
+      Then they watched the clock.
+
+      For themselves, people held on the longest. For parents and brothers and sisters, a bit less. For uncles and nephews, less again. For cousins, less still. *Like a staircase.* The body worked out the fractions, and the head didn’t have a clue about it.
+
+      They did it in England with students, and in South Africa with **Zulu** men, there with sacks of food in place of money. In both, closer relatives got more.
+
+      But the steps weren’t perfectly even, and the researchers wondered themselves whether that was because of who *counts* as close. That’s no surprise to any of us. In a lot of our families, a cousin is simply called a brother, and he’s treated like one, too.
+
+      So the slope’s there. And what your people have built on it also counts. You’ll keep on seeing that this week: **the staircase is old. How high the steps are is decided at home.**
+  - title: "Who gets pulled out of the fire?"
+    body: |
+      Here’s another one, a nasty one. The house is burning. There are three people in it. You can only fetch one. Whom?
+
+      Americans and Japanese were asked that, with every possible list: brother, grandmother, cousin, friend, a one-year-old, a ten-year-old, a seventy-five-year-old.
+
+      The closer the relative, the more often he was fetched. *Clearly, and in both countries.* That’s what Hamilton says.
+
+      But then they asked a second question: “You’re on your way into town. Three people have asked you to get something for them. You’ve only got time for one. Whose errand do you do?”
+
+      And look, the staircase gets flat. Family still counts, but not half as much. And *the old people* move up to the top. In the fire, it was the young who got saved, and with the shopping, it’s Grandma.
+
+      I find that very beautiful. It means that we’ve got two different scales. One’s for when it’s **a matter of life and death**. It’s old, hard and quick. The other’s for the everyday. There, it’s about decency and respect, and about who needs it.
+
+      (Of course, these are only answers on paper. Nobody lit a fire. What you’d really do, you don’t know, and I don’t either. I hope that we’ll never find out.)
+  - title: "How do you know who your brother is?"
+    body: |
+      Now for something clever. The rule says, “Help your sister.” *But how do you know who that is?* You can’t see genes. Nobody’s got a stamp on their forehead.
+
+      “My mother told me.” Yes. And before there was talking? And the squirrel?
+
+      In 2007, three researchers thought about it: what signs could anybody have relied on for a hundred thousand years? They found two.
+
+      **The first: you saw your mother with the baby at her breast.** If you’re older and there’s suddenly a small screaming thing hanging on your mother, then it’s your brother. There isn’t a better sign. But that only works for the older one. The younger one wasn’t there when you were born.
+
+      **The second: you grew up together.** Eaten from the same pot, slept on the same mat, over many years. That’s what the younger one’s got left.
+
+      Then they asked six hundred people. How long did you live together? Did you see it as a baby with your mother? How often did you do something for him in the last month? Would you give him a kidney?
+
+      *It came out just as they’d thought.* For the older ones, it was enough to have seen the baby. For the others, every year under the same roof counted.
+
+      And then there was a third question in it, and it’s a bit embarrassing: “How disgusting would you find it to kiss him or her?”
+  - title: "The mat"
+    body: |
+      That’s an old idea, and it comes from a Finn by the name of Westermarck, in 1891.
+
+      Everywhere in the world, it’s forbidden to marry your sister. For good reason: the children are ill more often. Now, most people say, “We don’t do it *because it’s forbidden*.” Westermarck said, “*It’s the other way round.* Hardly anybody wants to. Whoever’s grown up with somebody on the same mat finds that thought simply… *ugh*.”
+
+      But how can you test that? You’d need children who grow up together **without** being related.
+
+      That did exist. In Israel, there were villages, the kibbutzim, in which all the children were brought up together, day and night, in one house, from babies on. They bathed together and ate together. Later, a researcher went through almost three thousand marriages from these villages. *From the same group: fourteen.* And of these fourteen, not one couple had been together for the first six years.
+
+      And in Taiwan, poor families used to take in a baby girl and bring her up as a **bride for their son**. The two grew up together. Then they were married to each other, whether they liked it or not. An American, Arthur Wolf, spent his life going through the registers. Compared with couples who’d first met at the wedding, they had *noticeably fewer children* and more divorces. Some had to be driven into the room with a stick.
+
+      Nobody’d forbidden it to them. **They’d even been ordered to do it.** And it didn’t work.
+  - title: "And the other side"
+    body: |
+      And now you’re waiting for the hammer. Good.
+
+      Two researchers from Israel went and *asked* the people from the kibbutz, instead of only looking in the registers. “Did you ever find anybody from your group attractive?”
+
+      **Many said, “Of course!”** Some even strongly. They’d just never done anything about it. Because everybody would have laughed. Because it’d have been the end of the friendship. Because you went into the army at eighteen and suddenly met lots of new people.
+
+      So not marrying doesn’t mean not wanting. The registers only show the first.
+
+      And the couples in Taiwan? The girls who were given away were often badly treated and undernourished. Perhaps they had fewer children because of that. (Wolf looked into it, and he says that it isn’t enough to explain it. Others go on arguing.)
+
+      So how does it stand? I’d say: *growing up together damps it down*, that’s quite well supported. It’s not a wall. And so it’s sensible that nearly all peoples put a rule on top of it as well.
+
+      By the way, do you notice something? If it’s a **line that won’t listen**, then it can be deceived. It says “ugh” to somebody who isn’t related to you at all. And brother and sister who were separated at birth and meet at thirty don’t have it. *It doesn’t know anything about blood. It only knows about the mat.*
+  - title: "The stepmother in the story"
+    body: |
+      And now it gets hard.
+
+      You know the story of Cinderella. She’s in every people. There’s a wicked stepmother in it, and the own daughters get the cake.
+
+      In the 1980s, two Canadians, Martin Daly and Margo Wilson, asked: *is there something in it?* If Hamilton’s right, then it takes more for somebody to love a stranger’s child than their own. They went through police files and records of the youth welfare offices. And they found that small children living with a step-parent were badly hurt **many times as often** as those living with both of their own parents. It’s one of the largest differences that anybody’s ever found in such files.
+
+      That’s been found again in several countries since then. And there’s quarrelling about it. In Sweden, somebody looked at all the killings of children and at first found no difference. Others redid the sums and found a smaller one. Critics say that doctors look more closely if there’s a stepfather in the house. Stepfamilies are often poorer, younger, and under more strain.
+
+      I think that something of it’s true. But listen to *how large* the thing is that we’re talking about. If something happens to three children in a million, and in the other case to a hundred in a million, then that’s terribly much more. **And it’s still 999,900 step-parents out of a million who don’t do it.**
+
+      Anybody who looks at a stepfather and thinks “dangerous” is wrong ten thousand times before he’s right once.
+  - title: "The ones who do it anyway"
+    body: |
+      And there we come to what this sum *can’t* explain.
+
+      Look around in your own house. How many of the children who grew up there were born there?
+
+      In West Africa, it’s quite normal for a child to live with an aunt for a few years, with a grandmother, with a teacher, with somebody who’s better off in the city. In some countries, it was one in four or five. Sometimes it goes badly, everybody knows of a niece who had to do the washing while the others were at school. (*There’s* Cinderella again.) And very often, it goes well. There are people who say “my mother” and mean somebody who isn’t even a distant relative.
+
+      And there are people who take in a child from the other side of the world. Couples who can’t have any. Single women. It costs them their sleep, their money and their youth. Genetically: *nothing*. Zero in the sum.
+
+      “Then it’s a mistake in the system!”, says the believer. “Mother love that’s going off at the wrong moment. Like the hosepipe.”
+
+      Yes, perhaps. **What a wonderful mistake.** You know the rule: where something comes from doesn’t say what it’s worth. The love in the drawer may be old. That it’s able to let somebody in who hasn’t got a stamp on his forehead is perhaps the best thing about it. Mama Agba brought up five children. She gave birth to three.
+  - title: "The child on the back"
+    body: |
+      Look at it once more from the front, for something’s been turned round here.
+
+      “Because we’re related, I love you.” That’s how the story’s usually told.
+
+      But nobody’s *got* a feeling for “related”. What’s there is a feeling for **signs**. Seen at the breast. Slept on the same mat. Eaten from the same pot. Carried. Those are the notches on the key.
+
+      And whoever’s got the signs gets the love, whether the blood’s right or not!
+
+      That explains why adopting works. If you’ve carried a small child around for months, wiped its nose, sat by it at night, then *your body doesn’t check any papers*. The door’s open.
+
+      It also explains something sad: fathers who weren’t there. “He’s my own flesh and blood, and yet we’re like strangers.” Yes. There’s the blood, and the mat was missing.
+
+      And it explains why everybody who wants something big from people borrows the words from the family. “*Brothers* in Christ.” “Our *fatherland*.” “We at this bank are one big *family*.” In the army, they shave everybody’s head, dress them alike, and let them eat and sleep and suffer together for months. **They make a mat.** And after that, somebody will throw himself on a grenade for a man whom he’d never seen a year ago.
+
+      You can do that for good or for ill. Your boss who says “family” ought to say what he pays, though.
+  - title: "The bees again"
+    body: |
+      And the bees? They belong to the most famous part of the whole theory, and just there, something’s come loose.
+
+      With bees, fathers come from unfertilised eggs. Because of that, sisters have *three quarters* in common in place of a half. So a bee’s more closely related to her sister than she would be to her own daughter! So it’s worth it for her to stay at home and bring up sisters. *Click!* It was the showpiece. It’s in every textbook.
+
+      Then it turned out: a queen often mates with ten or twenty males. Then most of them are only half-sisters, and the three quarters are gone. And termites work themselves to death in just the same way, although with them, everything’s quite ordinary. And there are a great many insects with this strange three-quarter thing that live alone.
+
+      So the lovely number explains much less than people thought. That relatives help each other: yes. That it lies in *this* number: hardly.
+
+      And a few well-known biologists have even said, “Throw the whole of Hamilton’s sum away!” More than a hundred others wrote back at once: “Nonsense!” The quarrel’s been going on since 2010.
+
+      I’m telling you that so that you’ll see: even with the best idea in the field, people are still filing away at it. **The core’s held for sixty years. The nicest example didn’t.** That happens a lot.
+  - title: "The third of the band"
+    body: |
+      Let’s have a look at how people really live, those without fields and walls.
+
+      “Back then, everybody in the group was related. So you could safely be nice to everybody.” You read that everywhere. It’s the reason that’s given for why we’re friendly to strangers: we haven’t noticed that they aren’t cousins.
+
+      In 2011, somebody counted. Thirty-two peoples who live from hunting and gathering, more than five thousand people. Who’s living with whom?
+
+      On average, there were about 28 grown-ups together in one group. *And most of them weren’t related to each other by blood.* Hardly a tenth were close relatives. There was a brother of the wife’s there, his wife, her friend, and an old man who’d got stuck there.
+
+      And brothers *and* sisters often live together, and either can move away. That’s quite rare in animals. Because of that, everybody’s got people everywhere. A sister in this group, a brother-in-law in that one. **In-laws!** We’re probably the only animal that knows what a brother-in-law is.
+
+      So people have shared with strangers from the beginning. It isn’t a mistake, and it can’t be explained by blood alone. There must be something more.
+
+      We’ll come to that in the third week: friends. But keep it in mind. *Blood’s a strong thread. It isn’t the only one that the cloth’s made of.*
+  - title: "When it does harm"
+    body: |
+      And let’s not make the family out to be nicer than it is.
+
+      The same thing that makes you share your last yam with your brother also makes you give him the job. Even though somebody else was better.
+
+      We’ve got a word for it when the other side does it. *Nepotism.* It comes from the Italian for “nephew”, because popes used to make their nephews cardinals. If we do it ourselves, then we say, “I’ve got to look after my people.”
+
+      Both are true! That’s what’s so difficult. The minister who gives his brother-in-law the contract for the road isn’t a monster. He’s obeying one of the oldest rules that there are. At home, he’d be thought of as a *bad person* if he didn’t. And because of that, there isn’t a road.
+
+      A state’s something quite new. It demands of you that you treat a stranger from Maiduguri exactly like your mother’s son. **There’s no drawer for that.** You can only do it with rules: with written tests, with somebody checking, with the sentence “I can’t, I’d lose my job”.
+
+      And that isn’t cold. It’s the kindest thing that you can do for somebody who hasn’t got a big brother in the ministry.
+
+      So when you’re the one deciding about a job, then ask yourself, “Am I looking at him, or is it the mat?” You won’t be able to turn off the slope. But you can put a handrail there.
+  - title: "Quarrels in the family"
+    body: |
+      “If we’re all so closely related, why’s there nowhere where there are such fights as at home?”
+
+      A good question, and Hamilton’s sum’s got an answer to it.
+
+      You’ve got a half in common with your sister. *So you’ve also got a half not in common.* To yourself, you’re related by a whole. For you, it’s best if you get two pieces of meat and she gets one. For her, the other way round. For your mother, who’s related to you both by the same amount, it’s best if both of you get the same.
+
+      There you have every Sunday lunch, with three numbers.
+
+      It says that there’ll be love *and* quarrelling, both at once, and that this isn’t a sign that anything’s wrong. It says that children will always call out, “That’s not fair!”, and that parents will always say, “Share!”, and that neither of them’s crazy. **They’re standing in different places on the staircase.**
+
+      And it says where it’ll get worst: where something can’t be divided. A house. A piece of land. The mother’s attention when she’s old. You can go through the court cases in Ibadan. *Brother against brother, over a plot.*
+
+      That doesn’t help you to win. But it might help you to lie awake less. It isn’t that yours is a particularly bad family. It’s a family.
+  - title: "What it’s good for"
+    body: |
+      Here are three things that you can do with it, quite practically.
+
+      **If you want a family to hold, then see to the mat.** Not the speeches. Eating together, sleeping in one house for two weeks, cooking something, repairing something. Cousins who spent every August with Grandmother will help each other for the rest of their lives. Ones who only know each other from a WhatsApp group with prayers in it won’t. *It doesn’t know anything about blood.*
+
+      **If a child comes into your house that isn’t yours, then carry it.** Literally, if it’s small. Do the boring things: washing, porridge, waiting at the gate. The love doesn’t have to be there beforehand. It comes from doing. And if it takes a while, you’re not a bad person. It takes a while for everybody. Talk to somebody if it gets too much.
+
+      **And if you’ve got to decide something fairly, then don’t rely on your feelings.** They’re biased, and they won’t tell you. Cover up the names. Let somebody else look at it. Write down beforehand what counts.
+
+      You see that it’s always the same thing. First you look at where the ground slopes. Then you think about where you want to go. *Then* you build something: a step, a handrail, or a slide.
+  - title: "What we’ve got so far"
+    body: |
+      Why does somebody help, although it costs them? Because what’s in you is also in your relatives. **What it costs, what it brings, and how close you are**: that’s Hamilton’s sum.
+
+      It’s right for the squirrel. With people, you can see it as a staircase, from yourself down to your cousin. How high the steps are is something every people makes a bit differently.
+
+      Nobody feels genes. We feel *signs*: a baby at your mother’s breast, years on the same mat. For that reason, adopting works, and an army works, and so does the “ugh” between people who grew up together. (That one’s damped down, not walled off.)
+
+      Step-parents: in the files, small children are in more danger there, but almost all of the step-parents do nothing of the kind. The number’s not a judgement on anybody.
+
+      With hunters and gatherers, most people in a group aren’t related. Blood isn’t the only thread.
+
+      And the same slope that makes you share gives your brother-in-law the contract. *Natural isn’t the same as right.*
+  - title: "Something for the road"
+    body: |
+      It’s November now. Simi’s in her fifth month, and she’s stopped being sick from one day to the next. She’s eating fish again. She’s eating *everything*.
+
+      In the evening, she’s sitting outside with Mama Agba, shelling egusi seeds. “Mama, may I ask you something?” She hesitates. “With Dayo. You didn’t… I mean, Kunle told me…”
+
+      “That I didn’t give birth to him?” Mama Agba doesn’t even look up. “His mother was my neighbour. She went to Cotonou and said, for two weeks. He was eight months old.” She throws a handful into the bowl. “*That was nineteen years ago.*”
+
+      “And did you love him straight away?”
+
+      Mama Agba thinks about it honestly. “No. He screamed. I had three of my own, and no money. I carried him because he was quiet then.” Another handful. “**And one day, I noticed that I was running to him first when all four of them were crying.** I don’t know which day that was.”
+
+      Dayo comes through the gate just then, with his headphones on, much too loud, and he’s got a loaf of bread under his arm that nobody asked him for.
+
+      Tomorrow it’s about her, and about all the others who carry. Why do human children need so much help, for so long, and who’s always given it? *There’s an animal that stops having children and lives on for thirty years after that.* In fact, there are only a few kinds. One of them swims, and one of them shells egusi.
+plain:
+  - "Helping relatives can spread, because they carry copies of the same genes. What counts is the cost, the benefit and how closely you’re related."
+  - "In tests, people do more for closer relatives, in England as in South Africa. How much a cousin counts depends on the culture as well."
+  - "We don’t feel genes, but signs: who was a baby at our mother’s breast, and with whom we grew up."
+  - "That’s why people can love children who aren’t related to them. Carrying and caring opens the door."
+  - "The same slope also leads to favouritism. A fair state needs rules, because there’s no feeling for it."
+terms:
+  - { term: "Kin selection", meaning: "Something can spread because it helps relatives who carry the same genes." }
+  - { term: "Hamilton’s rule", meaning: "Helping pays off if the benefit for the other, multiplied by how closely you’re related, is greater than your own cost." }
+  - { term: "Westermarck effect", meaning: "People who grew up closely together as small children usually don’t find each other attractive later." }
+  - { term: "Nepotism", meaning: "Giving advantages to relatives, for example a job, although somebody else would be better suited." }
+questions:
+  - { q: "Why doesn’t “it’s for the group” explain the squirrel’s scream?", a: "A squirrel that kept quiet would profit from the others’ screams and live longer. In the end, only quiet ones would be left." }
+  - { q: "What did the squatting test show?", a: "People held on longer the more closely related the person was who’d get the money or the food." }
+  - { q: "What did the researchers who asked people from the kibbutz find?", a: "Many had indeed found somebody from their own group attractive. So not marrying doesn’t prove that there was no attraction." }
+  - { q: "Why’s it wrong to be suspicious of stepfathers?", a: "The risk’s higher in the files, but it’s tiny all the same. Almost all of them do nothing of the kind." }
+recall:
+  - { prompt: "What do we go by when we feel that somebody’s family?", answer: "Signs such as having grown up together, not blood itself." }
+  - { prompt: "Why does a fair state need written rules?", answer: "Because the pull towards one’s own people is old and strong, and there’s no feeling that treats strangers in the same way." }

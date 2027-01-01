@@ -1,0 +1,343 @@
+id: ep-modules
+week: 1
+day: 5
+title: "Is the mind a pocket knife?"
+question: "Have we got special tools in our heads for special old problems?"
+why: "There’s a puzzle with four cards. It’s so simple that a child can explain it to you, and nine out of ten clever grown-ups get it wrong. Then you change a few words, put in a boy with a bottle of beer, and suddenly nearly everybody can do it. Out of that, one of the most famous ideas in this whole subject was built: that we’ve got a built-in nose for cheats. Today you’ll do the puzzle yourself, and then we’ll look at how much weight it can carry."
+minutes: 24
+sources: [hrdy-book, wason-w, cosmides-1989, cosmides-2010, sugiyama-2002, stone-2002, cheng-holyoak-1985, sperber-1995, new-2007, altman-2016, hagen-laeng-2016, nairne-2007, soderstrom-2011, modularity-w, muller-lyer-w, johnson-newborns-1991, johnson-horn-1988, ffa-w, anderson-reuse, barrett-kurzban-2006]
+parts:
+  - title: "Four cards"
+    body: |
+      There are four cards on the table. Each one’s got a letter on one side and a number on the other. You see this:
+    table:
+      columns: ["Card", "What you can see"]
+      rows:
+        - ["First", "A"]
+        - ["Second", "K"]
+        - ["Third", "4"]
+        - ["Fourth", "7"]
+    after: |
+      Somebody claims: **“If there’s an A on one side, then there’s a 4 on the other.”**
+
+      Which cards do you *have to* turn over to find out whether that’s a lie? No more than you need to.
+
+      Take your time. Really. Look away and think.
+
+      …
+
+      Most people say “A and 4”. Or only “A”.
+
+      Right would be: **A and 7.** The A, that’s clear. If there isn’t a 4 behind it, then it was a lie. But the 4 doesn’t help you at all. If there’s a K behind it, so what? Nobody said that a K mustn’t have a 4. The 7 is the dangerous one! If there’s an *A* behind it, then he’s been caught.
+
+      Did you have it? If you didn’t, don’t worry. When Peter Wason thought it up in England in the 1960s, **not even one in ten** got it. And those were students.
+
+      Even if you explain it to them, some go on arguing. “But the 4…!” It’s as if there were a hole in our heads just there.
+  - title: "And now the bar"
+    body: |
+      Another round. Again there are four cards. On one side, it says what somebody’s drinking, and on the other, how old they are. You’re the one who’s responsible in the bar.
+    table:
+      columns: ["Card", "What you can see"]
+      rows:
+        - ["First", "Beer"]
+        - ["Second", "Fanta"]
+        - ["Third", "25 years"]
+        - ["Fourth", "16 years"]
+    after: |
+      The rule: **“If somebody’s drinking beer, then he’s got to be over eighteen.”**
+
+      Whom do you check?
+
+      You’ve already got it, haven’t you? *The one with the beer, and the one who’s sixteen.* The Fanta doesn’t interest you. The twenty-five-year-old can drink what he likes.
+
+      It didn’t take you three seconds. Most people get it right.
+
+      And now lay both puzzles next to each other. **It’s the same one.** Exactly. The A’s the beer, the 4 is “over eighteen”, and the 7’s the boy. The same logic, the same four cards, the same answer. The one gives you a headache, and the other’s as easy as pie.
+
+      So it can’t be that you’re too stupid for the logic. You can do it. *You can only do it when it’s about beer.*
+
+      I find that one of the strangest things that anybody’s ever found out about us. It’s as if you could work out change in the market, but not on paper. (That’s true as well, by the way. We had that.)
+  - title: "The nose for cheats"
+    body: |
+      “It’s obvious”, you’ll say. “I know about beer, and I don’t know about letters. It’s what I’m used to.”
+
+      That’s what people thought at first. Then **Leda Cosmides** came along, a young researcher in America, in the 1980s. She made up rules that nobody could be used to. “If a man eats cassava root, then he’s got to have a tattoo on his face.” A faraway tribe. Nobody’s ever heard of it.
+
+      If you tell it just like that, as a habit of theirs, then people do as badly as with the letters.
+
+      But if you add: *cassava root’s something special. It’s a treat, and only married men are allowed to have it, and married men have a tattoo*, then they suddenly do well. Three quarters get it right.
+
+      What’s changed? Now there’s somebody who could be getting something that he hasn’t got a right to. **A cheat.**
+
+      And that’s her idea. People have been swapping for hundreds of thousands of years. You help me today, I help you tomorrow. That only works if you notice who’s taking and not giving. Whoever didn’t notice got fleeced. So, she says, *there’s a special tool in our heads for that*. It doesn’t work out “if A, then 4”. It sniffs, “Is somebody taking the benefit here without paying the price?”
+
+      And beer without being eighteen is just that. The A without a 4 isn’t. The A didn’t do anything to anybody.
+  - title: "The pocket knife"
+    body: |
+      And from there, the two of them, Cosmides and her husband John Tooby, made a big picture of it. It’s become famous.
+
+      Most people think of the mind as something like a **kitchen knife**. One blade. It’s sharp, and you can cut anything with it: onions, bread, rope. You learn what you need. Intelligence is intelligence.
+
+      They said: no. The mind’s a **pocket knife**, one of those red ones from Switzerland. It’s got a small blade, a saw, scissors, a corkscrew, and a thing that nobody knows the purpose of. A separate tool for every old problem. One for faces. One for “Is that my brother?” One for “Can you eat that?” One for snakes. One for cheats.
+
+      Why? *Because a tool that’s supposed to do everything does nothing properly.* You’ve got a heart for pumping and a liver for poison. Nobody’s got a “general organ”. Why should there suddenly be one lump of porridge in your head that does everything?
+
+      That’s a strong argument. I had to think about it for a long time when I first read it.
+
+      And it’d explain a lot. That we’re brilliant at some things without ever having practised (reading a face) and unbelievably bad at others (percentages). **It’d depend on whether there’s a blade for it.**
+  - title: "The forest and the brain"
+    body: |
+      They didn’t leave it at a picture, they looked. That’s got to be said.
+
+      They went to the **Shiwiar**, in the rainforest of Ecuador, hunters and gardeners who couldn’t read. No bars, no police, no exams. They drew the cards as pictures. *And the people there found the cheats as well as students at Harvard did.* At a comparison without cheats, they were much worse.
+
+      So it’s not only something you get in cities.
+
+      Then there was a man, he’s known by the letters **R. M.** He’d had an accident on his bicycle and damaged a part of his brain, deep at the front. He was given two sorts of rules. One sort was about danger: “If you clean up something poisonous, then you’ve got to wear gloves.” He did that as well as others. The other sort was about swapping, with possible cheats. *There, he was much worse.*
+
+      Think about it. Exactly the same logic, twice. One works, and the other’s broken. It’s as if you fell on your pocket knife, and the scissors still worked, but the corkscrew had broken off.
+
+      And she made it finer still. If somebody only broke the rule **by mistake**, people noticed it less. If they broke it but didn’t *get* anything out of it, less as well. So it isn’t about broken rules in general. It’s about people who want something and take it.
+
+      Three fingers pointing in the same direction. That’s more than most stories have got.
+  - title: "And now the hammer"
+    body: |
+      You were waiting for that, weren’t you?
+
+      **First hit.** The gloves! “If you clean up something poisonous, then you’ve got to wear gloves.” People do *well* at that, too. And where’s the cheat there? Nowhere. So it can’t be *only* the nose for cheats. “Then there’s a second blade, for danger”, says Cosmides. Hm. And before that, others had already shown that people do well with *all* rules of the sort “you may, you must, you mustn’t”, even dull ones about stamps on envelopes. So perhaps there’s one tool for “may and must”, and the cheats are only a special case. A larger blade.
+
+      **Second hit.** Look very closely at the two puzzles. In the first one, it says, “*Is it true?* Find out if the claim’s a lie.” In the second, “The rule’s in force. *Who’s breaking it?*” Those aren’t the same questions! In the one, you’ve got to doubt the rule, and in the other, you’ve got to look for sinners. It’s no wonder that they don’t come out the same.
+
+      **Third hit.** A Frenchman, Dan Sperber, showed that you can also make the letter puzzle easy. *Without* any cheats. You only need to tell it in such a way that it’s obvious what matters. People don’t follow the logic, they follow what seems to be **important** here. With the boy, it’s obvious. With the 7, it isn’t.
+
+      So the story’s got a good heart, and there are three dents in it.
+  - title: "What’s left of the nose"
+    body: |
+      So who’s right? They’ve been at it for forty years, and nobody’s won.
+
+      I’d put it like this. Three things stand firm.
+
+      *We don’t think the same way about everything.* That’s certain. The same piece of logic can be child’s play or impossible, depending on what it’s about.
+
+      *We’re especially awake where people owe each other something.* That was so in America, and it was so in the forest. You know it from yourself. You’ve forgotten what you had for lunch last Monday, but you know to the naira what your cousin owes you from the wedding.
+
+      *That there’s a particular blade for that, made for exactly that, by evolution*: that’s the part that’s in dispute. It could be. It could also be that we’re just very well practised at it. From the age of two, we’ve been hearing, “You had one already! It’s your sister’s turn!” Nobody shouts at a child, “If there’s an A on the front!”
+
+      You see how you can take a big claim apart into a sure part, a likely part, and a part that’s a guess. **You don’t have to swallow it whole or spit it out whole.** Most quarrels only go on for so long because one side’s defending the first part and the other side’s attacking the third.
+  - title: "The lines that won’t listen"
+    body: |
+      What would a real blade look like? How would you even recognise one? There’s a lovely example for that, and you can draw it on a napkin.
+
+      Draw two lines underneath each other, exactly the same length. On the one, put arrowheads at the ends that point outwards. On the other, put ones that point inwards, like a fishtail.
+
+      The second one looks longer. *Everybody sees it.* Now fetch a ruler and measure. They’re the same. You’ve now got it in writing.
+
+      Look again. **The second one’s longer.**
+
+      Your eye doesn’t care what you know. You can have drawn it yourself, you can be a professor of it, you can stand there and shout at it. There’s a part of you that does its job, quickly, on its own, and doesn’t take any notes from upstairs.
+
+      That’s what a blade would have to be like: *it comes by itself, it’s quick, it does only one thing, and it won’t be talked out of it.*
+
+      With seeing, there are a lot of things like that. Nobody quarrels about it. The quarrel’s about how far up it goes. Is “He’s cheating me” a line like that, too? Or is that something you can think about calmly, count to ten, and change your mind?
+
+      You know the answer from your own kitchen: *both, a bit.* The heat comes by itself. What you do with it doesn’t.
+  - title: "The pigeon and the van"
+    body: |
+      There’s a second blade that they tested, and I find that one more convincing.
+
+      You’re shown a picture, a landscape. It blinks, and it comes back, over and over again. *Something’s different each time.* Find it! You know that game from the newspaper. It takes ages, and when you’ve got it, you could kick yourself.
+
+      They did it with different things that changed. A coffee mug. A silo. A **car**. Or an *animal*: a pigeon, an elephant in the distance.
+
+      If it was an animal, people noticed it much faster and much more often. A pigeon, small, brown, in front of brown branches: nearly everybody found it. A van that was right there in the picture and several times as large: *noticeably fewer*.
+
+      And now remember the first day. If it were a question of practice, then we’d have to notice cars best. We’ve been trained for that since we were three. Your life hangs on it every day! Nobody in a city has ever had anything at stake because of a pigeon.
+
+      **Even so, the eye’s looking for whatever’s breathing.**
+
+      Somebody else tried it again later, a bit differently, and found it as well. (Some said that it’s got more to do with how the pictures were chosen. There’s always somebody who says that, and he’s got to be allowed to.) If you ask me: it’s the best blade that they’ve found.
+  - title: "The island with the tins"
+    body: |
+      And a third one. Do this for a moment.
+
+      Imagine that you’re stranded in a wild country. No food, no water, wild animals. And now I’ll read you some words, and with each one, you say to yourself how useful it’d be there: *stone. Chair. Bucket. Finger. Trumpet. Honey.*
+
+      Others are given the same words, but they’ve got to say how *pleasant* they find them. Or how useful they’d be when moving house. Or what they’ve got to do with their own life.
+
+      Then, without any warning: “And now write down all the words that you can still remember.”
+
+      The ones with the wild country remember the most. In every comparison. That’s an American by the name of James Nairne, and his idea is: **memory wasn’t made for vocabulary tests. It was made for staying alive.** So it works best when it’s about that.
+
+      It’s been repeated often, and it’s held up quite well. That’s more than you can say about many things.
+
+      And why? *Now* people start arguing. Perhaps it’s an ancient blade. Perhaps it’s only because you paint yourself a proper picture with “wild country”, with a thousand details, and you always remember pictures better. In one test, being stranded in the wild was replaced by something with **zombies in a city**. It worked even better.
+
+      (If you like, you can use that for studying, by the way. Ask yourself with every fact, “What would I do with that if I’d been abandoned on an island?” It’s odd. It helps.)
+  - title: "The chick in the dark"
+    body: |
+      And perhaps you’d like to see something where the blade’s really been there from the start.
+
+      Take an egg and let it hatch in complete darkness. The chick’s never seen anything. Then you turn on the light and put two things in front of it: a stuffed hen, and next to it, the same stuffed hen *cut up into pieces and stuck together any old how*.
+
+      It walks towards the one with the head and the neck in the right place.
+
+      It doesn’t have to be a hen. A duck’s all right as well, or even a weasel (bad idea). It only needs something with a head on a neck. *That* it knew in the egg. And then, within a few days, it learns by looking which one exactly is Mama, and from then on, it runs only after that one.
+
+      And we’ve got something like it. Somebody showed babies who were **less than an hour old** three pictures on a sort of paddle: a face, the same face muddled up, and an empty one. They turned their heads the furthest after the real face.
+
+      Two dots at the top, one at the bottom. That’s roughly all that’s on the label. *The rest gets put in by Mama, in the first few weeks, from twenty centimetres away.*
+
+      So if somebody tells you, “The mind’s a blank sheet”, then send him to a chicken.
+  - title: "A place for faces"
+    body: |
+      But isn’t there a simple way of settling it? You look inside the brain. If there are separate tools, they’d have to be lying somewhere.
+
+      And there really is something at the back on the right, low down, as big as a grape. It lights up when you see **faces**. Hardly for hands, hardly for houses. If somebody’s had a stroke there, then it can be that he sees everything, can read, can drive, and *doesn’t recognise his own wife* until she says something.
+
+      There it is, the blade!
+
+      Slowly. Others said: that’s not a place for faces. It’s a place for *things that you’re an expert in*. They looked at people who know birds, and at car fanatics. With them, it lit up a bit more with birds and with cars. In Kunle’s case, probably with compressors.
+
+      That one’s not been settled either. Probably it’s a bit of both: a place that’s well suited to it from the start, and that then gets filled with whatever you look at the most. In all of us, that’s faces.
+
+      *And does that remind you of something?* **A drawer with a label, but empty.** There it is again.
+
+      And in the reading course, we had something like that: a little patch in the brain that knows letters. In everybody who can read, in the same place. There can’t be a “blade for reading”. It’s five thousand years old! So something moved into another job there. *A place in the brain doesn’t prove anything about the savannah.*
+  - title: "The kitchen instead of the knife"
+    body: |
+      There’s a different picture that I like better than the pocket knife, and it comes from people who’ve looked at a great many brain scans.
+
+      They noticed that there’s hardly any place in the brain that does only *one* thing. The place for fingers also helps with counting. The place for movement helps with understanding words such as “grasp”. Nearly everything’s used for nearly everything, only in different combinations.
+
+      So not a pocket knife. **A kitchen.**
+
+      In a kitchen, there are special things: the grinding stone, the pot, the sieve. You can’t fry with the sieve. But for every dish, you take some of them, in another order. The grinding stone’s there for pepper, and also for beans, and if need be, for keeping the door open.
+
+      And if somebody comes and wants a dish that’s never been made before? A cook doesn’t need a new organ for that. She puts together what she’s got.
+
+      That fits us better, I believe. It explains why some things are easy (there’s a good pot for it) *and* why we can learn to read, fly aeroplanes and mend fridges. A pocket knife can’t do that. If there isn’t a blade for it, then you’re standing there.
+
+      Cosmides would say, by the way: “I never meant that they’re all separate. You’ve got to be able to combine them, of course!” And so the two pictures move a bit closer to one another. *That’s how it goes with good quarrels.*
+  - title: "Kitchen knife or pocket knife: does it matter?"
+    body: |
+      “Do I have to know that?”, you might be asking.
+
+      It makes a bigger difference than you’d think. For how you see yourself, and for how you teach somebody.
+
+      If you believe in the **one blade**, then everybody who doesn’t understand percentages is a bit stupid. He’s got a blunt knife. All through.
+
+      If you believe in **many tools**, then you look at it differently. “He can work out in his head who owes whom how much in a savings club with twenty people, over fourteen months. So he can do it. *It’s only that I’ve put it to him wrongly.*”
+
+      Do you know that boy? He stands at the market and never gets a sum wrong, and at school, he gets four out of twenty. We had him in the course on thinking.
+
+      So wrap it up. If you want to explain something difficult to somebody, then look for the version with the beer in it. Not “probability of 0.02”. Say, “**Out of a hundred women like you, two.**” Not “asset turnover”. Say, “How often does the money come back round?” *Tell it with people, with somebody who wants something, and somebody who might be cheating.*
+
+      Good teachers have always done that. Now you know why it works, or at least *that* it works. As to why, they’re still arguing.
+  - title: "What the nose does when it’s wrong"
+    body: |
+      And there’s another side to it.
+
+      If we’ve really got such a keen nose for cheats, then it sniffs all day long. And it’s better for it to go off once too often than not often enough. (You know that sort of sum. The hosepipe!)
+
+      That means: **you’ll take people for cheats who aren’t.**
+
+      “She read my message and didn’t answer.” *She’s using me.* No, she’s in labour.
+
+      “He always leaves before the bill comes.” He’s got no money and is ashamed.
+
+      “They’re getting something from the government that we don’t get.” That sentence can start a war. And very often, it isn’t even right.
+
+      There’s hardly a thing that politicians would rather play with. If somebody wants you to be furious, he doesn’t show you numbers. **He shows you one person who’s taking something that he’s got no right to.** One is enough. Your nose does the rest.
+
+      So if you notice it, that heat, “They’re taking the mickey out of us!”, then that’s the moment for the 7. Not for the beer. *Turn over the card that you don’t want to turn over.* How many of them really do it? What would I see if he weren’t a cheat?
+
+      The nose is good. It’s saved you a lot of money. But it’s a dog and not a judge.
+  - title: "Auntie Bisi’s game"
+    body: |
+      Let’s have a look at what’s going on in the yard.
+
+      On Friday evening, Auntie Bisi lays four cards on the wall. A, K, 4, 7. She’s cut them out of an old calendar.
+
+      Kunle says, “A and 4.” Simi says, “Only the A.” Dayo says, “That’s a trick.” Mama Agba, Kunle’s mother, 74, who left school after four years, only waves it away. “That’s for children.”
+
+      “Good”, says Auntie Bisi. “Then we’ll play something else.” She writes on four new ones. *Took meat home. Didn’t take meat home. Contributed to the party. Didn’t contribute.*
+
+      “Rule: whoever takes meat home’s got to have—“
+
+      “**The one with the meat, and the one who didn’t contribute!**”, says Mama Agba, before the sentence is finished. “And I can tell you who that was. At Folake’s wedding. Three nylon bags! *Three!*”
+
+      That was in 2011.
+
+      Everybody laughs. And Auntie Bisi says quietly to Dayo, “Do you see that? Four years of school. It’s the same puzzle that students fail at.”
+
+      Dayo’s thinking. “So women are better at—“
+
+      “**No**”, they all say at the same time.
+  - title: "What this means for the big stories"
+    body: |
+      Let’s draw a line under it for a moment, for this matters for what’s coming.
+
+      The strong version of the subject goes: “In your head there are hundreds of finished programs from the Stone Age. They explain what you do.”
+
+      *There isn’t good evidence for that.* The famous example with the cheats has got dents.
+
+      The weak version goes: “Your head isn’t a blank sheet. It’s got **slopes**. Some things roll down easily, and with others, you’ve got to push.”
+
+      *There’s a lot of evidence for that.* Snakes from a film, but not flowers. The pigeon, but not the van. Cheats, but not letters. Speaking, but not long division. Survival, but not vocabulary.
+
+      Whoever’s defending the strong version likes to show you evidence for the weak one. “Look, babies prefer looking at faces! *So* men are by nature…” Stop. That’s a jump across a river.
+
+      And whoever’s attacking the whole thing likes to beat up the strong version and then acts as if the weak one were dead as well.
+
+      **Ask every time: which version have you got evidence for?** With that alone, you’ll be ahead of most people who are shouting at each other about it on the internet. And in the next two weeks, I’ll hold myself to it, too. If I don’t, then hit me with my own hammer.
+  - title: "What we’ve got so far"
+    body: |
+      Two puzzles with exactly the same logic. With letters, not even one in ten gets it, and with beer, nearly everybody does.
+
+      Leda Cosmides said: we’ve got a nose for cheats, a tool of its own. She looked in the rainforest and in an injured brain, and there’s something in it.
+
+      But people also do well with rules about danger, and with “may” and “must” altogether. The two puzzles don’t ask quite the same thing. And you can also make the letters easy.
+
+      The eye finds animals faster than cars. The memory holds on better to what’s to do with survival. *These two have held up better.*
+
+      Whether the mind’s a pocket knife with separate blades is open. Perhaps it’s more like a kitchen: special things that are put together afresh for every dish.
+
+      What’s certain: **we aren’t a blank sheet. We’ve got slopes.** Some things are easy for us, and others are hard. And if you want to explain something to somebody, look for the slope.
+  - title: "Something for the road"
+    body: |
+      Try the four cards on somebody this weekend. First A, K, 4, 7. Then the beer. And then watch their face when you tell them that it’s the same one. *That moment’s worth more than the puzzle.*
+
+      And be nice about it. Nobody likes being the one with the 4.
+
+      On the way back from the wall, Simi has to hold on to something for a moment. Somebody across the way is frying fish. She’s always loved that. Fried fish on a Friday, with plenty of pepper.
+
+      *She only just makes it to the drain.*
+
+      When she comes up again, Mama Agba’s standing beside her with a cup of water. She isn’t frightened at all. She’s looking at her with narrowed eyes, like somebody who’s working something out. “Since when?”, she asks.
+
+      “What do you mean, since when? It must have been the milk…”
+
+      “**Since when**, my daughter?”
+
+      And Simi, who’s normally very quick, stands there with the cup in her hand and starts counting backwards on her fingers.
+
+      Tomorrow it’s about disgust. Why you’d rather not drink out of a brand-new potty, why some people think that rotten meat and a cheating politician belong in the same drawer, and why it’s just the smell of fish that’s turning Simi’s stomach. **Perhaps her body knows something that she doesn’t yet.**
+plain:
+  - "People do badly at a logic puzzle with letters and well at the same puzzle when it’s about catching a rule-breaker."
+  - "Leda Cosmides thinks that we’ve got a special tool for noticing cheats. There’s evidence for it, and there are also good objections."
+  - "We notice animals faster than cars, and we remember things better when we’ve thought about them in terms of survival."
+  - "Whether the mind has separate tools, like a pocket knife, isn’t settled. Most parts of the brain take part in many different jobs."
+  - "What’s certain is weaker but still important: the mind isn’t a blank sheet. Some things come easily and others don’t."
+terms:
+  - { term: "Wason’s card puzzle", meaning: "Four cards and a rule. You’ve got to turn over the ones that could show that the rule’s been broken." }
+  - { term: "Module", meaning: "A tool of its own in the mind that’s responsible for one particular kind of problem." }
+  - { term: "Cheat detection", meaning: "The idea that we’re especially good at noticing who takes a benefit without paying for it." }
+  - { term: "Change blindness", meaning: "Not noticing for a long time that something in a picture’s changed." }
+questions:
+  - { q: "Which cards do you have to turn over in the first puzzle?", a: "The A and the 7. Only those two can show that the claim’s wrong." }
+  - { q: "What does the rule about gloves say against the nose for cheats?", a: "People do well at it although nobody’s cheating. So cheats can’t be the whole explanation." }
+  - { q: "Why isn’t it proof if something has its own place in the brain?", a: "Reading also has its own place, and it’s far too young for evolution to have made one for it." }
+  - { q: "What’s the danger of a keen nose for cheats?", a: "It goes off too often. We take people for cheats who aren’t, and others can use that to make us angry." }
+recall:
+  - { prompt: "What’s the difference between the strong and the weak version?", answer: "Strong: hundreds of finished programs in our heads. Weak: some things are easy to learn and notice, and others are hard." }
+  - { prompt: "How do you make something difficult easier to understand?", answer: "Tell it with people who want something from each other, and with “out of a hundred people”." }

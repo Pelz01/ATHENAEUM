@@ -1,0 +1,303 @@
+id: ep-just-so
+week: 1
+day: 3
+title: "How the leopard got his spots"
+question: "What’s the difference between an explanation and a bedtime story?"
+why: "Today, we’ll be breaking things. We’ll take lovely explanations that everybody knows, about the giraffe, the chin, wrinkled fingers and hiccups, and tap on them until we hear which ones are hollow. It’s great fun, and it’s the most important tool in this whole course. A bedtime story and a piece of science can use exactly the same words. You need to know where to put your ear."
+minutes: 23
+sources: [hrdy-book, kipling-w, gould-lewontin-1979, spandrel-w, tinbergen-1963, tinbergen-w, pampush-2016, kareklas-2013, haseleu-2014, davis-2021-fingers, cameron-dutoit-2007, simmons-1996, nipple-w, goose-bumps-w, lewis-how-to, exaptation-w, mehl-2007, tidwell-2025-words, golden-tooth]
+parts:
+  - title: "O my Best Beloved"
+    body: |
+      A bit more than a hundred and twenty years ago, there was an Englishman sitting by his daughter’s bed. He was called Rudyard Kipling, she was called Josephine, and she wouldn’t go to sleep.
+
+      So he told her how the camel got its hump. It was lazy, and every time somebody asked it for help, it said, “Humph!” Until a djinn came along and put the humph on its back, so that it could work for three days without eating.
+
+      How the leopard got his spots: his friend from Ethiopia pressed them on with five black fingertips. How the elephant got his trunk: a crocodile pulled at it.
+
+      And they had to be told *just so*. If he changed a single word, she’d wake up again and put it right.
+
+      Those are the **Just So Stories**. You can still buy them. Children love them, because each one ends with a click. You see the hump, and you know where it’s from.
+
+      And for about fifty years, “That’s a just-so story!” has been the worst thing that you can say to an evolutionary psychologist. It means: “What you’re telling me there is no better than the thing with the crocodile. You looked at the trunk and then made up a tale that ends in a trunk.”
+
+      *Is that fair?* Sometimes yes, sometimes no. By this evening, you’ll be able to tell.
+  - title: "The ceiling in Venice"
+    body: |
+      In 1979, two professors from Harvard wrote an essay that people are still quarrelling about. Stephen Jay Gould and Richard Lewontin. It doesn’t start with animals. It starts in a church.
+
+      In San Marco in Venice, there’s a dome sitting on round arches. If you put two round arches next to each other at a corner, a space is left over between them, a sort of triangle with bent sides. It can’t be avoided. It’s what’s left over. The builders’ word for it is **spandrel**.
+
+      And in every one of these triangles, there’s a man made out of gold, pouring water out of a jug. He fits in so wonderfully that you could think, “They built those triangles *for* the men with the jugs!”
+
+      *It was the other way round, of course.* The triangle was there because of the arches. And then somebody said, “What shall we do with the corner?”
+
+      And that, said the two of them, is what we do with nature. We see something that fits beautifully, and we ask at once, “What’s that *for*?” And perhaps it isn’t for anything. Perhaps it’s a corner that was left over.
+
+      You know that already. It’s the thumping of the heart from yesterday. But the ceiling in Venice shows you something further: **a leftover corner can be the loveliest part of the whole church.** If something’s a by-product, it doesn’t mean that it’s worthless. Reading’s one. There was no reading in the Stone Age. It’s a corner between seeing and talking that somebody’s put gold into.
+  - title: "The man who’s always right"
+    body: |
+      The two of them also described a certain sort of person. You know him from the first day: the believer.
+
+      He comes up with a story. “People blush so that others can see that they’re sorry.” You say, “But I also blush when somebody praises me.” “Aha”, he says, “then it’s so that others can see that you aren’t arrogant.” “And when I’m alone in the bathroom and it just occurs to me what I said ten years ago?” “Then it’s practice!”
+
+      *Do you notice that he’s never sweating?* Whatever you bring him, he makes a new one out of it. He never says, “Oh. Then I suppose I was wrong.”
+
+      If one story falls down, he takes the next. If all of them fall down, he says, “Then there must be another one that we just haven’t found yet.” The one thing that never occurs to him is that there might not be a reason at all.
+
+      And here’s what’s so treacherous: **he isn’t lying.** Each one of those stories *could* be true. That’s exactly the trouble. You can’t tell a true one from a false one by looking at it. Not by whether it’s lovely, not by whether it fits. All of them fit. *He made them so that they’d fit.*
+
+      A tailor who measures your suit after he’s put it on you will always say that it fits perfectly.
+  - title: "Four questions about one bird"
+    body: |
+      So that we don’t have to throw everything away because of that, we need some order. The best that I know of comes from a Dutchman, Niko Tinbergen. He was mad about gulls, and in 1973, he got the Nobel Prize.
+
+      He said: if you ask “why” about an animal, you can mean **four different things**, and people quarrel all day long because they haven’t noticed it.
+
+      Why does a cock crow in the morning?
+
+      *One. What sets it off?* It’s got a clock inside, and light helps it along. That’s how it works, today, in this bird.
+
+      *Two. How did it come about in its life?* As a chick, it cheeped. Then came the hormones and it croaked terribly for a few weeks, and by and by, it could do it.
+
+      *Three. What does it do for it?* It tells the others: this yard’s taken. That saves it a fight. So more chicks.
+
+      *Four. Where’s it come from, in the family tree?* The jungle fowl in Asia crow as well. So it’s older than our yards.
+
+      All four are right. **None of them pushes another one out.** If somebody says, “He crows because of a hormone”, and somebody else says, “No, because of his territory!”, then that’s as if two people were quarrelling about whether the danfo’s driving because of the petrol or because of Ojuelegba.
+  - title: "Try it on yourself"
+    body: |
+      Let’s do that once with something of yours. Why do you get hungry at one o’clock?
+    table:
+      columns: ["Which “why”?", "What sort of answer?"]
+      rows:
+        - ["What sets it off?", "The stomach’s empty, a messenger substance goes up into the head, and the smell comes over from Iya Basira"]
+        - ["How did it come about in your life?", "You’ve always eaten at one at school"]
+        - ["What does it do for you?", "Whoever didn’t get hungry starved to death"]
+        - ["Where’s it from in the family tree?", "Fish get hungry as well. It’s ancient"]
+    after: |
+      And now the good part. If somebody’s selling you a story about evolution, he’s nearly always talking about row three. Only about that. *So ask him about the other three.*
+
+      “Men look at other women because of their genes.” Fine. And what sets it off? Does it depend on how things are at home? How does it come about in a life? Is it the same with a boy whose father was different? Do our cousins the gorillas do it? And the gibbons, who live in pairs?
+
+      As soon as you ask that, it’s quiet for a moment. **A good story has got something to say in all four rows. A just-so story only lives in one.** That’s a tool that you can put in your pocket and that costs nothing. I use it on politicians as well.
+  - title: "The chin"
+    body: |
+      Now we’ll take the hammer. First hit: put your hand on your chin.
+
+      You’re the only animal in the world that’s got one. Really. Chimpanzees don’t: their face goes backwards at the bottom. Elephants, perhaps, a sort of one. But even Neanderthals, who otherwise looked a lot like us, had none. *It’s a sign that you can tell our bones by.*
+
+      So what’s it for?
+
+      “It strengthens the jaw for chewing.” Somebody calculated it. It hardly does anything, and in the wrong place, too.
+
+      “It helps with speaking, because of the tongue.” Nobody’s been able to show how.
+
+      “It’s sexy. Women like men with a strong chin.” Then why have women got one? And babies?
+
+      “It protects your throat from a punch.” Somebody really did suggest that.
+
+      Two researchers sat down in 2016 and went through **a hundred years of chin stories**. Their result: not one of them holds.
+
+      One dull possibility: our faces have been getting smaller. The teeth shrank, the upper part of the jaw moved back, and the lower edge *just stayed where it was*. Then the chin isn’t something that grew. **It’s what’s left sticking out when the tide’s gone out.** A corner in the church.
+
+      Nobody knows. It’s right there in the middle of your face. Remember that when somebody explains your soul to you in ninety seconds.
+  - title: "The giraffe’s neck"
+    body: |
+      Second hit. Why does the giraffe have a long neck?
+
+      You’ll laugh. “Because of the leaves at the top, of course!” *Every child knows that.*
+
+      In 1996, two people looked more closely. Giraffes often eat with their heads down, at shoulder height, out of bushes. Even in the dry season! And the males fight with their necks. They swing them like hammers, and the one with the thickest neck gets the females. “Necks for sex!” What a title. It went through all the newspapers. The old story was dead.
+
+      Then, in 2007, two others did something very simple in South Africa. They put fences round some acacias so that the smaller animals couldn’t get at them, and they measured **how many leaves a giraffe gets per bite**. High up, there’s more. Because all the others down below have already eaten. And without the others, the difference disappears.
+
+      So the leaves after all! The dull old story from the schoolbook.
+
+      *And do you see what it needed?* Not another, even lovelier story. A **fence**. Somebody had to go out and take something away, and look to see if the difference went away with it.
+
+      And you see something else. “It’s an old schoolbook story, so it’s wrong” is just as lazy as “It’s in the schoolbook, so it’s true”.
+  - title: "The fingers in the washing-up"
+    body: |
+      Third hit, and that one’s my favourite.
+
+      You’ve had your hands in the washing-up for ten minutes, and your fingertips look like dried dates. Why?
+
+      “The skin soaks up water, and it swells.” That’s what I thought, too. *It isn’t true.* In the 1930s, doctors noticed that when somebody’s nerve in the arm’s been cut, those fingers stay **smooth** in the water. So your body *does* it. It pulls the blood vessels together in there, and the skin sinks in. It’s done on purpose, so to speak.
+
+      There you go! If it’s done on purpose, then it must be for something. And somebody had a wonderful idea: **tyres.** The grooves lead the water away, so that you can hold on better to something wet. Our ancestors, picking mussels out of a stream in the rain!
+
+      In 2013, an English group tested it. People had to move wet marbles from one box to another. With wrinkled fingers, they were *faster*. With dry marbles, it made no difference. Exactly as predicted. Hooray!
+
+      In 2014, a German group did it again, with twice as many people. **Nothing.** No difference.
+
+      In 2021, somebody measured something else: how hard you’ve got to squeeze to hold on to a wet thing. With wrinkles, *less hard*. Again a point in favour.
+
+      So how does it stand? “Perhaps, probably a little.” That’s an honest answer. **And you see how much work it takes just to get to a “perhaps” about ten fingertips.**
+  - title: "So was the story worthless?"
+    body: |
+      Let’s stop there a moment. The tyre story was made up, after all! Somebody sat there with wrinkled fingers and thought, “What might that be good for?” That’s just what Kipling did.
+
+      Yes. *And that’s fine.*
+
+      Every piece of science starts with a story. Somebody’s sitting in the bath. You can’t do it any other way. The question isn’t where it comes from. The question’s **what happens to it afterwards.**
+
+      Kipling goes to bed with it. The scientist gets up with it and asks, “If that’s right, then what would I have to find that nobody’s seen so far?” With wet marbles, it’d have to help. With dry ones, it mustn’t. *That second one’s the sharp one!* If it had also helped with dry ones, then the story would’ve been over.
+
+      And then he hands it to somebody who doesn’t like him and says, “Here. Break it.”
+
+      So “just-so story” isn’t a name for a certain sort of sentence. It’s a name for a sentence that nobody’s done anything with yet. A **seed that’s still in the packet**. You don’t know if it’s a mango or a stone.
+
+      If anybody shouts “just-so story!” at you, you needn’t be insulted. Say, “Could be. *How would we find out?*” And if he can’t think of anything there either, then you’re both sitting in the same bath.
+  - title: "The four ways to look"
+    body: |
+      “But you can’t go back there and look!” That’s what the refuser says. Nobody was there. So nobody can know anything. End.
+
+      By that logic, you couldn’t convict a thief whom nobody saw. *We’ve got fingerprints.* There are four sorts, and I’ll be using them all the time from now on.
+
+      **Other animals.** If something’s connected with a certain way of life, then you’ll find it in quite different creatures that live like that. Animals with a lot of rivals have big testicles. (We’ll come back to that, I’m afraid.)
+
+      **Other people.** Not only students from Ohio. Fishermen, herdsmen, people in the forest. If something’s supposed to be from the beginning, it ought to be found there too, or it ought to be different there *in a way that you can predict*.
+
+      **Children.** What’s there before anybody could teach it?
+
+      **Taking it apart.** Does it work the way it would have to if it were made for that? A key for a certain lock’s got notches in quite particular places. Does it do well just what it needs to, and badly what it doesn’t?
+
+      One of them alone’s never enough. If three of them point in the same direction, then I start to believe it. With the snakes, we had animals, children and taking it apart. *Do you see why I started with them?*
+  - title: "The key and the lock"
+    body: |
+      I’d like to look at that fourth one more closely, for it’s the finest.
+
+      If you find a piece of metal on the street, how do you know that it’s a key? Nobody tells you. You see it from the fact that **it’s got a lot of things at once that wouldn’t be there by accident**: the length, the notches, the hole for your finger. And they all fit *one* purpose and no other.
+
+      Now take the eye. A clear skin at the front, a hole that gets smaller in bright light, a lens, dark paint inside so that there’s no glare, a film that’s sharpest exactly where the lens is pointing. By accident? Never. *Nobody has to have been there.*
+
+      And now the chin. A lump of bone. No notches. That could be anything.
+
+      That’s how you can judge a claim, even if you don’t know a thing about biology: **how many notches has it got?** If somebody says, “Pregnancy sickness is there to protect the child from poison”, then ask about the notches. Does it come just when the child’s most sensitive? Does it go against the foods that used to be the most dangerous? Does it go away again afterwards? If it’s yes three times, then that’s a key. We’ll be looking at exactly that the day after tomorrow, for reasons that are to do with Simi.
+
+      If somebody says, “Humour’s there to impress women”: *hm*. What are the notches? What sort of humour would it have to be, and which sort wouldn’t it be?
+  - title: "The nipples"
+    body: |
+      I still owe you an answer from yesterday. What are men’s nipples for?
+
+      *For nothing.* And here’s why they’re there all the same.
+
+      In the first weeks in the womb, all children are built to the same plan. The nipples get put in early. It’s only after that that it’s decided whether it’ll be a boy. By then, they’re already there. They cost almost nothing, and they don’t do any harm. To get rid of them, there’d have to be an extra step in the plan, and nobody ever had more grandchildren because he hadn’t got any.
+
+      So the answer to “What are they for?” is: “They’re for women. **Men have got them because women need them.**” They’re a corner in the church.
+
+      Now watch the believer. “Perhaps they were there in case the mother died!” “Perhaps they were a signal!” He *can’t* stop.
+
+      And you see that “It’s a by-product” isn’t a lazy way out. It’s an explanation with notches of its own. It predicts something: they come early in the womb. They’re there in both sexes. They don’t work properly in men. *All of that’s right.*
+
+      So always put **three** stories on the table, not one. What it was chosen for. What it’s come along with. Chance. And then see which one of them can say something that the other two can’t.
+  - title: "When a corner gets a job"
+    body: |
+      But it doesn’t always have to stay a corner.
+
+      Birds have feathers. What for? “For flying!” But there were dinosaurs that had feathers and couldn’t fly any more than a goat can. They were probably for keeping warm, or for showing off. *Then* one jumped off something and noticed that it got further with them. From then on, the ones with the longer feathers were better off.
+
+      So something that was there for one thing gets a second job. There’s a word for that, but you don’t need it. Say “**moved into another job**”.
+
+      It’s going on all the time. The bones in your ear, with which you’re hearing the generator over there, used to be part of the jaw of a reptile. The disgust that keeps you away from rotten meat perhaps also got to work later on people who cheat. (More on that soon.) And your fingers, made for branches, are now typing.
+
+      It makes it a bit more complicated, I know. If you ask, “What’s it for?”, then you’ve got to add: **“When?”** At the beginning? In the middle? Today?
+
+      And today, it can be good for something, without that ever having been the reason. My nose holds up my glasses extremely well. *Nobody would say that that’s what noses are there for.* Although somebody really did make that joke, a very clever Frenchman, more than two hundred and fifty years ago. He was laughing at just these people.
+  - title: "The hairs on your arm"
+    body: |
+      You’re sitting in church, the choir begins, and it runs down your back. Goose pimples.
+
+      Why? You’ve got little muscles on every hair. If you’re cold or frightened, they pull the hairs up. In a cat, that’s extremely useful. A thick coat keeps you warm, and with your hair on end, you look twice as big. The dog thinks twice.
+
+      *And in you?* Three hairs on a forearm. It doesn’t warm anybody, and it doesn’t frighten anybody.
+
+      So it’s an old thing that’s been left lying around, like the light switch at my aunt’s that hasn’t been connected to anything for twenty years. You still press it now and then.
+
+      But why with *music*? Now it gets interesting, for nobody knows. There are stories. “Because the song sounds like somebody calling who’s got lost.” “Because we feel small.” They’re lovely. *They’re seeds in a packet.*
+
+      I don’t mind that it’s open. I’d even say, the most beautiful things we’ve got are perhaps all corners in a church. Music. Laughing until you cry. Prayer, mathematics, and that somebody plants flowers in an old oil tin. **You don’t have to prove that something’s useful for it to be allowed to be there.** That’s something the believer’s forgotten, and it makes him a bit poor.
+  - title: "How to break one yourself"
+    body: |
+      And now it’s your turn. I’ll give you one, and you’ve got the hammer.
+
+      *“Women talk more than men, because in the Stone Age they sat together picking berries, while the men had to be quiet when hunting.”*
+
+      You’ve heard that one, haven’t you? At a wedding, from an uncle.
+
+      **First question, always: is it even true that they do?** Before you explain why something’s like that, check *that* it’s like that! In 2007, somebody fastened small recorders to nearly four hundred students. Women: about sixteen thousand words a day. Men: about sixteen thousand. No difference worth mentioning.
+
+      In 2025, it was done again with more than two thousand people. Women: about 13,300 words. Men: about 11,950. So there was a small difference after all, but between one *person* and the next, it’s enormous: some said fewer than a hundred words a day, others more than a hundred thousand! And with the young, there was hardly any difference at all. It was largest between twenty-five and sixty-five.
+
+      Hm. Why just there? That’s the age at which one of the two is usually at home with small children, and you talk to those all day long. *Perhaps.* (That was a story as well. Did you notice?) But berries can’t explain why it isn’t there at twenty and has gone again at seventy.
+
+      So the uncle’s giant difference shrinks to a small one that comes and goes with age. It hardly got as far as the savannah.
+
+      That happens astonishingly often. Somebody explains wonderfully why a thing is the way it is, and it isn’t that way. There’s an old story from Germany about a child who was said to have been born with a golden tooth. Learned men wrote whole books about why. Then a goldsmith came and had a look. *Somebody had put a gold leaf over it.*
+
+      So write it over the door: **first the tooth, then the explanation.**
+
+      Second question: does it say something that could be wrong? Third: has it got notches? Fourth: what do the other three “whys” say? You need two minutes for that. And you’ll be very unpopular with your uncle.
+  - title: "Is everything a just-so story, then?"
+    body: |
+      Now I have to put a brake on it. For this tool’s got a dark side: it’s fun.
+
+      If you’ve just learned to shout “just-so story!”, then you shout it at everything. You see through all of them. Nobody can tell you anything any more. *That feels like cleverness, and it’s the lazy sister of it.*
+
+      The two professors with the church were partly unfair, by the way. Even back then, there were plenty of biologists who tested their ideas properly, and they were rightly cross. And those of today can say: “We make predictions. We’ve been wrong. We’ve thrown things out. What more do you want?”
+
+      You’ll see it in the next few weeks. There are ideas that came out of this and that *nobody would otherwise have had*. That pregnant women feel sick against certain things. That stepfamilies aren’t the same as others. That grandmothers might be the reason why we live to be so old. Somebody had to have the story first and then go and look.
+
+      And the opposite of “evolution did it” is generally a story, too. “It’s just upbringing.” Oh yes? *How would we find out?* Has anybody checked? Where are the notches? “Society” can also be a djinn who presses a hump on somebody’s back.
+
+      **The hammer hits in all directions, or else it’s not a hammer. It’s a stick.**
+  - title: "What we’ve got so far"
+    body: |
+      A just-so story starts with the hump and makes up a tale that ends in a hump. You can’t tell by looking at it, for all of them fit.
+
+      There are always three possibilities: it was chosen, it comes along with something, it’s chance. The spandrels in Venice are leftover corners, and there’s gold on them.
+
+      There are four “whys”: what sets it off, how it comes about in a life, what it does for you, where it’s from in the family tree. Good explanations have got something to say to all four.
+
+      Nobody knows what the chin’s for. The giraffe needed a fence. The wrinkled fingers are at “perhaps”.
+
+      You can look, even though nobody was there: in animals, in other peoples, in children, and at the notches on the key.
+
+      And before everything else: *first the tooth, then the explanation.* Does the thing even exist?
+
+      You’re the owner of a hammer now. Use it on the stories that you like best first. That’s the only honest place to begin.
+  - title: "Something for the road"
+    body: |
+      Dayo heard about the hammer from Auntie Bisi over the wall. He tried it out on the first person who came along, and that was his brother.
+
+      “I’m tired”, said Kunle. “I need to lie down after eating. It’s natural.”
+
+      “First of all”, said Dayo, “*is it even true?* Second, what would have to be the case? Third, where are your notches?”
+
+      Kunle threw a slipper at him.
+
+      But in the evening, Dayo’s sitting in front of one of his videos. The man with the beard’s saying, “Men are made to lead, because in the wolf pack…” And there it is, very quietly, like a mosquito in the room. *How does he know that?* He rewinds it. The man doesn’t say. He’s got a very nice microphone.
+
+      Dayo doesn’t switch it off. Not yet. **But he’s heard it now, and you can’t un-hear a thing like that.**
+
+      Tomorrow, we’ll travel. Everybody who tells you a story about our ancestors sooner or later says the word “savannah”. There they all were, squatting round the fire, on the yellow grass, with a spear. *Were they?* There’s a cave a morning’s drive from Simi’s house, in Ondo State, in the middle of the forest. Somebody was found in it, and he doesn’t fit in the picture at all.
+plain:
+  - "A just-so story starts with the result and makes up a tale that leads to it. It may even be true, but nobody’s checked it."
+  - "There are always three possibilities: it was chosen, it came along with something else, or it’s chance."
+  - "Tinbergen asked four “whys”: what sets it off, how it develops in a life, what it does for you, and where it comes from in the family tree."
+  - "We can test ideas about the past: with other animals, other peoples, children, and by how exactly something fits its job."
+  - "Check first whether the thing even exists. In how much they talk every day, women and men differ only a little, and mostly in the middle of life."
+terms:
+  - { term: "Just-so story", meaning: "An explanation that fits nicely but that nobody’s tested. Named after Rudyard Kipling’s children’s stories." }
+  - { term: "Spandrel", meaning: "Something left over between other things, such as the triangle between two arches. It wasn’t planned, but it can be put to use." }
+  - { term: "Tinbergen’s four questions", meaning: "Four different meanings of “why” for a living thing. All four can be right at once." }
+  - { term: "Adaptation", meaning: "Something that’s there because it helped its owners leave more children behind." }
+questions:
+  - { q: "What was special about the marbles test?", a: "It could’ve gone wrong in two ways: wrinkles had to help with wet marbles and mustn’t help with dry ones." }
+  - { q: "Why did it need a fence to explain the giraffe?", a: "Without the smaller animals eating below, the advantage high up disappeared. That showed what the advantage came from." }
+  - { q: "Why have men got nipples?", a: "They’re laid down early in the womb, before it’s decided whether it’s a boy. They’re a by-product." }
+  - { q: "What’s wrong with shouting “just-so story” at everything?", a: "Every idea starts as a story. What counts is whether somebody tests it. And other explanations need testing too." }
+recall:
+  - { prompt: "What are the four “whys”?", answer: "What sets it off, how it comes about in a life, what it does for you, and where it’s from in the family tree." }
+  - { prompt: "What do you check before you explain why something’s the way it is?", answer: "Whether it is that way at all. First the tooth, then the explanation." }
