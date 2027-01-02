@@ -130,9 +130,9 @@ parts:
         - ["Put it in writing, with a penalty", "Giving up gets expensive", "A contract, a deposit"]
         - ["Say it in front of people", "You’d be embarrassed", "A toast, a promise at church"]
         - ["Burn your bridge", "You can’t do anything else any more", "Handing in your notice"]
-        - ["Hand over the decision", "It isn’t you who decides", "”I’ll have to ask my wife”"]
-        - ["Cut it into small pieces", "Each step’s small enough to be believed", "”If I don’t hear from you by noon, then I’ll ring the next one”"]
-        - ["Have a name for it", "The next one’s watching", "”They always pay up”"]
+        - ["Hand over the decision", "It isn’t you who decides", "“I’ll have to ask my wife”"]
+        - ["Cut it into small pieces", "Each step’s small enough to be believed", "“If I don’t hear from you by noon, then I’ll ring the next one”"]
+        - ["Have a name for it", "The next one’s watching", "“They always pay up”"]
     after: |
       I’d like you to look at the fifth line for a moment, because it’s the most useful one for ordinary people, and the least known.
 

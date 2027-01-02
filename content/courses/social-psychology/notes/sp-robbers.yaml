@@ -207,7 +207,7 @@ parts:
     table:
       columns: ["What people usually try", "What’s got more going for it"]
       rows:
-        - ["”You should all meet up some time”", "Something that both of them need and nobody can do alone"]
+        - ["“You should all meet up some time”", "Something that both of them need and nobody can do alone"]
         - ["A party, with two corners", "Mixed teams, drawn by lot, and a job"]
         - ["A contest, “for fun”", "A contest against the lorry"]
         - ["A talk about respect", "Show that it’s already usual here"]

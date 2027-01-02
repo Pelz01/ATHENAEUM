@@ -63,10 +63,10 @@ parts:
     table:
       columns: ["What people think of them", "Feeling", "Typical sentence"]
       rows:
-        - ["Warm and clever", "Pride", "”People like us”"]
-        - ["Warm, not clever", "Pity", "”They’re so sweet. You have to help them”"]
-        - ["Clever, not warm", "Envy", "”They’ve got their fingers in everything”"]
-        - ["Neither", "Disgust", "”You have to keep an eye on your bag”"]
+        - ["Warm and clever", "Pride", "“People like us”"]
+        - ["Warm, not clever", "Pity", "“They’re so sweet. You have to help them”"]
+        - ["Clever, not warm", "Envy", "“They’ve got their fingers in everything”"]
+        - ["Neither", "Disgust", "“You have to keep an eye on your bag”"]
     after: |
       Look at the two in the middle. They don’t *sound* like prejudice. “Old people are so sweet!” “Those people are good at business, you’ve got to hand it to them.” A nice word and a nasty one in the same bag. And when things go wrong, it’s only the second one that’s taken out.
 
@@ -255,12 +255,12 @@ parts:
     table:
       columns: ["The moment", "What might have helped"]
       rows:
-        - ["”Who was in here yesterday?”", "”Let’s write down what we *know*, before anybody says a name”"]
-        - ["”Ibrahim was here”", "”So was I. So was Tobe. So were you”"]
-        - ["”Look how he’s looking at the floor”", "”He always does that when people are looking at him”"]
-        - ["”Let’s look in the cupboards”", "”Good, we’ll start with mine”"]
+        - ["“Who was in here yesterday?”", "“Let’s write down what we *know*, before anybody says a name”"]
+        - ["“Ibrahim was here”", "“So was I. So was Tobe. So were you”"]
+        - ["“Look how he’s looking at the floor”", "“He always does that when people are looking at him”"]
+        - ["“Let’s look in the cupboards”", "“Good, we’ll start with mine”"]
         - ["Silence", "One question: “Has anybody seen anything?”"]
-        - ["At midday in the corridor", "”I was there. There was *nothing*. Please don’t pass it on”"]
+        - ["At midday in the corridor", "“I was there. There was *nothing*. Please don’t pass it on”"]
     after: |
       It strikes him that hardly any of those needs courage. Not the big kind, with trumpets. They’re nearly all quite small and a bit boring.
 

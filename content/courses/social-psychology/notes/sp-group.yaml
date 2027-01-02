@@ -212,11 +212,11 @@ parts:
       columns: ["Instead of…", "Do this"]
       rows:
         - ["The boss says first what he thinks", "The boss speaks last"]
-        - ["”Any ideas?”", "Ten minutes in silence, everybody writes"]
-        - ["”What do we know?”", "”*What do you know that nobody else here knows?*”"]
-        - ["”Does anybody see it differently?”", "”If we’re wrong, what would be the reason?”"]
-        - ["”We’re all agreed, then”", "”Have we found something out, or only said it more often?”"]
-        - ["”Somebody ought to…”", "A name, a thing, a day"]
+        - ["“Any ideas?”", "Ten minutes in silence, everybody writes"]
+        - ["“What do we know?”", "“*What do you know that nobody else here knows?*”"]
+        - ["“Does anybody see it differently?”", "“If we’re wrong, what would be the reason?”"]
+        - ["“We’re all agreed, then”", "“Have we found something out, or only said it more often?”"]
+        - ["“Somebody ought to…”", "A name, a thing, a day"]
         - ["Voting by a show of hands", "Everybody writes, then turns it over"]
     after: |
       The third line’s the most valuable one. Say it out loud, in exactly these words. *What do you know that nobody else here knows?* It sounds odd, and it turns the whole meeting round. Suddenly, the thing that was a bit embarrassing is the thing that’s wanted. The button, the watch, the medicine.

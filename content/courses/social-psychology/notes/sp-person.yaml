@@ -203,12 +203,12 @@ parts:
     table:
       columns: ["The sentence", "What’s right about it"]
       rows:
-        - ["”The situation decides everything”", "No. In the classic experiments, it’s about as strong as character"]
-        - ["”Character decides everything”", "No. What somebody does at one moment can hardly be predicted from it"]
-        - ["”We underestimate the situation with others”", "Yes, above all when somebody’s been forced to do something or has drawn a lot"]
-        - ["”With ourselves, we always blame the situation”", "Only when it’s something bad. Otherwise we like to take the credit"]
-        - ["”You can’t tell anything from a single moment”", "Very little. From many moments, a good deal"]
-        - ["”People don’t change”", "They do, slowly, and mostly for the better"]
+        - ["“The situation decides everything”", "No. In the classic experiments, it’s about as strong as character"]
+        - ["“Character decides everything”", "No. What somebody does at one moment can hardly be predicted from it"]
+        - ["“We underestimate the situation with others”", "Yes, above all when somebody’s been forced to do something or has drawn a lot"]
+        - ["“With ourselves, we always blame the situation”", "Only when it’s something bad. Otherwise we like to take the credit"]
+        - ["“You can’t tell anything from a single moment”", "Very little. From many moments, a good deal"]
+        - ["“People don’t change”", "They do, slowly, and mostly for the better"]
     after: |
       And out of that, there’s a rule that you can use. **The less often you’ve seen somebody, the more you should look at the situation.** With a stranger who’s shouting at you at the traffic lights, you know nothing about him. It’s one dot. Look for the reason outside: perhaps his wife’s in the back seat having a baby.
 

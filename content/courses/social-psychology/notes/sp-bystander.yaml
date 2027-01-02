@@ -77,11 +77,11 @@ parts:
     table:
       columns: ["The door", "What goes through your head", "What closes it"]
       rows:
-        - ["I notice it", "”What’s that over there?”", "Being in a hurry, your phone, noise"]
-        - ["I see that it’s serious", "”Is he asleep, or is he ill?”", "The others look so calm"]
-        - ["I feel that it’s my job", "”Somebody ought to…”", "There are so many here"]
-        - ["I know what to do", "”Call? Hold on to him? Water?”", "Nobody’s shown me"]
-        - ["I do it", "”Now.”", "What if I make a fool of myself?"]
+        - ["I notice it", "“What’s that over there?”", "Being in a hurry, your phone, noise"]
+        - ["I see that it’s serious", "“Is he asleep, or is he ill?”", "The others look so calm"]
+        - ["I feel that it’s my job", "“Somebody ought to…”", "There are so many here"]
+        - ["I know what to do", "“Call? Hold on to him? Water?”", "Nobody’s shown me"]
+        - ["I do it", "“Now.”", "What if I make a fool of myself?"]
     after: |
       Look at the second and the third ones, those are the two that have to do with the others.
 

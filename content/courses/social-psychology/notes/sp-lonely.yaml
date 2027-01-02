@@ -235,9 +235,9 @@ parts:
       columns: ["What’s easy", "What helps"]
       rows:
         - ["Waiting until he comes by himself", "Going over, without a prepared speech"]
-        - ["”Let me know if you need anything!”", "”I’m going to the market. Are you coming?”"]
+        - ["“Let me know if you need anything!”", "“I’m going to the market. Are you coming?”"]
         - ["Telling him that you never believed it", "Asking how it was"]
-        - ["”It wasn’t that bad”", "”It was bad. And I’m here”"]
+        - ["“It wasn’t that bad”", "“It was bad. And I’m here”"]
         - ["Choosing one of them", "Two doors, two sentences"]
         - ["One big talk", "Lots of small things, over weeks"]
     after: |

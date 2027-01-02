@@ -202,7 +202,7 @@ parts:
       columns: ["If people don’t do something, it could be because…", "A groove"]
       rows:
         - ["…they don’t know where and when", "A map, a time, a name"]
-        - ["…they only mean to", "”When I come out of the lecture, then…”"]
+        - ["…they only mean to", "“When I come out of the lecture, then…”"]
         - ["…they think that they’re the only ones", "Say out loud how many others feel like that"]
         - ["…nobody wants to be the first", "Be the first"]
         - ["…it’s one step too many", "Take the step away"]

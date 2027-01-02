@@ -193,7 +193,7 @@ parts:
       columns: ["What you can see", "What might be behind it"]
       rows:
         - ["Everybody’s nodding, nobody’s asking anything", "Nobody understood it"]
-        - ["”Everybody wants that”, but you can’t think of a single person", "Nobody’s asked"]
+        - ["“Everybody wants that”, but you can’t think of a single person", "Nobody’s asked"]
         - ["After the meeting, they talk quite differently in the corridor", "The real meeting’s in the corridor"]
         - ["The loudest defender of a rule breaks it himself", "He’s afraid that you’ll notice"]
         - ["Everybody says, “I don’t mind, but the others…”", "Then the others don’t mind either"]
