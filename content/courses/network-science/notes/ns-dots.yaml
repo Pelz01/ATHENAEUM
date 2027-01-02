@@ -1,0 +1,318 @@
+id: ns-dots
+week: 1
+day: 1
+title: "Sixty-three dots"
+question: "Who told you that, actually?"
+why: "It’s New Year’s Day, and two people have only just found out what the whole market’s been talking about for a month. Nobody had meant to leave them out. Everybody’d thought that somebody else had told them. This course is about that gap: how news, money, germs, habits and chances get from one person to the next, and why they stop where they stop. Today, you’ll learn to draw it. You only need dots and lines, and you’ll be surprised at what you can see all of a sudden."
+minutes: 23
+sources: [human-network-book, network-science-w, konigsberg-w, moreno-w, sociogram-w, sociometry-w, giant-w, breza-forest-2018]
+parts:
+  - title: "The quietest morning of the year"
+    body: |
+      It’s the first of January, and it’s nearly eleven. Bridge Market looks as though somebody’d picked it up and shaken it. There’s a blue cloth hanging across the alley. There’s a shoe on the roof of the button stall. Nobody knows whose.
+
+      Ese’s sitting on the crate under the almond tree. She’s twenty, she’s studying, and her mother sells cloth at stall 14. She’s got a big sheet of paper on her knees, and there are sixty-three dots on it. She drew them last night at half past twelve, by the light of a phone.
+
+      If you’ve read *Game theory*, then you know why. If you haven’t, it doesn’t matter, and here’s all you need. In December, somebody wanted to rent the whole market and turn everybody out. For a whole month, the traders had planned, argued and collected money, and at the end, they’d won. They danced. And at twenty past twelve, two people came along the alley from the far end, a man with a hat and a woman with a basket, and they asked politely what was being celebrated.
+
+      They’ve got the two last stalls, behind the bend. **They hadn’t heard a thing.** Not about the letter, not about the plan, and not about the night of the envelopes.
+
+      “Whenever we asked anybody”, the man had said, “then he said that everybody knew already.”
+
+      That sentence hadn’t let Ese sleep.
+
+      “It’s two hundred metres”, she says now to Ibrahim, who’s just coming along with two cups of tea. He’s a friend of hers, he’s studying as well, and he’s so precise that he counts the sugar. “The news got to Lagos. It got to the council. And it didn’t get round *one corner*.”
+
+      Ibrahim sits down. He looks at the dots.
+
+      “Then let’s see where it stopped”, he says.
+  - title: "The question that they ask everybody"
+    body: |
+      It’s a simple question. *Who told you?*
+
+      They go from stall to stall, or rather from sleeper to sleeper. Who told you about the letter? And whom did you tell?
+
+      You wouldn’t believe how hard that is to answer. Try it yourself. Take something that you know: that your neighbour’s moving out, say, or that a shop’s shutting down. Who told you that? You’ll probably find that you’ve just *got* it. It’s lying there in your head like a coin in a coat pocket. You don’t remember who put it in.
+
+      “Everybody was talking about it”, says the tailor.
+
+      “Yes. But who was the *first* one who told you?”
+
+      The tailor scratches his head. He thinks for a long time. “Zainab”, he says at last. “No. Mama Risi. She was sweeping the drain, and she said it over her shoulder.”
+
+      And so it goes on. Mama Risi, who sells pepper, had it from Alhaji Rauf. Rauf had it from Mama Ese. Folake, the button woman, had it from the tailor. Uncle Sunny, who sells phones, had it from four people at the same time, and he’d told eleven.
+
+      Every time, Ese draws a line from one dot to another.
+
+      By two o’clock, the sheet of paper doesn’t look like dots any more. It looks like something that’s been *alive*. There’s a thick knot in the middle. There are a few long arms. At the left-hand edge, there’s a small cluster that’s hanging on by one single thread.
+
+      And right at the far end, there are two dots. There’s one line between them. **And there isn’t any other.**
+  - title: "Seven bridges"
+    body: |
+      People have been drawing like that for nearly three hundred years, and it began with a walk.
+
+      In the eighteenth century, there was a city called Königsberg. A river ran through it, there were two big islands in it, and there were **seven bridges** joining it all up. And there was a puzzle that people had fun with: can you go for a walk on which you cross each bridge *exactly once*?
+
+      Nobody managed it. But nobody could say why not, either. Perhaps they’d only been clumsy?
+
+      Then a mathematician called Leonhard Euler looked at it. And in 1736, he did something that seems like nothing at all. **He threw away nearly everything.** How long is the bridge? It doesn’t matter. What does the island look like? It doesn’t matter. Is there a good bakery there? That doesn’t matter either! All that matters is which piece of land is joined to which other one.
+
+      So what was left were four dots, and seven lines.
+
+      And then it’s suddenly easy. If you pass through a piece of land, then you need one bridge to come and another one to go. They come in pairs. So every piece of land needs an even number of bridges, except for the one where you start and the one where you stop. And in Königsberg, *all four of them* had an odd number. So it can’t be done. You don’t have to walk a single step to know that.
+
+      It was the beginning of a whole branch of mathematics.
+
+      What I like about it is the throwing away. You see something only when you stop looking at everything else. **A map of dots and lines isn’t a poor copy of the world. It’s a question that you’re asking it: who’s joined to whom?**
+
+      (Two of the seven bridges were destroyed in the Second World War, by the way, and two more were pulled down later. Puzzles don’t last for ever.)
+  - title: "What a dot is, and what a line is"
+    body: |
+      Let’s have the words quite quickly, because then we can use them.
+
+      The dots are called **nodes**. They’re usually people, but they can also be shops, airports, words, brain cells or power stations.
+
+      The lines are called **links** or **ties**. And all of it together’s a **network**.
+
+      It sounds easy, and the dots really are easy. It’s the lines that are tricky. Because *what* do you draw a line for?
+
+      Ese notices that quite soon. She’s been asking, “Who told you about the letter?” But now Ibrahim’s asking, “Who would you borrow 5,000 from?” And all of a sudden, there’s quite a different picture on the paper. Uncle Sunny, who’d been the thick knot in the middle, has got two lines left. People like talking to him. They don’t lend him any money.
+
+      And then Zainab joins in, the one with the yellow scarf, and she asks, “Whom would you go to if you’d had bad news?” That’s a third picture. Right in the middle of it, there’s Mama Risi with her broom. Nobody’d have guessed it, least of all her.
+
+      So there isn’t *the* network. There’s one for talking, one for borrowing and one for crying. They lie on top of one another like sheets of tissue paper. In some places, they coincide. In others, they don’t.
+
+      That’s worth remembering. If somebody tells you, “I’ve got a big network”, you could ask him back, “**For what?**” Five hundred people who like your photos are one sort of thing. Three people who’d come and get you from the police station at four in the morning are another.
+  - title: "Three things that you can count"
+    body: |
+      As soon as you’ve drawn it, you can count. And with three sorts of counting, you’ll get a very long way.
+
+      **One: how many lines does a dot have?** That’s called its *degree*. Mama Risi’s got nineteen. Uncle Sunny’s got twenty-six. Most people have got five or six. The two at the end have got one each, and it goes to the other one.
+
+      **Two: how many steps is it from here to there?** From Ese to her mother, it’s one. From Ese to the sandal woman, it’s two, because you go through Folake. That’s called the *distance*. It hasn’t got anything to do with metres. The stall behind the bend’s two hundred metres away, and it’s infinitely far. Alhaji Rauf’s brother in Kano’s nearly a thousand kilometres away, and he’s two steps.
+
+      **Three: how tightly are the friends of a person tied to one another?** If I know you and I know Zainab, do *you* know Zainab as well? If nearly everybody who knows me knows everybody else, then I’m living in a knot. If hardly any of them do, then I’m a crossroads.
+
+      That’s it! Those are the three rulers. *How many, how far, and how tightly.*
+
+      You can do it for yourself in your head right now, just roughly. How many people did you talk to last week, for more than hello? How many steps is it from you to somebody who decides about jobs? And the five people who are closest to you: do they know each other?
+
+      Keep hold of your answers. We’re going to need them more than once, and some of them will look different to you in three weeks’ time.
+  - title: "The girls who ran away"
+    body: |
+      Nobody’d really drawn *people* like that before the nineteen-thirties.
+
+      There was a doctor called Jacob Moreno, who’d come to America from Vienna. He worked with a colleague called Helen Hall Jennings. And there was a school in Hudson in the state of New York, a home for girls who’d got into trouble and been sent there. At some point, girls began running away from it. It wasn’t one or two of them. It was a whole wave.
+
+      The people in charge looked for the reason *in the girls*. What’s wrong with this one? What’s wrong with that one? That’s what we always do first.
+
+      Moreno asked something else. He and Jennings had asked the girls who liked whom, and with whom they’d want to live. And then he drew it: circles for the girls and lines for the liking and disliking. He called it a **sociogram**.
+
+      And there it was. The girls who’d run away were *joined up*. They were sitting in a chain of friendships that went from house to house. His explanation was that it hadn’t happened in each head separately. The thought of running away had travelled along the lines, and many of the girls didn’t even know that they were part of something.
+
+      Was he right about it? You can’t check it today. He had no comparison, and he was a man who was very fond of being right. Stamp for his explanation: **open.** (You’ll hear in the second week how hard it is to prove something like that.)
+
+      But the *question* stuck, and it’s never gone away since. When several people do the same thing at the same time, then don’t only ask what’s going on inside them. **Ask what’s going on between them.**
+  - title: "What you can’t see from your own stall"
+    body: |
+      It’s three o’clock. They’ve done fifty stalls. And now Ibrahim has an idea, and it’s a cruel one.
+
+      He goes up to the sandal woman and asks, “Who does the bucket man talk to most?”
+
+      “Oh, everybody”, she says.
+
+      “Who exactly?”
+
+      She thinks. “The tailor?”
+
+      He hasn’t spoken to the tailor for a year.
+
+      Ibrahim tries it out with ten people. Each time, he picks out two others and asks whether those two know each other well. They’re mostly guessing. About the stalls next door, they know a great deal. Three stalls further on, it begins to get foggy. And about the far end, they say things like, “Somebody’s bound to be in touch with them.”
+
+      That’s been tested properly. In 75 villages in India, Emily Breza, Arun Chandrasekhar and Alireza Tahbaz-Salehi asked more than 4,500 people about pairs of households from their own village: are those two connected? **Nearly half of them, 46 per cent, didn’t even dare to guess.** And those who did guess were often wrong. The further away a pair was from somebody, the worse he got.
+
+      And these are *villages*! People have been living next to each other there for generations.
+
+      So that’s important. We all think that we know how our place hangs together. We know who’s popular, who’s in with whom, and who’ll have heard. But in truth, we’ve each got a small, well-lit circle around ourselves, and behind that, we fill it in. **We don’t say, “I don’t know whether they’ve heard.” We say, “Everybody knows.”**
+  - title: "How “everybody” comes about"
+    body: |
+      Let’s stay with that for a moment, because it’s really the whole riddle of New Year’s Eve.
+
+      Ese asks everybody the same thing at the end. “Did you think about the two behind the bend?”
+
+      And you should hear the answers. Nobody says, “I didn’t care about them.” Nobody’s nasty.
+
+      “I thought that Baba Load would tell them. He goes everywhere.”
+
+      “I thought that they already knew.”
+
+      “I did think of it once. And then a customer came.”
+
+      “Aren’t they the basket people? I thought that they’d *gone*.”
+
+      It’s sixty-one good excuses. And put together, they make two people who know nothing.
+
+      If you’ve read *Game theory*, you’ll recognise something here: the more people there are who could do it, the more each one relies on the others. But there’s a second thing on top, and it’s new. *Nobody could see the hole.* To see it, you’d have to have put all sixty-one answers next to one another. And nobody’d ever done that until this afternoon.
+
+      Every one of them, looking out from his own stall, saw a market that was full of news. And from every one of those sixty-one stalls, that was quite right!
+
+      It’s only when you draw it that you see it. That’s the reason why this subject exists. There are things that aren’t in any single person. They aren’t even hidden. **They’re simply only visible from above, and nobody lives up there.**
+  - title: "One big heap and a few islands"
+    body: |
+      Here’s something you can try out with matches or bottle tops. Junior, Mama Risi’s grandson, is doing it at the moment. He’s nine, he’s got a tooth missing, and he’s got sixty-three bottle tops.
+
+      He puts them all down separately. Then he takes pieces of string and joins up two of them at a time, quite at random. He does it with his eyes shut.
+
+      After ten strings, there are pairs everywhere. After twenty, there are a few little chains. And then, somewhere after thirty, something odd happens. *All of a sudden, there’s a big heap.* It had been lots of small bits only a few minutes before. By the time he gets to forty-five, about half of them are hanging together, and with nearly every new string, the heap swallows another small one.
+
+      “It went *whoosh*”, says Junior.
+
+      It always does. Two Hungarian mathematicians, Paul Erdős and Alfréd Rényi, worked it out around 1960. Below **one line per person** on average, everything falls apart into crumbs. Just above it, a *giant* heap appears, and it joins up a large part of all the dots. (One line per person, by the way, is half as many strings as there are bottle tops, because each string’s got two ends. That makes 32 for 63.)
+
+      That’s why the world’s so connected. You need surprisingly little for it. On Facebook, when researchers looked at the whole of it in 2011, 99.91 per cent of the people hung together in one single heap.
+
+      But watch out for the other half of the sentence! There’s *one* big heap, **and there are always a few who aren’t in it.** They don’t notice it, because they don’t see the heap. And the heap doesn’t notice it, because it thinks that it’s everybody.
+  - title: "Why there’s nobody at the bend"
+    body: |
+      So why had it stopped *there*, of all places?
+
+      They follow the alley. Ese, Ibrahim, and Zainab, who’s brought her camera. At stall 58, there’s the broom man. And then the alley turns to the right, sharply, round the back of a wall.
+
+      It’s dark behind it, even at three in the afternoon. There used to be a lamp. It’s been broken since the rainy season before last. There’s a hole in the ground, and somebody’s put a plank across it. It wobbles. So people with sacks don’t go round there. So there aren’t any customers who’ve just been walking past. So at some point, three of the stalls gave up. They’re empty now, and that makes it even darker.
+
+      “I used to come here every day”, says Baba Load. He’s the oldest person in the market, he’s been carrying everybody’s sacks on his barrow for forty-one years, and he’s come along on his stick. He’s looking at the plank. “With the barrow. I’d bring them the raffia, and I’d take the finished baskets away.” He’s silent for a while. “And I’d tell them what was new. That’s just what you do.”
+
+      “And then?”
+
+      “And then my knees went”, says Baba Load. “Two years ago. And the barrow won’t go over that thing.”
+
+      Nobody says anything.
+
+      So *that* was the thread. It was one old man with a barrow. Nobody’d known that there was a whole end of the market hanging on him. He hadn’t known it himself. When he stopped coming, there wasn’t a bang. Nothing broke. **Two people just slowly stopped being told things.**
+  - title: "It’s always somebody’s way to work"
+    body: |
+      I find that the most important thing about the whole day, and that’s why I’d like to go through it once more.
+
+      If you’d asked the traders why the two at the end didn’t know anything, they’d have talked about *people*. “They keep themselves to themselves.” “They’re a bit odd.” “They don’t make any effort.” That’s how we explain things: with character.
+
+      And what was it really? A lamp, a plank and a knee.
+
+      Most ties between people don’t come about because somebody’s decided on them. They come about because two paths cross. It’s the same bus, the same tap or the same wall that you both lean against when it’s hot. Nobody plans that, and so nobody notices when it goes missing either.
+
+      So if you ever find yourself outside of something, at work, in a city or in a family, then by all means ask, “What’s wrong with me?” But ask a second question as well: *Which path did they use to take to me? And what’s lying across it?*
+
+      And the other way round, too. Think of somebody from whom you haven’t heard for a long time. You’ve probably got an explanation ready: she’s busy, she’s changed, she’s offended. But perhaps you’ve simply stopped catching the same bus.
+
+      **There’s often nothing wrong with the people at either end of a line. It’s only that the line used to go over a plank.**
+  - title: "A sign behind the bend"
+    body: |
+      The man with the hat’s called Pa Taiwo. His wife’s called Mama Tola. They sell baskets, and they’re very beautiful ones. There’s nobody there to see them.
+
+      They aren’t angry. That makes it nearly worse. Mama Tola makes room on a bench and goes to get groundnuts.
+
+      “We did hear the music”, says Pa Taiwo. “We thought that it was for Christmas.”
+
+      Ese doesn’t know what to say. So she looks around. And then she sees the other stall, the very last one, number 63. The shutter’s only half open. There’s a board hanging above it, and somebody’s painted on it very neatly, in white paint:
+
+      *I MEND ANYTHING WITH A WIRE IN IT.*
+
+      “Who’s that?”, she asks.
+
+      “That’s our Tola”, says Mama Tola. “She’s nineteen. She’s asleep. She works at night, it’s quieter then.”
+
+      Ese bends down and looks under the shutter. It takes a while until her eyes have got used to it. There are fans in there, standing in rows, all of them with numbers on. There are torches, two televisions, and something that used to be a washing machine. On the wall, there are screwdrivers, sorted by size. And there are radios. There must be thirty radios.
+
+      “Does she… I mean, do many people come?”
+
+      “One man from across the river”, says Pa Taiwo. “He brings her everything at once.”
+
+      Zainab and Ese look at each other. They’re both thinking of the same thing. In the last month alone, Mama Risi’s radio had gone, and so had Alhaji Rauf’s fan, and Uncle Sunny sends everything that he can’t mend to somebody on the other side of the city. *He takes a week, and he’s expensive.*
+
+      And here, two hundred metres away, there’s somebody sleeping who can mend anything with a wire in it.
+  - title: "It costs both sides something"
+    body: |
+      You see, until that moment, they’d all thought that it was a story about two people who were missing out on something.
+
+      It isn’t. Or at any rate, it’s only half of it.
+
+      A line’s got two ends. If it’s missing, then it’s missing for *both*. Tola hasn’t got any customers. And the market’s been carrying its fans across the city for two years.
+
+      Most people understand the first half straight away. “Those poor people, nobody tells them anything!” It feels good to think like that, too. You’re the one who’s got something and who can give some of it away.
+
+      The second half’s less comfortable. *What don’t I know that I don’t know?* Who’s sitting behind one of my bends, and who could do something that I’ve been looking for in vain? I can’t even miss her! I’ve got no feeling of a gap. When Mama Risi’s radio broke, she’d thought, “There’s nobody here who can mend that.” She hadn’t thought, “I’m not connected to the person who can mend that.”
+
+      That’s what makes holes in a network so stubborn. Somebody who’s hungry notices it. Somebody who’s badly informed feels perfectly well informed.
+
+      There’s only one way of getting at it that I know of. You’ve got to ask somebody who’s standing somewhere else. And you’ve got to ask him *before* you need him. **From inside the heap, the heap looks like the world.**
+  - title: "Three questions for your own map"
+    body: |
+      You don’t have to draw anything. But if you like doing it in your head, on the bus or before you go to sleep, then here are three questions, and they’ve got today’s whole lesson in them.
+    table:
+      columns: ["Question", "What it shows you"]
+      rows:
+        - ["Through whom did I hear the last three really important things?", "Who your threads are. It’s often surprisingly few people, and sometimes it’s only one"]
+        - ["Who’d know by this evening if something happened to me, and who’d tell him?", "Whom you’ve got a line to, and whom you only think you’ve got one to"]
+        - ["Of whom have I said lately, “They’re bound to know already”?", "Where your own bend is"]
+    after: |
+      The third one’s the cheapest. It costs you one message. “I don’t know whether you’ve already heard, but…” Very often, he has. Then you’ve been kind, and it’s cost you ten seconds. And now and again, it goes quiet on the other end, and then somebody says, “No. Nobody told me.”
+
+      There’s something that I’d ask you not to do with this. Don’t start judging your friends by how useful their lines are. That’s an ugly habit, and people can smell it. We’ll come back to that, in the last week. At the moment, it’s only about *seeing*.
+
+      If you’ve got something that only depends on one single person, then it isn’t a reason for being afraid. It’s a reason for thanking him. **Baba Load had been keeping two people connected to the world for thirty-nine years, and nobody’d ever said a word to him about it.**
+  - title: "What we’ve got so far"
+    body: |
+      A network’s made of dots and lines. The dots are usually easy. With the lines, you’ve always got to say what they stand for: talking, lending or comforting. There are as many maps as there are questions.
+
+      You can count three things: how many lines somebody’s got, how many steps it is from one to the other, and how tightly a person’s friends are tied together.
+
+      If everybody’s got a little more than one line on average, then nearly everything hangs together in one big heap. But there are nearly always a few outside. Neither side notices it.
+
+      People know surprisingly little about who’s connected to whom, even in a village. Where they don’t know it, they say “everybody”.
+
+      Lines mostly come about because paths cross. They go missing without a bang: because of a lamp, a plank or a knee.
+
+      And a missing line’s missing at both ends.
+
+      This course has got one question, and it’ll be with you for three weeks. **How do chances reach some people and miss others?** You’ve already got the beginning of an answer. It isn’t only because of who you are, and it isn’t only luck. It also depends on *where you’re standing in the picture*.
+
+      You can’t see that from your own stall. But you can learn to draw it.
+  - title: "Something for the road"
+    body: |
+      It’s getting dark. Baba Load’s still standing at the plank. He’s poking at it with his stick.
+
+      “That’s two nails”, he says. “Two nails and a bit of wood.” He sounds furious, and it isn’t clear at whom.
+
+      Ese’s spread out her sheet of paper on a basket. She’s taken a red pen. She’s drawing a line: from her own dot to the last but one, and another one to the last. It’s crooked. It looks a bit lonely, right across the whole sheet.
+
+      “That’s three steps to my mother now”, says Ibrahim. “No, two.”
+
+      “Count them again”, says Zainab. She’s looking over Ese’s shoulder, and she’s got a strange look on her face. “Not the steps. The lines. Just count how many each of them has got.”
+
+      They do. It takes a while. Ibrahim makes a little column of numbers at the edge.
+
+      Most of them have got five, six or four. And then Ibrahim stops, and he frowns, and he counts the whole column once more from the bottom to the top.
+
+      “That’s funny”, he says. “Every one of them told me today that the others have got more friends than he has.”
+
+      “So? People always think that.”
+
+      “Yes”, says Ibrahim slowly. “But it’s *right*.”
+plain:
+  - "A network shows who’s joined to whom. What a line means is something that you’ve got to decide first."
+  - "You can count three things: how many lines somebody’s got, how many steps it is, and how tightly his friends are tied together."
+  - "In nearly every network, there’s one big heap and a few outside it. Neither side can see that from where it’s standing."
+  - "Ties mostly come about because paths cross, and they end quietly when something’s lying across the path."
+  - "A missing line costs both sides something, but the side that’s in the big heap doesn’t notice it."
+terms:
+  - { term: "Node", meaning: "A dot in a network: a person, a shop, an airport." }
+  - { term: "Tie", meaning: "A line between two dots. It always stands for something particular, such as talking, lending or trusting." }
+  - { term: "Degree", meaning: "How many lines somebody’s got." }
+  - { term: "Giant component", meaning: "The one big heap in which most of the dots hang together." }
+questions:
+  - { q: "What did Euler leave out when he was thinking about the seven bridges?", a: "Nearly everything: lengths, shapes and places. He only kept which piece of land was joined to which." }
+  - { q: "Why were there several different maps of the same market?", a: "Because a line for talking isn’t the same as a line for borrowing or for comforting." }
+  - { q: "Why had news stopped getting round the bend?", a: "Baba Load had been the only thread. When his knees went and the plank was in the way, he stopped coming, and nobody noticed." }
+  - { q: "What did people in the Indian villages know about who was connected to whom?", a: "Little. Nearly half didn’t dare to guess, and the guesses got worse the further away the pair was." }
+recall:
+  - { prompt: "What do you ask when somebody says that he’s got a big network?", answer: "For what?" }
+  - { prompt: "What’s often behind the sentence “everybody knows already”?", answer: "Somebody who hasn’t checked whether it’s true." }

@@ -1,0 +1,307 @@
+id: ns-ideas
+week: 2
+day: 4
+title: "Did I get that from you?"
+question: "Do our friends change us, or do we find friends who’re like us already?"
+why: "Dayo’s been wearing his cap the wrong way round since September, and so has Zainab’s brother. So who got it from whom? It sounds like a silly question, and some of the best researchers in the world have got it wrong. Today, you’ll see why two people who are alike don’t prove that one’s changed the other. You’ll hear about a study in which even being tall seemed to be catching, and you’ll learn four ways of finding out what’s really going on."
+minutes: 24
+sources: [christakis-fowler-2007, cohen-cole-2008, aral-2009, shalizi-thomas-2011, sacerdote-2001, bond-2012, framingham-w, kossinets-watts-2009, mosleh-2021, human-network-book]
+parts:
+  - title: "The case of the cap"
+    body: |
+      It’s Friday, the eleventh of January, and Dayo hasn’t slept well. He’s holding his cap in both hands, and he’s looking at it as if it belonged to somebody else.
+
+      “I thought that it was *me*”, he says. “I thought, ‘That’s just how I am.’ And now it turns out that I’m a copy.”
+
+      “Of whom?”, asks Ese, although she knows.
+
+      “Of Idris.” That’s Zainab’s brother. He’s twenty-two, he mends motorbikes, and he wears his cap back to front so that the peak doesn’t knock against the handlebars. At least *he’s* got a reason.
+
+      Zainab’s sitting on the crate, and she’s scrolling through her photos. She’s got the whole of last year on there, every picture with its date. She finds the case extremely funny.
+
+      “Here”, she says. “The eighth of June. Idris, cap the wrong way round. And here’s you, on the same day, and it’s the right way round.” She swipes. “The second of September. You two meet at my birthday. And here, the twentieth of September.” She holds up the phone. Two caps, both with the peak at the back, and two bottles of malt.
+
+      “Well, then it’s proved”, says Dayo gloomily.
+
+      “Is it?”, asks Ibrahim.
+
+      He’s put down his pencil. And you can tell from his voice that it’s going to take a while.
+  - title: "Three stories for one photo"
+    body: |
+      Look at that last picture. Two friends, and both of them are doing the same thing. What might have happened?
+
+      **Story one: the one got it from the other.** Dayo saw it on Idris, he liked it, and he did the same, without noticing. That’s called *influence*.
+
+      **Story two: they found each other because they were already alike.** Perhaps Dayo’s been the sort of person for years who’d wear his cap like that sooner or later. He and Idris got on straight away because they like the same music and laugh at the same things. Then the cap didn’t come from the friendship. The friendship and the cap both came from the same thing. That’s the homophily that you know from Monday: like goes to like.
+
+      **Story three: something happened to both of them.** Perhaps there was a singer in August who wore his cap back to front, and half the city’s been doing it ever since. Then Dayo would have turned it round even if he’d never met Idris in his life.
+
+      And now comes the annoying part. *All three of them end in the same photo.* You can look at it for as long as you like. Two friends, two caps. It doesn’t tell you which of the stories it was.
+    table:
+      columns: ["What’s behind it?", "In one sentence", "What would happen if they’d never met?"]
+      rows:
+        - ["Influence", "I got it from you", "Dayo’s cap would still be the right way round"]
+        - ["Like goes to like", "We were alike before", "Dayo might’ve turned it round anyway"]
+        - ["Something in common", "It got both of us", "Dayo would’ve turned it round anyway"]
+    after: |
+      Just have a look at the right-hand column. **The whole question’s in there, and nobody can ever see it.** You’d need a second world in which the two of them never met.
+  - title: "Does getting fatter spread?"
+    body: |
+      You might say, “It’s only a cap.” But it’s exactly the same question as soon as it’s about smoking, marks at school, crime, depression or voting. And then whole governments do things because of the answer.
+
+      The most famous case is from 2007. There’s a town called Framingham in America, near Boston, in which thousands of people have been examined again and again since 1948, to find out where heart disease comes from. And because the doctors didn’t want to lose touch with anybody, they’d always asked as well: who’s a friend of yours? If you move away, who’ll know where you are?
+
+      Nicholas Christakis and James Fowler (you know them from the flu at Harvard) found those old cards, and they made a network out of them. 12,067 people, over 32 years. And then they looked at who’d put on a lot of weight, and when.
+
+      It came in *clusters*. If a friend of yours became very overweight, then your own chance of it went up by 57 per cent. Their network showed the pattern up to three steps away: friends, their friends, and the friends of those.
+
+      It was in the newspapers everywhere. “Your friends are making you fat!” Just imagine somebody taking that seriously and giving up a friend because of it. There’d hardly be a sadder thing to do with statistics.
+
+      Christakis and Fowler had been more careful than that. They’d seen the trap with the three stories, and they’d tried to do something about it. They had dates, like Zainab, and they had a few clever tricks. But was it enough?
+  - title: "When being tall is catching"
+    body: |
+      A year later, somebody had a splendid idea for testing it.
+
+      Ethan Cohen-Cole and Jason Fletcher said, more or less: fine, let’s take a method like that one. And let’s use it on something where we *know* that it can’t be catching.
+
+      So they took several thousand American teenagers and their friends. And they looked at three things: spots on the face, headaches, and *how tall they were*.
+
+      You can’t catch height. Nobody’s ever grown because his friend did.
+
+      And what came out of it? With the usual sums, all three of them were “spreading” through the network. If a friend of yours had acne, then you were more likely to have it. With headaches, it was the same. And with a tall friend, you were a bit taller, too.
+
+      Then they put more into the sums about the surroundings the young people were living in, such as the school they went to. *And the effect shrank away.*
+
+      I love that study, because it’s such a fair way of arguing. They didn’t say, “You’re wrong.” They said, “If your scales show that an empty bag weighs three kilos, then you ought to look at the scales.”
+
+      It doesn’t prove that weight *isn’t* passed on between friends. Perhaps it is, a little. You eat together, and you get used to what a normal plate looks like. But it does show that the 57 per cent can’t be taken at its word. Stamp for “your friends make you fat”: **open.** Stamp for “it’s easy to mistake being alike for being infected”: **holds.**
+  - title: "How much of it was real?"
+    body: |
+      So how big’s the mistake, if you only look at the photo?
+
+      Somebody’s been able to measure that, at least in one case. Sinan Aral, Lev Muchnik and Arun Sundararajan looked at 27 million people who were using the same messaging service. At some point, there was a new little program for the phone, and day by day, they could see who was starting to use it. And they also knew a great deal about the people themselves: age, place, what they liked, and how much time they were spending online.
+
+      With the simple sums, it looked as though the thing was spreading like the flu. Somebody had it, and then his friends had it.
+
+      Then they compared like with like. They looked for twins, as it were. Here’s somebody with a friend who’s got it. And here’s somebody else who’s nearly the same in everything, but *without* a friend like that. How much more often does the first one begin with it?
+
+      More often, yes. So influence was real. But the simple sums had made it look **three to seven times as big** as it was. More than half of what had looked like infection was simply this: people who like that sort of thing have got friends who like that sort of thing.
+
+      So hold on to that as a rule of thumb, with all due care, because it’s one network and one little program. If somebody tells you, “It’s spreading among friends!”, then part of it’s probably true. And a big part of it probably isn’t.
+  - title: "It can’t be solved by looking"
+    body: |
+      Perhaps you’re thinking, “Then they’ve just got to do cleverer sums.”
+
+      Two statisticians, Cosma Shalizi and Andrew Thomas, thought about that properly in 2011, and their answer’s a hard one. *As long as you’re only watching, you can’t tell the two apart.* Not with cleverer sums, and not with more people either. There’s always something that you haven’t measured, something that made them like each other *and* made them do the same thing. You can only get out of it by assuming something that you can’t check.
+
+      Ibrahim likes that, and he’s suffering from it at the same time.
+
+      “But I’ve got the dates!”, says Zainab. “First Idris, then the birthday, and then Dayo.”
+
+      “It helps”, says Ibrahim. “It shows that Idris didn’t get it from Dayo. So that’s one story fewer. But it doesn’t rule out the singer.” He thinks about it. “And perhaps you only invited Dayo to your birthday because he’s somebody who might wear a cap like that.”
+
+      Zainab goes a bit pink. “I invited him because he carries heavy things”, she says.
+
+      The point’s an important one, and it reaches much further than friends. What comes first needn’t be the cause. The cock crows before the sun comes up. **If you want to know what a friend does to somebody, then it isn’t enough to look at friends. Somebody’s got to deal them out like cards.**
+  - title: "The roommates"
+    body: |
+      And that’s possible! Not for friends, but nearly.
+
+      There’s a college in America called Dartmouth, and when new students arrive there, they’re put into rooms together. They don’t get to choose. It’s more or less drawn by lot who sleeps next to whom for a year.
+
+      Can you see how lovely that is? There’s no “like goes to like” in it. Nobody’s picked anybody. If the two of them become more alike afterwards, *then it came from living together.*
+
+      The economist Bruce Sacerdote looked at it. And he did find something. Your roommate has an effect on your marks. It isn’t an enormous one, but it’s there. And he has an effect on whether you join one of those student clubs.
+
+      And then comes the part that’s nearly better. On the really big questions, such as which subject you chose, there was *nothing*. Somebody who was living with a future doctor didn’t become a doctor because of it.
+
+      So with that, you’ve got a first honest answer to the question at the top. Yes, the people around us do change us. And no, they don’t change everything.
+
+      It’s mostly the daily things. When do we go to bed? Do we sit down at the desk now, or in an hour? Do we go out with them this evening? You catch those from the next bed. What you want to do with your life is made of something stickier.
+
+      That fits in quite well with what most people would tell you about sharing a room, by the way.
+  - title: "Sixty-one million and a button"
+    body: |
+      And there was an even bigger lottery.
+
+      In 2010, there was an election in America, and on that day, 61 million people saw a small message on Facebook. It said, roughly: today’s the day for voting. There was a button that said, “I voted.” And most of them could also see little photos of friends who’d already pressed it.
+
+      But some people were shown it without the photos, and some weren’t shown anything. And it was *chance* that decided who got what.
+
+      Afterwards, Robert Bond and his colleagues compared it with the official lists of who’d really been there.
+
+      The message had worked, a bit. It was a tiny effect for each person. But with 61 million, something tiny adds up to a great many votes. And now look at where it came from. **The bigger part of it didn’t come from the message itself. It came through friends.** Somebody’d seen it, and that had an effect on his friends, and even on theirs.
+
+      And it wasn’t just any friends. It was nearly only the *close* ones, the people whom you’d probably also see in real life. The four hundred others, whom you once clicked on, made hardly any difference.
+
+      That fits well with yesterday, doesn’t it? You hear about something from anybody at all. But getting up and really *doing* it is something that you do because of the three or four who matter.
+
+      Stamp: **holds**, for a small thing like going to vote, on one day, in one country.
+  - title: "What sticks and what doesn’t"
+    body: |
+      Let’s sort it a bit, because “friends influence us” is far too big a sentence.
+
+      *Habits* stick quite well: when you eat, how loudly you talk, and how often you say a certain word. You’ll have noticed that after a week with somebody, you’re laughing like him.
+
+      *What counts as normal* sticks very well. How much do you drink in an evening? What do you spend on a wedding? Is it all right to come twenty minutes late? You hardly ever think about it. You look round.
+
+      *Courage* sticks. That was yesterday.
+
+      *Information* gets passed on, of course, but that isn’t the same thing. If I tell you about a good dentist, then I haven’t changed you. I’ve only told you something.
+
+      And then there are the things that stick badly: how clever you are, how tall you are, what you believe deep down, whom you love, and which work makes you happy. There, your friends may be *like* you. But they haven’t made you like that, or only a very little, and over a very long time.
+
+      So if you’re worried that somebody’s having a bad influence on your child, then it’s worth asking *what about*. About bedtime? Yes, quite possibly. About his whole character? Hardly, in six weeks.
+
+      And the same thing’s true in the good direction. You don’t turn into a different person because you’ve made friends with clever people. **But you may well begin to do what they do every evening.**
+  - title: "“He fell in with the wrong crowd”"
+    body: |
+      There’s a sentence that you hear in every family sooner or later. It’s about a cousin, or a neighbour’s son. “He was such a good boy. And then he fell in with the wrong crowd.”
+
+      Notice what sort of a story that is. It’s story one. The others did it to him.
+
+      And it may be true! But now look at it from the wrong crowd’s side. There, another mother’s sitting at another table, and she’s saying the same thing about *your* cousin.
+
+      It’s hardly ever only the one or only the other. What does it mostly look like? A boy’s having a hard time at school. He doesn’t fit in any more with the ones he used to sit with. He looks for people with whom he doesn’t have to explain himself, and he finds some who aren’t doing well either. *That’s the choosing.* And once he’s there, he does things that he’d never have done by himself. *That’s the influence.* The two of them wind round each other like a pair of plaits.
+
+      It makes a difference for what you do. If you believe that it’s all influence, then you’ll forbid him to see them. Then he’s got nobody, and the reason why he went there is still there. If you believe that it’s all choice, then you’ll give up on him. “He’s just like that.”
+
+      But if it’s both, then there are two places where you can do something. You can ask, “What was he looking for there?” And you can see to it that there’s another room where he can find it. **You can’t take a crowd away from anybody without giving him another one.**
+  - title: "The friends you’ve dropped"
+    body: |
+      There’s a fourth story, by the way, and it’s so quiet that I nearly left it out.
+
+      Two people are alike, and it’s because *everybody who wasn’t alike has gone*.
+
+      Think of your friends from five years ago. Some of them are still there. And with the others, it’s dried up. Did you quarrel? Mostly not. One of them had children, and you hadn’t. One began to go to church a lot, and you didn’t. You noticed that you were ringing each other less often.
+
+      So if somebody looks at your circle today, then he says, “How alike they all are! They must have influenced each other.” But nobody’s changed. It’s just been *sieved*.
+
+      It happens in companies as well. “Everybody here thinks the same way, we’ve got such a strong culture!” Perhaps. Or perhaps those who thought differently have been sending off applications since March.
+
+      That’s the lesson from the second day again: who isn’t in the picture any more?
+
+      And it’s something that you can keep an eye on. If you notice that a friendship’s drying up, then you can ask yourself whether you want that, or whether it’s only *happening*. Sometimes it’s right. People do grow apart. But sometimes it’s just that he’s started to have a different bedtime. Somebody who’s different from you, and who’s known you for fifteen years, is worth more than the next nice person who nods at everything. You can’t get him again. He’d take another fifteen years.
+  - title: "They’ll follow you if you’re one of theirs"
+    body: |
+      One more small experiment, because it shows the *choosing* so nicely, and because it’s a little bit cheeky.
+
+      Everybody knows that people on the internet mostly follow others with the same politics. But do they do that *because* of the politics? Or do they just live in the same places and like the same football teams?
+
+      Mohsen Mosleh and his colleagues drew lots for it. They built a few made-up accounts on Twitter. Some of them said openly which of the two big American parties they were for, and some said it louder than others. Then those accounts began following 842 real people, each of them chosen by chance. And then they waited to see who’d follow back.
+
+      If the made-up person had the same politics, then people followed back **about three times as often**.
+
+      Nothing else was different. There was no football team in it, and no birthday. One line in a profile was enough.
+
+      So like-with-like isn’t only about the way the chairs are standing. We help it along, and we do it fast, in a second or two, on the strength of very little. It doesn’t mean that people are bad. But it does mean that you could ask yourself something the next time you press a button like that. *Did I like what he said? Or did I like which side he’s standing on?*
+
+      It’s a small question. If you ask it ten times, then you’ll get at least one answer that you don’t like.
+  - title: "What Dayo finds out"
+    body: |
+      In the afternoon, Dayo goes to see Idris at the workshop. He’s made up his mind to have it out with him.
+
+      “I’ve got a question”, he says. “Did I copy my cap from you?”
+
+      Idris slides out from under a motorbike. He’s got oil on his nose. He looks at Dayo’s cap, and then he reaches up and feels his own, as if he’d forgotten about it.
+
+      “I thought that I’d got *that* from you”, he says, and he points at Dayo’s feet.
+
+      Dayo looks down. He’s wearing one of his socks over the trouser leg, as you do when you’re riding a bicycle, so that it doesn’t get into the chain. He’s done that since he was eleven.
+
+      Idris is, too. And he’s only got a motorbike.
+
+      They look at each other’s feet for a while.
+
+      You see, that’s what the photo hadn’t shown. *It goes both ways.* We always notice what we’ve got from others, if we notice anything at all, because it scratches at our pride. And we never notice what others have got from us. Nobody tells us. How many people are there who say a word like you do, or who make their rice as you showed them once? They don’t know it any more, and you never did.
+
+      “And what about the singer?”, Ibrahim asks him later. “Did you check the singer?”
+
+      “Oh, him”, says Dayo. He clears his throat. “I’ve got a poster of him.”
+  - title: "So what can you do with it?"
+    body: |
+      It’d be a pity if all you took away from this was “you can’t know anything”. You can do quite a lot.
+
+      **When you hear that something’s “contagious”**, whether it’s divorce, happiness or success, then ask the question with the lottery. Did somebody deal the cards? Or did somebody just look at friends? If it’s the second one, then take a good half of it off in your head.
+
+      **When you want to change something in yourself**, then don’t ask who’s got the best character. Ask who does *every day* what you’d like to do. If you’d like to read more, then sit next to somebody who’s reading. You needn’t talk about it. It works like a roommate.
+
+      **When you’re choosing where to live, learn or work**, then look at what the people there do between six and ten in the evening. You’ll probably be doing it yourself in a year.
+
+      **When somebody’s doing badly**, don’t look for the wicked friend first. Look at the third story. Perhaps something’s happening to *all* of them there: no work, no light, no bus after seven.
+
+      **And when you’re proud of something**, then be honest for a moment. Would you have done it if nobody around you had been doing it? It isn’t meant to make you small. It’s only so that you know whom you could thank.
+
+      There’s nothing embarrassing about being a copy. Everybody is one. **You’re a copy of so many people that there’s never been one like you.**
+  - title: "How a good question gets lost"
+    body: |
+      Before we put it all away, I’d like to point out something in the story about Framingham, because you’ll need it tomorrow.
+
+      At the beginning, there was a careful paper. It had a lot of pages, and there were words in it like “may” and “does not appear to be solely”. Then there was a press release. Then there was a headline, and then a joke on the radio, and then there was Auntie Bisi, who told her sister at the hairdresser’s that you mustn’t sit next to fat people.
+
+      Every step was small. Nobody was lying. And a year later, when Cohen-Cole and Fletcher came along with their tall friends, Auntie Bisi never heard about *that*. “It’s a bit more complicated” isn’t a story for the hairdresser’s.
+
+      You’ve seen that before. It was Japan.
+
+      So it isn’t only the market where that happens. It happens to science as well, and to people with doctorates. And it’s not enough to trust “a study”. You’ve got to ask what’s happened to it since.
+
+      You needn’t read every paper for that. Just one question helps an awful lot: **“Has anybody tried to knock it down?”** If nobody has, then you know little. If somebody has, and it’s still standing, then you can lean on it a bit. And if it’s wobbled, as it did here, then you keep the part that’s held.
+  - title: "What we’ve got so far"
+    body: |
+      Friends are often alike. That can have three reasons, and they all look the same in a photo. One’s changed the other. Or they were alike beforehand. Or something’s happened to both of them. And then there’s the quiet fourth one: those who were different have gone.
+
+      If you only watch, you can’t tell them apart for certain. With the usual sums, even being tall looked catching.
+
+      Where somebody was able to compare properly, a good part of the “infection” was simply like going to like. In one big network, influence had been made out to be three to seven times as big as it was.
+
+      But influence is real. Roommates who’d been put together by lot had an effect on each other’s marks, though not on their big decisions. And a message about an election worked mostly through close friends.
+
+      What sticks is above all the daily things, and what we take to be normal.
+
+      *How do chances reach some people and miss others?* Today’s piece is a quiet one. **Chances also depend on what the people around you think is normal.** Nobody in the two streets behind the depot had to talk anybody into it. There, somebody simply applies when there’s something to apply for. And nobody at the market had ever said to Tola that she shouldn’t. It was only that nobody she knew had ever done anything like that.
+
+      Until yesterday. Since yesterday, she’s known nine others.
+  - title: "Something for the road"
+    body: |
+      In the morning, just after nine, the tailor had closed his stall. He’d hung up a sign: BACK SOON. It was the first time in eleven years.
+
+      He’d walked along the fence with Shade next to him. He was wearing his good shirt. Behind them came Kemi, and behind Kemi came the fish woman’s niece with her two friends, and then the others, one after another, and right at the end, with a little distance, the quiet one from the plastic bowls. Tola was waiting for them at the gate.
+
+      The man with the cement had looked up, and he’d taken a second sheet of paper.
+
+      “Nine”, Ibrahim says now, for the fourth time. He’s written it very large. “From *one* table and *one* afternoon.”
+
+      “There are ninety-seven on it now”, says Ese. She’s trying to be sensible. “For twelve places.”
+
+      “Yes”, says Ibrahim. “But now you can *see* them.”
+
+      It’s a lovely evening. Somebody’s playing highlife. Kemi’s sitting on the edge of the drain with her phone, and she’s telling everybody about it who wants to hear it, and also a few who don’t.
+
+      Then her phone beeps. She reads it. She reads it again, and she stops laughing.
+
+      “Ese?”, she says. “You said that it didn’t cost anything.”
+
+      She holds out the phone. It looks very official. There’s even a small sun at the top.
+
+      *SOLAR TRAINING: YOUR NAME HAS BEEN RECEIVED. TO CONFIRM YOUR PLACE, PAY THE REGISTRATION FEE OF 5,000 TODAY. ONLY CONFIRMED NAMES WILL BE CONSIDERED. SEND TO THIS NUMBER.*
+
+      “I’ve just forwarded it to the others”, says Kemi.
+plain:
+  - "If friends are alike, then one may have changed the other, or they may have been alike before, or the same thing may have happened to both."
+  - "If you only watch, you can’t tell influence and like-goes-to-like apart for certain. You need chance to deal the cards."
+  - "In one big network, influence looked three to seven times as big as it really was."
+  - "Influence is real, above all for daily habits and for what we take to be normal, and above all between close friends."
+  - "What we get from others scratches at our pride. What others get from us, we hardly ever find out."
+terms:
+  - { term: "Influence", meaning: "When somebody does something because somebody else around him is doing it." }
+  - { term: "Selection", meaning: "When people end up together because they were already alike beforehand." }
+  - { term: "Common cause", meaning: "When the same thing happened to two people, and it only looks as if one had got it from the other." }
+  - { term: "Random assignment", meaning: "When chance decides who gets what, so that the groups were alike before it began." }
+questions:
+  - { q: "Why isn’t the photo with the two caps enough?", a: "Influence, like-goes-to-like and a common cause would all end in the same photo." }
+  - { q: "What did Cohen-Cole and Fletcher show with height?", a: "That the usual sums can make something look catching that can’t possibly be catching." }
+  - { q: "What did the roommates at Dartmouth have an effect on, and what not?", a: "On marks and on joining clubs, but not on the choice of subject." }
+  - { q: "Through whom did the message about the election mostly work?", a: "Through close friends, and hardly at all through the many others." }
+recall:
+  - { prompt: "What do you ask when somebody says that something spreads among friends?", answer: "Did chance decide who was together with whom?" }
+  - { prompt: "Whom do you sit down next to if you’d like to read more?", answer: "Somebody who’s reading every day anyway." }

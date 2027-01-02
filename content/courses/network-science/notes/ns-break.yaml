@@ -1,0 +1,318 @@
+id: ns-break
+week: 2
+day: 6
+title: "When everybody’s holding on to everybody"
+question: "How can one small thing bring down something so big?"
+why: "Two fathers fetch their savings, and a day later, there’s a queue in front of the button stall. Nothing’s missing, nobody’s stolen anything, and still it could all be over by noon. Today’s about how things fall when they’re tied to one another: savings clubs, banks, power lines and factories. You’ll see why ties protect you from small shocks and can drag you down in big ones, and how you can stop something like that while it’s running."
+minutes: 24
+sources: [rosca-w, ajo-businessday, bank-run-w, diamond-dybvig-w, northern-rock-w, lehman-w, iyer-puri-2012, blackout-2003-w, xirallic-w, carvalho-2021, barrot-sauvagnat-2016, elliott-2014, acemoglu-2015, human-network-book]
+parts:
+  - title: "Twenty-three people before church"
+    body: |
+      On Sundays, Folake opens at two. This Sunday, she’s been standing at her stall since half past seven, because somebody’d rung her at six. “Are you there today? I only wanted to ask.”
+
+      By eight, there are twenty-three people there.
+
+      They’re all being very polite. That’s nearly the worst of it. “It isn’t that I don’t trust you”, says the sandal woman. “It’s only that the *others*…” Behind her, somebody’s nodding. He’s thinking the same thing.
+
+      Folake’s got the blue book open. Forty savers. There’s a column for each of them, in blue ink, with a small tick for every day. All together, it comes to 600,000.
+
+      In the tin, there are 150,000.
+
+      Nobody’s stolen the rest. Everybody knows where it is, or they could know it, because Folake’s never made a secret of it. She lends it out. The carpenter bought wood with some of it. The broom man paid for his daughter’s exams. Mama Ese filled up her shelves with cloth for the holidays. They all pay it back, a little every week, as they always have. By the thirty-first, it’d all have been there.
+
+      But it isn’t the thirty-first. It’s the thirteenth. *And twenty-three people want it now.*
+
+      Ibrahim’s done the sum in his head before he’s even stood still. On average, each of them’s got 15,000 in there. So there’s enough in the tin for ten.
+
+      He looks at the queue. He can see that some of the others have done the same sum.
+  - title: "Everybody’s being sensible"
+    body: |
+      Let’s get into the head of number eleven. He’s an egg seller, and he’s a calm person.
+
+      He *knows* that Folake’s honest. If you asked him, then he’d say so straight away. He doesn’t want to do her any harm. And he doesn’t even need the money today.
+
+      But he’s thinking like this. “If everybody goes home, then I’ll get mine at the end of the month, as always. Fine. But if everybody *stays* in the queue, then after ten people, there’ll be nothing left. And then the one who’s gone home is the fool.”
+
+      So what does he do? He stays. And because he stays, the queue’s one person longer. And because it’s one person longer, number twelve thinks the same.
+
+      Do you see what’s so mad about it? Nobody has to believe that Folake’s done anything wrong. It’s enough if everybody believes that *the others might believe it*. Then it’s sensible to run. And if everybody runs, then it really will be empty. **They were right in the end, and it was only because they thought so.**
+
+      It’s called a self-fulfilling prophecy. You’ve come across it in *Game theory*: there are two ways in which it can end, and both of them hold by themselves. Either everybody trusts, and then it’s right to trust. Or everybody runs, and then it’s right to run. It’s the same people, the same tin and the same blue book.
+
+      What tips it from the one to the other needn’t be anything big. Here, it was two fathers and a small sun.
+  - title: "A bank’s a big blue book"
+    body: |
+      What Folake does with forty stalls is what a bank does with millions.
+
+      You bring your money there. They don’t put it into a drawer with your name on it. They lend it to somebody who’s building a house. That’s what it’s for! Otherwise, all the money would be lying in the dark, and nobody could build anything. They only keep a small part of it there, because they know that not everybody’ll come on the same day.
+
+      It’s a promise that’s always a little bigger than the tin. And it works wonderfully. It works for decades. It works right up to the moment when everybody wants to check at the same time whether it works.
+
+      Two economists, Douglas Diamond and Philip Dybvig, wrote that down in 1983, and they got a Nobel Prize for it later. Their point’s an uncomfortable one. It can hit a perfectly *healthy* bank. No fraud, no bad loans and no stupidity. It’s in the thing itself. Anybody who turns short money into long things can be knocked over.
+
+      (The savings clubs where each person gets the whole pot in turn are a bit different. There, the money’s always moving on, and there isn’t any big tin. That’s one of the reasons why they’ve been around for so long, all over the world, with a hundred different names: ajo, esusu, susu, tontine, chama.)
+
+      And now you can see why banks have always had such thick pillars in front. It isn’t for the building. It’s for the egg seller. *He’s supposed to look at it and think, “Well, that’ll still be standing tomorrow.”*
+  - title: "The queue on the news"
+    body: |
+      On the fourteenth of September 2007, there were long queues of people standing in front of a bank in England, and they were very orderly. The bank was called Northern Rock.
+
+      It had borrowed money for a short time and lent it out for a long time, and it had overdone it. When nobody was lending anything any more that summer, it had to ask the Bank of England for help. That was announced, and it was meant to calm people down. “Don’t worry, the central bank’s behind them!”
+
+      And what did people hear? *There’s something to worry about.*
+
+      In the evening, the queue was on television. So those who were sitting at home saw a queue. What do you do when you see a queue? By Saturday morning, it was longer.
+
+      You didn’t have to believe that there was any danger for that. It was enough to think, “I’m not worried. But if everybody’s going…” It’s the egg seller’s sentence, word for word.
+
+      It was the first time in about 150 years that a British bank had been brought down by something like that. A few days later, the government said that it’d stand good for *all* the money. And then it was quiet. From one day to the next. Not because anything had got better at the bank. It’s because there was no longer any reason for being first.
+
+      Hold on to that. It’ll be useful at the button stall. **You don’t end a run by paying out faster. You end it by making sure that it’s no use running.**
+  - title: "Who runs, and who stays?"
+    body: |
+      What sort of people are they who stand in the queue first? You’d think that it’s the nervous ones. Or the ones with the most money.
+
+      Rajkamal Iyer and Manju Puri were able to look at that more closely than anybody before them. There was a bank in India that had been perfectly sound when a run began on it, because *another* bank had gone bust and people were frightened. And they’d got hold of the data for each single person who had an account there: who came, when and how much they took out.
+
+      They found three things, and with what you’ve learned, you could nearly have guessed them.
+
+      *Whoever knew somebody who was running was more likely to run, too.* It came along the lines, like the thing with the caps.
+
+      *Whoever had got a relationship with the bank was less likely to run.* It was people who’d been going there for a long time, or who’d once had a loan. They knew somebody there. They could ask.
+
+      *And whoever ran didn’t come back.* Even afterwards, when it had turned out that everything was all right.
+
+      The last one’s sad, I think. They’d been wrong, and nobody’s cross with them, and still they don’t come back. Perhaps they’re embarrassed.
+
+      Folake’s running her finger down the blue book. She could tell you, without looking up, who isn’t there this morning. Alhaji Rauf isn’t. Mama Risi isn’t. The bucket man isn’t. Each of them’s borrowed something from her at some point, and each of them’s sat next to her and watched her writing it down.
+
+      *They’ve seen the book from the inside.*
+  - title: "A tree in Ohio"
+    body: |
+      It isn’t only money that falls like that. Let’s go to somewhere quite different, where there are no feelings in it at all.
+
+      On the fourteenth of August 2003, it was hot in the north of America. All the air conditioners were running. When a lot of power’s flowing through a line, then it gets warm, and when it gets warm, it gets longer, and it sags. In Ohio, one of them sagged into a tree that somebody should have cut back.
+
+      It switched itself off. It’s supposed to do that. It isn’t a disaster. The power looks for another way.
+
+      But the other lines were nearly full, too. Now they’d got to carry that as well. So they got warm. *They* sagged. There was another tree. And then another one switched itself off.
+
+      And in the control room, there was a computer that ought to have sounded the alarm. There was a mistake in it that nobody’d known about, and it had gone to sleep. For more than an hour, people were sitting there in front of a quiet screen, and they thought that everything was fine.
+
+      A little after ten past four in the afternoon, it all went at once. Within minutes, more than 265 power stations had shut down. **55 million people** in America and Canada were sitting in the dark. There were people stuck in lifts and in tunnels under New York.
+
+      It was a tree! Well, no. It was a tree, full lines and an alarm that was asleep. There’s hardly ever a single cause. But the *way* that it fell is what I’d like you to look at. **The load doesn’t disappear when one of them lets go. It moves to the neighbours.**
+  - title: "It moves to the neighbours"
+    body: |
+      Once you’ve seen that sentence, you’ll see it everywhere.
+
+      A company’s got six people in the office. One can’t go on and leaves. His work doesn’t disappear. The other five have got a fifth more each to do. One of them was already at the end of his tether. So now there are four, and each of them’s got half as much again as at the beginning. And then somebody says, “I don’t understand why they’re all leaving at the same time. They must have arranged it.”
+
+      No. *They sagged.*
+
+      Or a family. Three sisters are looking after their father. One’s taken ill. Or a hospital: one’s full, so they’re sent to the next one. Or a road: one’s being dug up, and then everybody’s in the one next to it, and by eight o’clock in the morning, the whole city’s standing still.
+
+      Each time, the danger isn’t in the one that fails. It’s in how full the *others* were already.
+    table:
+      columns: ["Before", "After one’s gone"]
+      rows:
+        - ["Six people, each with room to spare", "Five take it over, and hardly anybody notices"]
+        - ["Six people, all at the limit", "Five can’t take it, and soon there are four"]
+    after: |
+      So it’s the same accident, and it has two quite different endings. And from the outside, you can’t see beforehand which one it’ll be, because *things are running splendidly* in both of them. In the second one, people are even praised for it. “Everybody’s working to capacity here!”
+
+      Having something left over looks like waste. On a normal Tuesday, it is. But it’s the only thing that stops the next one from falling.
+  - title: "The red that wasn’t there"
+    body: |
+      And then there are the long chains, where you don’t even know that you’re hanging on them.
+
+      In March 2011, the sea floor shook off the coast of Japan. It was one of the strongest earthquakes that have ever been measured, and then came the wave, and after that, the power station at Fukushima. There were many thousands of dead.
+
+      And some weeks later, in America, somebody wanted to buy a car. In red. “I’m sorry”, said the man at the dealer’s. “Not at the moment.”
+
+      There’s a pigment that makes car paint glitter. It’s called Xirallic. At that time, it was being made in *one single factory in the whole world*. And that one was in Onahama, on the coast, not far from the power station.
+
+      Hardly anybody’d known that. The people at the car firms had a list of their suppliers. They didn’t have a list of the suppliers of their suppliers. Why should they? It had always come.
+
+      Economists have looked at it for thousands of Japanese firms. The firms in the disaster area were hit, that’s clear. But so were their customers, in quite different parts of the country, where there hadn’t been so much as a cracked cup. And so were *their* customers. And also those who’d been supplying them, because nobody was ordering anything. And it was worst where somebody was making something special that you couldn’t simply buy from someone else.
+
+      Do you remember Baba Load’s knees? It’s the same thing. **The most dangerous thread’s the one where you didn’t know that there’s only one of it.**
+  - title: "Are ties good or bad, then?"
+    body: |
+      Now we’ve got a real contradiction, and it kept a lot of clever people busy after 2008.
+
+      On the one hand, ties protect. If Folake only lent money to the carpenter and he fell off the roof, then that’d be the end of her. But she’s lent it to fourteen people. If one of them can’t pay, then the other thirteen carry it. Nobody even notices.
+
+      On the other hand, ties infect. If one goes down and owes something to all the others, then it pulls at all of them.
+
+      So which is it?
+
+      The answer that came out of it’s a strange one: *both, and it depends on how big the shock is.* Daron Acemoglu and two colleagues worked it out in 2015. With a small shock, the close net’s the best that there is. Everybody takes a little bit of it, and it’s gone. But above a certain size, it tips over. Then the same lines that had been spreading the burden are spreading the fire.
+
+      Matthew Elliott, Ben Golub and Matthew Jackson got something similar. With very few ties, nothing can spread. With a great many ties, everybody’s leaning on so many others that one of them doesn’t matter. The worst place is **in the middle**: enough ties for it to run through, but too few for each one to be able to stand it.
+
+      It’s like people on ice. Each one alone: if he falls, he falls. All of them arm in arm, twenty in a row: if one slips, the others will hold him. But if *six* slip at the same time, then you don’t want to be arm in arm with them.
+  - title: "The weekend in New York"
+    body: |
+      You can see what that means in practice from one weekend in September 2008.
+
+      There was a bank in New York called Lehman Brothers. It was more than 150 years old, and it had assets of over 600 billion dollars. And it had put far too much into houses whose prices were falling. Over the weekend, all the important people were sitting in one building, trying to find a buyer for it. On Monday the fifteenth, in the night, it was over. It was the biggest bankruptcy that there’s ever been in America.
+
+      One bank. They come and go. *So why did the whole world shake?*
+
+      It was because Lehman was sitting in the middle, tied to nearly everybody. And because nobody knew **who was tied to it by how much**. Every other bank knew its own lines. None of them knew the lines of the others. So each one looked at its neighbour and thought, “How deep is *he* in it?” And because nobody could say, they all stopped lending anything to anybody. Even to those who were quite healthy.
+
+      That’s the thing I’d like you to take with you from it. It wasn’t only the loss that hurt. *It was the fog.* If there’d been a map, then you could have said, “These four are in trouble, and the rest aren’t.” Without a map, everybody was under suspicion.
+
+      It’s the same with the girl who’s got chickenpox in the class. If you know who sat next to whom, then you can ring eleven people. If you don’t know it, then you’ve got to be afraid of everybody.
+
+      **Not knowing makes a small hole look as big as the whole floor.**
+  - title: "What the button woman could do"
+    body: |
+      Back to the stall. It’s twenty to nine. There are thirty-one of them.
+
+      What could Folake do? Let’s go through what people have tried in such moments. It’s always the same four or five things, in the village and in Washington.
+
+      *Pay out quickly and smile.* It may work, if the tin’s big enough. Hers isn’t. At number ten, it’s empty, and then there’s shouting.
+
+      *Shut the shutter.* “Come back tomorrow!” That stops it for today. But everybody knows then that something’s wrong.
+
+      *Say that everything’s fine.* That’s the worst one. Think about it: when do people say that everything’s fine?
+
+      *Show the book.* That’s better. It takes away the fog.
+
+      *Or get somebody to stand there with a second tin.* That’s what the central bank does. It’s also what it means when the state says, “Up to such and such an amount, your savings are safe, whatever happens.” Many countries have got that today. And the wonderful thing about it is that it mostly doesn’t cost anything. If everybody knows that there’s enough there, then nobody comes to fetch it.
+
+      Folake hasn’t got a central bank. She’s got a blue book, she’s got a tin, and she’s got a lump in her throat.
+
+      And at that moment, somebody starts pushing through from the back. “Let me through”, says a voice. “Let me through, I’ve got something heavy.”
+  - title: "The second tin"
+    body: |
+      It’s Mama Risi. Under her arm, she’s got the pepper tin from yesterday. But it isn’t empty. She’s got her good scarf on, for church.
+
+      “Folake”, she says, so loudly that you can hear it as far as the almond tree. “I’d like to put something *in*.”
+
+      It goes quiet.
+
+      “Forty thousand. It’s for my roof. I don’t need it until March.” She puts it down on the counter, one note after another. It takes a long time. She’s doing it slowly on purpose. “Write it down, please. So that I can see it.”
+
+      Folake writes it down. Her hand’s trembling a bit.
+
+      And behind Mama Risi, there’s Alhaji Rauf. He doesn’t say anything. He only puts down a bundle with a rubber band round it. And behind him, there’s the bucket man, with a bag full of coins, and it’s so heavy that the counter groans.
+
+      Just look at the egg seller. You can see it working in his face. He’s seeing three people who are bringing something. Not because they’ve said, “We trust her.” *Anybody can say that.* They’re putting something down that they’d lose if they were wrong.
+
+      “How much is in there now?”, he asks.
+
+      “Two hundred and seventy”, says Folake. She turns the book round so that it’s facing him. “And here’s who’s got the rest, and until when. You can read it. Everybody can read it.”
+
+      He reads. He takes his time. Then he looks at the carpenter’s name.
+
+      “The carpenter always pays”, he says.
+
+      He shifts from one foot to the other. Then he says to nobody in particular, “Well, I’ve still got to feed the hens”, and he goes.
+  - title: "Why it was those three"
+    body: |
+      It wasn’t magic. Let’s look at what happened there, because it isn’t a matter of chance that it was Mama Risi.
+
+      First, she *did* it, and she did it in front of everybody. A good word behind the scenes wouldn’t have helped. The egg seller’s got to see it, *and he’s got to see that the others are seeing it*. You know that from *Game theory*: it isn’t enough if everybody knows something. Everybody’s got to know that everybody knows it.
+
+      Second, it cost something. 40,000’s a roof. A cheap sign doesn’t tell anybody anything.
+
+      Third, she’s the one in between. She’s got lines to the food side *and* to the cloth side. If the tailor had done it, then the cloth people would’ve calmed down, and the others would’ve said, “Well, yes, they stick together.”
+
+      Fourth, there were three of them. One could be mad. You’ll remember that one, too.
+
+      And fifth, Folake took away the fog. Who’s got what, and until when? Nobody’d asked for it in sixteen years, and that was fine. But on that one day, it was worth more than the tin.
+
+      By half past nine, four people have actually taken their money out. She’s paid them, in full, without making a face. That’s part of it. *If you want people to stay, then you’ve got to let them go.* The other twenty-seven went home by themselves.
+
+      It had been close, though. If Mama Risi had gone to the early service, then the market would now have a hole in it, 450,000 deep, and it would have pulled in the carpenter, the broom man and Mama Ese, and they hadn’t done anything at all.
+  - title: "Walls with doors in them"
+    body: |
+      What could you do beforehand, so that you don’t need to have a Mama Risi standing there at the right moment?
+
+      People who build ships know something about that. A ship isn’t one big hollow space. There are walls in it, from top to bottom, and there are heavy doors. On a normal day, they’re only in the way. But if there’s a hole, then it’s *one* room that fills up and not the whole ship.
+
+      In a forest, it’s a strip without any trees. In a power network, it’s switches that can cut a region off before it drags the others down with it. And in a family, it may simply be that not everybody works for the same firm.
+
+      So these are the questions for everything that you depend on:
+
+      *What is there only one of?* One supplier, one customer, one key, one person who knows the password.
+
+      *How full are the others?* If one fails, who takes it over, and is there any room left there?
+
+      *Who’s tied to whom?* Could you find that out within an hour if you had to?
+
+      *And where’s the door?* Where could you cut it, without everything falling apart?
+
+      You don’t need to go about being afraid because of it. Most days are normal days. It takes an hour, once a year, perhaps between Christmas and New Year. **You plan doors while it’s dry.**
+
+      And the other way round, too: don’t cut off everything just to be safe. A ship made of nothing but walls can’t carry anything.
+  - title: "The one who starts it"
+    body: |
+      There’s one more thing, and it’s about guilt.
+
+      Who was to blame for that Sunday? The two fathers, who’d only wanted to have their own money for their daughters? Kemi, because she’d passed it on? The person who saw two men standing there and told somebody? The egg seller?
+
+      It doesn’t come out even. Each of them did something small and quite understandable. The thief with the sun was the only one who meant any harm, and he’d never even heard of Folake. He’ll never find out that he nearly broke a savings club, just with one line of text.
+
+      We don’t like that. When something big falls over, then we want to have had something big that pushed it. But in things that are tied together, the size of the push tells you hardly anything about the size of the fall. *What matters is how it was all standing.* The same tree and the same line a week earlier, when it was cooler, and it would’ve been a note in a technician’s diary.
+
+      It’s Granovetter’s square again: ninety-nine people the same, and two quite different newspapers.
+
+      It makes you a bit more careful with the big explanations. And it makes you a bit milder towards the one whom everybody’s pointing at, because he happened to be the last one to touch it.
+
+      So don’t ask only, “Who pushed it?” Ask, **“Why was it standing so that a push was enough?”**
+  - title: "What we’ve got so far"
+    body: |
+      When things are tied together, they can pull one another down.
+
+      A run comes about because everybody’s being sensible. Whoever thinks that the others are going to run had better run, too. It can hit healthy banks as well. It stops when being first is no longer any use.
+
+      Those who run get it from people they know. Those who stay often know the place from the inside.
+
+      When one fails, the load doesn’t go away. It goes to the neighbours. So what counts is how much room they’ve got left.
+
+      Many ties protect you from small shocks. With very big ones, the same ties can spread the damage.
+
+      And fog makes it worse. If nobody knows who’s tied to whom, then everybody’s under suspicion.
+
+      What helps are some room to spare, a second supplier, doors that you can shut, an open book, and somebody who puts something down on the counter in front of everybody.
+
+      *How do chances reach some people and miss others?* Today’s piece is the other way round. **It isn’t only chances that run along the lines. Trouble does, too.** And it hits those hardest who’ve got the smallest tin. Alhaji Rauf could have lost his bundle, and he’d have been annoyed. The egg seller would have had no hens left by February. People who’ve got something behind them can afford to be tied to others. Those who haven’t are dangling from the same rope, only without a net.
+  - title: "Something for the road"
+    body: |
+      At noon, Folake shuts the blue book. She’s sitting on her stool, and all at once, she looks very small.
+
+      “I’ve never been so frightened in my whole life”, she says. “And *nothing* was wrong.”
+
+      Mama Ese’s put an arm round her. Somebody’s brought rice. The quiet one from the plastic bowls is sorting buttons, by size, without anybody having asked her to.
+
+      Ibrahim’s sitting next to the map. He’s been drawing something on it, in red: the message, Kemi, the eight girls, the two fathers, the person who saw them, the queue. It goes right across the whole market, and it looks like a crack in a windscreen.
+
+      “Friday evening, ten past six, to Sunday morning”, he says. “And it nearly all came down. Chickenpox, rumours, fees, savings. It all runs along the same lines.” He puts down the pen. “We’ve been spending two weeks finding out how to get something *going*. I’d like to know how you *stop* it.”
+
+      Nobody says anything for a while.
+
+      “My aunt knew somebody who did that”, says Zainab then. “Not with money.” She’s looking at her hands. “She was a nurse in Lagos. In 2014.”
+plain:
+  - "A run’s sensible for each single person and a disaster for everybody, and it can hit healthy banks as well."
+  - "When one part of a network fails, its load moves to the neighbours. It depends on how much room they’ve got left."
+  - "Ties share out small shocks. Above a certain size, the same ties pass the damage on."
+  - "Often, not knowing who’s tied to whom does more harm than the loss itself."
+  - "A run ends when being first is no longer any use."
+terms:
+  - { term: "Run", meaning: "When everybody wants his money back at the same time because everybody thinks that the others want it." }
+  - { term: "Cascade", meaning: "When one failure overloads the next one, and that one overloads the one after it." }
+  - { term: "Slack", meaning: "Room that’s left over. It looks like waste until somebody’s missing." }
+  - { term: "Firebreak", meaning: "A place where you can cut something off on purpose so that the rest stays standing." }
+questions:
+  - { q: "Why does the egg seller stay in the queue, although he trusts Folake?", a: "He thinks that the others might take everything out, and then there’d be nothing left for anybody who’d gone home." }
+  - { q: "What did Iyer and Puri find out about the people who ran?", a: "They were more likely to know others who were running. People with a relationship to the bank stayed more often." }
+  - { q: "Why did a tree in Ohio turn into 55 million people in the dark?", a: "The load went to neighbouring lines that were nearly full, and the alarm that should have warned people had gone to sleep." }
+  - { q: "When are many ties between banks good, and when are they bad?", a: "With small shocks, they spread the burden. With very big ones, they spread the damage." }
+recall:
+  - { prompt: "What did Mama Risi do that words couldn’t have done?", answer: "She put in money of her own, in front of everybody." }
+  - { prompt: "What do you ask about something that you depend on?", answer: "What is there only one of?" }

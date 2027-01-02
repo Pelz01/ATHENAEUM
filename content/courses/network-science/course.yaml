@@ -1,0 +1,15 @@
+id: network-science
+version: 1
+title: Network science
+question: How do chances reach some people and miss others?
+about: "It's New Year's Day at Bridge Market, and the two people from the stall behind the bend have only just found out what everybody else has known for a month. Nobody had meant to leave them out. Week one draws the map: dots and lines, why your friends have got more friends than you do, how few steps there are between strangers, triangles, hubs, and why like sits with like. Week two is about what travels along the lines: news, chickenpox, habits, lies and fear, and how you stop something once it's on its way. Week three asks who gets the chances: the ones you hardly know, a fuse box on a kitchen table, the man in the middle, and what you owe your family. It ends with ninety-four lamps and a map that somebody would like to buy. Every claim gets a stamp: holds, probably holds, open, wobbles, or gone."
+book:
+  source: human-network-book
+  plan:
+    - "Week 1: read chapters 1, 2 and 5, on positions in a network, on power, and on why like goes with like."
+    - "Week 2: read chapters 3, 4, 7 and 8, on diseases, banks, the crowd, and the influence of friends."
+    - "Week 3: read chapter 6, on why chances aren't shared out equally, and chapter 9 as a look ahead."
+weeks:
+  - { week: 1, title: "What does it look like?", question: "Who's joined to whom, and what can you see once you've drawn it?", faculty: Science and Technology, connects: "sociology, mathematics and everyday life" }
+  - { week: 2, title: "How does it travel?", question: "Why does one thing spread and another get stuck?", faculty: Science and Technology, connects: "medicine, banking and news" }
+  - { week: 3, title: "Who gets the chances?", question: "Why do some people hear about everything and others about nothing?", faculty: Economics, connects: "work, family and fairness" }

@@ -1,0 +1,308 @@
+id: ns-threshold
+week: 2
+day: 3
+title: "Who else is going?"
+question: "Why do so many people want to, and nobody does?"
+why: "Forty-nine stalls know about the training, and two brothers have put their names down. So knowing isn’t enough! Today, you’ll get to know the other way in which things spread. Some things only catch on if several people around you are already doing them. It explains why revolutions come as a surprise, why a good idea can die although everybody likes it, and why it’s sometimes better to win over four people in one corner than a hundred all over the place."
+minutes: 23
+sources: [granovetter-1978, centola-macy-2007, centola-2010, beaman-2021, womens-war-w, threshold-model-w, diffusion-innovations-w, pluralistic-ignorance, common-knowledge-w, human-network-book, banerjee-2013]
+parts:
+  - title: "Shade’s question"
+    body: |
+      “Who else is going?”
+
+      Ese’s been chewing on it all night. At first, she was annoyed. What sort of a question’s that? It’s about *you*! It’s about your hands, your eighteen months and your money. Who cares who else is going?
+
+      And then she’d remembered her own first day at university. She’d stood in front of the lecture hall for ten minutes because she’d been too early. She’d been completely certain that it was the right room. It was written on the door. And she hadn’t gone in until somebody else did.
+
+      So she begins asking round. She doesn’t ask, “Do you know about it?” any more. She asks, “Would you do it?”
+
+      “If Shade’s going, then I might”, says Kemi, who sells phone cards.
+
+      “On my own? With all those *boys*?”, says the fish woman’s niece. “But if there were three or four of us…”
+
+      “My father’d never let me”, says another one. “Well. If the tailor lets Shade go, then perhaps he would.”
+
+      By eleven o’clock, she’s talked to nine girls. Every one of them would like to. *Every single one.* And every one of them’s looking at the others.
+
+      Ese writes it down. She’s getting angry with the sheet of paper. It’s as though nine people were standing round a swimming pool, all in their swimming things, all of them sweating, and each one’s saying, “You first.”
+  - title: "Two sorts of catching"
+    body: |
+      Yesterday, it was simple. One contact’s enough, and you’ve got spots. Nobody gets chickenpox only once *three* friends have got it.
+
+      It’s the same with news. If somebody tells you that the market’s closing early tomorrow, then you know it. You don’t need to hear it four times.
+
+      But there are other things, and they don’t work like that. You don’t dye your hair blue because you’ve seen one person with blue hair. You don’t stop eating meat because you’ve got one friend who doesn’t. You don’t go to a demonstration because of a leaflet. *You do it when enough of the people who matter to you are doing it.*
+
+      The sociologists Damon Centola and Michael Macy put a name to that in 2007. They call the one sort **simple contagion**, and the other one **complex contagion**.
+    table:
+      columns: ["Simple", "Complex"]
+      rows:
+        - ["One contact’s enough", "You need several, from different people"]
+        - ["News, germs, prices", "Habits, risks, customs, new techniques, protest"]
+        - ["“Oh, I see.”", "“Well, if *they’re* doing it…”"]
+        - ["It loves long shortcuts", "It gets stuck on them"]
+    after: |
+      So where does the difference come from? It’s always complex if it costs you something. It may be money, or it may be your good name. You might make a fool of yourself. It might only be any use if others are doing it, too. Or you simply aren’t sure whether it’s true.
+
+      Then one voice isn’t enough. One person can be mad. **With three, you start thinking about it.**
+  - title: "Everybody’s got a number"
+    body: |
+      So let’s do what Ibrahim does. Let’s turn it into numbers.
+
+      The sociologist Mark Granovetter had a simple thought in 1978. Each person’s got a **threshold**. It’s the number of others who’ve got to be doing something already before he joins in.
+
+      Somebody with a threshold of 0 does it in any case. He’d dance all alone. Somebody with a 1 needs *one* other person. Somebody with a 30 only comes once it’s really full.
+
+      And now imagine a square with a hundred people on it who are all angry. One of them’s got a 0, one’s got a 1, one’s got a 2, and so on, right up to one with a 99.
+
+      The one with the 0 throws a stone. Now there’s one person. That’s enough for the one with the 1. Now there are two. That’s enough for the one with the 2. And so it goes on, clack, clack, clack, like dominoes, until all hundred of them are at it. In the newspaper the next day, it says, *“An angry mob.”*
+
+      And now change one tiny thing. The one with the 1 isn’t there that day, and in his place, there’s somebody with a 2. Everything else stays exactly the same.
+
+      The one with the 0 throws his stone. Everybody looks at him. The next ones would need two. There’s only one. *And nothing happens.* He goes home. In the newspaper, it says, “A lone troublemaker.”
+
+      They’re nearly the same hundred people! Ninety-nine out of a hundred were the same. **And one result’s a revolution, and the other’s nothing.**
+  - title: "Why it always comes as a surprise"
+    body: |
+      You ought to read that slowly once more, because it takes the ground out from under a great many explanations.
+
+      If something suddenly tips over, a protest, a fashion or a custom, then afterwards, people always look for the big reason. “The people had had enough!” And if nothing happens, then they say, “The people are satisfied.”
+
+      But with Granovetter’s square, you couldn’t have told from outside. You could’ve asked everybody how angry he was. You’d have got the same answers both times. *It isn’t in the heads one at a time. It’s in how the numbers fit together.* There was one rung missing from the ladder.
+
+      That’s why it so often catches everybody off their guard, even those who are in the middle of it. Each of them only knows his own number, and even that one not very well. Nobody goes about with it written on his forehead. So every one of them’s standing there and thinking, “It’s only me.”
+
+      You know that from *Social psychology*: they all privately think the same thing, and they all believe that they’re the only ones. It lasts until somebody says something.
+
+      And it cuts both ways. If a good thing isn’t getting going, it doesn’t have to mean that people don’t want it. Perhaps they all want it, and there’s only a 1 missing.
+
+      Ese’s looking at her sheet of paper with the nine names.
+
+      “Ibrahim”, she says. “We don’t have to convince them. *They’re convinced.* We’ve got to find the rung.”
+  - title: "The ladder"
+    body: |
+      So they go round once more and they ask it quite openly. “How many would have to be going for you to go too?”
+
+      It’s an odd question, but it’s an honest one, and it turns out that people can answer it quite well.
+
+      Shade says, “Two. Two others, not counting me.”
+
+      Kemi: “One, if it’s Shade. Otherwise three.”
+
+      The fish woman’s niece: “Three.”
+
+      Two others say three as well. One says four. Two say five. And one, the quiet one from the plastic bowls, says after a long time, “If all the others go.”
+
+      “And who’s got a zero?”, asks Dayo.
+
+      There’s only one. *Tola’s already on the list.* But hardly anybody in the market knows her, and as far as the girls are concerned, she doesn’t count. “The one with Japan? Well, *she* can do it.”
+
+      So Ibrahim writes it down from the bottom to the top.
+
+      One who’s in already. Then there’d have to be somebody with a 1. *There’s nobody there.* The next one’s Shade, with a 2. And behind her, there’d be a whole staircase, and it’d go up all by itself: if Shade went, then Kemi would go, and with Tola, Shade and Kemi, that’s three, and then the three with the 3 would go, and that makes six, and then the one with the 4 and the two with the 5 would go as well, and that’s nine, and then even the quiet one would go. Ten girls!
+
+      And because there’s one single rung missing, it’s nought.
+
+      “It’s driving me mad”, says Ibrahim. He’s got tears in his eyes, he finds it so beautiful.
+  - title: "Whom do you count?"
+    body: |
+      There’s something hidden in that ladder, and it’s easy to miss. *Not everybody counts.*
+
+      If you went by the numbers alone, there’d already be a lot of people going. There are eighty-eight names on the list by now! Shade’s only asking for two. So why isn’t she satisfied?
+
+      Because eighty-two of those names are boys from somewhere else. They don’t count for her. She doesn’t look at them and think, “Somebody like me’s doing that.” And Tola doesn’t quite count either, because in Shade’s head, she’s somebody special who was born with a soldering iron in her hand.
+
+      So each of us has got a number, *and* each of us has got a list of the people who are allowed to add to it. For one person, it’s her two best friends. For the next one, it’s her big sister and nobody else. For a good many people, it’s a sort of average of “people like us”, and they couldn’t tell you who that is.
+
+      That’s why it’s often no use to say, “But thousands of people are doing it!” Thousands of whom? You’re adding to a pile that isn’t being counted.
+
+      Turn it round, and it gets useful. If you’d like to know what somebody’d need to get going, then don’t only ask, “How many?” Ask, **“Which ones?”** Quite often, the answer’s one single name. And then you needn’t fill a stadium. You need to have a word with her cousin.
+  - title: "The one with the nought"
+    body: |
+      And what about the people who’ve got a nought? They don’t need anybody. They just do it.
+
+      We like to think of them as heroes, and some of them are. But most of the time, there’s something simpler behind it. *It costs them less.* Somebody who’s got nothing to lose can go first. So can somebody who’s got so much that it doesn’t matter if it goes wrong. And so can somebody who never noticed in the first place that it was supposed to be embarrassing.
+
+      Tola’s like that. She didn’t put her name down because she’s so brave. She was living behind a bend for two years, where nobody was watching, and so nobody’d ever told her that soldering wasn’t for girls. By the time that people could’ve told her, she was already good at it.
+
+      It’s worth remembering, because those with a nought often give bad advice. “Just do it! I did!” Yes. But for you, the pool was warm.
+
+      And the other way round, they’re easy to overlook. People think, “Oh well, *her*.” They’re so far away from everybody else that nobody takes them as an example. So the most important person’s nearly always the one after that. It isn’t the one who begins. It’s **the first one who joins in and who’s otherwise quite normal.** With her, the others suddenly think, “If *she’s* doing it…”
+
+      There’s no medal for the second one. Nobody ever remembers who it was. But without her, the first one’s only somebody who’s doing something odd all by himself.
+  - title: "The palm leaves"
+    body: |
+      There’s a story about that, and it happened in this country, not quite a hundred years ago.
+
+      In 1929, in the south-east of Nigeria, the British were counting. They wanted to know who owned how many goats, how many children and how many wives. The men were already paying taxes by then. And in the villages, the women were asking themselves, “Are we next?”
+
+      They were all uneasy. Each of them by herself.
+
+      Then one of the counters came into the yard of a widow called Nwanyeruwa, in the village of Oloko. She was just pressing palm oil. He told her to count her goats and her people. She shouted at him, “Was your mother counted?” It came to blows. And then she ran to the square, where other women were already talking about the tax.
+
+      And *then* they did something very clever. They sent **palm leaves**. From one village to the next, from one market to the next, a leaf came. Whoever got one knew what it meant, and passed it on.
+
+      Within a short time, something like ten thousand women were standing in front of the chief’s house. They sang and danced, and they didn’t go away. It grew into what the Igbo call *Ogu Umunwanyi*, the Women’s War. More than fifty women were shot dead in the end. And in the end as well, much of that system of chiefs was changed.
+
+      Why was the leaf so clever? It didn’t only say, “Come.” A single message could have done that. **It said, “The others have got one, too.”**
+  - title: "A bridge has got to be wide"
+    body: |
+      Now for the net, because there’s something in it which turns our first week upside down.
+
+      You’ll remember the shortcuts. One piece of string right across the circle, and everything’s suddenly close together. Lovely for news. Lovely for germs.
+
+      And for something complex? Just think it through. Your cousin in Kano’s started doing something new. He’s the only one you know there. You hear about it on the phone. “Hm”, you think. “Interesting.” And that’s that. *He’s one single voice.* Your threshold’s three.
+
+      So it doesn’t get across that piece of string. It gets stuck.
+
+      Centola and Macy put it like this: for things like that, a bridge has got to be **wide**. There have got to be several people on this side who know several people on that side. Then you hear it from your cousin, *and* from your neighbour’s brother, *and* from the girl at the hairdresser’s, and it clicks.
+
+      Then Centola tested it, on the internet, with real people. He built little worlds, and each person in them was given a few “neighbours”. In some of the worlds, the neighbours knew each other, in tight knots. In the others, they were scattered all over the place, with a lot of shortcuts. And then he had somebody begin with something useful, a page about health on which you could sign up.
+
+      By everything that we learned in the first week, it ought to have been faster in the second sort of world. It was the other way round. **In the knots, it spread further *and* faster.** If two or three neighbours were signing up, then people went along. One wasn’t enough.
+  - title: "So is it knots or shortcuts?"
+    body: |
+      That’s a real contradiction to what we had before, isn’t it? On Thursday, I told you that the shortcuts hold the world together. And now it’s the knots again!
+
+      It isn’t a contradiction. It only depends on **what’s** running through.
+
+      If it’s a piece of news, a job, a price or a germ, then it likes long, thin lines. There, a knot’s a dead end: everybody tells everybody what they all know already.
+
+      If it’s something that takes courage, then it needs a knot. There, people hold each other’s hands. And if it then wants to get into the next knot, it needs a whole bunch of lines and not a single thread.
+
+      So there isn’t *the* best network, either. If somebody says to you, “You’ve got to build up a wide network!”, then you can ask, “What for? For hearing about something, or for daring to do something?”
+
+      Most people need both, one after the other. You *hear about* something through somebody whom you hardly know. And you *do* it if three of your closest people say, “Go on, then.”
+
+      That’s just how it went with the notice. It’s brought the news to forty-nine stalls. Wonderful. It’s done everything that a piece of paper can do. But nobody’s holding anybody’s hand there. **The notice was the thread. What’s missing now is the knot.**
+  - title: "The farmers and the holes in the ground"
+    body: |
+      Is that only true for pages on the internet? No. There’s a large study from Malawi, and I like it, because it’s about something really hard-earned.
+
+      There, farmers sow maize, and there’s often too little rain. There’s a technique for that. You dig small pits, you put the seed inside and the water stays there. It brings in more. But it’s a lot of digging, and it looks odd, and if it goes wrong, then you’ve got nothing to eat. *So you don’t do it just because somebody’s told you about it.*
+
+      Lori Beaman, Ariel BenYishay, Jeremy Magruder and Mushfiq Mobarak went into 200 villages. In each one, two farmers were trained. That was all. But *which two*? Sometimes, the village’s adviser had chosen them, as usual. And sometimes they’d worked it out on the map, with just that thought in mind: if each person needs to hear it from more than one, then the two had better be sitting in such a way that quite a few people know **both** of them.
+
+      In the villages where nobody’d thought about that, it often came to nothing. After three years, in quite a few of them, not one single other farmer was doing it. Where the two had been chosen like that, there was a better chance that it’d get going.
+
+      It isn’t an enormous effect. And for most villages, you haven’t got any maps. But the thought behind it’s simple. If you’ve got two people to win over, then don’t put one in the north and one in the south. Put them both where **one person’ll see them both**.
+  - title: "A hundred everywhere, or four in one place"
+    body: |
+      Let’s make that practical, because nearly everybody gets it wrong, me included.
+
+      Say that you’d like to get something new going. At a school, you’d like pupils to go home by bicycle. Or in a church, you’d like people to bring their own cups. You’ve got the strength to win over twenty people. Where do you look for them?
+
+      The natural thing would be to take one from each class. That way, it’s fairly spread out. Everybody’s seen it, and it looks good in the report.
+
+      And what happens? In every class, there’s one person who’s doing something strange. He holds out for three weeks. Then he stops. *Twenty lonely people.*
+
+      If it’s something that takes courage, then put all twenty of them in **two** classes. There, it’s ten in each, and then it isn’t strange any more. It’s the thing that people do. And it stands up by itself, even when you’re not looking. And only then do you go next door, to the class that’s got the most lines to it.
+
+      That sounds unfair, and it’s slow. The report doesn’t look as nice. But it’s the difference between twenty sparks in the rain and a fire.
+
+      You know it from yourself. Have you ever come home from somewhere with a wonderful resolution, and a week later, it’d gone? It wasn’t your character. You’d been in a knot, and then you were alone again. **A resolution needs a neighbour.**
+  - title: "How you take a number down"
+    body: |
+      And there’s a second way. You can look for people with low thresholds. Or you can *lower the thresholds* of those who are there.
+
+      A threshold isn’t a birthmark, you know. It depends on how much is at stake, and on how safe somebody feels. So:
+
+      **Make it smaller.** “Will you come along and do it for eighteen months?” is a 5. “Will you come along to the fence with me and have a look?” is perhaps a 1.
+
+      **Make it possible to go back.** “If you don’t like it, then you take your name off the list again.” Many people aren’t afraid of beginning. They’re afraid of not being able to get out.
+
+      **Make it so that nobody’s first.** That’s the cleverest one. You say, “I’m collecting names. I’ll only hand them in when there are four of them. If it doesn’t come to four, then I’ll throw the paper away, and nobody will find out.” Then everybody can say yes, without standing there alone. People on the internet who collect money do that nowadays: it’s only taken out of your account if enough people join in.
+
+      **Let them see each other.** Nine girls who each think in secret that they’re the only one need one thing above all. They’ve got to be sitting in one room.
+
+      None of that’s persuasion. Nobody’s told that it’s good for her. They know that. It’s only that the pool isn’t quite as cold any more.
+  - title: "Iowa and the clever neighbour"
+    body: |
+      So you don’t think that you need a revolution for it: most new things go quite slowly, and it’s always been like that.
+
+      In the nineteen-twenties, there was a new sort of maize in Iowa, in America. It brought in a fifth more, and it stood up better to drought. It was simply better. You’d think that everybody’d have had it within a year or two.
+
+      It took **more than ten years**. Two researchers, Bryce Ryan and Neal Gross, asked the farmers about it later, one by one. Nearly all of them had heard about it quite early on. The salesmen had been there. But hearing wasn’t doing. Most of them had first looked over the fence, at how the neighbour was getting on with it. Then they’d sown a small corner of it. Then a bit more.
+
+      One farmer’s son from those parts watched his own father do it. His father liked every new machine. But he didn’t trust the new maize, until there was a drought, and it was still standing on the neighbour’s field, and his own was lying flat. The boy was called Everett Rogers, and he later wrote the best-known book of all about how new things spread.
+
+      So if somebody says to you, “I’ve explained it to them *ten times*!”, then you can answer, “Yes. And where’s the neighbour’s field?”
+
+      **People don’t believe an explanation. They believe somebody whom they know, and with whom it’s worked.**
+  - title: "The danger of it"
+    body: |
+      And once again, I’ve got to turn it over, because it works just as well for bad things.
+
+      Each of us has got a threshold for things that he’d never do. And those aren’t infinitely high, either. Somebody’d never pay a bribe. But if everybody in the queue’s paying one? Somebody’d never laugh at somebody who’s weaker. But if all six at the table are laughing?
+
+      It’s the same ladder, and it’s got the same rungs. It begins with somebody who’s got a 0, and then there’s a 1, and by the time it gets to you, there are twenty people doing it, and it feels like *normal*.
+
+      That’s why it’s worth knowing your own number, at a quiet moment, before it’s put to the test. “For that, I’d need an awful lot of people.” Or, better still: “I wouldn’t go along with that, even if everybody did.”
+
+      And there’s something else, and it’s the nicest thing that I know about all this. If it’s true that one missing rung can stop everything, then **one single person who *doesn’t* go along can be that rung.** You don’t need to stop the whole mob. You only need to be the one who’s standing where the next one was looking.
+
+      You’ll hardly ever find out that it was because of you. There’ll only be nothing in the newspaper.
+  - title: "What we’ve got so far"
+    body: |
+      There are two sorts of contagion. With the simple one, one contact’s enough: news and germs. With the complex one, you need several: habits, risks and new things that cost something.
+
+      Everybody’s got a threshold. What happens depends on how the thresholds fit together, and not only on how much people want it. One missing rung can stop everything. So it always comes as a surprise.
+
+      Things that take courage spread well in tight knots, and only get from one to the next over wide bridges. Long, thin shortcuts don’t help there.
+
+      In Malawi, it depended on whether people knew *more than one* person who was doing it. In Iowa, it took more than ten years until a better sort of maize had got everywhere.
+
+      You can lower a threshold: make it smaller, make it possible to go back, let nobody be first, and let people see each other.
+
+      *How do chances reach some people and miss others?* We’ve now got two quite different answers. To some people, the news doesn’t get through. And with others, it does get through, **and nobody they know is going.** Those are two different gaps, and they need two different bridges. A piece of paper’s enough for the first one. For the second one, you need three people.
+
+      People who’ve grown up with doctors, engineers and judges hardly ever notice that. There’s always been somebody going ahead of them.
+  - title: "Something for the road"
+    body: |
+      They’re sitting behind the bend, on upturned baskets. All nine of them. Pa Taiwo’s brought out lemonade, and he’s so excited that he’s holding his hat in his hand.
+
+      Ese hasn’t said much. She’s only said, “You’ve all told me the same thing, each of you separately. I thought that you ought to hear it from each other.”
+
+      It’s quiet. Somebody giggles.
+
+      “I thought that I was the only one”, says Kemi.
+
+      And Shade’s looking past them the whole time. She’s looking into the stall, where Tola’s sitting at her table with a magnifying glass clamped in her eye. She’s soldering something. She hasn’t even looked up. She’s got burn marks on her fingers, and there’s a pencil in her hair, and the radio next to her’s playing quite quietly.
+
+      “Is that hard?”, asks Shade.
+
+      “No”, says Tola. She thinks about it. “It’s like sewing. Only it’s hot.”
+
+      Shade stands up. She goes in there, and she bends over the table. Tola moves over, without a word, and she gives her the magnifying glass.
+
+      *One*, thinks Ibrahim, outside. His lips are moving. *Two.*
+
+      Nobody else says anything. But Kemi’s already put down her glass.
+
+      On the way home, Dayo’s walking next to Ese, with his hands in his pockets. He’s been watching the whole thing very attentively.
+
+      “Can I ask you something?”, he says. “Since when have *I* been wearing my cap the wrong way round?”
+
+      “Always”, says Ese.
+
+      “No”, says Dayo. “Since September. I’ve just seen a photo.” He stops. “Since I’ve known Zainab’s brother. *He* does it like that.”
+plain:
+  - "For some things, one contact’s enough. For others, you need several people who are already doing it."
+  - "Everybody’s got a threshold. Whether something gets going depends on whether the numbers fit together like a ladder."
+  - "Things that take courage spread best in tight knots, and only cross to others over wide bridges."
+  - "It’s often better to win over several people in one place than one each in many places."
+  - "You can lower thresholds by making it smaller, leaving a way back and not letting anybody be the first one."
+terms:
+  - { term: "Simple contagion", meaning: "Something that’s passed on by a single contact, such as news or an illness." }
+  - { term: "Complex contagion", meaning: "Something that only catches on if several people around you are already doing it." }
+  - { term: "Threshold", meaning: "How many others have to be doing something before somebody joins in." }
+  - { term: "Wide bridge", meaning: "Several ties between two groups instead of only one." }
+questions:
+  - { q: "Why had nobody put her name down, although all nine girls wanted to?", a: "Each one was waiting for others. There was one rung missing on the ladder of thresholds." }
+  - { q: "What happens in Granovetter’s square if somebody with a 2 is standing there instead of the 1?", a: "It stops after the first person, although ninety-nine out of a hundred people are the same." }
+  - { q: "What did Centola find in his worlds on the internet?", a: "The health page spread further and faster in tight knots than in worlds with many shortcuts." }
+  - { q: "What did the palm leaves say besides “Come”?", a: "That the others had got one, too." }
+recall:
+  - { prompt: "What do you ask if somebody doesn’t dare to do something that he’d like to do?", answer: "How many others would have to be going for you to go too?" }
+  - { prompt: "You can win over ten people for something that takes courage. Where do you look for them?", answer: "Close together, so that they can see one another." }

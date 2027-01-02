@@ -1,0 +1,315 @@
+id: ns-tribe
+week: 1
+day: 7
+title: "Birds of a feather"
+question: "Did I choose my friends, or did somebody choose them for me?"
+why: "There are eighty-six names on the list, and nearly all of them look the same. Two streets, one age, hardly any girls. Did somebody sort them? No! Today’s about the strongest force in nearly every network there is: like goes to like. You’ll see how a whole town can split in two although hardly anybody wants it to, how much of it is choice and how much is just the way the chairs are standing, and what you miss if everybody around you nods. And at the end, we’ll look back at the whole of the first week."
+minutes: 24
+sources: [mcpherson-2001, kossinets-watts-2009, currarini-2009, schelling-1971, schelling-segregation-w, homophily-w, redlining-w, apartheid-areas-w, sherif-w, human-network-book, backstrom-2012, feld-1991, travers-milgram-1969, salganik-2006, jackson-favor-2012]
+parts:
+  - title: "Ten past seven"
+    body: |
+      On Monday morning, at ten past seven, the carpenter’s standing at the fence of the building site, and he’s drilling a hole in a plank. He doesn’t need the hole. He’s drilling it because somebody’s coming.
+
+      “Is that the old thing?”, asks Madam Bakare. She’s got a helmet on, and a cup of tea in each hand. “I thought that you’d thrown it away.”
+
+      “Hm”, says the carpenter, and he drills another one.
+
+      Tola had sat over it until two in the morning. It had been a contact, no bigger than a grain of rice. She’d cut a new one out of a tin can.
+
+      Madam Bakare takes the drill out of his hand. She unscrews the cap at the back, and she looks inside, for quite a long time. She’s an engineer. Other people look at a face, and she looks at a solder joint.
+
+      “Who did that?”, she asks.
+
+      And *now* he can say it. “Tola. Stall 63, at the market. The basket people’s daughter. I’ve seen it with my own eyes, and it’s been running for twenty minutes.”
+
+      Madam Bakare goes into the container. She puts down the tea. She writes it on the list, right at the bottom, in her small, upright handwriting. *86. Tola Taiwo. (Carpenter.)*
+
+      “The eighty-sixth”, he tells Ese later. “And the fourth girl.”
+
+      “Out of eighty-six?” Ese counts something on her fingers, and then she gives up. “That’s less than five per cent! Is she *against* girls?”
+
+      The carpenter shakes his head.
+
+      “She was cross about it herself”, he says. “She said, ‘I told him that girls are welcome!’”
+  - title: "Like goes to like"
+    body: |
+      So how does that come about if the one who’s choosing doesn’t want it?
+
+      You know the sentence already. “Birds of a feather flock together.” There’s something like it in nearly every language. And in the year 2001, three sociologists, Miller McPherson, Lynn Smith-Lovin and James Cook, collected what was known about it from a great many studies, and it turned out to be one of the most solid things that people know about networks at all.
+
+      People are tied to people who are like them. It’s true for friendship, for marriage, for advice, for work, and for the question of whom you borrow an egg from. The scholarly word for it’s **homophily**, the love of what’s the same.
+
+      They put it in order for America, too. The deepest divide was skin colour and origin. Then came age, then religion, then education, then jobs, and then, roughly, men and women.
+
+      In other places, the order’s different. It might be language, or village, or family. But it’s always *something*.
+
+      Stamp: **holds.** You’ll hardly find a network in which it isn’t true.
+
+      Let’s check it on the cement man. He’s a man, he’s in his thirties, and he lives behind the depot. He told five people about it. They were five men between twenty and forty who live behind the depot. He hadn’t chosen them. If you’d asked him, “Why those five?”, then he’d have said, “They happened to be there.”
+
+      And each of those told five who happened to be there.
+
+      After six steps, it’s eighty-six names, *and nobody’s sorted them.*
+  - title: "Two quite different reasons"
+    body: |
+      “Happened to be there.” Let’s take that seriously for a moment, because there are two reasons for why like finds like, and people nearly always mix them up.
+
+      The first one’s **choice**. You’d rather be with people who laugh at the same things. You needn’t explain as much. It’s less tiring. That’s human, and nobody has to be ashamed of it.
+
+      The second one’s **opportunity**. You can only make friends with people whom you *meet*. And whom do you meet? Somebody else has nearly always decided that. It was the school, the street, the working hours, the bus route, or the price of a cup of coffee.
+
+      Think of your three closest friends. Where did you first meet them? I’d bet that you didn’t pick them out of the whole world. You picked them out of a room. And who was in that room had been decided *before* you came in.
+
+      Gueorgi Kossinets and Duncan Watts looked at that for a whole university, over a year. And they found both. The students did have a small preference for people like themselves. But it was only small. And then it was blown up, again and again: you met people through people whom you already knew, and you sat in courses with people who’d chosen the same thing. A small preference, run through the same machine many times, turned into a big divide.
+
+      That’s important, because otherwise you look at the result and you think, “They want to be by themselves.” Perhaps that’s not true at all. **Perhaps they were only standing in the same room.**
+  - title: "The board with two colours"
+    body: |
+      There’s a lovely way of seeing that with your own eyes. It’s by Thomas Schelling, whom you may remember from *Game theory*. He was the one with the meeting point in New York. Around 1970, he sat down and played with two kinds of coins on a board.
+
+      Junior’s doing it with bottle tops. He’s got red ones and green ones. He’s drawn squares on a piece of cardboard, and he’s mixed them all up, with a few squares left empty.
+
+      And now there’s one single rule. Every bottle top looks at its neighbours, at the eight squares around it. *If at least a third of them are like me, then I’m happy, and I’ll stay.* If it’s fewer than that, then I’ll move to some empty square.
+
+      Just look at how mild that is! These bottle tops aren’t against anybody. They’re quite happy to be in the minority. They’d stay even if nearly two thirds of their neighbours were of the other sort. They just don’t want to be all alone.
+
+      So Junior begins moving them. This one here’s got only one red one next to it, so off it goes. But now there’s a gap where it was. Its old neighbour’s got one fewer now. So that one goes as well.
+
+      He moves, and he moves. It takes a quarter of an hour.
+
+      And then he sits back and says, “Hey.”
+
+      On the left, it’s nearly all red. On the right, it’s nearly all green. Nobody’d *wanted* that. You can try it on a computer, on a board with twenty squares by twenty. At the start, half of the neighbours are like you, on average. At the end, it’s about **three quarters**.
+  - title: "What the board does and doesn’t say"
+    body: |
+      It gives you goosebumps the first time. You look at a divided town and you think, “They must hate each other.” And it may be that it only takes a bit of a wish not to be the odd one out.
+
+      *The big picture can look much harsher than any of the people in it.*
+
+      But now you’ve got to be careful, because this is where a clever toy can turn into an excuse. “You see! Nobody’s to blame!” That isn’t what the board says. The board says that it *can* happen without anybody being nasty. It doesn’t say that it always *did* happen like that.
+
+      Mostly, it didn’t. In American cities, for example, there were contracts for decades in which it said that a house wasn’t to be sold to black people. Banks drew red lines round whole districts and didn’t lend anything there. People threw stones through windows. In South Africa, it was the law. Those weren’t bottle tops with mild wishes. Those were people with power.
+
+      So stamp for Schelling’s board: that small wishes *can* make big divides, **holds.** That this explains a particular town is something that you’d have to show each time. And most of the time, there’s been somebody lending a hand.
+
+      It’s worth keeping both of them in your head. If you only see wickedness, then you’ll overlook the machine. And if you only see the machine, then you’ll let the wicked people get away with it.
+  - title: "Who’s sitting with whom"
+    body: |
+      At lunchtime, Ese does something that you can do as well. She looks at who’s sitting with whom.
+
+      The market’s eating. There are four benches. On the first one, there are the food women. On the second, there are the cloth people. On the third one, there are the young ones, with their phones. And Alhaji Rauf and two others are sitting on a mat by the wall, as they do every day after the prayer.
+
+      It’s nice and peaceful. Nobody’s been sent anywhere. Everybody’s sitting where he always sits.
+
+      “And where am I sitting?”, thinks Ese.
+
+      She’s sitting with Ibrahim, Dayo and Zainab. All four of them are between nineteen and twenty-three. All four of them have been to secondary school. They laugh at the same videos. *I chose them because they’re great*, she’d have said, until just now.
+
+      They are great. But she starts counting who was in question at all. Who’s her age here? Seven people. How many of them have got time in the middle of the day? Five. She’s friends with three out of five.
+
+      That isn’t much of a choice! It’s more like a shelf with five tins on it.
+
+      And then it strikes her that there’d have been a sixth one. Tola’s nineteen. She’s been here *the whole time*. She’d have fitted perfectly. She’s funny, in her dry way, and she’s cleverer than all of the rest of them put together.
+
+      It was only that she’d never been sitting in the same room.
+  - title: "Why girls are missing"
+    body: |
+      Let’s go back to the list, because there you can see how the two reasons work together.
+
+      *Opportunity.* The cement man mostly knows men, because he works with cement. His friends mostly know men as well. So each time, the news goes round a corner at which hardly any women are standing.
+
+      *Words.* Do you remember? Madam Bakare had said, “Girls are welcome too.” Femi had made “lads for the roof” out of it. By the second step, half of the people who could’ve applied had fallen out of the sentence.
+
+      *Courage.* Now let’s say that it does get to a girl after all. She hears it from her brother. She goes past and has a look. Forty young men are standing at the fence. And she thinks, “Oh. It’s probably not meant for me.” Nobody’s said so! It’s just that the picture says so.
+
+      And that’s the third one, and it’s the nasty one, because it grows. Every boy who puts his name down makes the queue look a little more like boys.
+
+      So you’ve got three small things, and each one’s harmless by itself. Multiply them together, and you get three out of eighty-four.
+
+      Madam Bakare’s really annoyed about it. But she’s been looking for the mistake in the wrong place. She’s been asking herself, “Why don’t girls want to do it?” She ought to have been asking, **“Through how many hands did it go, and whose were they?”**
+  - title: "The comfort of the same"
+    body: |
+      I don’t want to make it sound as if it were something bad. It’d be dishonest, and it would be silly, too.
+
+      If you come to a strange city, then there’s nothing nicer than hearing somebody speaking your language behind you at the bus stop. You needn’t spell your name. You needn’t explain why you don’t eat that. Somebody makes a joke that only people from home understand, and your shoulders come down.
+
+      For people who are in a minority, it’s often even more than that. It’s protection. It’s the one place in the day where you don’t have to represent anything.
+
+      So like with like’s got a purpose. It makes things easy, it makes things safe, and it holds.
+
+      There’s a curious finding that goes with it. The economist Sergio Currarini, together with Matthew Jackson and Paolo Pin, looked at friendships in American schools. You’d think that it’d be the small groups who’d keep to themselves the most. But it isn’t. Very small groups can’t do it at all. If there are only four of you, then you’ve got to make friends with others. Very large groups hardly notice it, because nearly everybody’s like them anyway. The ones who kept to themselves *most* were the groups in the **middle**. They were big enough to fill a table by themselves, and small enough to feel that they were a group.
+
+      Just think of any dining hall. Where are the tables at which only one sort of person’s sitting? It isn’t where there are three of them. It’s where there are thirty.
+  - title: "What it costs"
+    body: |
+      And now for the bill, because there is one.
+
+      If everybody around me’s like me, then *we all don’t know the same things*. That’s the knot from Friday again, only bigger. If none of my friends has ever been to a doctor for something in the head, then nobody’ll tell me that you can. If nobody in my family’s ever studied, then nobody’ll say, “You’ve got to hand in the form by March.” They aren’t hiding it from me. They don’t know that there is a form.
+
+      It goes the other way round as well. Where everybody’s studied, they all know about the form. They mention it in passing, over dinner. And they don’t think that it’s anything special. “But everybody knows that!”
+
+      And that’s how homophily turns small differences into big ones. What a group’s got goes round inside it, and it stays there. What a group hasn’t got goes on being missing. The bean cake queue isn’t just standing in front of single people. *It’s standing in front of whole streets.*
+
+      McPherson and his colleagues put it roughly like this: like-with-like makes people’s worlds smaller. It decides what they hear, what they believe and whom they get to know.
+
+      And the worst of it is that it’s comfortable the whole time. Nobody ever rings you up to say, “By the way, you’re missing something here.” You’re sitting on your bench, the sun’s shining, and everybody’s nodding.
+
+      If everybody around you is nodding, then that’s pleasant. **But it’s no proof that you’re right. It may only mean that you’re all sitting on the same bench.**
+  - title: "“They don’t want to”"
+    body: |
+      There’s a sentence which you’ll hear wherever a group’s missing. You hear it at schools, at companies, in clubs and in churches. It goes, “*We’d be glad to have them. But they don’t want to.*”
+
+      The chairman says it on that very day, when Ese asks him why hardly any of the women from the food side come to the meetings. “We’d be glad to have them! They don’t come.”
+
+      “When are the meetings?”
+
+      “At six in the evening.”
+
+      Ese looks at him. At six in the evening, the food women are cooking for the evening trade. It’s their best hour. Everybody knows that. *Well, everybody on the food side.*
+
+      “But nobody’s ever complained”, says the chairman.
+
+      “To whom?”
+
+      He doesn’t say anything to that.
+
+      He isn’t a bad person. He’s really never thought about it, because it’s never come up. And it’s never come up because the ones who could have brought it up weren’t there. You can see how neatly it’s closed. It’s like a fridge in which the light goes off when you shut it. You open it, and you think that it’s always on.
+
+      So if somebody says, “They don’t want to”, then there’s a question which opens up nearly everything. **“What would it cost them to come?”** It might be an hour, a babysitter, a bus fare, or the feeling of being the only one in the room.
+
+      Sometimes, it comes out that they really don’t want to. That’s all right as well. But it’s seldom the first answer.
+  - title: "Mixing doesn’t happen by itself"
+    body: |
+      So what do you do about it? You put people together in one room! Then it’ll mix all by itself.
+
+      I’m afraid not.
+
+      Anybody who’s ever been at a wedding with two families knows that. They’re all in the same hall. And there’s an invisible line going right through the middle of it. You could roll out a tape measure.
+
+      So being in the same room’s necessary, but it isn’t enough. You’ve seen something similar in *Social psychology*, with the boys at the summer camp. Bringing them together for a film didn’t do anything. They threw food at each other. It was only when the water tank was broken, and when the lorry wouldn’t start, that it began to change. They’d got *something to do together which neither side could do alone*.
+
+      There are a few small things that help, and none of them costs much. Put out tables for five and not for twelve. At a table for twelve, one sort can fill it. Mix people by something silly, such as their birthday month, and not by who knows whom. Give them a job instead of a topic. “Talk to each other!” is dreadful. “Peel those potatoes” isn’t.
+
+      And there’s one which hardly costs you anything at all. *Be the second one.* If there’s somebody sitting at a table who’s the only one of his sort, then it’s a bit lonely for him. If you sit down there as well, then it isn’t an exception any more. It’s a table.
+
+      We’ll see in the third week what happens if you try to *plan* something like that from above. It can go badly wrong.
+  - title: "The one who doesn’t match"
+    body: |
+      Let’s look at it once from the other side. What’s it like for the person who’s the only one?
+
+      Zainab knows it. When she was sixteen, she was the only girl in a photography course with fourteen boys. Nobody was unfriendly. But if she did something well, then somebody’d say, “Look, girls can do it as well!” And if her picture was blurred, then there was a little silence, and in it, you could hear, “Well, yes.”
+
+      “I was never just allowed to take a bad photo”, she says. “I always took it for *all* of us.”
+
+      That’s what happens when there’s only one. You aren’t a person who happens to be a girl, or old, or from the north. You’re the sample. Everybody’s learning from you what “they” are like. That’s tiring, and it makes you careful, and if you’re careful, then you don’t ask any silly questions, and if you don’t ask any silly questions, then you don’t learn as much. And then somebody says, “You see?”
+
+      So it’s a great difference whether it’s one or three. With three of them, there’s suddenly a loud one, a shy one and one who’s always late. Then you can’t say any longer what “they” are like.
+
+      It’s something you can think of if you’ve got a say in something. *Getting one person in isn’t the end of it.* It may even be the hardest place that you can give to anybody. Tola’s name’s on that list as the fourth one, and that’s one of the reasons why Ese’s so pleased about it. Four girls. Four aren’t a sample any longer.
+  - title: "Sort by something else"
+    body: |
+      And then there’s a thought that I find very freeing. *You can be alike in a great many ways.*
+
+      Mama Risi and Alhaji Rauf have got nothing in common. She’s Christian, and he’s Muslim. She comes from Abeokuta, and he comes from Kano. She’s got pepper, and he’s got cloth. On every list which you could make, they’re standing in different columns.
+
+      And every evening at a quarter to six, they’re standing next to each other at the wall behind the toilets. And do you know why? Because both of them have got tomato plants there, in old paint tins. They argue about watering them. He thinks that she drowns hers.
+
+      *Two tomato growers.* That’s homophily as well!
+
+      It always depends on which drawer you open. Somebody who’s different in nine ways is like you in the tenth one. He’s got a sick father as well. He plays the same silly game on his phone. His knees hurt when it’s going to rain. He’s got twins, too.
+
+      You only find out if you talk about something which isn’t written on people’s foreheads. That’s why “Where are you from?” is a question which sorts people, and “What are you growing there?” is one which mixes them.
+
+      It doesn’t abolish the big divides. I don’t want to pretend that it does. But most of the lines that go right across, those few important pieces of string, began with something quite small like that. It was a football team, a skin rash, or a tomato.
+  - title: "When it’s good to stay alike"
+    body: |
+      One more thing in fairness. There are moments in which a group of people who are alike can do something which a mixed one couldn’t.
+
+      If something’s frightening or shameful, then you want somebody who knows it from the inside. A woman who’s lost a child doesn’t need a wide network at first. She needs one other woman who’s been through it. Nobody else has to say so little.
+
+      And if a group’s being treated badly, then it’s got to find itself before it can speak. It needs a room of its own for that. You can’t talk about the chairman properly when the chairman’s sitting there.
+
+      So it isn’t a sin to have such a room. It only gets difficult if it’s the only one, and if you begin to think that the whole house looks like that.
+  - title: "Do your own count"
+    body: |
+      If you feel like it, then here’s a small count, and it isn’t meant as a test. Nobody gets a mark.
+
+      Think of the ten people with whom you’ve talked the most in the last month. And then go through it quietly.
+    table:
+      columns: ["How many of them…", "What a very high number might mean"]
+      rows:
+        - ["…are roughly the same age as you?", "You don’t know what’s coming, or what’s been lost"]
+        - ["…do the same sort of work?", "You all think the same things are difficult"]
+        - ["…earn roughly as much as you do?", "Your idea of “normal” comes from there"]
+        - ["…have got the same faith, or none, like you?", "You only know the others from hearsay"]
+        - ["…would vote like you?", "You don’t understand how anybody could do anything else"]
+    after: |
+      Nearly everybody gets eights and nines there. So do people who think of themselves as very open. That isn’t a disgrace. By now, you know where it comes from. You picked them out of a room.
+
+      So don’t ask, “What’s wrong with me?” Ask, **“Which room haven’t I been in yet?”**
+
+      And then it needn’t be anything heroic. You don’t have to find a friend for life who contradicts you in every way. One is enough, somewhere, with whom you talk about tomatoes. *One’s so much more than none.* You’ve seen what a single piece of string does to a circle of sixty bottle tops.
+  - title: "The first week in one go"
+    body: |
+      That’s the end of the first week. We haven’t talked about what runs along the lines yet, only about what the thing looks like. Let’s put it all down next to each other.
+
+      **The dots and the lines.** A map shows who’s tied to whom. What the line means is something that you’ve got to say first. And you can’t see it from your own stall.
+
+      **Your friends have got more friends than you have.** It’s arithmetic. It doesn’t say anything about you.
+
+      **It’s a few steps to everybody.** But most of the letters got lost on the way, and a short path isn’t one that anybody’s found.
+
+      **Three hold better than two.** In the triangle, somebody’s looking on. That’s trust, and that’s supervision as well.
+
+      **Whoever’s got something gets more.** Small accidents turn into big differences. At zero, nothing happens at all without the first person.
+
+      **“Important” means four things.** And sometimes, it’s the carpenter.
+
+      **Like goes to like.** Partly because we want it, and partly because of the way the chairs are standing.
+
+      And the big question, *How do chances reach some people and miss others?* You could give quite a decent answer to it by now. Chances run along lines. The lines mostly go where there are already a lot of them, and to people who are like each other. So it doesn’t need a wicked person for two streets to get everything and for a bend to get nothing. **It’s enough if everybody tells the people who happen to be there.**
+
+      And that’s precisely why it isn’t hopeless. If it isn’t wickedness, then you don’t have to change people. You’ve got to change where they’re standing.
+  - title: "Something for the road"
+    body: |
+      By five o’clock, there are eleven fans in front of stall 63.
+
+      The lamp at the bend’s still broken. But Dayo and Baba Load have nailed down the plank. It doesn’t wobble any more. It was two nails and a bit of wood.
+
+      Ese’s sitting on the crate and letting her legs dangle. She’s satisfied. Tola’s on the list. People know about her. The line’s there. *That’s it*, she thinks. Now it’ll run by itself.
+
+      Auntie Bisi comes along, with her umbrella and three bags. She’s Mama Ese’s sister, and she talks the way other people breathe.
+
+      “Well, have you heard?”, she says, before she’s even put the bags down. “About the girl at the back? She’s supposed to have mended the whole of the *radio station’s* equipment. In one night!”
+
+      “It was Mama Risi’s radio”, says Ese.
+
+      “She learned it in Japan.”
+
+      “She’s never been further than Oyo!”
+
+      “I’ve got it from the fish woman”, says Auntie Bisi, a little offended. “And *she’s* got it from somebody who was there.”
+
+      Ese looks at Ibrahim. Ibrahim’s already holding his pencil in his hand.
+
+      “Five hours”, he says. “From one radio to Japan.” There’s something like awe in his voice. “I’d really like to know what it’ll be by *tomorrow*.”
+plain:
+  - "Like goes to like. It’s one of the most reliable findings about networks there is."
+  - "There are two reasons for it: we choose people who are like us, and we mostly only ever meet people like that."
+  - "Small wishes can split a whole board in two. But in real towns, there’ve often been laws, contracts and violence as well."
+  - "If everybody around you is like you, then none of you knows what you’re all missing."
+  - "Mixing needs more than one room. It needs something to do together."
+terms:
+  - { term: "Homophily", meaning: "The tendency of people to be tied to people who are like them." }
+  - { term: "Opportunity", meaning: "Whom you can get to know at all, because you’re in the same place at the same time." }
+  - { term: "Schelling’s board", meaning: "A model in which mild wishes about neighbours lead to strong separation." }
+  - { term: "Self-fulfilling queue", meaning: "When it looks as if something’s only for one group, the others don’t even try. (A name just for this lesson.)" }
+questions:
+  - { q: "Why were there hardly any girls on the list, although they were welcome?", a: "The news mostly went through men, the sentence about girls fell out on the way, and the queue at the fence looked as if it weren’t meant for them." }
+  - { q: "What did the bottle tops want, and what came of it?", a: "At least a third of their neighbours were to be like them. In the end, it was about three quarters." }
+  - { q: "Does Schelling’s board prove that nobody’s to blame for divided towns?", a: "No. It only shows that it can happen without wickedness. In many towns, there were laws, contracts and violence." }
+  - { q: "Which groups kept to themselves most in American schools?", a: "The middle-sized ones. Small ones can’t, and very large ones hardly notice." }
+recall:
+  - { prompt: "What do you ask if somebody says, “They don’t want to”?", answer: "What would it cost them to come?" }
+  - { prompt: "What could you try if you’d like to know people who aren’t like you?", answer: "Go into a room that you haven’t been in yet, and do something there together with others." }

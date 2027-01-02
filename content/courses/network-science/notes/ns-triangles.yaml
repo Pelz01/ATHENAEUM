@@ -1,0 +1,332 @@
+id: ns-triangles
+week: 1
+day: 4
+title: "Why friends of friends find each other"
+question: "Who’d say a good word for me, and why would anybody believe him?"
+why: "Tola can mend anything, and there isn’t a single person in the market who could say so. Today’s about the smallest shape in every network that means anything: the triangle. You’ll see why friends of friends nearly always end up meeting, why a favour’s safer when there’s a third person looking on, and why a tight little circle can carry you and can also shut you in. And you’ll hear what happens when Ese crawls under a shutter with very good news."
+minutes: 23
+sources: [triadic-closure-w, granovetter-1973, jackson-favor-2012, karlan-2009, kossinets-watts-2006, chandrasekhar-2018, jakiela-ozier-2016, baland-2011, human-network-book]
+parts:
+  - title: "Under the shutter"
+    body: |
+      It’s Friday, the fourth of January. Ese’s lying on her stomach on a piece of cardboard, because the shutter’s stuck again and only goes up as far as her knees.
+
+      “I’ve got something for you!”, she calls into the dark.
+
+      Something clatters. Then a torch goes on, and behind the torch, there’s a girl with a pencil in her hair. She’s got the back of a radio in her hand, and she doesn’t look as if she’d been waiting for anything.
+
+      Ese tells her all of it. The bus station. The solar roof. Madam Bakare, twelve places, eighteen months, *paid*. She’s talking faster and faster, because it’s so good.
+
+      Tola listens. She doesn’t say a word. When Ese’s finished, she puts the back of the radio down very carefully.
+
+      “And who is it that told you to come?”, she asks.
+
+      “Nobody. I thought…”
+
+      “What does it cost?”
+
+      “Nothing! They pay *you*!”
+
+      Tola nods slowly. It’s the nod that you give somebody who wants to sell you a gold chain at a traffic light.
+
+      “That’s very kind”, she says. “I’ve got a lot to do at the moment.”
+
+      And the torch goes off.
+
+      Ese crawls out backwards. There’s cobweb in her hair. “She doesn’t *believe* me”, she says to Ibrahim, quite stunned. “I’ve just brought her the best thing that could possibly happen, and she thinks I’m after something!”
+
+      “Well”, says Ibrahim. “How long have you known each other?”
+
+      “Since Tuesday.”
+
+      “And whom do you both know?”
+
+      Ese opens her mouth. She thinks about it. *Nobody.* Apart from Tola’s own parents, there isn’t a soul in the world who knows both of them.
+  - title: "The smallest shape that means something"
+    body: |
+      There’s a single line between Ese and Tola. It’s three days old, and it’s hanging in the air.
+
+      You can see what’s missing when you look at another line: at the one between Ese and Folake, for instance. Ese knows Folake, and Ese’s mother knows Folake, and of course Ese’s mother knows Ese. That’s three dots and three lines. It’s a **triangle**.
+
+      It looks like nothing. But just about everything that we call trust, reputation and belonging is made of it.
+
+      Because what can you do with a triangle that you can’t do with a line? If Folake says something odd, then Ese can ask her mother, “Is she always like that?” If Ese borrows something and doesn’t give it back, then it doesn’t stay between the two of them. If the two of them quarrel, then there’s somebody who can say, “Now listen, you two.”
+
+      On a line, you’re alone with the other person. In a triangle, *somebody’s watching*. It isn’t a policeman. It’s just somebody to whom it matters.
+
+      A German sociologist, Georg Simmel, had already noticed that in 1908. Two’s one thing, he said, more or less. But as soon as the third one comes along, it becomes something quite different. Two people can only agree or split up. Three people can mediate, take sides, gossip, be jealous and keep a secret from the third one. **Society begins at three.**
+  - title: "Why the triangle closes by itself"
+    body: |
+      Here’s a small prediction, and I’d bet quite a bit on it.
+
+      You’ve got a good friend. She’s got another good friend, whom you don’t know. Give it two years. Then you’ll know each other.
+
+      It’s got the grand name of **triadic closure**. If A knows B and A knows C, then the gap between B and C tends to close. Mark Granovetter wrote about it in 1973, in an essay that’s become one of the most quoted ones in the whole of social science. You’ll get to know it properly in two weeks’ time.
+
+      There are three reasons for it, and they’re very ordinary.
+
+      *Opportunity.* There’s your friend’s birthday. You’re both standing in the kitchen.
+
+      *Trust.* Somebody whom she likes can’t be completely dreadful. You begin two steps further on than you would with a stranger.
+
+      *Discomfort.* If B and C can’t stand each other, then A’s got a problem. Whom does she invite? For how long can she keep them apart? At some point, it gets so exhausting that something gives way.
+
+      And it’s been measured. Gueorgi Kossinets and Duncan Watts watched the e-mails at a big American university for a year: not the contents, only who was writing to whom. Two people who’d got an acquaintance in common were much more likely to begin writing to each other than two people who hadn’t. And it was the same for two people who sat in the same class. *New friends don’t fall from the sky. They come from round the corner.*
+  - title: "How tight is your knot?"
+    body: |
+      You can put it into a number. Ese’s doing that at the moment, for a few people on her map.
+
+      Take one person. Write down his friends. Now look at all the pairs that you can make out of them. In how many of them do the two know each other? That share’s called **clustering**.
+
+      Let’s take Mama Ese. She’s got six people who are really close to her at the market. Out of six people, you can make fifteen pairs. In twelve of those fifteen, they know each other. Twelve out of fifteen is 80 per cent. That’s a tight knot. If Mama Ese’s ill, then by noon everybody knows, and by two o’clock, there are three pots of soup.
+
+      And now Baba Load, in the days when he was still pushing his barrow. He had six as well. There was the man from the lorry park, the raffia woman by the river, Mama Risi, Pa Taiwo, a policeman and a seller of ice. How many of those pairs know each other? One. *One out of fifteen*, and that’s 7 per cent.
+
+      They’ve got the same number of lines. And they’re living in two different worlds.
+    table:
+      columns: ["With six friends each", "Mama Ese", "Baba Load"]
+      rows:
+        - ["Pairs who know each other", "12 out of 15", "1 out of 15"]
+        - ["If she or he is ill", "Soup by two o’clock", "Nobody’s sure who should be told"]
+        - ["If she or he hears some news", "Most of them know it already", "It’s new to nearly all of them"]
+        - ["If she or he does something silly", "Everybody knows by the evening", "It stays where it was"]
+    after: |
+      Neither of them’s better. We’ll come back to the right-hand column in the third week, and then it’ll suddenly be worth a great deal. Today, it’s about the left-hand one.
+  - title: "The favour that nobody writes down"
+    body: |
+      What’s a knot good for, apart from soup?
+
+      Think of a small favour. Mama Risi lends the sandal woman a pot of oil. There’s no contract. There’s no court. If the sandal woman doesn’t give it back, then what’s Mama Risi going to do?
+
+      If the two of them only had each other, she could only do one thing: never lend her anything again. Perhaps that’s not bad enough. Oil’s expensive. The sandal woman might think to herself, “Well, then that’s that.”
+
+      But now there’s a third one, Folake, who does favours for both of them. And she’ll hear about it. So if the sandal woman keeps the oil, she doesn’t only lose Mama Risi. She loses Folake as well. *That’s two for one pot of oil.* And now it really isn’t worth it.
+
+      The economist Matthew Jackson, whose book’s with us through this course, thought that through with two colleagues. And then they looked at it in 75 Indian villages. Who borrows rice or paraffin from whom? If their idea was right, then the lines for favours ought to be propped up by a third person who’s got ties to both of them. They call it **support**.
+
+      And that’s just how it was. They found far more of it than you’d expect.
+
+      So it isn’t that people in villages are better people, or that they’ve got nicer characters. It’s that there, hardly any line stands by itself. Every one’s being held by somebody from the side.
+  - title: "Money between people who aren’t alone"
+    body: |
+      It works with bigger things than oil, too.
+
+      Dean Karlan, Markus Mobius, Tanya Rosenblat and Adam Szeidl looked at who borrows money from whom in Peru. They had a simple thought. If I lend you something, then I’m not only asking myself, “Is he honest?” I’m asking, “*What’s he got to lose?*” And what you’ve got to lose is the friends whom we’ve got in common. They’re a sort of pledge. They didn’t call it gold or land. They called it **social collateral**.
+
+      The more people there were that two people had in common, and the stronger those ties were, the more they could lend each other.
+
+      And Arun Chandrasekhar and two colleagues tried it out as a game, in 34 villages in India, with real money. Two people could agree on something together. Sometimes, there was somebody who’d make them stick to it. And sometimes there wasn’t.
+
+      Close friends kept to it *either way*. They didn’t need anybody. But for those who were far apart, it mattered very much. Without anybody making sure, things fell apart between them.
+
+      So two strangers need a contract. Two friends of friends need a third person. Two close friends need nothing at all.
+
+      And that’s the whole reason why Tola turned off the torch. Just put yourself in her place! There’s a girl under your shutter whom you don’t know. She’s promising you something that sounds too good. *And there isn’t a single person whom you could ask about her.* Turning off the torch wasn’t rude. It was quite sensible.
+  - title: "“Ask around a bit”"
+    body: |
+      Now let’s turn it round, because Madam Bakare’s in exactly the same position.
+
+      She’s standing on a building site. She needs twelve young people whom she can let loose on a roof with live cables. She’s had trouble before. Somebody’d told her that he was careful, and then he’d drilled through a main cable. She doesn’t know any of those who apply. They all say that they’re hard-working! What else should they say?
+
+      So what does she do? She says to the man with the cement, “Ask around a bit.” And she wants to have a *name*. Somebody she knows is to say, “I know him, he’s all right.”
+
+      She isn’t being unfair. She’s looking for a triangle. She’s looking for somebody who’s got a line to her *and* a line to the young person, and who’s got something to lose if it goes wrong.
+
+      It’s an old trick, and it works. But look at what it does.
+
+      It doesn’t ask, “Who’s good with his hands?” It asks, “*Who’s good with his hands and has got a friend in common with me?*” The second question’s a great deal narrower. And nobody notices that, because on the list, you only see the ones who got through.
+
+      Ibrahim’s got the list in his head; he only read it once. Forty names. “And do you know how many streets they’re from?”, he asks. “**Two.** Apart from five of them, they all come from the two streets behind the cement depot.”
+
+      Ese looks at him.
+
+      “He only asked around *a bit*”, says Ibrahim.
+  - title: "The dark side of the knot"
+    body: |
+      So far, that all sounds very nice: soup, oil and a good name. Now for the other side. Anybody who’s grown up in a tight knot knows what’s coming.
+
+      *Everybody’s watching.*
+
+      If you want to do something that’s not usual, then you haven’t got one person to convince. You’ve got twelve, and they’re all talking to each other. If you’ve made a mistake, then it’s still being talked about at weddings ten years later. And if you’ve earned something, then they know that, too.
+
+      The last one’s been looked at more closely, and it’s uncomfortable. Pamela Jakiela and Owen Ozier played a game with people in Kenyan villages in which you could invest money and win something. Sometimes the others could see how much you’d got, and sometimes they couldn’t. Some of the women *gave up part of what they could have won*, just so that nobody’d see how much they’d had to begin with. It was strongest when relatives were in the room.
+
+      And in Cameroon, Jean-Marie Baland, Catherine Guirkinger and Charlotte Mali found something that sounds completely mad at first. They were looking at savings co-operatives there. Roughly a fifth of all the loans were taken out by people who’d got just as much money *in their own savings account at the same place*. They were borrowing what they already had, and paying interest on it! Some explained it in interviews. Anybody who’s got a loan can say, “I’ve got nothing. I’m in debt myself.”
+
+      So a knot doesn’t just hold you up. It holds on to you. **The same people who bring you soup also know what’s in your pot.**
+
+      (We’ll talk about that again in the third week, when it’s about the family.)
+  - title: "What your knot doesn’t tell you"
+    body: |
+      There’s a second price, and it’s harder to see, because it doesn’t hurt.
+
+      In a tight knot, *you all know the same things*.
+
+      Let’s have a look at Mama Ese’s six people. If one of them hears something, then she tells the other ones, and by the evening, all seven of them know. That’s lovely! But it also means this: if you ask all six, “Do you know of anything new?”, then you’ll get the same answer six times. It feels like a lot of information. It’s one piece with an echo.
+
+      That’s how you get so sure of yourself. “I’ve asked everybody!” Yes, but everybody had been asking everybody else.
+
+      In December, when it was about the letter from Lagos, all of Mama Ese’s friends had been quite certain that the man behind it was from the government. They’d all heard it from each other. And the one who’d known better was Baba Load. He’d got it from the policeman. He’d said so, too, just once, quite quietly. But it had been one against six.
+
+      So you could put it like this. *A knot’s good at keeping things, and it’s bad at finding them.* It keeps promises, recipes, secrets, songs, grudges and mistakes. They all stay in it very well, and for a long time.
+
+      You don’t need to leave it because of that. Nobody lives well without a knot. You only need to know what you can ask it, and what you can’t.
+  - title: "The balance of three"
+    body: |
+      There’s something else going on in triangles, and it’s about *dislike*.
+
+      Let’s take Mama Risi, Uncle Sunny and the council’s Mrs Alabi. Say that Mama Risi likes Sunny. (She does, even if she’d never admit it.) And say that Mama Risi can’t stand Mrs Alabi. Now Sunny tells her that he’s had lunch with Mrs Alabi, and that she’s actually quite funny.
+
+      You can feel it straight away, can’t you? *Something’s squeaking.*
+
+      The psychologist Fritz Heider wrote that down in the nineteen-forties. A triangle’s at rest if all three like each other. It’s also at rest if two of them like each other and both of them dislike the third one. “The enemy of my friend’s my enemy.” But if I like you, and you like somebody whom I can’t stand, then it’s under tension. Then something’s got to give. Either I think again about Mrs Alabi, or I think again about you.
+
+      Mostly, we do it without noticing. Somebody tells us something nice about a person we don’t like, and all at once, we find that *he’s* changed a bit lately.
+
+      You can see big things in it. Why do groups so often split exactly down the middle, into two camps? Because a triangle with one grudge in it doesn’t rest. It pulls and pulls until everybody’s standing on one side or on the other. Nobody’d planned it. Everybody’d only wanted peace with his own friends.
+
+      It’s a good thing to remember if somebody comes between two of your friends. **The uncomfortable place in the middle is the place where something can still be mended.**
+  - title: "A grandmother at the corner"
+    body: |
+      I’d like to go back to Tola, and to ask what you’d have to do if you wanted to do it better than Ese.
+
+      The first thing that Ese thinks of is, “I’ve got to explain it to her better.” That’s what we all think. With more reasons! With the address! With a photo of the building site!
+
+      But it isn’t the explanation that’s missing. Tola understood it very well. What’s missing is somebody in the corner of the triangle.
+
+      “Whom does she trust?”, asks Ibrahim.
+
+      “Her parents.”
+
+      “And whom do *they* trust?”
+
+      They both turn their heads at the same time. Over by the almond tree, Baba Load’s sitting on his box and peeling an orange.
+
+      For thirty-nine years, he’d brought the raffia to the end of the alley. He’d held Tola in his arms when she was three weeks old. He’d once carried her all the way to the clinic in the barrow, on top of two sacks of onions. He’s known Ese since before she could walk. *He’s got both lines.* They’re just a bit rusty.
+
+      “I can’t get over that plank”, says Baba Load, before they’ve even asked him anything.
+
+      “We’ll carry you”, says Dayo.
+
+      “You will not”, says Baba Load with dignity. But he puts the orange into his pocket, and he gets up.
+
+      You don’t always need a better argument. **Sometimes you only need to ask who’d be believed.**
+  - title: "Trust’s only ever borrowed"
+    body: |
+      And it’s worth seeing exactly what Baba Load’s doing now, because it costs him something.
+
+      He’s going to say, “You can believe her.” And with that, he’s putting something on the table that he spent thirty-nine years saving up. If it’s all nonsense, if there isn’t any training, or if Madam Bakare’s a crook, then it isn’t only Ese who’s made a fool of. He is, too. Tola’s mother would be thinking about it every time she saw him.
+
+      That’s why people hesitate if you ask them, “Could you put in a word for me?” It sounds like a small thing. It’s a loan. You’re asking somebody to let you have a bit of his name, and he doesn’t know whether he’ll get it back in one piece.
+
+      If you understand that, then you’ll do two things differently.
+
+      *When you ask*, you’ll make it easy for him to say no. “You only know my work from that one day. If you’d rather not, then that’s quite all right.” And you’ll tell him precisely what he can say with a good conscience. It isn’t “She’s wonderful.” It’s “She mended my radio, it took her an hour, and it’s been working ever since.”
+
+      *And when you’ve been given it*, then you’ll treat it like something borrowed. You don’t turn up late for a job that a friend of yours put in a word for. Not because of the boss. Because of the friend.
+
+      Abdul, the young man with the drill and the main cable, had been recommended by somebody, too. Nobody asks that somebody any more.
+  - title: "When the corner’s missing"
+    body: |
+      What happens when a triangle loses one of its corners? Everybody finds that out at some point, and hardly anybody’s got a word for it.
+
+      Somebody dies, or moves away, or falls out with somebody. And afterwards, you notice that two other people don’t see each other any more, either. They hadn’t quarrelled! They’d always met at *her* place.
+
+      There are families that stop being one after the grandmother’s funeral. It isn’t because they only came for the cooking. It’s because all the lines went through her, and nobody’d noticed that there were hardly any between the others. Each of them’s sitting at home and thinking, “Nobody rings.”
+
+      So if you’ve got somebody like that in your life, somebody at whose place everybody meets, then there’s something that you could do while she’s still there. *Ring one of the others.* Directly, without going through her. It feels a little odd the first time.
+
+      It’s two nails and a bit of wood.
+  - title: "How do you get a third corner?"
+    body: |
+      Most of the advice on this is rather awful. “Build relationships!” It sounds like building a garage.
+
+      But with what we’ve got now, you can say something more exact. If you’re new somewhere, and there’s a line that’s standing all alone, then what it needs isn’t more words. It needs a third person.
+
+      *Do something together instead of sitting opposite each other.* When you cook, carry or repair something in a group of three, then there are three lines by the evening, and not only one.
+
+      *Let yourself be introduced.* It feels more grown-up to go up to somebody by yourself. It’s weaker. “Folake thought that I should talk to you” puts somebody into the corner straight away. (Provided that Folake really did think so.)
+
+      *Introduce others.* It’s the most underrated of the three. If you bring two people together who ought to know each other, then you’ve closed a triangle, and you’re one of its corners. It costs you an evening. It’s what holds it all together for years.
+
+      *Let things run through more than one person.* If everything between two families, two departments or two countries hangs on one single friendship, then it’s hanging on a knee. You’ve seen that.
+
+      I don’t want to make a programme out of it. Most people do all that by themselves, as long as nobody tells them that they’re “networking”. It only helps to notice it once when something’s *not* holding. Then the question isn’t always, “What did I say wrong?” Sometimes it’s, **“Who else is there?”**
+  - title: "And if there isn’t anybody?"
+    body: |
+      That leaves the hard case. What about somebody whom really *nobody* can vouch for? Somebody who’s come from far away. Somebody who’s been ill for a long time, or in prison. Or somebody who’s simply quiet and who’s been living behind a bend.
+
+      There, the whole nice machine turns against him. He needs a good name to get a chance. And you only get a good name if you’ve had a chance.
+
+      It’s important to me that you see this clearly. The others didn’t *do* anything to him. Every one of them’s being quite sensible: Madam Bakare, who wants to have a name, the cement man, who asks the people he knows, and Tola, who doesn’t trust a strange girl. Everybody’s sensible, and in the end, somebody’s sitting in the dark who can mend anything with a wire in it.
+
+      Is there a way round it? There is one, and it’s as simple as anything. *You can let people see what somebody can do, instead of asking who knows him.*
+
+      Give him a broken radio. Put him on a roof for a morning, with somebody next to him. Look at the work and not at the name.
+
+      It’s more trouble than “ask around a bit”. It takes a morning per person. But it finds people whom no list in the world would’ve found. We’ll look at it properly in the third week, with studies from Ethiopia and South Africa, and there, it turned out to be worth a surprising amount.
+
+      For today, just this sentence. **A good name’s a shortcut for finding out what somebody can do. It isn’t the only way.**
+  - title: "What we’ve got so far"
+    body: |
+      The smallest thing in a network that can hold something is the triangle. If three people all know each other, then somebody’s always looking on, and so a favour’s safer.
+
+      Triangles close by themselves. Two people who’ve got a friend in common get to know each other more easily, because of opportunity, trust and discomfort.
+
+      How tight a knot is, you can count: out of all the pairs among my friends, how many know each other?
+
+      In a tight knot, you’re carried. But you’re watched as well, and everybody knows the same things.
+
+      Anybody who recommends somebody’s lending him his name. That’s why it’s worth something, and that’s why people hesitate.
+
+      And looking for people “through somebody” has got a hidden price. It only finds those who already had a friend in common with you.
+
+      *How do chances reach some people and miss others?* Today’s piece of it is this: **a chance needs more than a path. It needs a path along which somebody’d be believed.** From the crate to Tola, it had been one single step. And it wasn’t enough.
+  - title: "Something for the road"
+    body: |
+      They do end up carrying him. Dayo’s got one side, and Ibrahim’s got the other, and Baba Load’s sitting between them on a plastic chair like a small king, holding on to his stick and telling them what they’re doing wrong.
+
+      Behind the plank, they put him down.
+
+      He knocks on the shutter. Three short ones and a long one.
+
+      For a moment, there’s nothing. Then something’s pushed aside inside, and somebody rattles at it, and the shutter flies up, *all the way*, with a dreadful screech. Tola’s standing there, with the pencil in her hair.
+
+      “You haven’t knocked like that for two years”, she says. Her voice has gone quite small.
+
+      “My knees”, says Baba Load. He clears his throat. He points his stick at Ese. “That one there isn’t selling anything. I’ve known her since she was *this* high. She talks too much. But it’s true, what she says.”
+
+      Tola looks at Ese. It takes a long time.
+
+      “Twelve places?”, she asks.
+
+      “Twelve.”
+
+      “And how many have they already got on that list?”
+
+      Ese doesn’t want to say it. Ibrahim does it for her.
+
+      “It was forty yesterday”, he says. “I went past again this morning. It’s fifty-eight.”
+
+      Tola doesn’t say anything. She picks a small screw up off the floor, and she turns it round in her fingers.
+
+      “It’s always like that”, she says. “Where there are already a lot of them, more come.”
+plain:
+  - "Three people who all know each other can carry something that two people can’t, because there’s always somebody looking on."
+  - "Friends of friends often find each other, because of opportunity, trust and discomfort."
+  - "In a tight knot, you’re held, but you’re also watched, and everybody knows the same things."
+  - "Recommending somebody means lending him your good name."
+  - "If you only look for people through people you know, you’ll only find those who are already close to them."
+terms:
+  - { term: "Triadic closure", meaning: "If two people have got a friend in common, then it’s likely that they’ll get to know each other as well." }
+  - { term: "Clustering", meaning: "How many of the pairs among somebody’s friends know each other." }
+  - { term: "Support", meaning: "When two people who do each other favours have got a third person in common who’s tied to both." }
+  - { term: "Social collateral", meaning: "The friends in common whom you’d lose if you didn’t keep your word. They’re like a pledge." }
+questions:
+  - { q: "Why did Tola turn off the torch?", a: "She didn’t know Ese, and there was nobody whom she could have asked about her." }
+  - { q: "Why’s a favour safer in a triangle?", a: "Whoever breaks his word doesn’t only lose one person. He loses the third one as well." }
+  - { q: "Why did people in Cameroon borrow money that they already had?", a: "Some of them said that anybody with a loan could tell relatives that he had nothing to give." }
+  - { q: "What’s the hidden price of “I want somebody whom a friend of mine knows”?", a: "You only find people who are already connected to you, and you don’t notice the others." }
+recall:
+  - { prompt: "What do you ask if somebody doesn’t believe you, although you’ve explained it well?", answer: "Whom would she believe?" }
+  - { prompt: "How can you treat a good word that somebody’s put in for you?", answer: "Like something borrowed that you want to give back in one piece." }

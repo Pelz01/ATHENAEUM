@@ -1,0 +1,320 @@
+id: ns-hubs
+week: 1
+day: 5
+title: "The ones who always get more"
+question: "Why do some have so many, and most so few?"
+why: "The list had forty names on it on Thursday, and it’s got seventy-one by Saturday. They nearly all come from the same two streets. Nobody’d wanted that! Today’s about a very simple rule that turns small head starts into huge ones: whoever’s got something gets more of it. You’ll hear about songs that got famous by accident, about a famous theory that was sold a bit too loudly, and about what happens when you take away the one on whom everything’s hanging."
+minutes: 24
+sources: [barabasi-albert-1999, matthew-effect-w, merton-1968, preferential-attachment-w, salganik-2006, broido-clauset-2019, albert-2000, human-network-book]
+parts:
+  - title: "Two queues"
+    body: |
+      It’s Saturday, the fifth of January, and it’s eleven o’clock in the morning. There are two women selling bean cakes at the entrance to the market. They’re sisters. They’ve got the same recipe, from their mother. They fry them in the same oil, and they charge the same price.
+
+      One of them has got nine people standing in front of her. The other one’s got none.
+
+      “Why’s that one better?”, asks Junior.
+
+      “She isn’t”, says Mama Risi. “They take it in turns with the dough.”
+
+      “Then why’s everybody standing *there*?”
+
+      Mama Risi looks up from her pepper. It’s one of those questions that you can only ask when you’re nine.
+
+      Ese’s seen it happen. She’s been sitting here since eight. At ten past eight, a man had come along who’d been on the phone. He’d stopped in front of the left-hand one, because that’s the side he was walking on. Then a woman came. She looked at the two sisters. There was somebody standing on the left. *So she stood behind him.* Then a couple came. And then there were four. By nine o’clock, nobody was even looking at the right-hand one any more.
+
+      If the man had been holding his phone in the other hand, then it’d have been the other way round.
+
+      “That’s unfair”, says Junior.
+
+      “The one on the right was the one with the queue yesterday”, says Mama Risi. “They don’t mind. They share it out in the evening.”
+
+      Hold on to that. *They share it out in the evening.* It’s the only reason why it doesn’t matter.
+  - title: "The rule"
+    body: |
+      It’s such a simple rule that you can say it in one breath. **New ones go to where there are already a lot.**
+
+      That’s all it needs! You don’t need anybody who’s better. You don’t need anybody who cheats.
+
+      Let’s do it with Ese’s map. Imagine that every month, somebody new turns up at the market, and that he makes two friends. How does he choose them? He doesn’t know anybody. So he meets the ones you meet: the ones at whose stall something’s always going on, the ones who are introduced to him, and the ones about whom everybody’s talking. So the chance of getting a new line’s bigger if you’ve already got a lot of them.
+
+      And so Uncle Sunny, who’s got twenty-six, gets the new one. So then he’s got twenty-seven. And the next one’s even more likely to end up with him.
+
+      In 1999, the physicists Albert-László Barabási and Réka Albert wrote that down in a paper that’s been quoted tens of thousands of times. They called it **preferential attachment**, which is a stiff way of saying that whoever’s got something is given more. And they showed what comes out of it if you let it run for long enough: a few giants and an endless number of small ones. They called the giants **hubs**.
+
+      They weren’t the first. Others had already found the same rule, for species of animals, for words, for cities and for scientific papers. It had just been given a new name each time. (You could say that the idea hadn’t got enough lines.)
+  - title: "He that hath"
+    body: |
+      The most beautiful name for it was thought up by the sociologist Robert Merton, in 1968. He called it the **Matthew effect**, because there’s a sentence in the Gospel of Matthew that says roughly this: to those who have, more will be given, and they’ll have plenty. And from those who haven’t, even what they’ve got will be taken away.
+
+      Merton had been looking at scientists. He’d been talking to Nobel Prize winners, or rather, his colleague Harriet Zuckerman had, and she’d done a great many interviews with them. Again and again, they’d told her the same odd thing. If a famous person and an unknown one publish something together, then people remember the famous one. “Oh, that’s the thing by *him*!” Even if the unknown one had done nearly all of it.
+
+      So the famous one gets more famous. He gets the better laboratory, and so he gets the better students, and so he gets the better results. And the other one thinks at some point that it’s probably his own fault.
+
+      (And now guess whose name is on that idea of the Matthew effect. Merton’s. He said himself, later on, that his colleague ought really to have been on it as well. She’d done the interviews. *He’d written about it, and it happened to him while he was doing it.*)
+
+      You’ll know that from your own life. The first job’s the hardest one. The first ten customers are the hardest ten. Once there’s a name on it that somebody’s already heard, then suddenly it runs by itself.
+  - title: "The seventy-first name"
+    body: |
+      Ibrahim’s been at the container again. He’s walking there every morning now, as others go to the gym.
+
+      “Seventy-one”, he says.
+
+      And he’s found out how it works, because the man with the cement likes talking.
+
+      The first five had been people whom he’d told himself. All five are from his street, or from the one next to it. That’s where he lives. Whom else should he have told?
+
+      Each of those five told a few others. *Whom?* Their friends. Where do they live? Well, where do you think? One of them’s got a brother. One’s in a football team.
+
+      And now there’s something on top of it. There’s talk about it there. People say, “Have you put your name down as well?” It’s being talked about at the barber’s. There’s an uncle who used to work with cables, and he’s explaining to them in the evenings what a fuse is. So they’re better prepared as well.
+
+      In the next street along, nobody’s heard a thing.
+
+      So there are seventy-one names, and sixty-four of them are from two streets. And what’s Madam Bakare going to think when she gets the list? *“They’re keen there.”* And she’ll be right. They really are! And next year, when she needs another twelve, whom will she ask? She’ll ask the twelve whom she’s got.
+
+      Nobody’s done anything wrong anywhere. The cement man told some people. That’s all.
+
+      **A small head start that nobody’d noticed turns into something that looks like talent from the outside.**
+  - title: "The songs that could have been famous"
+    body: |
+      Now somebody could say, “Yes, yes. But in the end, the good ones get to the top anyway.” And that’s just what somebody tested.
+
+      It’s a wonderful experiment, and if you’ve read *Social psychology*, you’ve already met it briefly. Matthew Salganik, Peter Dodds and Duncan Watts put a page on the internet with 48 songs by bands that nobody knew. More than 14,000 people came. They could listen and download whatever they liked.
+
+      Some of them only saw the titles. Each one decided for himself.
+
+      But the others were put into one of eight *worlds* without knowing it. In each world, they saw how often each of the songs had already been downloaded, and only by the people from their own world. All eight began at zero. They had the same songs and the same sort of people.
+
+      If quality simply won, then the same song should win in all eight of them.
+
+      It didn’t. In one world, a song was at the top, and in another, the same song was somewhere in the middle. And the more clearly people could see what the others were doing, the bigger the gap got between the winners and the losers, *and the less you could predict who it was going to be*.
+
+      There was one thing that quality did do. The really good ones hardly ever landed right at the bottom. The really bad ones hardly ever got to the top. In between, anything was possible.
+
+      Just let that sink in. **Anything.** The famous song you’ve got in your head at the moment might be the man with the phone in his left hand.
+  - title: "So it’s all just luck, then?"
+    body: |
+      No. And it’s important to put that precisely, because you could otherwise make a very convenient excuse out of it.
+
+      What the eight worlds show is this: you need a certain quality to be *let in*. Somebody who’s bad doesn’t get carried to the top by luck. Or hardly ever. But among those who are good enough, it’s the first few steps that decide it, and nobody’s got those under control.
+
+      So “she’s famous, so she must be better” is wrong. And “she’s famous, so it’s all a fraud” is wrong as well. The right sentence’s less exciting: *she was good enough, and then something happened.*
+
+      It’s got two consequences that you can use.
+
+      If something’s going well for you, then be a bit careful with the story about why. You were probably good. There were probably others who were just as good, and a man walked past them on the other side of the road. That isn’t meant to make you feel small. It’s meant to keep you friendly.
+
+      And if something *isn’t* going well, then it says less about you than it feels like. In another world, with the same songs, it might have turned out differently. So it’s sensible to *play more than one world*. Somebody who tries something once, and then concludes from it that he’s got no talent, has looked at one out of eight.
+
+      (The one on the right had the queue yesterday.)
+  - title: "Giants and ordinary people"
+    body: |
+      Before we go any further, you need to know one thing about how such worlds look, because our head’s got a wrong picture of it.
+
+      Think of how tall people are. Most of them are somewhere in the middle. A few are very tall. But there’s nobody who’s a hundred times as tall as you! The average tells you nearly everything.
+
+      With lines, it’s different. Most people have got few of them, and a handful have got a monstrous number. There, the average doesn’t tell you much. If Uncle Sunny walks into a room with nine quiet people in it, then on average, they’ve all got a decent circle of friends, *and it isn’t true for a single one of them.*
+
+      It’s like that wherever the rule’s at work: followers, book sales, money, hits, big cities and links on the internet.
+    table:
+      columns: ["Spread like height", "Spread like fame"]
+      rows:
+        - ["Most are near the average", "Most are far below the average"]
+        - ["The biggest’s perhaps one and a half times as big as you", "The biggest’s ten thousand times as big as you"]
+        - ["One more person hardly changes the average", "One single person can turn the average upside down"]
+        - ["You can guess what the next one will be like", "The next one could be nobody, or a giant"]
+    after: |
+      Why do I think that’s so useful? Because you do different things in the two worlds. In the left-hand one, it’s a good idea to be a little better than average. In the right-hand one, “a little better” doesn’t do anything, and you need something else: *more attempts, or a start nearer the front.* Or you look for a world where things aren’t shared out quite so wildly. That’s allowed, too, and it’s often the cleverest thing that you can do.
+  - title: "A theory that got too loud"
+    body: |
+      And now I’ve got to tell you something about the story itself, because it’s turned into a small Matthew effect of its own.
+
+      After 1999, everybody was wildly enthusiastic. Networks with such giants in them were called **scale-free**, and suddenly people were finding them all over the place. In the internet, in cells, in the brain, in friendships, in film stars. “Nearly everything’s scale-free!” It was in the newspapers. There were bestsellers about it.
+
+      In 2019, Anna Broido and Aaron Clauset did something very boring and very valuable. They collected nearly a thousand real networks and checked each of them with strict statistics. Does it really have that particular mathematical shape?
+
+      Only very few of them did, in the strong sense. *Scale-free networks are rare*, they wrote, and it’s the title of their paper as well. For friendship networks, it was at best weakly true.
+
+      There was quite a row. Some said that they’d been too strict, and that nobody’d meant it so precisely. And there’s something in that, too.
+
+      So what’s left, if we stamp it carefully?
+
+      That there are big differences in most networks, with a few who’ve got very many lines: **holds.** That there’s one single mathematical law behind it, the same one everywhere: **gone**, or at any rate, very shaky. That “whoever’s got something gets more” is one of the reasons for it: **probably holds**, next to others, such as talent, place and money.
+
+      You’ll come across that again and again. Something’s discovered, it’s true, and then it gets made *bigger than it is*. The loud version has got more lines than the quiet one.
+  - title: "What the giants are good for"
+    body: |
+      Let’s be fair to them. We’ve been grumbling about hubs for a while now, and they’ve got their uses.
+
+      They make the paths short. If nobody knew more than five people, then it’d be a long way from one end to the other. Uncle Sunny’s a sort of railway station. You change there.
+
+      They save searching. If you’re new and you need a tailor, then you don’t ask just anybody. You ask somebody who knows people. It’d be daft not to.
+
+      And they make a network tough, in a strange way. In the year 2000, Réka Albert, Hawoong Jeong and Barabási looked at what happens to big networks, such as the internet, when something breaks. They took away dots *at random*, one after another. And hardly anything happened! It makes sense. If you pull one out at random, then you’ll nearly always get one of the small ones. There are so many of them. Nobody notices.
+
+      Then they did it differently. They took away the *biggest* ones first.
+
+      And it fell apart. Very fast.
+
+      So it’s the same network, and it’s as tough as leather and as fragile as an egg. It depends on who’s pulling.
+
+      (Whether the real internet’s really built like that is something that people have argued about since. But the sums are right.)
+
+      It makes you think about a family, a shop or a country. “Nothing’s ever happened to us! People keep leaving, and we’re still here.” Yes. So far, it’s always been one of the small ones.
+  - title: "The one who’s allowed to be ill"
+    body: |
+      Dayo knows somebody like that. His aunt runs a small transport firm with eleven people, and everything goes through her. She’s got the customers’ numbers in her head. She knows which driver can’t work with which one. She signs everything.
+
+      “She’s brilliant”, says Dayo. “She hasn’t had a day off for six years.”
+
+      “And if she’s ill?”, asks Ese.
+
+      “She isn’t ill.”
+
+      “But if she *were*?”
+
+      Dayo thinks about it. His cap moves. “Then it’d be over by Thursday”, he says.
+
+      It’s a funny thing. From the outside, she looks like the strongest person in the firm. And she’s its weakest spot, and it’s for the same reason.
+
+      And it’s probably no fun for her either. Everybody who’s got something to ask goes to her, because she’s the one who knows. So she knows even more. So even more people come. It’s the rule with the queue again, only that this time, it’s queuing up in front of a person who’d like to go to bed.
+
+      If you recognise yourself in that, then here’s a question that isn’t quite harmless. *What would be lying around unfinished on Thursday if you weren’t there tomorrow?* And then: who could learn one of those things? It needn’t be all of them. Just one.
+
+      It’s not pleasant for everybody, because it’s nice to be needed. But a network in which one person’s allowed to be ill is simply a better one. **It’s strong if nobody notices that somebody’s missing for a week.**
+  - title: "Can you tilt it back?"
+    body: |
+      “They share it out in the evening”, Mama Risi had said about the two sisters.
+
+      That’s the first answer. If the rule’s “whoever’s got something gets more”, then you can put a second rule next to it. Every society does that somewhere. There are taxes for it, and inheritances, and turns, and the custom that it’s somebody else’s turn to speak first.
+
+      The second answer’s to change *what people can see*. In the song experiment, it was the numbers that did it. In the worlds where the songs were lying about in no particular order, the gap didn’t grow as big as in those where they’d been sorted by rank. So if you want to find out what’s really good, then hide the score for a while. Ask people for their opinion before they hear the others. Read the applications without the names.
+
+      And the third one’s the simplest. *Start at the other end now and again.* If you always begin with the first name on the list, then the first one wins. If a teacher always calls on the one who puts up his hand, then it’s always the same five who learn to speak.
+
+      Ese thinks about the list in the container. It’s in the order in which they came. At the top, there are the five from the cement man’s street.
+
+      “When she chooses”, she says slowly, “where will she start reading?”
+
+      “At the top”, says Ibrahim. “People always start at the top.”
+  - title: "The neighbours who weren’t told"
+    body: |
+      There’s one thing in this story that’s still bothering Ese, and she says it out loud.
+
+      “The cement man’s *nice*. That’s what makes me so angry. If he were a crook, then I’d know what to do!”
+
+      It’s a good sentence. We’re used to looking for a culprit when something’s unfairly shared out. And there often is one. There are people who keep a place for their nephew, and who laugh about the others. You’ve got to call that by its name.
+
+      But this is the other sort. Nobody kept anybody out. He just told the people he knew. And each of those did the same thing. And at every single step, somebody was being *kind*: “Hey, I’ve heard of something for you!” Seventy-one acts of kindness. You can put them all together, and what comes out is two streets that get everything and forty streets that don’t know a thing.
+
+      You can’t solve it by being angry with one of them. You can’t solve it by asking everybody to be nicer, either. They’re nice already!
+
+      What you’ve got to change is the *way that it goes*. A notice on the fence. A list that doesn’t begin with the first five. Somebody whose job it is to ask, “And who hasn’t heard?”
+
+      It’s much less satisfying than a culprit. But it works even when everybody means well, and that’s nearly always the case. **You don’t have to find the bad person. You’ve got to find the rule.**
+  - title: "How to see it in your own life"
+    body: |
+      It’s easy to see it with bean cakes. In your own life, it’s hidden better, so here are a few places where it likes to sit.
+
+      *In conversations.* Somebody who’s already said something in a meeting finds it easier to say something again. Somebody who’s been quiet for twenty minutes has got a wall in front of him. Nobody built it.
+
+      *In families.* One child was quicker at reading when it was six, and from then on, it was “the clever one”. It got the books. The other one was “the one who’s good with animals”. Thirty years later, they both believe it.
+
+      *In your own head.* What you’ve already done a few times, you do again, because it goes well. What you’ve never done stays at zero. That’s how you get good at four things, and how you end up thinking that the other four hundred “aren’t for you”.
+
+      *In what you read.* You read what everybody’s reading, because everybody’s talking about it. And that’s why everybody’s talking about it.
+
+      None of that’s a disaster. You can’t begin every day from scratch. But once in a while, it’s worth choosing something that *nobody’s* standing in front of, on purpose. Take the book without a sticker on it. Ask the one who hasn’t said anything. Buy your bean cake from the other sister.
+
+      She looks up when you do that. You can see that she’d stopped expecting it.
+  - title: "What you can do if you’re small"
+    body: |
+      Perhaps that all sounds a bit hopeless if you’ve got four lines and no queue. So let’s look at what follows if you take the rule seriously.
+
+      *Don’t stand where the queue is.* If you’re opening a stall, then the place next to the giant isn’t automatically the best one. There, you’re the right-hand sister. There are corners in which nobody’s got a queue yet, and there, the first person who stops counts for an awful lot.
+
+      *The first few count for more than the later ones.* A friend who comes by on the first day and stays standing there for ten minutes isn’t “just a friend”. He’s the man with the phone. So if you know somebody who’s just beginning with something, then go there early, not late! Later on, he won’t need you any more. On the first day, you’re half the queue.
+
+      *Borrow somebody’s queue.* A small song gets heard if a well-known singer sings along. That isn’t cheating. It’s how most people got started. (And when you’re well known yourself one day, then sing along with somebody.)
+
+      *Try more than one world.* Another city, another group, another year. It isn’t the same throw.
+
+      And then there’s something that’s only half a piece of advice. Don’t measure yourself by the giants. It’s in the nature of the thing that there can’t be many of them. If you’ve got twenty people who really like what you do, then you’ve got more than most people who’ve ever made anything at all. **The rule decides who gets big. It doesn’t decide who gets good.**
+  - title: "The stall with no first customer"
+    body: |
+      I’d like to go back behind the bend for a moment, with the rule in our pocket.
+
+      Why hasn’t Tola got any customers? She’s good. She’s been good for two years. But nobody’s ever seen a queue there. Nobody’s ever heard, “I took mine to Tola.” So nobody goes. So nobody can say it.
+
+      It isn’t that the market had rejected her. *It had never got as far as the first man with the phone.* She’s standing at zero, and zero’s a special sort of number. The rule says: you get more, depending on how much you’ve already got. And depending on nothing, you get nothing. You could be as patient as you like. Two years. Ten years.
+
+      That’s something that people often get wrong about patience. “Just do good work, and word will get round.” Yes, it will, *from the first one on.* Word can’t get round if there isn’t a single mouth.
+
+      So for somebody who’s standing at zero, it isn’t ten per cent more effort that helps. It’s one. One person who comes, and who talks.
+
+      Mama Risi’s been listening. She’s wiped her hands on her apron. Then she’s gone behind her stall, and there’s been a lot of banging, and now she’s coming back out with a radio under her arm. It’s the old one, with the cracked dial, that used to play highlife every morning, and that’s been dead since before Christmas.
+
+      “Show me where that is”, she says to Ese.
+  - title: "What we’ve got so far"
+    body: |
+      New lines often go to where there are already a lot of them. That turns small head starts into big differences.
+
+      It’s got many names: preferential attachment, the Matthew effect, “the rich get richer”. You need neither malice nor talent for it.
+
+      In the song experiment, the really good ones seldom landed at the bottom, and the really bad ones seldom got to the top. In between, it was open. The more people could see what the others were doing, the bigger and the more accidental the differences got.
+
+      In such worlds, the average doesn’t say much.
+
+      Big networks with hubs can put up with a lot of accidents, but not with losing their biggest ones.
+
+      That nearly all networks follow the same law has turned out to be exaggerated.
+
+      And at zero, the rule’s merciless. There, it isn’t about being better. It’s about the first one.
+
+      *How do chances reach some people and miss others?* So here’s today’s piece: **they go where chances have already been.** Nobody has to want that. It’s enough if nobody does anything about it.
+
+      You can do something about it. Share it out in the evening. Hide the score. Begin reading at the bottom. Or be the first one who goes round the corner with a radio under his arm.
+  - title: "Something for the road"
+    body: |
+      It takes Tola forty minutes.
+
+      Mama Risi doesn’t leave. She’s sitting on the upturned bucket, she’s got her arms crossed, and she’s watching every move. In all that time, neither of them says more than about ten words. Once, Tola says, “Who tried to solder that?”, and Mama Risi says, “My late husband”, and Tola says, “He had steady hands.” And then it’s quiet again.
+
+      Then there’s a crackle. And then there’s music.
+
+      It’s an old song with trumpets. Mama Risi doesn’t move. She’s looking at the cracked dial, and there’s something in her face that Ese’s never seen there.
+
+      She pays. She says “Hm”, and that’s high praise from her. She puts the radio on her shoulder, *still playing*, and she walks back. Round the bend, across the plank and right through the middle of the market. She doesn’t say a word to anybody.
+
+      She doesn’t need to.
+
+      The tailor looks up. “I thought that it was broken!”
+
+      “It was”, says Mama Risi, and walks on.
+
+      By four o’clock, there are two fans standing in front of stall 63, and a man with a torch.
+
+      Ese’s sitting on the crate, and she’s beaming. Ibrahim’s got the map on his knees. He isn’t beaming. He’s holding his thumb over Mama Risi’s dot, and then he takes it away again, and then he puts it back.
+
+      “What are you doing?”, asks Ese.
+
+      “I was only wondering”, he says. “She’s only got nineteen lines. Sunny’s got twenty-six. But if I take Sunny away, then hardly anything happens.” He puts his thumb back on Mama Risi. “And if I take *her* away…”
+plain:
+  - "New ties often go to those who’ve already got a lot, and so small head starts get big."
+  - "In eight worlds with the same songs, different ones got famous. Only very good and very bad ones were reasonably certain."
+  - "Where there are giants, the average hardly tells you anything about a normal case."
+  - "Networks with hubs stand up to accidents well, but not to losing their biggest ones."
+  - "Somebody who’s standing at zero needs one first person more than he needs a bit more effort."
+terms:
+  - { term: "Hub", meaning: "A dot with a great many more lines than most of the others." }
+  - { term: "Preferential attachment", meaning: "New ties go more often to those who’ve already got a lot." }
+  - { term: "Matthew effect", meaning: "Those who have something are given more. Named after a sentence in the Gospel of Matthew." }
+  - { term: "Scale-free", meaning: "A strict mathematical shape for networks with giants. In real networks, it’s rarer than people thought for a long time." }
+questions:
+  - { q: "Why was there a queue in front of only one of the two sisters?", a: "The first customer happened to be walking on that side, and the others stood behind him." }
+  - { q: "What did quality do in the song experiment?", a: "The best seldom ended up at the bottom, and the worst seldom at the top. In between, chance decided a great deal." }
+  - { q: "What did Broido and Clauset find?", a: "That strictly scale-free networks are rare, although people had been finding them everywhere." }
+  - { q: "Why doesn’t patience help at zero?", a: "Because word can’t get round if there’s nobody yet who could pass it on." }
+recall:
+  - { prompt: "What can you do for somebody who’s just beginning with something?", answer: "Come early, stay a while and tell somebody about it." }
+  - { prompt: "How do you find out whether one person’s holding everything together?", answer: "Ask what would be lying around unfinished on Thursday if he weren’t there tomorrow." }

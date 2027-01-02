@@ -1,0 +1,317 @@
+id: ns-important
+week: 1
+day: 6
+title: "Who’s really important here?"
+question: "Who’d be missed most if he were gone tomorrow?"
+why: "Ibrahim’s put his thumb on one dot after the other, and it’s given him a fright. The one with the most lines isn’t the one on whom most things depend! Today, you’ll get to know four quite different ways of being important. You’ll meet a banker in Florence who sat between families that weren’t talking to each other, the trick that made a search engine famous, and a very quiet carpenter whom nobody’d thought of asking."
+minutes: 23
+sources: [padgett-ansell-1993, medici-w, cosimo-w, pagerank-w, centrality-w, human-network-book, travers-milgram-1969, onnela-2007, banerjee-2019]
+parts:
+  - title: "The thumb"
+    body: |
+      On Sundays, the market’s half asleep. Most of the shutters are down. There’s singing from two churches at once, and they’re not singing the same thing.
+
+      Ibrahim’s sitting on the crate, with the map on his knees. He’s playing a game, and it isn’t a nice one. He puts his thumb on somebody. And then he looks to see what’s left.
+
+      He puts it on Uncle Sunny. All of his twenty-six lines are gone, in one go. And what happens? *Hardly anything.* Everybody who knew Sunny knows two or three of the others as well. The news would go another way round. It’d be a bit quieter, and a bit more boring.
+
+      Now he puts it on Mama Risi. She’s only got nineteen. But now there’s suddenly a crack in the sheet. On the left, there are all the ones who sell food: pepper, onions, oil, fish and bean cakes. On the right, there are the cloth, the buttons, the sandals and the phones. Between the two of them, there’s hardly anything left. There’s one thin line from the tailor to the fish woman, and that’s because he owes her money.
+
+      “But that can’t be right”, says Ese. “She’s only one person.”
+
+      “She’s the only one who sweeps *both* sides of the drain”, says Ibrahim.
+
+      It’s true. The drain runs down the middle of the alley. The left-hand side belongs to the food people, and the right-hand side to the others. They don’t cross over. Why should they? But Mama Risi can’t stand it when it’s only half clean.
+
+      And so for eleven years, she’s been the market’s bridge, every morning at six, with a broom.
+  - title: "The first way: having a lot of lines"
+    body: |
+      Let’s sort it out. “Important” is one of those words that sound as if everybody knew what was meant by it. There are at least four different things in it.
+
+      The first one’s the one that we’ve had so far. *How many lines has somebody got?*
+
+      It’s the simplest, and it’s often quite a good one. Somebody with a lot of lines hears a lot, he catches a lot, and he can reach a lot of people at once. If you want to get rid of fifty flyers by lunchtime, then give them to Uncle Sunny.
+
+      But it’s got a hole in it. It only looks at the nearest ones. It doesn’t ask what sort of people they are. It doesn’t ask whether they all know each other anyway. Somebody can have a hundred lines, and all of them go to people who’ve got none themselves. Then he’s the king of a very small island.
+
+      And there’s something else. A lot of lines also means a lot of work. Uncle Sunny hasn’t got time for anybody. If you tell him something important, then there are good chances that it’s been forgotten by the time the next customer comes.
+
+      So stamp for “count the lines”: it’s a good start, and it’s never the whole answer. In the world of phones, it’s the only number that anybody shows you. That’s why so many people think that it’s the only one there is.
+  - title: "The second way: being in between"
+    body: |
+      The second way’s Mama Risi’s. It doesn’t ask how many you’ve got. It asks: **how many paths lead through you?**
+
+      Let’s make it small again. There are five food people, and they all know each other. There are five cloth people, and they all know each other. And in the middle, there’s Mama Risi, who knows one person in each group. *Two lines.* That’s all. She’s got fewer than anybody else in the picture!
+
+      And now count. How many pairs are there with one person on the left and one person on the right? Five times five, and that’s 25. And for how many of those 25 does the path go through Mama Risi? *For all of them.*
+
+      And for somebody in the middle of the cloth group, who’s got four lines? For none at all. They all know each other. Nobody needs him to reach anybody.
+    table:
+      columns: ["In this little picture", "Lines", "Pairs who need her or him"]
+      rows:
+        - ["Mama Risi", "2", "25"]
+        - ["An ordinary cloth seller", "4", "0"]
+    after: |
+      It’s called **betweenness**, and it’s a quite different sort of power. Somebody like that can pass things on, and he can also keep them to himself. He can translate. He can smooth things over. He hears both sides. And if he stops, then there isn’t just somebody missing. There’s a crack.
+
+      And now the strange part. People like that often *don’t know it*. And the others don’t, either. If you’d asked the market who was important, then somebody might have said, “Risi? She’s the one with the pepper.”
+  - title: "The banker who sat in the middle"
+    body: |
+      There’s a famous case of that, and it’s nearly six hundred years old.
+
+      Florence, around 1430. It was a rich city, and a handful of families ran it. They had towers, they had money, and they couldn’t stand each other. One of those families was called Medici. They weren’t the oldest family, and they weren’t the one with the most seats in the government either.
+
+      And yet they ended up on top. In 1433, their enemies had Cosimo de’ Medici thrown out. A year later, he was back, and from then on, he was more or less running the city, for thirty years. His descendants became popes and queens.
+
+      How come? People have always had plenty of answers: money, cunning, or genius.
+
+      In 1993, the sociologists John Padgett and Christopher Ansell went through the old records and drew the map. Who’d married into whose family? Who did business with whom? And then you could see something. The other big families were mostly tied *to each other*. They were sitting in one tight knot. The Medici, on the other hand, were tied to families who had **hardly any ties among themselves**. If one of those wanted something from another one, then it went through the Medici.
+
+      Matthew Jackson worked it out for the marriages. On the shortest path between two families, you’d find the Medici *more than half of the time*. With the next richest family, it was about one time in ten.
+
+      Then, in 1433, when it came to a showdown, the others had to get themselves organised. They all talked at the same time. With the Medici, one single person gave a sign.
+  - title: "Did they plan it?"
+    body: |
+      You could make a handbook out of that. “How to become powerful: put yourself in between!” There are such books, and they’re not very nice.
+
+      But Padgett and Ansell found something that doesn’t fit into a handbook. It looks as though the Medici *hadn’t planned it at all*. They’d married outside their own part of the city because the grand families next door hadn’t wanted them. They did business with newcomers because the old ones had their own bankers. They took what they could get.
+
+      So it was being shut out that made the map like that. And it was only when things got serious that it turned out what sort of a place they were sitting in.
+
+      Then Cosimo did something clever with it. He did hardly anything. He was known for it. He answered requests, he kept quiet, and he let everybody think what they wanted to think. Each of the groups believed that he was one of *theirs*. The two sociologists called it “robust action”: you don’t commit yourself, and so you keep all the doors open.
+
+      I think that there are two sides to that. If you’re sitting between two groups yourself, perhaps because you’ve never completely belonged to either of them, then that’s not just a pity. It’s a place from which you can see a lot. *And* it’s tempting. Somebody who’s in between can bring two sides together. He can also keep them apart, so that they’ll go on needing him.
+
+      **You can tell a good bridge from a bad one by one thing. A good one introduces people to each other.**
+  - title: "The third way: who’s asking you?"
+    body: |
+      Here’s the third one, and it’s the cleverest. It says: it doesn’t depend on how many people come to you. It depends on **who** comes to you.
+
+      Imagine that you want to find out who knows most about cloth here. You ask everybody, “Who do you ask when you don’t know what to do?” The tailor gets seven votes. Mama Ese gets four.
+
+      So it’s the tailor?
+
+      Now look at who’s been voting. The tailor was named by seven people who’ve only been here since the autumn. Mama Ese was named by four: by the tailor himself, by Alhaji Rauf, by Folake and by the old dyer, who hasn’t asked anybody anything for forty years.
+
+      *One vote from the dyer’s worth more than seven from beginners.* Why? Because the dyer himself gets asked by everybody.
+
+      But now it’s going round in circles! You’re important if important people ask you. And who’s important? Whoever gets asked by important people. It looks as though you could never get started.
+
+      You can, though. You begin by giving everybody the same. One point each. Then everybody passes his points on to those whom he asks. Then you count, and you do it again with the new numbers. And again. After a few rounds, it stops moving about. Everybody’s got the number that suits him.
+
+      It feels like a trick, and it’s just patience. And that’s exactly what made two students rich.
+  - title: "How the internet was tidied up"
+    body: |
+      In the middle of the nineties, the internet was a rubbish heap. If you searched for something, then you got ten thousand pages, and at the top was whichever one had the word on it most often. So people wrote the word on their page two hundred times, in white on white.
+
+      Two students at Stanford, Larry Page and Sergey Brin, had a different idea in 1996. *Don’t ask the page what it says about itself. Ask who’s linking to it.* A link’s a sort of vote. Somebody took the trouble to point at it.
+
+      But not every vote’s worth the same. A link from a page that a lot of others are pointing to counts for more than one from a page that nobody knows. And if a page points to five hundred others, then each of those only gets a small piece of it.
+
+      So it’s points being passed on, round after round, until it stops moving about. It’s the same thing that we’ve just done with the dyer. They called it **PageRank**. (It’s a pun: the man’s called Page.) The company that came out of it was called Google.
+
+      You can see how good the idea is from how hard people have been trying to cheat it ever since. They built whole villages of fake pages that all pointed at each other. It’s just like a dozen cousins who tell everybody what a wonderful man you are.
+
+      And for us, there’s a simple question in it. If somebody’s recommended to you, then don’t only ask, “How many people like him?” Ask, **“Who does he get asked by, and who asks *those*?”**
+  - title: "The trouble with borrowed shine"
+    body: |
+      Before we get too enthusiastic about that one, let’s look at its back.
+
+      If you’re important because important people know you, then you can also become important *by standing next to somebody*. That’s the whole business with photos in which somebody’s shaking hands with the minister. It’s why people have dinner with somebody and mention it three times afterwards.
+
+      It works, and it isn’t always a fraud. Somebody who’s been let in there may really have something to offer. But you’ve only got the shine from that, and not the thing itself.
+
+      And the shine’s got a second problem. *It stays where it is.* The dyer names the people he knows, and they’re the old ones. The old ones name each other. Nobody from the group names Tola. It isn’t because they’ve looked at her and thought that she was bad. She just isn’t in the circle where the points are going round. However often you let it run, zero stays zero.
+
+      There it is again, yesterday’s number.
+
+      So if somebody says to you, “We only asked the best people who the best people were”, then you can nod politely. You now know what came out of it. It was the friends of the best people.
+
+      It’s a good way of finding quality that’s *already been seen*. For the other sort, you’ll need a radio.
+  - title: "The fourth way: being close to everybody"
+    body: |
+      The fourth one’s the most modest. It asks: **how many steps is it from you to everybody else, on average?**
+
+      Somebody who’s close to everybody hears everything early on, even if he’s only got a few lines, as long as they’re the right ones. He isn’t necessarily a bridge. He isn’t famous. He’s just sitting *conveniently*.
+
+      At the market, that’s Folake. She’s got eight lines. It’s not a lot. But one goes to Sunny, one goes to Mama Risi, one goes to Mama Ese, and one goes to Baba Load. She can get nearly anywhere in two steps. If you look at who heard about the letter, and when, then she was always among the first five. She’d never noticed it. “I thought that everybody knew by then”, she says.
+
+      Would you like to know who’s sitting like that where you are? Think of the last surprise, good or bad. Who’d known about it *the day before*, without making a fuss about it? It’s often somebody in the front office. It’s the one who makes the tea, the driver, or the school caretaker.
+
+      So those are our four:
+    table:
+      columns: ["What sort of important?", "The question", "At the market"]
+      rows:
+        - ["Lots of lines", "How many people does he know?", "Uncle Sunny"]
+        - ["In between", "For how many does the path go through her?", "Mama Risi"]
+        - ["Asked by the right people", "Who asks her, and who asks those?", "Mama Ese"]
+        - ["Close to everybody", "How quickly does she hear about everything?", "Folake"]
+    after: |
+      Four questions, and four different people. *And none of them’s got a title.*
+  - title: "And the one with the title?"
+    body: |
+      You’ve noticed it, haven’t you? There’s somebody who’s missing.
+
+      There’s a chairman of the traders. There’s always been one. He’s got a stamp, and he’s got a chair with arms. On Ese’s map, he’s got five lines, and he isn’t on anybody’s path to anywhere.
+
+      It’s like that in most places. There’s the plan that hangs on the wall, with boxes and lines from top to bottom. And then there’s the other one, which you’d only get if you asked everybody, “Who did you really talk to last week, when something was stuck?” They look surprisingly different.
+
+      That isn’t to say that the first one doesn’t count. The chairman’s the one who can sign things. If the council wants something, then it writes to him. That’s a real line, even if nobody likes it.
+
+      But if you’re new somewhere and you go by the plan on the wall, then you’ll be wondering for months why nothing’s moving. And then at some point, somebody will say to you over lunch, “Oh, *that*! You’ve got to ask Bisi.”
+
+      And it’s the other way round as well, if you’re the one who’s got the chair. It can happen that something falls apart after somebody’s left, somebody who wasn’t even on the plan. “But she only did the post!” Yes. *And for that, she went into every room once a day.*
+  - title: "Nobody votes for himself"
+    body: |
+      There’s a fifth answer to the question of who’s important, and it’s the one that we usually give. We ask people *themselves*.
+
+      Ese’s done it, just for fun. At the bottom of her sheet, she’d written down a question for everybody: “How important are you for the market, from one to ten?”
+
+      The chairman had said nine. Uncle Sunny had said eight, and then he’d laughed and said, “No, put down ten.” The bucket man had said two.
+
+      And Mama Risi? “What sort of a question’s that?”, she’d said. “I sell pepper.” And then, when Ese wouldn’t let go: “Three. Because of the drain.”
+
+      It doesn’t match up with the map at all. And it isn’t because some people are vain and others are modest. It’s that you can only see *your own lines*. Sunny sees twenty-six people who are laughing with him. Mama Risi sees nineteen people who leave their rubbish lying around. Neither of them can see what would happen if they weren’t there, because whenever they’re looking, they’re there!
+
+      That’s a strange thought, and I find it a comforting one. What you mean to a place is something that you can’t see from the inside. You don’t get to hear about it, either. People don’t say it, because they think that you know.
+
+      So now and again, it’s worth telling somebody. Not at his funeral. Something like this, for example: *“You know, if you weren’t sweeping both sides, then the fish woman and I would never have met.”*
+  - title: "The stockbroker’s friend"
+    body: |
+      Do you remember the letters to Boston? There’s something in there that fits in here.
+
+      Sixty-four of them had arrived. But they didn’t arrive any old how. Nearly half of them, 48 per cent, came in through the same **three people**. They were three friends of the stockbroker’s, and the folders were piling up with them.
+
+      Travers and Milgram noticed that themselves. It’s as if all the paths to him ran through a funnel.
+
+      So the man had a lot of friends. But if you were a stranger and you wanted to get through to him, then three of them counted, and the rest didn’t.
+
+      That’s probably the case with you, too. Imagine that somebody from quite a different world wanted to reach you: an old schoolteacher, somebody from your village, or somebody who’s found your wallet. Through whom would it arrive? There are perhaps two or three people like that. You can see your own funnel if you think about it for a moment.
+
+      And now turn it round. *For whom are you one of the three?* Perhaps for your mother. Perhaps for a shy friend, whom people only ever reach through you. They’ll say, “You’re in touch with him, aren’t you? Could you just ask him…”
+
+      That’s being important, too. It doesn’t appear in any statistics. And it’d be a good thing if he knew somebody else as well, in case you’ve got a cold.
+  - title: "Wrong question, wrong person"
+    body: |
+      So who’s important, then? By now, you can see that it’s the wrong question. It’s as though you’d ask, “Which tool’s the best one?” Well, for what?
+
+      If you want to *spread something quickly*, then look for somebody with a lot of lines, or somebody who’s close to everybody.
+
+      If you want to *bring two sides together*, then look for the one in between.
+
+      If you want to *know who’s really good at it*, then ask who gets asked by the good ones.
+
+      If you want to *protect something*, then look for the place where there’s only one thread left.
+
+      People get it mixed up all the time. A company’s got a message that everybody’s supposed to believe, and it gives it to the loudest person. A village wants to settle an old quarrel, and it sends the most respected man there, who’s been on the one side for thirty years. Somebody’s looking for a job and he writes to the most famous person in the field, who gets four hundred letters a day.
+
+      Ese’s looking at the table for a long time.
+
+      “And whom do *we* need?”, she asks. “I mean, for Tola.”
+
+      They need somebody whom Madam Bakare knows and trusts. It isn’t the one with the most lines. It isn’t the one in between, or the one whom everybody asks. It’s just somebody, *anybody*, who’s got a line to that one single woman.
+
+      “Then we don’t need the map at all”, says Ibrahim slowly. “We need a question.”
+  - title: "Everybody gets asked the same thing"
+    body: |
+      So they go round again. Not many people are there, because it’s Sunday. They ask each of them just one thing. “**Do you know anybody on that building site?**”
+
+      Uncle Sunny does, of course. He knows the man at the gate. “We always say hello!”
+
+      “And would he put his hand in the fire for you?”
+
+      Sunny thinks about it, and he’s honest. “He thinks that my name’s Johnny”, he says.
+
+      Alhaji Rauf sold somebody there some tarpaulins. The fish woman knows a cousin of the crane driver’s. The chairman says that he’s had a letter from them, and that he could look for it.
+
+      And so it goes on, and it’s nearly noon, and there are only a few left. At stall 22, the carpenter’s sitting in the shade, and he’s planing a piece of wood. He’s a man who doesn’t say much. He’s got four lines on the map, and one of them goes to his plane.
+
+      “Do you know anybody on that building site?”
+
+      “Hm”, says the carpenter.
+
+      Ese’s already about to go on.
+
+      “I do the shuttering there”, says the carpenter to his piece of wood. “For the concrete. Since November. Mondays, Wednesdays and Fridays.”
+
+      The two of them stop.
+
+      “With *her*?”, asks Ibrahim. “With Madam Bakare?”
+
+      “She checks the angles herself”, says the carpenter. He runs his thumb along the edge. “She’s good. She brings me tea.”
+  - title: "Why he never said anything"
+    body: |
+      Ese’s got to sit down.
+
+      “They’ve been talking about nothing else for days!”, she says. “The whole market knows that we’re looking for somebody. You were standing right *next* to us! Why didn’t you say anything?”
+
+      The carpenter looks up for the first time. He seems honestly surprised.
+
+      “Nobody asked me”, he says.
+
+      It’d be easy to laugh about it. But he’s right, and it’s worth stopping here for a moment. From his point of view, it looked like this. Some young people were running about with a big sheet of paper. They were talking to Sunny, to Folake and to the chairman. They were clearly looking for somebody *important*. So he went on planing.
+
+      How often does it happen that somebody knows exactly what you need, and doesn’t say so? Not because he doesn’t want to. Because he’s quite sure that you’ve long since thought of it, or that you’d want somebody better. The quiet ones always assume that the others are better informed.
+
+      And Ese had looked at the map, and she’d seen four lines, and she’d thought, “Not him.”
+
+      So that’s the mistake you can make with every one of these clever numbers. They tell you who’s *generally* important. But you’re never looking for somebody in general. You’re looking for one particular thing on one particular day, and the person who’s got it can be anywhere.
+
+      **Maps are for finding out where you haven’t asked yet. They aren’t for deciding whom you needn’t ask.**
+  - title: "What we’ve got so far"
+    body: |
+      “Important” can mean four different things. Somebody’s got a lot of lines. Somebody’s sitting in between. Somebody’s being asked by those whom everybody asks. Somebody’s close to everybody. They’re often four different people.
+
+      Mama Risi’s got fewer lines than Sunny, and there’d still be a crack if she were gone.
+
+      The Medici had the best place in Florence, in between families who had nothing to do with each other. They probably hadn’t planned it.
+
+      PageRank counts votes according to who’s casting them. It’s good at finding what’s already been seen, and bad at finding what’s still at zero.
+
+      Titles are a map of their own. They show who’s allowed to sign, and not who talks to whom.
+
+      And for one particular thing, it may be that none of the four’s the right one, and that it’s the man with the plane.
+
+      *How do chances reach some people and miss others?* Here’s today’s piece. **Chances depend on single people who often don’t know it.** One of them’s called Baba Load, one of them’s called Mama Risi, and one of them’s doing the shuttering on Mondays, Wednesdays and Fridays. If you want to do something about it, then you’ve got two possibilities. You can become such a person. Or you can *ask* such a person.
+
+      The second one’s quicker.
+  - title: "Something for the road"
+    body: |
+      “So could you tell her about Tola?”, asks Ese. She’s whispering, as if it might fly away otherwise.
+
+      The carpenter’s silent for a long time. It isn’t because he doesn’t want to. He’s the kind of person who thinks about his answers.
+
+      “I don’t know her”, he says. “Tola.”
+
+      “But she’s *good*! Mama Risi’s radio…”
+
+      “I believe you.” He blows the shavings off the wood. “But if I go to Madam and say, ‘There’s somebody good’, then she’ll ask me, ‘How do you know?’ And then I’d have to say, ‘I was told so.’” He shakes his head. “I won’t do that. She’d never believe me again about a right angle.”
+
+      You can’t even be annoyed with him. He’s only doing what Baba Load did behind the bend, and he wants to know what he’s lending his name for.
+
+      Then he bends down and pulls something out from under his bench. It’s a cordless drill, and it’s so worn that you can’t read the name on it any more. He presses the button. Nothing.
+
+      “Been like that since October”, he says. “They told me to throw it away.” He holds it out to Ese. “Tomorrow’s Monday. I’ll be seeing her at seven.”
+
+      Ese’s already running.
+
+      “And there’s something else”, he calls after her, and that makes it the longest speech that anybody’s ever heard him make. “I’ve seen the list. It’s lying on her table. Eighty-four names.” He picks up his plane again. “**Three of them are girls.**”
+plain:
+  - "“Important” means at least four different things: many lines, lying in between, being asked by the right people, and being close to everybody."
+  - "Somebody with few lines can be the only bridge between two groups."
+  - "The Medici were tied to families who had hardly any ties among themselves. That made them powerful."
+  - "Counting votes by who’s casting them finds good things that have already been seen, but it doesn’t find anybody who’s still at zero."
+  - "For one particular thing, the right person can be somebody who doesn’t look important on any map."
+terms:
+  - { term: "Centrality", meaning: "How important a place in the network is. There are several ways of measuring it, and they don’t always name the same person." }
+  - { term: "Betweenness", meaning: "For how many pairs the path runs through somebody." }
+  - { term: "PageRank", meaning: "A way of counting links as votes, where votes from important pages count for more." }
+  - { term: "Bridge", meaning: "A tie or a person holding two groups together that would otherwise be separate." }
+questions:
+  - { q: "Why would Mama Risi be missed more than Uncle Sunny, although she’s got fewer lines?", a: "She’s nearly the only one who connects both sides of the alley. Sunny’s friends all know each other anyway." }
+  - { q: "What was special about the Medici’s place in Florence?", a: "They were tied to families who had hardly any ties to each other, so a lot of things went through them." }
+  - { q: "What’s the idea behind PageRank?", a: "A link’s like a vote, and votes count for more if they come from pages that many others point to." }
+  - { q: "Why hadn’t the carpenter said that he knew Madam Bakare?", a: "Nobody’d asked him, and he thought that they were looking for somebody important." }
+recall:
+  - { prompt: "What’s the better question than “Who’s important here?”", answer: "Important for what?" }
+  - { prompt: "How can you tell a good bridge from a bad one?", answer: "A good one introduces the two sides to each other." }

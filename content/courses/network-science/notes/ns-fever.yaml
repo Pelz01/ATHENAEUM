@@ -1,0 +1,309 @@
+id: ns-fever
+week: 2
+day: 2
+title: "One, two, four, eight"
+question: "Why does nothing happen for so long, and then everything at once?"
+why: "Junior’s got chickenpox. Nine years old, thirty-eight children in his class, and school started again on Monday. Today’s about how an illness runs along the lines of a network, and you can use the very same sums for a rumour, a joke or a debt. You’ll learn the one number that decides whether something dies out or explodes. You’ll see why the average hides the most important thing, and why it’s especially hard to do the right thing when there’s still nothing to be seen."
+minutes: 23
+sources: [r0-w, chickenpox-w, lloyd-smith-2005, superspreader-w, christakis-fowler-2010, feld-1991, human-network-book, smallpox-w, ebola-nigeria-w, backstrom-2012, herd-immunity-w]
+parts:
+  - title: "Thirty-eight children"
+    body: |
+      On Wednesday morning, Junior’s lying on a mat behind the pepper stall. He’s got socks on his hands so that he can’t scratch. He’s covered with pink lotion, and he looks like a cake.
+
+      “I’m a *case*”, he says proudly.
+
+      Mama Risi had been to the clinic with him at six. The nurse had only needed one look. It’s **chickenpox**. Most children get over it without any trouble. But it can be dangerous for babies, for pregnant women, for grown-ups who’ve never had it, and for people with a weak immune system. And it’s one of the most catching things there are.
+
+      “How long’s he already been infectious for?”, Ibrahim had asked.
+
+      “About a day or two before the spots came”, the nurse had said.
+
+      They’d both started counting at the same time. The spots had come on Tuesday evening. So since Sunday or Monday. *And on Monday, school had started again.*
+
+      “He sat in a room with thirty-seven others”, says Ibrahim. “All day long. And then he was here.”
+
+      Ese looks round. The market’s going about its business. There’s laughter. Somebody’s frying something. Nobody’s ill. Nobody’s got a single spot.
+
+      “Well, then it seems to have gone well”, she says.
+
+      “No”, says Ibrahim. “It takes between ten days and three weeks for the others to get it. We can’t see *anything* yet. If it’s happened, then it happened the day before yesterday.”
+  - title: "The sum with two"
+    body: |
+      Let’s get the sums straight first. They’re so simple that you can do them in your head, and it’s still a shock every time.
+
+      Somebody gives something to two people. Each of those gives it to two others. So it goes: 1, 2, 4, 8, 16. After five rounds, there are 32 new ones. Well, that’s a school trip.
+
+      After ten rounds, there are **1,024**. After twenty, it’s more than *a million*.
+
+      The remarkable thing about it isn’t how big it gets. It’s how long it stays small. For the first five or six rounds, everybody can say, “What’s all the fuss about? There are only a few of them!” And they’re right! And four rounds later, it’s sixteen times as many.
+
+      If you’ve been through the lesson on compound interest, then you know that feeling. Our head adds things up. It thinks: yesterday two, today four, so tomorrow it’ll be six. But it isn’t six. It’s eight.
+
+      There’s an old picture for that. There’s a lily in a pond, and it doubles every day. On the thirtieth day, the pond’s full. When was it half full? *On the twenty-ninth.* And on the twenty-fifth day, when somebody said for the first time, “We ought to do something about that lily”, only about three per cent of it was covered. Everybody’d have laughed at him.
+
+      So in everything that doubles, the right moment always looks as if it were too early. **By the time everybody can see it, it’s late.**
+  - title: "The number that decides"
+    body: |
+      So how do you know whether it’s going to run away from you? There’s one single number for it, and since 2020, half the world’s heard of it. It’s called **R**.
+
+      *How many others does one person give it to, on average?*
+
+      If it’s more than one, then it grows. If it’s less than one, then it dies out. And one’s the edge of the knife.
+
+      It’s astonishing how sharp that edge is. Say that R’s 2. Then you’ve got a thousand in the tenth round. And now let R be 0.9. That doesn’t sound all that different! One’s two, and the other’s nearly one. But then a hundred people give it to ninety, and those give it to eighty-one, and so on, and it gets less and less. If you add them all up, right to the end, then you get to ten for each one you started with. And then it’s *over*.
+    table:
+      columns: ["R", "What a single case turns into, all together"]
+      rows:
+        - ["0.5", "2, and then it’s finished"]
+        - ["0.9", "10, and then it’s finished"]
+        - ["1", "It goes on smouldering"]
+        - ["2", "More than 1,000 in the tenth round alone"]
+    after: |
+      Do you see what that means? You don’t have to get rid of it completely. You don’t need to have a perfect wall. You’ve only got to get it from a little above one to *a little below one*. Then it does the rest by itself.
+
+      That’s one of the most hopeful things in this whole subject. People often give up because they think, “We can’t stop it all anyway.” You don’t have to. **Nearly all isn’t needed. Just under one’s enough.**
+  - title: "Every illness has got its own"
+    body: |
+      If nobody’s protected and nobody’s doing anything, then that number’s called R nought. It’s different for every illness. Here are a few, and they’re rough values, because you can measure them in different ways.
+    table:
+      columns: ["Illness", "One person gives it to about…"]
+      rows:
+        - ["Measles", "12 to 18"]
+        - ["Chickenpox", "10 to 12"]
+        - ["Ebola (West Africa, 2014)", "just under 2"]
+        - ["Ordinary flu", "a bit more than 1"]
+    after: |
+      Look at that carefully, because it’s against what you’d expect. *Ebola’s at the bottom, and measles are at the top.* Ebola’s frightful. It kills a lot of those who get it. But it isn’t all that easy to catch. You’ve got to touch body fluids. Measles just hang in the air. Somebody’s already left the room, and you come in, and you get them.
+
+      Frightening and catching are two quite different things! Our gut doesn’t keep them apart. It sees blood, and it screams. It sees a child with spots, and it says, “Oh, we all had that.”
+
+      And chickenpox, with its ten to twelve, is right at the top of the league.
+
+      “Ten to twelve”, says Ese. She’s looking over at Junior, who’s trying to drink juice with socks on his hands. “From *him*?”
+
+      “If nobody’d already had it”, says Ibrahim. “But most of the grown-ups have. So for them, it stops. It’s like a street where every second door’s been bricked up.”
+  - title: "What R is made of"
+    body: |
+      “It’s just a number”, says Ese. “You can’t do anything about a number.”
+
+      Yes, you can! And it’s because that number isn’t one single thing. It’s three, multiplied together.
+
+      *How many people do you meet?* Times: *how easily does it jump across when you meet them?* Times: *for how long can you pass it on?*
+
+      Let’s take something invented. Somebody meets 10 people a day. With each of them, it’s got a chance of 5 per cent of jumping across. And he’s infectious for 4 days. So 10 times 0.05 times 4, and that makes **2**. So it’s growing.
+
+      And now look at what you could do. Meet half as many: then it’s 1. Or open the window so that it jumps across half as often: then it’s 1 again. Or stay at home after two days instead of after four: 1.
+
+      And if you do two of those three things *halfway*, then you’re at a half, and it’s over.
+
+      That’s what I find so nice about multiplying. You don’t need a hero who does one thing perfectly. You need several small, sloppy things at the same time. A bit fewer, a bit more air, a bit earlier. Everybody’s done something, nobody’s done everything, and it comes out below one.
+
+      It’s the same with a fire, and with a rumour as well, by the way. How many do you tell? How believable does it sound? And for how many days are you still telling people? *There are always three screws.*
+  - title: "And then there’s the net"
+    body: |
+      Until now, we’ve been pretending that everybody’s hopping about in a big pot, and that each one could meet any other. But it isn’t a pot. It’s a network. And that changes three things.
+
+      **First: it gets stuck in knots.** In Junior’s class, everybody’s sitting on top of each other. There, it’ll go round quickly. But then it soon runs out of people. Who’s he supposed to give it to? To the one next to him, who’s already got it from the one behind? The tenth infection in the same knot isn’t worth much. So in the real world, it often goes more slowly than in the pot.
+
+      **Second: it only needs one single bridge.** One of those children’s got a big sister who works at the hospital. One goes to his grandmother’s every weekend, in Abeokuta. And then it’s there as well. You remember what two or three pieces of string can do with a circle of bottle tops.
+
+      **Third: it finds the ones in the middle first.** That’s the friendship paradox again. Whoever’s got a lot of contacts gets it early, *and* passes it on to a lot of others. So at the beginning, it runs faster than you’d expect from the average. Later on, when the busy ones have had it, it slows down, all by itself.
+
+      So two places can have exactly the same illness and the same number of contacts on average, and things can still go quite differently there. It depends on how the lines are running. **You can’t understand a fever if you only look at the fever.**
+  - title: "The average has got a secret"
+    body: |
+      And now for the most important thing in this lesson. Hardly anybody’d heard of it before 2005, and since then, it’s turned quite a lot upside down.
+
+      If I say to you, “On average, each one gives it to two others”, then you see something very neat in front of you. Each one gives it to two. Tick, tick, tick.
+
+      That’s nearly never how it is.
+
+      James Lloyd-Smith and his colleagues looked at it for eight illnesses, such as SARS, measles and smallpox. They didn’t look at the average. They looked at *the single people*. Who’d passed it on to how many?
+
+      And it turned out that it’s often shared out very unevenly. With some of those illnesses, **most people gave it to hardly anybody or to nobody at all.** And a few gave it to a great many. With SARS in 2003, there was one single man in a hotel in Hong Kong, and from him, it went out into several countries.
+
+      People often say, as a rule of thumb, 20 per cent of those who are ill are responsible for 80 per cent of the infections. It isn’t exactly that every time. But the direction’s right.
+
+      So the average of two can look like this: ten people are ill, nine of them infect nobody, and one infects twenty. That’s also two on average! And it’s an entirely different world. It’s as if you were saying that somebody with one hand in the fire and the other one in the ice was doing quite well, on average.
+  - title: "Why that’s good news as well"
+    body: |
+      At first, it sounds terrible. One person, and twenty infected!
+
+      But think about it. If it’s all hanging on a few, then two things follow from it.
+
+      The first: *most sparks go out by themselves.* If somebody brings it into your town, and nine out of ten don’t pass it on, then there’s a good chance that nothing at all will happen. You’ll never hear about it. Nobody writes in the newspaper, “Yesterday, there was no epidemic.” So lots of places where it “went well” weren’t clever. They were lucky.
+
+      That’s why it’s risky to learn from your own good luck. “We didn’t do anything, and nothing happened!” Yes. The same as the man who crosses the road with his eyes shut, and who recommends it to others.
+
+      The second one’s really useful. *You don’t have to slow down everybody.* If you can stop the few situations in which it jumps to twenty, then you’ve got most of it. Lloyd-Smith and his colleagues worked out that measures like that are better than asking everybody to be a bit more careful.
+
+      And note the word: *situations.* It’s hardly ever wicked people, and often it isn’t even special people. It’s a place. It’s narrow, loud, without any fresh air, and there’s singing or shouting or sitting for a long time. The same man infects nobody in the fields, and he infects thirty in the choir.
+
+      So don’t ask, “Who’s the super-spreader?” Ask, **“Which room is it?”**
+  - title: "A different sort of spark"
+    body: |
+      It’s the same with things that aren’t illnesses, and that’s the reason why it’s in here.
+
+      Most messages don’t get passed on by anybody. Most songs, most jokes, most posters and most of what anybody posts die out in the first round. And then there’s one in ten thousand, and it goes round the world.
+
+      People then look at that one and ask, “What did it do right?” And they write a book about it. But if you’ve understood the thing with the sparks, then you’ll ask something else: how many were just like it, and they went out?
+
+      And the other way round. If you’d like something good to spread, a custom or an idea, then it’s no use being sad about the ninety that didn’t pass it on. That’s *normal*. It’s not a sign that the idea’s bad. With a small R, you need a lot of sparks. Or you need one good room.
+
+      The bucket man had told a hundred and twelve people. And who’d told *others*? Ibrahim’s checked. Ninety of them hadn’t told anybody. But the younger of the two bean cake sisters had told it to everybody who was waiting, all morning. Forty people got it from her alone.
+
+      “One person”, says Ibrahim, and he draws a thick ring round the dot. “And she doesn’t even know that she did anything.”
+  - title: "The hardest moment"
+    body: |
+      It’s ten o’clock. They know what they know. Junior was in the class on Monday. Nobody’s got any spots. What do you do?
+
+      That’s the hardest moment there is, and it’s got nothing to do with sums.
+
+      If you say something now, then you’re going to frighten people because of something that can’t be seen. Thirty-seven families will have to look after children who are perfectly healthy. And if nothing happens afterwards, then they’ll say, “You see! All that fuss about nothing.”
+
+      And if you don’t say anything, then in two weeks, everybody will be asking, “Why didn’t you say anything?”
+
+      It’s so unfair. **If you’ve done it well, then it looks as though it hadn’t been necessary.** Somebody who puts out a fire gets a medal. Somebody who checks the wiring beforehand gets a bill.
+
+      There’s no trick that gets rid of that. But it helps to know it. You can say it openly beforehand: “If we do this and nothing happens, then that’s what we wanted.” And you can choose what costs little and brings a lot. You needn’t shut the school. But you can tell people who’d really be in danger.
+
+      Mama Risi doesn’t think about it for very long. “I’d want to know”, she says.
+
+      And so she wraps her scarf round her head, and she goes to the school, and she tells the teacher: *my grandson’s got it. Since yesterday.*
+
+      It’s harder than it sounds. She’s seventy, and she’s proud. She stands there in front of the class as if it’d been her fault.
+  - title: "One question is enough"
+    body: |
+      The teacher’s name’s Mrs Balogun, and she’s good. She doesn’t say, “Oh dear”, and she doesn’t say, “Keep him away from here”. She takes a sheet of paper.
+
+      “Who sits next to him?”, she asks. “Who does he play with?”
+
+      It’s Ese’s question from the first day! Who’s tied to whom? Only that now it’s about spots.
+
+      Junior sits between Samuel and Blessing. At break time, he plays football with seven others. He goes home with two. That makes eleven names, and not thirty-seven. All the others were in the same room, and they could have got it as well, but these eleven are first in line.
+
+      “Blessing’s mother’s having a baby in March”, says Mrs Balogun, and she gets up.
+
+      There it is. It’s one line on the map, and nobody’d have thought of it at the market. Junior sits next to Blessing, and Blessing lives with her mother. If her mother’s never had chickenpox, then she needs to see a doctor *now*, and not once there’s something to be seen. There are things that can be done. But they only work early.
+
+      (If that should ever be the case with you: if you’re pregnant and you’ve been with somebody who’s got chickenpox, and you don’t know whether you’ve had it, then ring your clinic on the same day. That isn’t a case for waiting.)
+
+      By noon, she’s been there. She’d had it when she was a child. She’s got nothing to worry about. She cries a bit anyway.
+  - title: "If enough doors are shut"
+    body: |
+      “And the grown-ups?”, asks Dayo. “Why aren’t they all running away?”
+
+      Because most of them are a wall.
+
+      If you’ve once had chickenpox, then you don’t usually get it again. So if Junior meets ten grown-ups, and eight of them had it as children, then it can only jump to two. It runs into bricked-up doors.
+
+      And now comes the best part. *The two are better off because of the eight.* They’re less likely to get it, because there’s hardly anybody from whom they could. They’re standing behind the others like behind a hedge. That’s called **herd immunity**.
+
+      You can work out how thick the hedge has to be. If one person would normally give it to ten, and you’d like it to be fewer than one, then nine out of ten must be protected. That’s 90 per cent. If he’d only give it to two, then half of them’s enough. For measles, with their 12 to 18, you need something like 92 to 94 per cent. That’s why even a small gap’s enough with them.
+
+      But now think of it as a *map* and not as a pot. 94 per cent sounds very good. And if the other 6 per cent were spread out nicely all over the country, then it would be. But they aren’t! Like goes to like, you know that since Monday. People who don’t trust the vaccination know other people who don’t trust it. They live in the same village, and they go to the same church.
+
+      You can see that with Ebola, too, by the way, only the other way round. We’ll be hearing on Monday how it came to Lagos, a city with many millions of people in it, and how it ended there with just twenty cases. It wasn’t a hedge that did it. Nobody was immune. It was people who knew exactly which lines they had to follow.
+
+      With measles, you need the hedge. And if it’s thin in one spot, then there’s a hedge all over the country, **and a hole in one place, and you could drive a lorry through it.** That’s just where it breaks out.
+  - title: "Friends as an alarm bell"
+    body: |
+      You’ll remember the trick from last Wednesday: if you don’t know who’s in the middle, then ask somebody at random for a friend. At Harvard, the friends got the flu about two weeks earlier than the others.
+
+      Now you can see what that’s worth. Two weeks! With something that doubles every three or four days, that’s four doublings. So you don’t see the fire when there are sixteen houses burning. You see it *when it’s one*.
+
+      Mrs Balogun does that with colds, by the way, without ever having heard of it. She’s got two children in her class whom she keeps a special eye on. They aren’t the weakest ones. They’re the ones who play with everybody. “If *they* start coughing”, she says, “then I’ve got a week.”
+
+      You could do that with other things as well. If you’d like to know what the mood’s like in a big place, then don’t wait until the noise reaches you. Ask the one who sits at the counter. Ask the caretaker, and the girl who does the plaits. They’ve got it a week before you.
+
+      It’s an early look at the future, and the only thing that you’ve got to do for it is to ask somebody who meets more people than you do. And then you’ve got to *believe* him, even though you can’t see anything yet yourself. Most people don’t get that far.
+  - title: "The curve that bends by itself"
+    body: |
+      There’s one more thing, so that you don’t go home too frightened. *Nothing doubles for ever.*
+
+      If you go on doing the sums with the two, then after 33 rounds, you’ve got more ill people than there are people. So that can’t be right. Something’s got to slow it down.
+
+      It’s the lack of new ones. At the beginning, everybody whom you meet is somebody who hasn’t had it yet. Later on, every second one has. So you still meet ten people, but for five of them, it’s too late. Your R drops, although nobody’s done anything. And at some point, it’s below one, and the curve bends over and comes down on the other side.
+
+      That’s how it goes with everything that’s passed on. It’s an S: flat, steep, and then flat again. The joke’s told until everybody knows it. The phone’s sold until everybody’s got one.
+
+      You’ve got to watch out for two mistakes, and they’re mirror images of each other. At the bottom, people think that it’ll always stay flat. That’s the lily. And in the steep part, people think that it’ll always go on like that. *That’s how bubbles come about.* “It’s been doubling every month!” Yes. But how many people are there who haven’t got one yet?
+
+      With an illness, you don’t want to wait for the bend, because up there at the top, there are a great many people lying in bed at the same time, and there’s one nurse. But it’s good to know that it’s coming.
+  - title: "What you can take from a fever"
+    body: |
+      If you don’t ever want to do sums again, then here’s what I’d keep from today.
+
+      *Ask whether it’s above one or below one.* That’s true for more than illnesses. Debts on which you pay more interest than you can pay back have got an R above one. So does a quarrel in which each answer’s a little louder than the one before. And a habit, in the good sense, can have that as well. You don’t have to fix it all. You’ve got to get it over the edge.
+
+      *Look for the three screws.* How many? How easily? For how long? If you can’t turn one of them, then turn the other two a little.
+
+      *Look for the room and not for the culprit.* When does it jump? Where? That’s where it pays off.
+
+      *Don’t believe it just because it’s quiet.* With everything that takes time to show, today’s picture’s a photograph from two weeks ago. You’re looking at a star.
+
+      *And be kind to the first one who says something.* Mama Risi could have kept quiet. Nobody would ever have known. If people had shouted at her at the school, then nobody’d say anything next time. And then you’d find out everything two weeks later.
+
+      That last one’s perhaps the most important of all. In the end, every system that’s supposed to warn people depends on **somebody going there with a scarf round her head and saying, “It’s us.”**
+  - title: "What we’ve got so far"
+    body: |
+      Things that are passed on grow by multiplying. They stay small for a long time, and then they’re suddenly big.
+
+      It’s R that decides, the number of people to whom one person gives it on average. Above one, it grows. Below one, it dies out. You don’t need perfection, just under one’s enough.
+
+      R is made of three parts: how many people you meet, how easily it jumps across, and for how long.
+
+      Frightening and catching aren’t the same thing. Ebola was just under two, and measles are at 12 to 18.
+
+      The average hides something. Often, most people don’t give it to anybody, and a few situations do nearly all of it. So most sparks go out, and it pays to look for the rooms.
+
+      If there are enough people who can’t catch it any more, then they protect the rest. But if those who aren’t protected are all sitting together, then the average doesn’t help.
+
+      And the hardest thing’s doing something while there’s nothing to be seen yet.
+
+      *How do chances reach some people and miss others?* You can turn today’s lesson round for that. A good piece of news has got an R as well. If each person who hears about the training tells fewer than one other who’d want to, then it dies out, however good it is. It died out behind the bend. **Chances don’t need to be perfect. They need to be just above one.**
+  - title: "Something for the road"
+    body: |
+      In the evening, it’s quiet behind the pepper stall. Junior’s asleep. Mama Risi’s sitting next to him on the upturned bucket, and she’s blowing on his forehead.
+
+      “There are ten days to go until we know”, says Ibrahim. He’s drawn it in a calendar. “The earliest would be Friday the eighteenth.”
+
+      “That’s the same day as *that* thing”, says Ese.
+
+      They’re both looking over at the notice above the tap. It’s got a splash of water on it. *By Friday 18 January, noon.*
+
+      It’s two names, out of forty-nine stalls that know about it. Ese still can’t get it into her head.
+
+      She’d asked the tailor’s daughter this afternoon. Her name’s Shade, she’s seventeen, and she can set in a zip faster than her father. “Did you see the notice?”
+
+      “Yes.”
+
+      “And? Isn’t it great?”
+
+      “Yes”, Shade had said, and she’d looked at the floor. “It sounds great.”
+
+      “So are you going to do it?”
+
+      And then Shade had asked something, quite quietly, and Ese’s been thinking about it ever since. She hadn’t asked what it was like. She hadn’t asked what you earned.
+
+      She’d asked, **“Who else is going?”**
+plain:
+  - "Whatever gets passed on grows by multiplying. It stays small for a long time, and then it’s suddenly everywhere."
+  - "R above one means that it grows, and R below one means that it dies out. You don’t have to stop everything."
+  - "Often, most people don’t pass it on to anybody, and a few situations do most of it."
+  - "Immune people protect the others, but only if the gaps aren’t all in the same place."
+  - "If you’ve prevented something in time, it looks afterwards as if it hadn’t been necessary."
+terms:
+  - { term: "R", meaning: "To how many others one person passes something on, on average." }
+  - { term: "R nought", meaning: "The same number if nobody’s protected yet and nobody’s doing anything about it." }
+  - { term: "Superspreading", meaning: "When a few people or situations cause a large part of all the infections." }
+  - { term: "Herd immunity", meaning: "When so many are protected that it can’t spread, and those who aren’t protected are also safer." }
+questions:
+  - { q: "Why’s the difference between 0.9 and 2 so enormous?", a: "At 0.9, one case turns into about ten all together, and then it’s over. At 2, there are more than a thousand in the tenth round alone." }
+  - { q: "What are the three screws of R?", a: "How many people you meet, how easily it jumps across, and for how long you can pass it on." }
+  - { q: "What did Lloyd-Smith and his colleagues find?", a: "That it’s spread very unevenly. Most people give it to hardly anybody, and a few give it to many." }
+  - { q: "Why can 94 per cent protection not be enough?", a: "Because those who aren’t protected often live close together, and there, there’s no hedge." }
+recall:
+  - { prompt: "What do you ask instead of “Who’s to blame that it’s spreading?”", answer: "In which room does it jump to so many?" }
+  - { prompt: "What do you say to somebody who owns up early to having something catching?", answer: "Thank you for telling us." }

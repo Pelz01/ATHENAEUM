@@ -1,0 +1,328 @@
+id: ns-jobs
+week: 3
+day: 1
+title: "The ones you hardly know"
+question: "Why did it come from her, of all people?"
+why: "Ibrahim’s asked all his friends whether they know of any work. Nobody did. And now there’s an offer, from a woman with whom he once talked for four minutes. That isn’t an odd accident, it’s one of the best-known findings in the whole of this subject. Today, you’ll get to know the strength of weak ties, and an experiment with twenty million people that turned up fifty years later. And then we’ll look at who never gets recommended, and at what it costs everybody."
+minutes: 23
+sources: [granovetter-1973, bian-1997, granovetter-w, rajkumar-2022, onnela-2007, dodds-2003, pallais-sands-2016, beaman-2018, beaman-magruder-2012, human-network-book, mcpherson-2001]
+parts:
+  - title: "The brother-in-law with the trees"
+    body: |
+      On Tuesday, the fifteenth of January, Ibrahim gets up at five. He’s ironed his shirt twice.
+
+      The brother-in-law of the one with the twins works for a big nursery, for young trees, at the edge of the city. They’ve got 200,000 seedlings, he says, and every month, some of them disappear. Nobody knows whether they’re dying, whether they’re being stolen, or whether somebody’s just counting wrongly. “My sister-in-law says that you went round a building site for a whole day, only to find out who’d said what to whom”, he says. “I thought, he’s either mad, or he’s just the one.”
+
+      “Both”, says Ibrahim. He’s an honest person.
+
+      It’s three afternoons a week. It’s paid. He’s to begin on Thursday.
+
+      On the way home in the bus, he’s holding on to the bar, and he’s completely confused. He isn’t confused because it’s worked. *It’s the way that it came.*
+
+      He’s got out his notebook. In it, there’s a page with the heading *JOBS*, and it’s from August. He’d asked Ese, Dayo and Zainab. He’d asked his cousins. He’d asked four friends from his course and his old maths teacher. They’d all promised to keep their ears open. They all like him! Dayo’d even lit a candle.
+
+      “And they meant it”, he says to Ese, when he’s back. “You’d have done *anything*. And she doesn’t even know what I’m called.”
+
+      “Maybe that’s the reason”, says Ese. It’s only a joke. Then she sees his face. “Isn’t it?”
+  - title: "A rejected essay"
+    body: |
+      In the late nineteen-sixties, there was a young man at Harvard who was asking himself the same thing. His name was Mark Granovetter, and for his doctorate, he was going round a suburb of Boston and asking people how they’d come by their jobs.
+
+      Most of them hadn’t got them through an advertisement. They’d *heard of it from somebody*. And he kept on asking the next question: “From a friend?”
+
+      And again and again, people corrected him. “No, no. Not a friend. **An acquaintance.**”
+
+      It was somebody from an earlier job. It was somebody they’d been to school with and whom they’d run into by chance. Most of them saw that person only now and then, or hardly ever. Sometimes, they’d even forgotten that he existed.
+
+      That was strange. Your friends love you, and they’d do a great deal more for you. So why don’t the good tips come from them?
+
+      He wrote an essay about it. He sent it to one of the most important journals in his field in 1969. *They rejected it.* So he put it away for a while, and then he tried somewhere else. In 1973, it came out, with the lovely title *The Strength of Weak Ties*.
+
+      Today, it’s one of the most quoted pieces of writing in the whole of the social sciences.
+
+      (If you’ve got something lying in a drawer at the moment because somebody said no: he was 25.)
+  - title: "Your friends know what you know"
+    body: |
+      The answer’s so simple that you’ve nearly got it by now. You’ve got all the pieces for it.
+
+      Who are your close friends? They’re people whom you see a lot. And who else do they see a lot? *Each other.* That’s the triangle that always closes. They hear the same things, they’re standing at the same bus stop, and they read the same group chat.
+
+      So if you ask your five closest friends about work, then you’re asking one person five times. They know what you know. If there’d been something, then you’d have heard about it yourself long ago.
+
+      And the one with the twins? She lives on the other side of the main road. She goes to different christenings. She’s got a brother-in-law with 200,000 trees. In her world, things are common knowledge that nobody’s ever heard of in yours. And it’s the other way round, too.
+
+      Ese’s tie to Ibrahim is thick and warm, and it goes round in a circle. The tie to the one with the twins is as thin as a hair. *But it goes outside.*
+
+      Granovetter put it more strictly. A bridge between two circles is hardly ever a strong tie. If you were really close to somebody over there, then you’d have met his friends at some point, and they’d have met yours, and then it wouldn’t be a bridge any more. It’d be one single circle.
+
+      So it isn’t that weak ties are better. They’re only the ones that are *standing at the door*. **Your friends would give you everything they’ve got. It’s only that you’ve already got it.**
+  - title: "How sure was he?"
+    body: |
+      Before we get carried away, we ought to ask the question that we’ve been asking for two weeks. *Is that true? Has anybody tested it?*
+
+      Granovetter had asked a few hundred people at most, in one single suburb. He’d only asked people who’d *found* something. And he’d only been watching. Nobody’d drawn any lots.
+
+      You can see the holes yourself by now. Perhaps we’ve all got a great many more acquaintances than friends. Then more tips would come from acquaintances simply because there are more of them! Ten thin threads catch more than one thick one. That wouldn’t mean that the single thread was any stronger.
+
+      And then there were studies from other countries where it looked different. In some of them, it was the strong ties that got people jobs, for instance where a favour like that could get you into trouble, and where you only did it for family.
+
+      So for a long time, it was a wonderful idea that everybody quoted, and that nobody’d really been able to check. For that, you’d have needed an impossible experiment. You’d have had to take a few million people, give one half of them more close ties and the other half more loose ones, *by chance*, and then wait for a few years and see who’d got a new job.
+
+      Nobody can do that.
+
+      Well. Somebody already had.
+  - title: "Twenty million people"
+    body: |
+      There’s a website for work called LinkedIn. At the side, there’s a small box: “People you may know.” You’ll have seen it. The computer suggests somebody, and you click or you don’t.
+
+      The people who run it were always trying out a few versions of that box, as they all do. Some people were shown more suggestions with whom they’d got a lot of friends in common. And others were shown more with whom they’d got hardly any. Who got what was decided by chance.
+
+      Karthik Rajkumar, Sinan Aral and some others collected all that. It was **more than 20 million people over five years**. In that time, two billion new ties had been made there, and 600,000 people had changed jobs.
+
+      So there it was, the impossible experiment. It came out in 2022, nearly fifty years after the essay.
+
+      And Granovetter had been right! It really was the looser ties that brought more people to new jobs. And it wasn’t because there are more of them. It was the tie itself.
+
+      But it had got a bit more exact. It wasn’t “the weaker the better”. If you went by friends in common, then the best ones were those *in the middle*: people with whom you’ve got a few, but not a lot. Beyond a certain point, being even more loosely tied didn’t help any further. And very close ties were the least use of all.
+
+      They also saw that it isn’t the same everywhere. In lines of work where a lot happens on computers, weak ties counted for more. In others, it was the strong ones.
+
+      Stamp: **holds.** With a small “it depends”.
+  - title: "Where it’s the other way round"
+    body: |
+      I’d like to have a closer look at one of those studies in which it turned out differently, because it says something about *when* a rule holds.
+
+      In the nineteen-eighties, people in the Chinese city of Tianjin didn’t go looking for work. They were given it. An office decided where you went. Officially, there was nothing that you could do about it.
+
+      Unofficially, of course, there was. Somebody in that office could move your sheet of paper to another pile. But that was a favour, and it was a risky one. If it came out, then he’d be in trouble.
+
+      The sociologist Yanjie Bian asked about a thousand people there how they’d got to where they were. And it wasn’t the acquaintances who’d done it. It was the *strong* ties: relatives, and close friends. Often, there was somebody in between, a person who was close to both sides, and who could say to each of them, “You can trust him.”
+
+      That fits with everything that you know, doesn’t it? If it’s only a matter of *hearing* something, then a thin thread’s enough. But nobody takes a risk for somebody with whom he once talked for four minutes. For that, you need a triangle.
+
+      So the question isn’t, “Which ties are better, weak ones or strong ones?” It’s, “*What’s the tie supposed to carry?*” If it’s a sentence, then it can be as thin as a hair. If it’s somebody’s neck, then it had better be a rope.
+
+      And you can use that to read a place. Wherever you hear, “You can’t get anything here without family”, there’s usually something behind it that isn’t working: no rules that anybody can rely on, and nobody to whom you could complain. **Where you can trust the rules, you can get by with acquaintances. Where you can’t, you need cousins.**
+  - title: "What sort of an acquaintance?"
+    body: |
+      So who *are* those people in the middle? Let’s put faces to them, because “moderately weak ties” doesn’t make anybody see anything.
+
+      It’s somebody from your last job but one, with whom you got on well. It’s the girl from school who always sat behind you. It’s the one from the evening course. It’s your sister’s ex-boyfriend, whom you’d actually always liked. It’s a neighbour from your old street.
+
+      What they’ve got in common is this. You’d say hello to each other straight away. You’ve got something that you could talk about. *And you’ve no idea what they’re doing now.*
+
+      Exactly! That’s the sign by which you can recognise them. If you know precisely what somebody was doing last week, then he’s too close. If you don’t know whether he’s alive, then he’s too far away.
+    table:
+      columns: ["Too close", "Just right", "Too far away"]
+      rows:
+        - ["You know what he had for lunch", "You wonder what’s become of him", "You know his name from the newspaper"]
+        - ["Knows the same people as you do", "Knows some of yours and a lot of others", "Doesn’t know anybody you know"]
+        - ["Would do anything for you", "Would do you a favour", "Why should he?"]
+        - ["Has got no news", "Has got news", "Has got news, but not for you"]
+    after: |
+      I find that rather comforting. You don’t need to go to parties with a stack of little cards. You’ve got such people *already*. You got them for nothing, by living. They’re only a bit dusty.
+  - title: "Two different sorts of help"
+    body: |
+      It’d be wrong if you now went to your best friend and said, “According to science, you’re no use to me.”
+
+      You’ll remember Thursday. There are two sorts of things that run along the lines.
+
+      *Hearing* about something is simple. Once is enough. For that, you need the thin lines that go outside.
+
+      *Doing* something is often not simple. You’ve got to dare to do it. Ibrahim had got the message on Monday evening, and do you know what he’d done then? He hadn’t answered. He’d said, “That’s surely for somebody who’s finished his studies.” And then Dayo had taken the phone out of his hand and had typed, YES PLEASE, WHEN, and he’d pressed *send*. Ese had looked for a shirt. Zainab had listened to him practising until half past eleven.
+
+      *That* wasn’t a weak tie. Somebody with whom you’ve talked for four minutes doesn’t iron your shirt.
+
+      And there’s a third sort, and there you need the strong ones as well: when it *doesn’t* work. Thirty-four refusals since the summer, and after each one, somebody’d said, “Come on, let’s go and have something to eat.”
+
+      So you can put it like this. The weak ties open the door. The strong ones push you through it, and they’ll catch you if there’s a step behind it.
+
+      **Somebody who’s only got friends doesn’t hear anything new. Somebody who’s only got acquaintances has got nobody who’d make him answer.**
+  - title: "How a boss looks at it"
+    body: |
+      Let’s change places. You’re the one who’s *giving* somebody the job.
+
+      On your desk, there are two hundred letters. They all say “hard-working”. You can’t tell what anybody’s really like. And then somebody who’s been working for you for six years says, “I know somebody.”
+
+      You’d listen, wouldn’t you? And you wouldn’t be wrong to do so.
+
+      Amanda Pallais and Emily Glassberg Sands tested that. They hired several hundred people for small jobs on the internet, and then they asked the good ones to recommend somebody. Those who’d been recommended did better work than others who looked just the same on paper, and they stuck at it for longer. So there was *something* in the recommendation that wasn’t in the papers. People knew something about their friends.
+
+      And it got better still if the two of them were allowed to work together.
+
+      But it wasn’t because they were making a special effort for their friend’s sake. The researchers had looked for that, and they hadn’t found it. They were simply the right ones.
+
+      So you can understand Madam Bakare. Recommendations work. They’re cheap and quick, and they’re often right. Nobody does it out of nastiness.
+
+      And that’s why it’s so hard to notice what they’re leaving out. If you’ve hired twelve good people, then you think, “You see! It works.” You’ll never find out about the thirteenth, the one who’d have been better, and whom nobody at the table knew. **A recommendation shows you whom you’d have missed without it. It doesn’t show you whom you’ve missed because of it.**
+  - title: "Whom do men recommend?"
+    body: |
+      There’s an experiment that goes right to the heart of our list, and it’s from Malawi.
+
+      Lori Beaman, Niall Keleher and Jeremy Magruder were helping a company there that was looking for people to do interviews. It was a good job, and it was open to men and women. They invited people to a test, and afterwards, they told everybody who’d come, “Recommend somebody! If he’s good, then there’ll be some extra money for you.”
+
+      Some could recommend anybody they liked. Some were told that it had to be a man. And some were told that it had to be a woman.
+
+      Those men who could choose freely recommended men. There were *hardly any women* among them.
+
+      Now you could say, “Well, perhaps they didn’t know any suitable women.” But that’s what the third group was there for. The men who’d been told that it had to be a woman *found one*. And she was just as good!
+
+      So they did know somebody. It was only that she hadn’t come to mind.
+
+      Money didn’t change it either. Even if they’d have earned more by recommending somebody good, they still thought of their friends.
+
+      And the women? They did recommend women now and then. But there were fewer of them to start with, and they often didn’t choose the best ones. So it didn’t balance out.
+
+      Do you see what that means? **Nobody’d said no to women. They’d only been asked, “Who do you know?” And a whole half of humanity hadn’t come up.**
+
+      Somebody’d only have had to ask one sentence more. “And a woman?”
+  - title: "The one sentence more"
+    body: |
+      Let’s stay with that sentence for a moment, because it’s so cheap.
+
+      If you ask somebody, “Do you know anybody?”, then he doesn’t search through everybody he knows. Nobody does that. He takes the first two or three who come to mind. And who comes to mind? It’s the ones whom he saw yesterday, and who fit the picture that he’s got in his head. *Solar roof? Lad.*
+
+      If you ask more exactly, then a different light goes on. Ese tries it out on the tailor.
+
+      “Do you know anybody who’s good with his hands?”
+
+      “The carpenter”, says the tailor straight away.
+
+      “And a *girl*?”
+
+      He stops. He puts down his needle. “My Shade”, he says. And then, after a while, “Well, and her friend, the one who repairs umbrellas. And the one from the bakery, the small one. She mended their oven in November, with a bicycle spoke.” He looks quite surprised. “I know lots of them.”
+
+      “And somebody over forty?”
+
+      “Ah”, says the tailor. “You’d have to ask the widow at the pump.”
+
+      It’s as if he had a whole cupboard full, and every time, he’d only been opening the drawer at the top.
+
+      So here’s something for anybody who’s ever asked for a name. Don’t ask, “Who do you know?” Ask three times. *“Who do you know? And who else, whom one wouldn’t think of? And who’s the best one you know who’s quite different from you?”*
+
+      The third one’s where it gets interesting.
+  - title: "Whom do we recommend at all?"
+    body: |
+      There’s another reason why the list’s so crooked, and it isn’t a nice one, but it’s human.
+
+      When I recommend somebody, two things are happening. I’m saying something about *him*. And I’m doing something for *myself*. Perhaps I owe him something. Perhaps I’d like him to owe me something. Perhaps my sister’s been getting on my nerves for weeks about my nephew.
+
+      Lori Beaman and Jeremy Magruder looked at that in Kolkata, in India. People were paid to take part in an experiment, and they were allowed to bring somebody along. Some got a fixed sum for it. Others only got more if the person they’d brought was *good*.
+
+      Those who got the fixed sum brought relatives.
+
+      Those who only earned something if it went well brought fewer relatives and more colleagues. So they’d known very well the whole time who was good! And some of them, especially the ones who were clever at it themselves, really could pick out good people.
+
+      They simply hadn’t said so until it counted.
+
+      So if somebody gives you a name, then it’s fair to ask, “How do you know him?” It isn’t rude. And there’s an even better question, and the carpenter would’ve liked it: “*What have you seen him do?*”
+
+      Somebody who’s seen something will tell you about a contact the size of a grain of rice. And somebody who hasn’t will say, “He’s a really good lad.”
+  - title: "Keeping the thin ones alive"
+    body: |
+      So let’s say that you’ve understood it, and that you’d like to do something about it. Then please don’t do what it says in most of the books.
+
+      They say: every week, write to five people you could use. People can smell that. Nobody likes being a “contact”.
+
+      What I’d take from the studies is smaller than that, and it’s more pleasant.
+
+      *Be somewhere regularly where not everybody knows each other.* A choir, a football team, a course, or the same bench every Thursday. Loose ties come about by themselves if you see somebody again and again without having to talk about anything.
+
+      *Say hello to the dusty ones, without wanting anything.* “I went past our old school today, and I had to think of you.” Do that when you’re doing *well*. If you only ever write to people when you need something, then they’ll notice by the second time at the latest.
+
+      *Say what you’re doing.* People can only think of you if they know something about you. The one with the twins had remembered, “He counts things.” Four minutes, and one sentence. If he’d said, “I’m looking for something in an office”, then she’d have forgotten him by the evening.
+
+      *Be a weak tie yourself.* That’s the best one. If you hear of something that isn’t for you, then run through your people for ten seconds. Not your five closest. The others. “Didn’t she once say something about trees?”
+
+      She didn’t owe Ibrahim anything. She’d only thought of him for ten seconds. And there are hardly any other ten seconds in the world that can do so much.
+  - title: "The ones who’ve only got strong ties"
+    body: |
+      And now for the shadow on it, because there always is one.
+
+      It sounds so easy: “Use your acquaintances!” But who’s got a great many of them?
+
+      It’s somebody who’s changed schools, who’s studied, who’s had three jobs, who can afford a bus ticket, a coffee and a wedding present. Every room that you’ve been in has left you a few.
+
+      And now think of Tola. She’s been in two rooms in her life, more or less: the school up to sixteen, and the stall behind the bend. She’s got her parents and Baba Load. *They’re strong ties, every one of them.* They’d go through fire for her. And none of them goes outside.
+
+      It’s often like that where there’s little money. People help each other there, more than elsewhere. They look after one another’s children, they share their rice, and they all live close together. It’s a thick, warm knot. And if somebody then says, “You’ve just got to *network* a bit”, then you’d like to throw something at him.
+
+      So it isn’t a matter of character whether you’ve got weak ties. They’re a sort of wealth. It’s shared out just as unfairly as money is, and it’s harder to see.
+
+      That’s why it’s not enough to say to those at the edge, “Go and look for some bridges.” Those in the middle have got to ask themselves, too, *whom they’re a bridge for*. **Somebody’s got to be the one with the twins.**
+  - title: "What’s that got to do with the list?"
+    body: |
+      On the way to the fence, Ibrahim does the sum once more for everybody who’s on it.
+
+      There are ninety-seven names up to the weekend. And now, on Tuesday evening, it’s a hundred and three. Ese had run into the cousin from the bakery.
+
+      How did they get there? He’s got it all in columns.
+
+      Seventy-seven came through a friend, or through a brother. Those are the two streets. It’s strong ties, and they’ve been going round in a circle.
+
+      Nine came through one afternoon behind the bend. Those were strong ties, too. But somebody’d had to *sit them down at one table* first.
+
+      Eight had read it on the notice.
+
+      And nine others came through somebody whom they hardly knew. Tola through a carpenter. Somebody through a taxi driver. Somebody through a woman at the clinic, who’d been sitting next to him for twenty minutes.
+
+      “And do you know what’s odd?”, says Ibrahim. “Those nine come from *nine different* parts of the city.” He’s put a little cross on the map for each one. They’re spread out like stars. “Seventy-seven people from two streets. Nine people from nine.”
+
+      If you’d like to have many of the same sort, then use the strong ones. If you’d like to find somebody whom nobody knows of yet, then use the thin ones.
+
+      “She ought to know that”, says Ese. “Madam Bakare. Before she chooses.”
+
+      “Yes”, says Ibrahim. “But who’s going to tell her? We’ve never even met her.”
+  - title: "What we’ve got so far"
+    body: |
+      New things mostly come along weak ties, because close friends know what you know.
+
+      Granovetter noticed it first, in one suburb. Nearly fifty years later, it was tested with twenty million people, and it’s held up, with an addition: the best are the ones in the middle, whom you know a bit, and with whom you’ve got a few people in common.
+
+      For hearing about something, you need thin ties. For daring to do it, and for when it goes wrong, you need thick ones.
+
+      Recommendations are useful. They contain something that isn’t in any papers. But they leave people out, and you don’t notice it.
+
+      In Malawi, the men recommended hardly any women, although they did know good ones. They only had to be asked for one.
+
+      And those who’ve got the least have often got strong ties only.
+
+      *How do chances reach some people and miss others?* That’s today’s piece, and it’s one of the most important. **Chances come from outside your own circle, and they come along thin threads. Whoever hasn’t got any of those doesn’t hear about them, however much he’s loved.**
+  - title: "Something for the road"
+    body: |
+      They don’t have to look for Madam Bakare. She’s standing at the fence, in her helmet, with a cup of tea in her hand, and she’s looking at the second sheet of paper.
+
+      She’s smaller than Ese had thought. She’s got grey hair at the temples, and reading glasses on a string.
+
+      “Are you the ones with the notice?”, she asks without looking up.
+
+      Ese can’t get a word out. Ibrahim says, “Yes.” And then, because he’s Ibrahim, “It was eleven notices.”
+
+      “A hundred and three”, says Madam Bakare. “Last time, I had thirty. I thought that I’d finished with this on Friday evening.” It isn’t clear whether she’s cross. She turns the page. “And all at once, here are fourteen girls. Somebody’s done something here.” She takes off the glasses. “Do you know how I got into this trade?”
+
+      They shake their heads.
+
+      “I had *one* friend at school whose father was an engineer. One. I was at their place on a Saturday, and there was a fuse box open on the kitchen table.” She drinks a sip of tea. “If I’d been sitting next to somebody else, then I’d be selling yams today. I’d be good at it, too. I often think about that.”
+
+      She looks at Ese over the rim of the cup.
+
+      “My question is”, she says, “how many of these here have ever had a friend like that?”
+plain:
+  - "New information mostly comes from people whom you don’t know so well, because close friends know the same things as you do."
+  - "The most useful ones are in the middle: a few friends in common, but not too many."
+  - "For finding out about something, you need weak ties. For daring to do it, you need strong ones."
+  - "Recommendations help, but they quietly leave out those who don’t come to anybody’s mind."
+  - "Weak ties are a sort of wealth, and they’re shared out unfairly."
+terms:
+  - { term: "Weak tie", meaning: "Somebody whom you know a little and see now and then. An acquaintance." }
+  - { term: "Strong tie", meaning: "Somebody whom you’re close to, see often, and with whom you share a lot of friends." }
+  - { term: "Referral", meaning: "When somebody recommends a person for a job." }
+  - { term: "Inverted U", meaning: "When something’s best in the middle, and gets worse with too little as well as with too much." }
+questions:
+  - { q: "Why couldn’t Ibrahim’s friends help him with work?", a: "They know the same people and hear the same things. If there’d been something, he’d have known about it himself." }
+  - { q: "What did the experiment on LinkedIn add to Granovetter’s idea?", a: "That the best ties are moderately weak. Very close ones helped the least, and even looser ones didn’t go on getting better." }
+  - { q: "What happened in Malawi when men were told to recommend a woman?", a: "They found one, and she was suitable. She just hadn’t come to mind before." }
+  - { q: "Why is “use your contacts” not enough as advice?", a: "Because people with little money often have strong ties only, and weak ties are shared out just as unfairly." }
+recall:
+  - { prompt: "How do you ask for a name so that not only the usual ones come up?", answer: "And who else, whom one wouldn’t think of?" }
+  - { prompt: "What question’s better than “Is he good?”", answer: "What have you seen him do?" }

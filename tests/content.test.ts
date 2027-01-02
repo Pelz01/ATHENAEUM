@@ -63,5 +63,8 @@ describe('curriculum', () => {
     near((50 - 100) / 2, -25); near(50 / 100, 0.5); near(50 / 500, 0.1)
     const votes = ['BAC', 'CBA', 'ACB'], beats = (x: string, y: string) => votes.filter((v) => v.indexOf(x) < v.indexOf(y)).length; expect([beats('B', 'A'), beats('A', 'C'), beats('C', 'B')]).toEqual([2, 2, 2])
     expect(63 * 60000).toBe(3780000); expect(7140000 / 50).toBe(142800); near(7140000 / 3780000, 1.89)
+    // Five friends and the friends they see, the list at the gate, two years of fans, and six doors
+    const friends = [4, 2, 2, 1, 1], sum = (x: number[]) => x.reduce((a, b) => a + b); near(sum(friends) / 5, 2); near(sum(friends.map((f) => f * f)) / sum(friends), 2.6)
+    expect([77 + 9 + 8 + 9, 103 - 9, 94 - 12]).toEqual([103, 94, 82]); expect([(6000 - 800), 6 * 104, 5200 * 6 * 104, 3 * 5000]).toEqual([5200, 624, 3244800, 15000]); expect(64 / 2 ** 6).toBe(1)
   })
 })

@@ -1,0 +1,311 @@
+id: ns-small
+week: 1
+day: 3
+title: "Six handshakes"
+question: "How far is it from me to anybody at all?"
+why: "Twelve paid training places, and nobody’s put up a notice. Ese follows the news back, from mouth to mouth, and she’s in for a surprise: it’s only six steps from Uncle Sunny to the engineer. You’ll hear about letters that were supposed to find their way to a stranger in Boston, about why most of them never arrived, and about what two or three shortcuts can do to a whole world. At the end of it, you’ll know why “it’s a small world” is true, and why that doesn’t help you much by itself."
+minutes: 23
+sources: [travers-milgram-1969, small-world-w, six-degrees-w, dodds-2003, backstrom-2012, watts-strogatz-1998, kleinberg-2000, erdos-number-w, bacon-w, onnela-2007]
+parts:
+  - title: "Six doors"
+    body: |
+      It’s Thursday, the third of January, and Ese’s wearing her good shoes, because she’s going to be walking a lot.
+
+      It begins with Uncle Sunny. He’d heard it from his cousin’s wife.
+
+      The cousin’s wife does hair, on the other side of the main road. She’d heard it from a customer. She’s got to think about which one it was. “The one with the twins”, she says. She’s got a number.
+
+      The one with the twins had heard it at a christening. From a man who’d been standing next to her at the rice. He was called Femi, or Remi. He sings in the choir.
+
+      Femi (it was Femi) drives a cement lorry. He’d been told it by the man who signs for the cement at the building site.
+
+      He’s sitting in a container with a small fan. “Oh, *that*”, he says. “Madam Bakare told me that herself. Before Christmas. She said, ‘Ask around a bit whether anybody knows some good young people.’” He shrugs. “So I asked around a bit.”
+
+      Ese’s standing in the sun, and she counts it off on her fingers. Madam Bakare. The man with the cement. Femi. The one with the twins. The cousin’s wife. Uncle Sunny.
+
+      “And then me”, she says to Ibrahim. “*Six steps.* From a woman whom I’ve never seen in my life, right to our crate.”
+
+      “Six”, says Ibrahim. He’s got that look again. “That’s funny. It’s always six.”
+  - title: "The letters to Boston"
+    body: |
+      He’s thinking of a story that nearly everybody knows half of.
+
+      In the nineteen-sixties, the psychologist Stanley Milgram was asking himself how far apart two people really are who’ve got nothing to do with each other. (Yes, it’s the one with the electric shocks. You met him in *Social psychology*.) He didn’t want to work it out. He wanted to try it.
+
+      So he and his colleague Jeffrey Travers picked out a target: a stockbroker who worked in Boston. And they picked out 296 people as starters. Some lived in Boston, and others far away in Nebraska, in the middle of the country.
+
+      Each of them got a folder. It said, more or less: here’s a man, this is his name, this is his job and this is where he lives. Please get this folder to him. *But you’re only allowed to send it to somebody whom you know personally.* If you don’t know him, then send it to somebody who you think is closer to him than you are. And he’s to do the same.
+
+      Put yourself in their shoes. You’re sitting in a small town in Nebraska. Who do you know who might know somebody in Boston? Your cousin, who studied in the east? The man from the bank?
+
+      Sixty-four of the folders arrived. And how many people had been in between? On average, it was **5.2**.
+
+      So that’s roughly six steps. In a country with 200 million people! That’s where it comes from, “six degrees of separation”, although Milgram never called it that himself. The phrase got famous through a play in 1990. And the idea’s older still: a Hungarian writer, Frigyes Karinthy, had his characters play exactly that game in a short story in 1929.
+  - title: "The half that gets left out"
+    body: |
+      Did you notice the other number?
+
+      *Sixty-four arrived.* Out of 296.
+
+      So 232 of them, nearly four out of five, never got there. They’re lying in drawers in Nebraska. Somebody forgot about it. Somebody thought that it was nonsense. Somebody didn’t know whom to send it to.
+
+      That gets left out nearly every time. And it isn’t a small thing. If you only count the chains that arrived, then you’re looking at a selection. Long chains have got more places where they can break. So of the long ones, especially many will have gone missing, and the average of those that were left looks shorter than it really is.
+
+      (There it is again, from yesterday: *who’s missing from the picture?*)
+
+      And the starters weren’t picked at random, either. Some of them had answered an advertisement that was looking for well-connected people. Others owned shares, and so they’d got something in common with a stockbroker. The psychologist Judith Kleinfeld dug all that up again later, in the archives, and she was pretty annoyed about what had been made of it.
+
+      So what now? Is it all nonsense?
+
+      No. It’s been done again since then, bigger and better, and I’ll show you in a moment. But take it as a good example of how a fairy tale comes about. The experiment was clever. Its result was shaky. And what was left of it in people’s heads is one single handsome number. **Nobody tells you about the drawers in Nebraska.**
+  - title: "Sixty thousand e-mails"
+    body: |
+      In 2003, Peter Dodds, Roby Muhamad and Duncan Watts did it again, on the internet. More than **60,000 people** joined in. There were 18 targets in 13 countries. You didn’t send a folder now. You sent an e-mail to somebody whom you knew.
+
+      And once again, nearly everything got lost. Most of the chains died out after a few steps.
+
+      But this time, they took that into account. They asked: how often does a chain break off at each step, on average? And how long would they have been if nobody’d given up? It came to between **five and seven steps.** So Milgram’s number was about right after all, though he’d had more luck than proof.
+
+      And they found two things that are more interesting than the number.
+
+      The first: the chains that got there *didn’t* go through any superstars. You don’t need an Uncle Sunny for it who knows everybody. Quite ordinary people were enough.
+
+      The second one’s even better. Those chains that made it went mostly through people who *didn’t* know each other especially well. They were more like colleagues and acquaintances, people from work. The chains that failed had been sent more often to close friends.
+
+      Hold on to that. It’ll get a whole lesson to itself, later on. **For getting far away, your best friend isn’t the best person.** He mostly knows the same people as you.
+  - title: "Everybody on one list"
+    body: |
+      Then it got really big. In 2011, researchers were able to look at a list that nobody’d ever had before: everybody who was using Facebook. That was 721 million people, with 69 billion friendships between them.
+
+      They didn’t need any chains or any letters now. They could work it out directly. Take any two people, anywhere in the world. How many steps is it from one to the other?
+
+      On average, it was **4.74**. So there were between three and four people in between.
+
+      That’s less than six! Has the world shrunk? A bit, perhaps. But above all, it’s a different question. Here, you’re counting the *shortest path that there is*. And Milgram’s people couldn’t see it. They were standing in the fog, and they had to guess whom to send it to. They’ll often have gone a longer way round.
+
+      It’s the difference between a city map and a stranger asking for directions.
+
+      And it’s worth saying what a “friend” is on that list. It’s somebody on whom you once clicked. It includes the man from the holiday, whose name you’ve forgotten. With “somebody who’d lend me his car”, the numbers would look quite different.
+
+      So stamp: that it’s only a handful of steps between most people, **holds.** Whether it’s four, six or seven depends on what you call a line, and on whether somebody’s got a map.
+  - title: "Why it isn’t a miracle"
+    body: |
+      Everybody who hears that is amazed. Six steps to the president of Brazil! But it’s really quite easy to see why.
+
+      Say that you know a hundred people well enough to ask them for something. Each of them knows a hundred as well. That makes ten thousand, in two steps. Three steps is a million. Four is a hundred million. Five is ten billion. *That’s more people than there are.*
+
+      It’s the thing with the doubling that you know from the lesson on compound interest. It goes slowly, it goes slowly, and then it’s everybody.
+
+      “But it isn’t right”, says Ibrahim straight away, and he’s right about that. “My hundred and your hundred are nearly *the same* hundred.”
+
+      Exactly. That’s the problem. In real life, the friends of my friends are mostly my friends as well. If I ask the market, “Who do you know?”, then I’ll get the market. I’ve gone two steps, and I’m still standing on the same spot. I could carry on for twenty steps, and I still wouldn’t get any further than the bridge.
+
+      So now we’ve got a real riddle. On the one hand, people live in tight little knots. *Everybody knows that.* On the other hand, it’s only a few steps from any knot to any other one. **How do those two things go together?**
+
+      It took until 1998 before somebody showed it, and it’s so simple that Junior could do it with his bottle tops.
+  - title: "A circle, and a few pieces of string"
+    body: |
+      Junior *is* doing it, as a matter of fact. He’s put sixty bottle tops in a big circle. Each one’s tied to its next four neighbours, two on the left and two on the right. That’s a village in which everybody only knows the people from next door.
+
+      “How far is it from this one to the one right across?”, asks Ibrahim.
+
+      Junior hops with his finger. He can take two at a time. “Fifteen”, he says.
+
+      “And now take one single piece of string and tie it right across the middle. From anywhere to anywhere.”
+
+      Junior does. He’s got his tongue between his teeth.
+
+      “And now?”
+
+      He counts. It’s *four* now from where he was. For his neighbours, it’s five or six. For nearly everybody on that side, it’s got shorter. He takes a second piece of string, and a third one.
+
+      After five pieces of string, you can get from any bottle top to any other in a few hops. And the best thing about it is that the village *is still a village*. Everybody still knows the people from next door. If you’d asked a bottle top, “Has anything changed?”, then it’d have said, “No, why?”
+
+      Duncan Watts and Steven Strogatz showed that in 1998. They took a tidy ring and threw in a little bit of chance. It only takes **very few shortcuts**, and then the distances collapse. The knots stay nearly as they were.
+
+      They called it a *small world*. And they found it in quite different things: in the power lines of the American west, in the nerves of a tiny worm, and in film actors who’d been in a film together.
+  - title: "Those with a cousin in Kano"
+    body: |
+      So the whole secret’s in a few pieces of string that go *right across*.
+
+      Who’s that in real life? It’s the woman who moved away at nineteen and still rings every Sunday. It’s the lorry driver. It’s the student who goes home at the weekend, and the soldier who was stationed somewhere else. It’s Alhaji Rauf, who’s got a brother in Kano, and it’s the man on whom two families have been looking askance for thirty years, because he married “one of them”.
+
+      Such people are often a bit tired. They live between two places, and they don’t quite belong to either of them. But if you took them away, then a country would fall apart into villages.
+
+      And *that* you can measure as well. Jukka-Pekka Onnela and his colleagues had the phone calls of several million people to look at, without names, just who was talking to whom and for how long. Then they did something on the computer that’s really a bit cruel. They cut the lines.
+
+      If you cut the *strong* ones first, the ones between people who are on the phone all the time, then it hurts, but the whole thing holds together. It crumbles slowly.
+
+      If you cut the *weak* ones first, the people who ring each other once in a while, then nothing much happens for some time. And then it suddenly falls apart into a thousand pieces.
+
+      Think of a wall. The strong ties are the stones. **What’s holding it together is the thin stuff in between.**
+  - title: "Short isn’t the same as found"
+    body: |
+      And now comes the sobering part, and it’s the reason why I’m telling you all this.
+
+      If it’s only six steps from me to anybody, *why don’t I get anything out of it?*
+
+      Because there’s a difference between “there’s a short path” and “I can find it”. Milgram’s folders were lying in drawers. The paths had been there! It was only that nobody’d known which cousin it was.
+
+      The computer scientist Jon Kleinberg thought about exactly that in 2000. He asked: in a world with shortcuts, when can somebody who can only see his own surroundings find the short path? And the answer’s a surprise. *Nearly never.* If the shortcuts go just anywhere, at random, then they don’t help you, because you can’t tell which one’s leading in the right direction. They’ve got to be in a certain order: many short ones, fewer medium ones, and a few very long ones, in the right proportion. Then you can feel your way. First you get to the right country, then into the right city, and then into the right street.
+
+      Luckily, people are a bit like that. Most of the people you know live close by, some live in the next town, and a few are far away. And we know things about each other! If you’re looking for somebody in Boston who’s got something to do with money, then you don’t think of just anybody. You think of your cousin who studied in the east.
+
+      But it does mean: **you’ve got to know what somebody knows.** A short path’s no use to anybody if the person in the middle hasn’t got any idea that he’s in the middle. The man with the cement had no idea whom he’d be telling when he was telling Femi.
+  - title: "An address that isn’t one"
+    body: |
+      Ese wants to try that out straight away. She’s thinking of a folder of her own, in her head, with a name on it that she’s picked at random from a newspaper: a woman who grows mushrooms, in Jos, in the north, six or seven hundred kilometres away.
+
+      Who’d she send it to?
+
+      First, she thinks of Uncle Sunny, because he knows everybody. But then she imagines what he’d do with it. He’d say, “Mushrooms? Ha!”, and he’d put it under the counter.
+
+      Then she thinks of Alhaji Rauf. He’s got a brother in Kano. That’s in the north. But Kano isn’t Jos, and his brother sells cloth.
+
+      And then it strikes her. *The bucket man.* He grew up there! He never talks about it. She only knows it because he once told her mother that it was too hot for him here. He’s got four lines on her map. Nobody’d have called him well connected.
+
+      But on this one day, for this one folder, he’s the most important person in the whole market.
+
+      Can you see what’s happened there? “Well connected” isn’t something that you simply *are*. It always depends on where you want to go. Every quiet person’s the shortest path to somewhere. To a village, to a trade, to a church or to an illness that his sister had.
+
+      It’s only that nobody knows which one it is, because nobody’s asked him. And he won’t mention it himself. Why should he? He doesn’t know that you’re looking for mushrooms.
+  - title: "The party trick and the plague"
+    body: |
+      Before we go on, I’d like to point out that the same drawing’s got a dark side. We’ll need it next week.
+
+      If you can get anywhere in six steps, then *anything* can get anywhere in six steps.
+
+      When people still went everywhere on foot or by donkey, an illness moved like a wave in a pond: from one village to the next, and then to the one after that. You could watch it coming. The Black Death took years to get across Europe in the fourteenth century. Most people only ever met those who lived close by, so there were hardly any pieces of string going right across.
+
+      Today, there’s an aeroplane. That’s a piece of string with three hundred people on it. Somebody coughs on a Tuesday in one part of the world, and on Wednesday, somebody’s coughing in another, and there’s been no wave in between.
+
+      Or think of a rumour. Or of a bank that gets into difficulties. Or of a stupid joke.
+
+      It’s the same few shortcuts every time. They bring you the cousin’s wedding photos, the vaccine and the job. And they bring the germ, the lie and the panic. *You can’t order just one of the two.* A line doesn’t ask what’s running along it.
+
+      That’s why, over the next few weeks, we’ll be having to ask two questions all the time. How do you get something to spread? And how do you get something to stop?
+  - title: "It only works in one direction"
+    body: |
+      Ese’s sitting in front of the cement man’s container, and she’s noticed something else.
+
+      It had been easy to go *backwards*. At every door, she could ask, “Who told you that?”, and there’d be one name. It took half a day.
+
+      And now imagine it the other way round. You’re Madam Bakare. You say to one person, “Ask around a bit.” Where does it go? Here, there and everywhere. To thirty people, to two hundred. You can’t see it. And above all, you can’t see *where it isn’t going.*
+
+      And imagine that you’re Tola, behind the bend, and you’re nineteen. You can mend anything with a wire in it. Forty metres from the edge of the market, there’s somebody who’s looking for exactly that. How many steps are there between the two of you?
+
+      Ese draws it. From Madam Bakare to her own crate, it’s six. And since Tuesday, there’s a crooked red line from the crate to stall 63.
+
+      “Seven”, she says.
+
+      On Monday evening, before the party, it had been something else. On Monday, it was *infinite*. There hadn’t been a path at all.
+
+      And Tola would never have known. That’s the thing. She wouldn’t have been turned down. She wouldn’t have been disappointed. Nobody’d have decided against her. In two years’ time, she’d have got on a bus, and she’d have looked up at the roof and thought, “I’d have liked to do something like that.”
+
+      **Most of the chances that miss you don’t hurt. You never get to hear about them.**
+  - title: "What gets lost on the way"
+    body: |
+      There’s another reason why short paths aren’t everything. At every step, something drops off.
+
+      Let’s follow the sentence. What had Madam Bakare really said? The cement man remembers it well. “I’m looking for twelve young people for training. They needn’t know anything yet, they’ve only got to be careful with their hands. Girls are welcome too.”
+
+      And what got to Femi, in the lorry? “They’re looking for twelve lads for the roof.”
+
+      And to the one with the twins? “They need people on the building site.”
+
+      To the cousin’s wife: “There’s work at the bus station, and it’s well paid.”
+
+      To Uncle Sunny: “They’re looking for young people. Solar. Eighteen months. *Paid.*”
+
+      (The eighteen months had come back in again, nobody knows from where.)
+
+      You see, the news had arrived. But the girls had fallen off somewhere between the container and the lorry. Nobody did it on purpose. Femi had just told it in the way he pictured it. And when he pictures a roof, then there are lads standing on it.
+
+      That’s how it always is. Everybody passes on what’s important *to him*, and he leaves out what he takes for granted. After six steps, there isn’t much left that could do any harm to anybody’s picture of the world. We’ll spend a whole lesson on that next week.
+
+      For now, it’s enough to notice: **with every step, a piece of news gets shorter, rounder and more like what people thought anyway.**
+  - title: "Six steps to everybody, and then?"
+    body: |
+      People like to tell each other that as a comfort. “You’re only six handshakes away from everybody!” It’s on posters, and it’s in speeches at graduation ceremonies.
+
+      And it’s true. But so is this: *everybody else is as well.* You’re six steps away from the minister, and so are eight billion others. It doesn’t give you an advantage. It’s a bit like saying that you’re only one phone call away from every restaurant in the city. Somebody’s still got to pick up. And you’ve still got to have a reason why it should be you, of all people.
+
+      Mathematicians make a game of it. There was a Hungarian called Paul Erdős, the one with the giant heap. He travelled round the world with two bags, he lived with friends, and he wrote papers with more than five hundred people. Whoever wrote one with him has got the “Erdős number” one. Whoever wrote one with *those* people has got a two. And they’re proud of it! Film fans play the same thing with the actor Kevin Bacon.
+
+      It’s fun. But nobody’s ever got a job because he had a Bacon number of two.
+
+      So what does count? It’s how *many* different paths there are from you to somewhere. It’s whether the people on it know you well enough to say a good word about you. And it’s whether anybody thinks of you at the right moment.
+
+      **How many steps it is tells you what’s possible. It doesn’t tell you what’s going to happen.**
+  - title: "How to send a folder so that it arrives"
+    body: |
+      Let’s assume that you’ve got one of those folders in your hand yourself. You need something from somebody whom you don’t know: some information, a place, a doctor who really knows about your mother’s illness. You know by now that there’s a path. How do you find it?
+
+      Here’s what you can take from those sixty thousand e-mails.
+
+      **Say exactly what you’re looking for.** “If you hear of anything, think of me” is a folder without an address. Nobody can send it on. “I’m looking for somebody who’s had this operation in Ibadan in the last two years” is something that a person can work with. He’ll run through his people in his head, and one of them will light up.
+
+      **Don’t only ask those who are closest to you.** They love you, and they know the same people. Ask the one from your last job. Ask the neighbour who’s always travelling.
+
+      **Ask about the next step and not about the target.** Hardly anybody knows a professor. But a lot of people know somebody who works at a university. “Who do you know who’d be closer to it than you are?” That’s the sentence from the folder, and it’s still the best one.
+
+      **Make it easy to pass on.** Three sentences that you can copy and send. Every step’s a place where it can break off, and it mostly breaks off because somebody thinks, “I’ll do it properly later.”
+
+      **And if somebody asks you for something like that, then do it straight away.** It’s two minutes of work. *You might be the third of six.*
+  - title: "What we’ve got so far"
+    body: |
+      Between most people, there are only a few steps. Milgram’s letters needed about six, on Facebook it’s a bit less than five, and the e-mails needed five to seven.
+
+      But most of Milgram’s letters never arrived. That’s part of the story, and it gets left out.
+
+      People live in tight knots, *and* they’re only a few steps apart. The two go together because there are a few shortcuts that go right across. It doesn’t take many of them.
+
+      The thin ties hold it all together. If you cut those, it falls apart.
+
+      Short doesn’t mean found. You’ve got to know who’s got which corner, and somebody’s got to pass it on. With every step, something gets lost.
+
+      And from six steps away, nobody notices whom the news didn’t reach.
+    table:
+      columns: ["You’ll often hear", "More accurately"]
+      rows:
+        - ["“Everybody’s connected to everybody by six people”", "Most are, by a few. Some aren’t connected at all"]
+        - ["“Milgram proved it”", "He showed 64 chains out of 296"]
+        - ["“You only need to know one well-connected person”", "Most of the chains that arrived didn’t need one"]
+    after: |
+      *How do chances reach some people and miss others?* Here’s today’s piece: **they nearly always come through a chain of people, and nobody in it can see the whole chain.** Whether it gets to you depends on lots of small moments in which somebody thinks of somebody else, or doesn’t.
+  - title: "Something for the road"
+    body: |
+      “There’s something else”, says the man in the container, when they’re already on their way out. He’s searching through a pile of paper. “She’s got a list. She writes down the names that people give her.” He pulls out a sheet. “You’ve got to do it *through* somebody, though. She wants to have a name. Somebody she knows, who can say, ‘I know him, he’s all right.’ She had trouble with that once.”
+
+      Ibrahim’s reading it, every line of it. “It’s open until Friday the eighteenth of January”, he says. “At noon. After that, she’ll choose.”
+
+      “That’s two weeks”, says Ese.
+
+      “There are already about forty names on it”, says the man with the cement. “For twelve places. You’d better hurry up.”
+
+      They walk back along the fence. Ese isn’t saying anything. In her head, she’s already seeing it: how she goes behind the bend, how she bends down to get under the shutter and says, “You won’t believe this.”
+
+      “She’ll be so pleased”, she says.
+
+      Ibrahim’s counting something on his fingers. He’s got as far as seven, and then he stops.
+
+      “‘Somebody she knows’”, he says slowly. “Ese, *who does Tola know?*”
+plain:
+  - "Most people are only a few steps apart, even in very big networks."
+  - "That works because a few shortcuts go right across between the tight knots."
+  - "Most of Milgram’s letters never arrived. Anybody who leaves that out is telling a fairy tale."
+  - "There may be a short path without anybody being able to find it. You have to know who knows what."
+  - "With every step, news gets shorter and more like what people expected anyway."
+terms:
+  - { term: "Small world", meaning: "A network with tight knots, and nevertheless with short paths, because of a few ties that go right across." }
+  - { term: "Six degrees", meaning: "The idea that any two people are about six steps apart. A rough number, and not a law." }
+  - { term: "Shortcut", meaning: "A tie between two knots that would otherwise be far apart." }
+  - { term: "Attrition", meaning: "That chains or participants get lost on the way, which can make the rest look better than the whole." }
+questions:
+  - { q: "How many of the 296 folders got to the man in Boston?", a: "64. The rest got stuck somewhere on the way." }
+  - { q: "How can people live in tight knots and still be only a few steps apart?", a: "A few ties go right across. It takes very few of them to shorten all the paths." }
+  - { q: "What did the e-mail chains that arrived have in common?", a: "They went more through acquaintances and colleagues than through close friends, and they didn’t need any superstars." }
+  - { q: "What had got lost between Madam Bakare and Femi?", a: "That girls were welcome too. He told it in the way he pictured it." }
+recall:
+  - { prompt: "What’s the most useful sentence if you’re looking for something far away?", answer: "Who do you know who’d be closer to it than you are?" }
+  - { prompt: "Why don’t most missed chances hurt?", answer: "Because you never find out that they were there." }

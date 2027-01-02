@@ -2,7 +2,7 @@
 
 A personal university that runs in the browser. It gives you one lesson a day, written as full notes: about 25 minutes of reading in plain language, with drawings, examples and sources. There's nothing to write or hand in.
 
-**Ready now:** the whole first group, Thinking, and the first four courses of the second group, People and money. That's nine courses of three weeks each, 189 lessons and about 75 hours of reading:
+**Ready now:** the first two groups, Thinking, and People and money. That's ten courses of three weeks each, 210 lessons and about 84 hours of reading:
 
 - Metacognition
 - Cognitive science
@@ -13,8 +13,9 @@ A personal university that runs in the browser. It gives you one lesson a day, w
 - Evolutionary psychology
 - Social psychology
 - Game theory
+- Network science
 
-The other 11 subjects are planned, and marked “Coming later” in the site.
+The other 10 subjects are planned, and marked “Coming later” in the site.
 
 ## Run it
 

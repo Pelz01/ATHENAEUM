@@ -1,0 +1,328 @@
+id: ns-lies
+week: 2
+day: 5
+title: "The fee that nobody had asked for"
+question: "Why does the wrong thing get round faster than the right one?"
+why: "Somebody’s sending round a message with a small sun on it, and it’s asking girls for 5,000. And at the same time, something ugly’s being said about Tola. One of them’s a lie, and the other one isn’t, and that’s the more difficult one. Today’s about false news: why it runs so well, why hearing something five times proves nothing, whether we really live in bubbles, and what you can do in the two seconds before you pass something on."
+minutes: 24
+sources: [vosoughi-2018, wood-porter-2019, enke-zimmermann-2019, lorenz-2011, wisdom-crowd-w, bakshy-2015, nyhan-2023, guess-2023, echo-chamber-w, mosleh-2021, chinese-whispers-w, human-network-book]
+parts:
+  - title: "Seven have got it, and three have paid"
+    body: |
+      On Saturday morning, they’re sitting at the edge of the drain, and nobody’s laughing.
+
+      Kemi had got the message from a number that she didn’t know. She’d sent it to the eight others. Within ten minutes. Not because she’s stupid. *Because she wanted to be nice.* She didn’t want anybody to lose her place just because she hadn’t heard about it.
+
+      Two of the eight had asked their fathers for the money straight away. And Kemi had taken 5,000 out of the tin in which she keeps her change, and she’d sent it off.
+
+      “It was from *you*”, says the fish woman’s niece. She isn’t angry, she’s only trying to understand it. “If it had come from a stranger, I’d have thought about it. But it came from you.”
+
+      Kemi’s looking at her shoes.
+
+      Ese’s been to the fence. It took four minutes. “There isn’t any fee”, the man with the cement had said. “There’s never been one. I’ve had eleven people here since seven o’clock.” He’d looked quite grey.
+
+      So somebody’s got hold of numbers. Perhaps it was somebody who’d stood at the fence and read the list. Perhaps he’d asked somebody who’d been nice. Nobody knows.
+
+      “Three times 5,000”, says Ibrahim. “And that’s only from us. If he’s written to all ninety-seven…” He stops doing the sum. It’s the first time that anybody’s ever seen him do that.
+  - title: "Two sorts of false"
+    body: |
+      Before they can do anything about it, the fish woman comes along, and she’s got something else.
+
+      “I don’t want to say anything”, she begins, and that’s never a good sign. “But they’re saying that the girl at the back takes out the good parts, and that she puts bad ones in.”
+
+      “*Tola?*”, says Ese.
+
+      “I’m only telling you what they’re saying.”
+
+      So there are two false things on the same morning. They look alike, and it’s worth holding them apart.
+
+      The first one’s a **lie**. Somebody sat down, drew a small sun and thought it up. He knows that it isn’t true. He wants your money.
+
+      The second one isn’t a lie at all. Ibrahim follows it back, and it takes him an hour and a half. It had begun with a man whose fan she’d mended. At home, he’d told his wife, and quite correctly, “She took the old capacitor out and put another one in.” His wife had asked, “Was the old one still good?” He’d said, “I don’t know.” And by the third kitchen, the “I don’t know” had gone.
+
+      Nobody’d meant any harm. *And if nobody’s sitting there who means harm, then there’s nobody you could catch.*
+    table:
+      columns: ["The fee", "The thing about the parts"]
+      rows:
+        - ["Somebody made it up", "It grew by itself"]
+        - ["He knows that it’s wrong", "Everybody believes it’s right"]
+        - ["He’s after something", "Nobody’s after anything"]
+        - ["You’ve got to stop the source", "There isn’t a source"]
+    after: |
+      Most of what’s false in the world belongs in the right-hand column. We’re always looking for the man with the small sun. And meanwhile, we’re passing on the thing with the parts.
+  - title: "A hundred and twenty-six thousand stories"
+    body: |
+      Is it really true that false things run faster? Or does it only feel like that?
+
+      Three researchers in Boston, Soroush Vosoughi, Deb Roy and Sinan Aral, measured it. They took all the stories on Twitter between 2006 and 2017 that had been checked by people whose job it is to check things. That came to around 126,000. About three million people had passed them on, more than four and a half million times. And for each one, they looked at how far it had got, how fast and to how many.
+
+      The false ones won. In everything. They got **farther, faster, deeper and more broadly** than the true ones. It was strongest for politics, but it was the same for science, for disasters and for money.
+
+      And now you’ll say, “Well, that was robots.” The three of them had thought so, too. So they took out all the accounts that were probably being run by a computer, and they counted again. *It didn’t change anything.* Robots passed on true things and false ones about equally. The difference was us.
+
+      Why? They had a guess, and it’s a good one. The false stories were **newer**. There was more in them that people hadn’t seen before. And in the answers, there was more surprise, and there was more fear and disgust.
+
+      It’s the same as with Japan, only bigger. Something true has got to fit in with everything else that’s true. It’s tied to the ground. Something false can be as good as you like.
+
+      One thing to be careful about: those were only stories that somebody’d thought worth checking. Most of what people write is about their lunch. So stamp: **holds** for disputed stories on that one platform. For everything else, it’s **probable**.
+  - title: "Five times the same one"
+    body: |
+      And now for the trick that gets nearly everybody, including those who think that they’re far too clever for it.
+
+      Mama Ese’s worried. “I’ve now heard it from *five* people”, she says. “About the parts. Five! It can’t be that they’re all wrong.”
+
+      Ibrahim does what he always does. He asks each of the five, “And who did *you* hear it from?”
+
+      The tailor: from the fish woman. The sandal woman: from the fish woman. Auntie Bisi: from the sandal woman. The broom man: from Auntie Bisi. And the man with the ice: from the tailor.
+
+      He draws it. It’s a little tree, and there’s a single root.
+
+      “You haven’t got five”, he says to Mama Ese. “*You’ve got one, and it’s wearing five hats.*”
+
+      Two economists, Benjamin Enke and Florian Zimmermann, tested in the laboratory how well people can do that. They gave them numbers from several sources, and the people had to work out from them what was probably true. Sometimes, the sources were separate from each other. And sometimes, one source had copied from another, *and they were told so quite openly.* All they’d have had to do was not to count it twice.
+
+      Many of them counted it twice anyway.
+
+      It wasn’t because they couldn’t do the sums. In a simpler version, they managed. It’s just that you don’t notice it as soon as there’s a bit more going on. Five voices feel like five voices.
+
+      So if something’s being said “everywhere”, then there are two possibilities. Either a lot of people have seen it for themselves. Or one’s seen it, and a lot of people have got ears. **From the outside, they sound exactly the same.**
+  - title: "The ox at the fair"
+    body: |
+      That’s a real pity, because several voices can be something wonderful.
+
+      In 1906, there was a country fair in Plymouth, in England. There was an ox there, and you could guess how much it would weigh once it had been slaughtered and dressed. About 800 people had a go at it. There were butchers among them and farmers, and there were people who’d only come for the beer.
+
+      Francis Galton, a scientist who didn’t think very much of ordinary people, got hold of the slips of paper afterwards. He probably wanted to show how silly they all were. And then he looked for the one in the middle. It was 1,207 pounds. The ox had weighed 1,198.
+
+      They were out by less than one per cent! *Hardly any of them had known it. All of them together knew it.*
+
+      Why does that work? It’s because everybody gets it wrong in his own way. One’s too high, and the next one’s too low, and the mistakes cancel each other out. What’s left over is what they all had a little bit right.
+
+      But there’s a condition in there, and it’s easy to read past it. **They mustn’t have copied from each other.** If the first one shouts out loudly, “Two thousand!”, then the next ones don’t look at the ox any more. They look at him. Then their mistakes are all on the same side, and nothing cancels out.
+
+      Jan Lorenz and his colleagues showed that in 2011. People had to guess things like how long a border was. If they were allowed to see what the others had guessed, then their answers moved closer together. The crowd didn’t get any better. But it got *surer of itself*.
+
+      So that’s what’s treacherous about it. The more people talk to each other, the less their agreement’s worth, and the better it feels.
+  - title: "Do we live in bubbles?"
+    body: |
+      You’ll have heard of it. Everybody lives in a *bubble* now, they say. The computer only shows you what you like to hear, and so people are getting madder and madder.
+
+      It sounds so right that it’s nearly impudent to ask. So let’s ask. What do people know about it?
+
+      *Is it true that we mostly see people who think like us?* Yes. When researchers looked at everybody in America who was using Facebook in 2020, more than half of what people got to see came from people or pages of their own sort. But very little of it was about politics at all. It was mostly babies and birthdays.
+
+      *Is it the computer’s fault?* Only partly. In 2015, Eytan Bakshy and his colleagues looked at how much from “the other side” still got through to people. The sorting by the computer took a bit away. But what people chose to click on themselves took away more. (Those researchers were working at Facebook, and it’s fair to know that.) And you know the biggest sieve of all already, and it’s a lot older than the computer. *It’s whom you’re friends with.*
+
+      *And does it make people angrier?* That’s been tested, with a lottery. In 2020, before the election, 23,000 people had a third of the like-minded stuff taken out of their feed for some months. They saw more from others, and fewer rude words. And then they were asked about eight different things: how they saw the other side, how extreme they were, and what they believed. **Nothing had moved.** In another trial, people just got everything in the order in which it was written, without any clever sorting. It didn’t change their opinions either.
+
+      So stamp. “We mostly hear people like us”: **holds.** “The computer’s making us all mad”: **open**, and shakier than people say. Three months are perhaps too short, and it was only one country.
+  - title: "What the bubble story leaves out"
+    body: |
+      I think that there’s something comfortable about the bubble, and that’s why people like it so much. It’s *the others* who are sitting in one.
+
+      But if you look at what we’ve got by now, then it isn’t about a wall that somebody’s built around you. It’s rather three quite ordinary things, and you’ve met all of them without any computer.
+
+      Like goes to like, and so you mostly hear from people who see the world from the same bench.
+
+      Five hats are on one head, and so it sounds like five people.
+
+      And what’s surprising runs faster than what’s true.
+
+      You’d have those three in a village without any electricity. They had them in the Middle Ages. In those days, somebody’d poisoned the well, and everybody knew who it was. *Nobody’d needed an app for that.*
+
+      That doesn’t mean that the phone doesn’t matter. It makes everything faster and cheaper. Kemi sent it to eight people with her thumb. Twenty years ago, she’d have had to walk over to eight houses, and by the third one, somebody’s aunt would have said, “A fee? Who says so?”
+
+      There’s the real difference. It isn’t the wall. *It’s the walk.* On the way to the third house, there used to be somebody who asked.
+  - title: "Why Kemi, of all people?"
+    body: |
+      Let’s go back to her, because it isn’t nice to sit there and have everybody be so understanding.
+
+      How did it happen? There were three things, and each one’s a good quality.
+
+      *She was in a hurry.* It said “today”. Somebody who puts “today” on something is mostly trying to get you to do something before you’ve thought about it. Hurry’s the oldest tool that swindlers have got.
+
+      *She’d been hoping.* She’s nineteen, and for the first time in her life, something big had been within reach. If somebody tells you then that it might slip away, your hand moves faster than your head.
+
+      *And she was being kind.* It was good news, and she wanted to share it. And that’s just how it got through to the others. The swindler didn’t have to convince eight people. **He only had to convince one, and she lent him her good name.**
+
+      You’ll remember what we said on that: recommending somebody means lending him your name. Each time you pass something on, you’re doing that. You don’t notice it, because it’s only a thumb. But at the other end, it doesn’t say, “A stranger writes…” It says, “From Kemi.”
+
+      That’s why a message from a friend’s more dangerous than one from a stranger. It’s gone through a triangle. It’s already been let in.
+
+      And it’s why those who get caught aren’t the fools. Very often, they’re the helpful ones with a lot of friends.
+  - title: "Two seconds"
+    body: |
+      So what should she have done? She’d have needed to know all sorts of things! How a real letter looks, who sends out what, and how you look up a number.
+
+      No. She’d have needed *two seconds*.
+
+      There’s a handful of questions, and they’re so short that you can ask them while your thumb’s already in the air.
+
+      **“Who’s asking for something here?”** If somebody wants money, a password or a click from you, then he’s the one who’s got to prove something, and not you.
+
+      **“Why does it have to be today?”** Real offices are hardly ever in that much of a hurry. The notice had said the eighteenth.
+
+      **“Have I got this from five people, or from one?”** And if it’s from one: does *he* know it, or has he only heard it?
+
+      **“Would I bet 500 on it?”** That’s my favourite one. It’s astonishing how quickly you get honest when it costs something.
+
+      And if you can’t answer one of them, then there’s something that works nearly always. *Don’t go back through the door that it came in by.* Don’t write back to the number in the message. Go to the fence. Ring the number that you already had. Ask the man with the cement. It had taken Ese four minutes.
+
+      You needn’t be suspicious of everything. That’d be a dreadful life, and besides, it’s wrong. Most of what people tell you is true. You only need to be slow in one single case: **when it’s good to tell, and it’s urgent, and somebody’s asking for something.**
+  - title: "Should you repeat it?"
+    body: |
+      Ese wants to put up a warning straight away. She’s got the pen in her hand already. She writes: THERE IS NO FEE OF 5,000! DON’T PAY 5,000 TO ANYBODY!
+
+      Zainab looks at it with her head on one side.
+
+      “What’ll people remember from that?”, she asks.
+
+      Ese reads it once more. *Fee. 5,000. Pay.*
+
+      It’s the Japan thing. If you say what’s wrong in large letters, then you’re saying it once again. People who only look at it in passing will take half of it with them, and it may be the wrong half.
+
+      Does that mean that you mustn’t mention it at all? No. That was what people used to believe for a while, that putting something right only makes it worse. When it was tested more thoroughly, it mostly didn’t. Putting it right does help. But it helps best if you do it in a particular order.
+
+      *First, what’s true.* Large. *Then, quite briefly, what’s going round, and that it’s wrong.* Then why somebody’s saying it. And then once more, what’s true.
+
+      So in the end, it says on the notice:
+
+      *THE TRAINING COSTS NOTHING. NOT TODAY, AND NOT LATER.*
+      *If somebody asks you for money for it, he’s a thief.*
+      *Nothing’s being sent by phone. Everything’s done at the fence.*
+
+      “And how does it get to the ones from the two streets?”, asks Ibrahim. “They don’t ever come by here.”
+
+      The bucket man puts down his buckets. “I’ve got a nephew behind the depot”, he says.
+  - title: "The bit that stays behind"
+    body: |
+      Even when a correction works, something stays behind. You know it from yourself. You’ve heard that the thing about your neighbour wasn’t true. You believe it, too. And still, when you see him at the gate, there’s a little hook in your head.
+
+      That isn’t malice. Somebody’s taken a brick out of your picture, and there’s a hole now, and you don’t like holes. So it helps if you put something *in* there. It isn’t enough to say, “He didn’t steal the bicycle.” Say, “His brother had borrowed it.” Then the story’s whole again, and the hook hasn’t got anything left to hold on to.
+  - title: "Tola and the parts"
+    body: |
+      And what about the other thing? There, it’s no use putting up a notice. What’s it supposed to say? TOLA ISN’T STEALING?
+
+      Just imagine reading that. You’d never thought about it until then. *And now you’re wondering.*
+
+      Ese would like to go round to all sixty-three stalls and explain it to them. She’d have explained it very well. With a capacitor in her hand.
+
+      But it’s Mama Tola who’s got the idea, the woman with the baskets, who hardly ever says anything. She brings out a small basket, woven very finely, with a handle. She puts it on Tola’s table.
+
+      “Put it in there”, she says.
+
+      “What?”
+
+      “The old ones. Whatever you take out. And when they come to fetch it, then you give it to them to take home.”
+
+      Tola looks at the basket. And then she begins to laugh, for the first time that day.
+
+      It’s so simple! Nobody has to *believe* her any longer. Anybody who fetches his fan gets a little screw of paper with it, and in it, there’s the old part, black and burnt. He can look at it. He can show it to his wife.
+
+      And do you know what happens? *That’s* what gets told. “She even gave me the broken one back! Look!” By the evening, three people have put theirs on the counter, next to the till.
+
+      You can’t fight a rumour with “It isn’t true.” You can take away what it lives on. It was living on people not being able to see something. **Don’t say that you’re honest. Arrange things so that people can check.**
+  - title: "The one who says “stop”"
+    body: |
+      Out of the nine who’d got Kemi’s message, by the way, there were six who hadn’t paid. Why not?
+
+      Ibrahim asks them, of course. Three of them hadn’t got the money. Two had thought, “I’ll do it tomorrow.”
+
+      And one of them, the quiet one from the plastic bowls, had thought that something was wrong with it. “On the notice, it said *paid*”, she says. “It said that *they* pay *us*.”
+
+      “And why didn’t you say anything?”, asks Ese.
+
+      She goes red. “You were all so sure.”
+
+      That hurts, because it happens everywhere. Somebody’s noticed something. He’s sitting right there in the group. And he thinks that he must’ve missed something, since nobody else is saying anything. The others think that it’s fine, *because nobody’s saying anything*.
+
+      If she’d written one line, “Isn’t it supposed to be free?”, then it’d have been over after ten minutes.
+
+      It’s a small thing, but it may be the most useful one of the day. If you get something and you’ve got a funny feeling about it, then you don’t need to have any proof. You needn’t say, “That’s a lie!” You can simply ask a question, out loud, in the same place where the thing was said. *“Does anybody know where that’s from?”*
+
+      It doesn’t accuse anybody. And all those who’d been having a funny feeling as well can breathe out. You’ll remember the missing rung from Thursday. **Sometimes, it takes only one person who asks, and the whole ladder stays where it is.**
+  - title: "How you get somebody out again"
+    body: |
+      One more thing that’s difficult, and you’ll probably need it in your own family one day.
+
+      Somebody who’s close to you believes something that’s wrong. It’s really wrong, and perhaps it’s dangerous. An uncle doesn’t want to take his tablets any more because of a video. What do you do?
+
+      What we all do first is explain it to him. Loudly. With links. In front of everybody. And he digs himself in, as you’d do, too.
+
+      With everything that you know by now, you could ask something else. *Who’s he tied to?* A belief’s hardly ever alone in a head. It’s hanging on people. Perhaps he’s got a group in which he’s respected, in which they ask him things, and in which they’re glad when he writes. And then you come along and say, “That’s all rubbish.” What he hears is, “Give up your friends.” And what’ve you got to offer him instead? A cousin with a tone of voice.
+
+      So it mostly doesn’t go by way of the better argument. It goes by way of the better *line*. Ring him about something else. Ask him for help with something that he’s good at. Ask how he’s been sleeping. And then, at some point, when it’s just the two of you, say, “I’m a bit worried about the tablets. What would it take for you to ask Dr Bello about it once more?”
+
+      Perhaps it won’t work. It often doesn’t. But if he wants to come back one day, then he’ll need a door to come in by. It’d be a good thing if it were still open, **and if nobody were standing behind it saying, “I told you so.”**
+  - title: "And what about me?"
+    body: |
+      It’d be too easy if this were only about the others.
+
+      Ibrahim’s been making a list for years of things that he used to believe and that turned out to be wrong. He’s shown it to Ese once. There are forty-one of them. At the top, it says, *Carrots help you to see in the dark.* Further down, there’s something about a politician, and there, he’d told quite a lot of people before he noticed.
+
+      “And did you tell them all afterwards?”, she’d asked.
+
+      He’d looked at the list for a long time. “About half”, he’d said.
+
+      It’s the hardest bit of the whole lesson. When you hear something interesting, you tell ten people. When it turns out to be wrong, you tell... well, who? It’s embarrassing. It isn’t a story. So the false thing’s out there with ten legs, and the truth’s sitting at home with you.
+
+      You could make one rule out of it, a small one. **Send the correction to the same people that you sent the mistake to.** In the same place, in two sentences. “What I said on Tuesday about the clinic was wrong. It’s open.” It costs you a red face for a minute.
+
+      And it gets you something that you can’t get in any other way. If people know that you come back when you were wrong, then they’ll believe you when you *don’t* come back.
+
+      Kemi did that, at half past ten, with shaking fingers. *It was wrong, and it was my mistake. There isn’t any fee. Please don’t pay. I’m sorry.* It took her longer than anything else that she’s written this year.
+
+      The fish woman’s niece had written back first. It was a heart.
+  - title: "What we’ve got so far"
+    body: |
+      There are two sorts of false news. Some are made up on purpose, and most of them grow by themselves.
+
+      On Twitter, checked false stories got farther and faster than true ones, and it wasn’t down to robots. They’re newer, and they can be as good as they like.
+
+      Five people who’ve got it from the same source are one source. Most people don’t notice that, even if you tell them.
+
+      Many people together can be very clever, as long as they guess separately. If they copy from each other, then they only get surer.
+
+      We do mostly hear from people like us. But that the sorting by computers is what’s making people angry hasn’t been shown. In the experiments, hardly anything moved.
+
+      What helps are two seconds, a way round by another door, putting what’s true first, and letting people check.
+
+      *How do chances reach some people and miss others?* Here’s today’s piece, and it’s a bitter one. **Lies are especially good at finding those for whom a chance is rare.** Somebody who’s got ten offers laughs about a fee of 5,000. Somebody who’s got his first one pays. So it isn’t enough to bring people a chance. You’ve also got to stay there and help them to tell the real one from the false.
+  - title: "Something for the road"
+    body: |
+      They’ve got the number. Zainab’s rung it eleven times, and it’s switched off. The police at the corner have written it down, on the back of something.
+
+      In the afternoon, a sum of money gets collected without anybody having asked for it. Mama Risi goes round with an empty pepper tin. By five o’clock, there’s 15,000 in it, mostly in small notes. Kemi cries. Then the other two do as well.
+
+      “So it’s all right again”, says Ese. She’s very tired.
+
+      But Ibrahim’s looking past her, up the alley. At Folake’s stall, where there are usually two people looking at buttons and one who’s reading, there are nine people standing. They aren’t looking at buttons.
+
+      Folake doesn’t only sell buttons, you see. She also looks after people’s savings. It’s called *ajo*. Forty stalls bring her something every day, and she writes it down in a blue book, and at the end of the month, they get it back in one go. She’s been doing that for sixteen years, and not one naira’s ever been missing.
+
+      “Two fathers came yesterday evening”, she says when Ese gets there. She’s talking quietly. “They wanted their money out. In the middle of the month! For that fee.” She swallows. “I gave it to them, of course. But somebody saw them. And now people are asking why everybody’s fetching their money.”
+
+      “But it isn’t everybody”, says Ese. “It was two.”
+
+      Folake looks at the queue.
+
+      There are eleven of them now.
+plain:
+  - "Most false news isn’t made up by anybody. It grows while it’s being passed on."
+  - "False stories are often newer and more surprising than true ones, and so they run faster."
+  - "Five people with the same source are one source, and not five."
+  - "A crowd’s clever if everybody guesses for himself. If they copy from each other, they only get surer."
+  - "Don’t say that you’re honest. Arrange things so that people can check."
+terms:
+  - { term: "Disinformation", meaning: "Something false that somebody spreads on purpose." }
+  - { term: "Misinformation", meaning: "Something false that people pass on because they think that it’s true." }
+  - { term: "Correlation neglect", meaning: "Counting several voices separately although they’ve all got it from the same source." }
+  - { term: "Echo chamber", meaning: "A circle in which you nearly only hear what the circle already thinks." }
+questions:
+  - { q: "Why did false stories run faster on Twitter, although the robots had been taken out of the sums?", a: "People passed them on more often, probably because they were newer and more surprising." }
+  - { q: "What was wrong with Mama Ese’s five people?", a: "They’d all got it from the fish woman in the end. It was one source with five hats on." }
+  - { q: "When’s a crowd clever, and when isn’t it?", a: "It’s clever when everybody guesses separately. If they can see each other’s guesses, they move closer together without getting any better." }
+  - { q: "What happened when people had less like-minded stuff in their feeds?", a: "They saw more from others, but their opinions hardly moved." }
+recall:
+  - { prompt: "What do you do first if a message is urgent and it’s asking you for money?", answer: "Check through another door, such as a number that I had already." }
+  - { prompt: "You told ten people something that was wrong. What now?", answer: "Tell the same ten people that it was wrong." }

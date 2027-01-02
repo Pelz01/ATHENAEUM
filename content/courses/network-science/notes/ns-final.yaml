@@ -1,0 +1,367 @@
+id: ns-final
+week: 3
+day: 7
+title: "Twelve numbers"
+question: "How do chances reach some people and miss others?"
+why: "It’s Monday, the twenty-first of January, and at eight o’clock, Madam Bakare’s going to read out twelve numbers. Ninety-four people are standing in the mud. Today, you’ll get the whole answer to the question with which we started three weeks ago, in one piece. We’ll go along the row of doors once more, we’ll look at what’s become of everybody, and at the end, a lamp’s going to be lit. And there’s something in it for you, too: a small plan for your own sixty-three."
+minutes: 24
+sources: [human-network-book, granovetter-1973, rajkumar-2022, feld-1991, mcpherson-2001, chetty-2022a, chetty-2022b, centola-macy-2007, beaman-2018, abebe-2021, townsend-1994, burt-2004, banerjee-2019, abel-2020, pluralistic-ignorance, banerjee-changes, network-science-w, merton-1968]
+parts:
+  - title: "Five to eight"
+    body: |
+      Nobody’s slept properly. You can tell by the shirts.
+
+      Ninety-four people are standing in front of the fence. It rained in the night, and there’s a puddle right in front of the gate, and everybody’s standing round it as politely as if it’d got a number as well. Behind them are the mothers. Behind the mothers, there’s half the market. Mama Risi’s brought her stool. Junior’s sitting on the bucket man’s shoulders. He hasn’t got any spots left, only a few little marks.
+
+      Mrs Balogun’s ticked off another box this morning. There are eleven names. *There’ve been two cases, and both of them were sitting at home when it began.* There isn’t a third one. There might still be one. It’s only day thirteen.
+
+      Ibrahim’s looking at his watch. He’s got a new pencil. It’s got the name of a tree nursery on it.
+
+      Tola’s standing next to Hauwa, a bit to one side. She’s yawning. She yawns so hard that you can hear her jaw click.
+
+      “Aren’t you nervous?”, Ese asks her.
+
+      “I am”, says Tola. “But it’s *eight o’clock in the morning*.” She says it like somebody who’s talking about a foreign country.
+
+      And then the door of the container opens.
+  - title: "Twelve"
+    body: |
+      Madam Bakare doesn’t make a speech. She’s got her helmet on, and she’s got a small piece of paper in her hand.
+
+      “All the lamps were lit by somebody who could do something”, she says. “I had to leave out people whom I’d have liked to have. I want you to know that.” She clears her throat. “Seventeen.”
+
+      It’s a tall boy from the second of the two streets. He’s the one whose lamp went out when she shook it. “You came back on Saturday afternoon and did it again”, she says to him. “Nobody’d told you to.”
+
+      “Twenty-two. Twenty-nine. Thirty-three.” There’s a very small scream. It’s the girl with the battery.
+
+      “Forty. Forty-six. Fifty-eight.” It’s Shade’s lips that are moving, and there’s no sound coming out of them. *Fifty-eight. Patient. Finds her own mistakes.* Madam Bakare had written down “he” in the notes, because she’d only seen a back and a cap.
+
+      “Sixty-three”, says Madam Bakare, and now it’s Tola who’s making no sound at all. It was pure chance. Ibrahim swears to that to this day.
+
+      “Seventy-one.” That’s Hauwa. She’d been finished first, and she’d sat down next to number 70 to hold his wire.
+
+      “Seventy-seven. Eighty. Ninety.” That’s the small one from the bakery, with the bicycle spoke.
+
+      And then it’s over. That’s twelve numbers. It took less than a minute.
+
+      There are five girls among them. Last time, there’d been none at all. And nobody’d counted them while they were being chosen. *Nobody’d even known.*
+  - title: "Number thirteen"
+    body: |
+      Kemi’s standing there, and she’s still got her hand up to her ear, as if there might be something else coming.
+
+      There isn’t.
+
+      I’d like to stay with her for a moment, because most stories walk on at this point with the twelve. Kemi did everything right. She’d gone in although she was ashamed about the thing with the message. Her lamp had been on for an hour. She’d shaken it every five minutes.
+
+      “Was it because of…?”, she asks.
+
+      “No”, says Madam Bakare. She’s come over, right through the puddle. “You were thirteenth or fourteenth. Or eleventh. I’ve done it three times, and each time, it came out a bit differently.” She’s holding out a sheet of paper to her with a stamp on it. “I’m not saying that to cheer you up. I’m saying it because it’s true.”
+
+      On the sheet, it says: *Works cleanly. Checks her own work without being told to. Owns up to mistakes at once and warns the others.*
+
+      Kemi reads the last line twice. She knows what it means.
+
+      “How do you know about that?”
+
+      “Somebody told me”, says Madam Bakare. She’s looking somewhere else.
+
+      Eighty-two people are going home with a piece of paper like that. It isn’t a place. But it’s something that somebody can *read*. And on the following Thursday, somebody’ll ring from a firm that puts up radio masts, because the brother of the man with the cement works there. They’re looking for somebody who checks things twice.
+
+      They’d asked him for a name. He’d given them *four*.
+  - title: "The whole answer, in one piece"
+    body: |
+      And now we can answer the question. It’s been standing at the top for three weeks. **How do chances reach some people and miss others?**
+
+      They don’t fall from the sky. They don’t rain on everybody in the same way, either. *They’re passed on.* From one person to the next, along lines that were there beforehand, and that nobody’d drawn for that purpose.
+
+      And at each place where something’s passed on, something happens. It gets told to people who are a lot like the one who’s telling it. It gets told to those who’ve already got a lot of lines. It doesn’t get told to those of whom somebody thinks, “He’ll surely know that already.” It stops at a plank.
+
+      So nobody needs to be nasty for somebody to get nothing. You’ll remember the two streets. Every single person there had done something nice: he’d thought of a friend. And at the bottom, there were eighty-odd boys and nobody from behind the bend.
+
+      That’s the first half of the answer: **chances follow the lines, and the lines aren’t shared out fairly.**
+
+      And here’s the second half. Lines aren’t fate. They aren’t mountains. Somebody laid that plank there, and somebody nailed it down. It was two nails and a bit of wood.
+
+      It had taken two years before anybody did it, and then ten minutes.
+  - title: "The row of doors"
+    body: |
+      So let’s walk along it once more, from the front to the back. For a chance to get to somebody, it’s got to go through all of those doors. And at each one, there’s something that keeps some people out.
+    table:
+      columns: ["The door", "What keeps it shut", "What pushed it open here"]
+      rows:
+        - ["Hearing about it", "Your friends know what you know", "A notice, a bucket man, a loose acquaintance"]
+        - ["Believing that it’s real", "One voice isn’t enough", "Several people who don’t know each other"]
+        - ["Seeing somebody like yourself there", "“Nobody like me does that”", "Nine girls with lemonade at one table"]
+        - ["Being able to leave", "Debts, brothers, a cane that wants threading", "A basket, a mat and a boy with good eyes"]
+        - ["Being seen", "A name in place of a skill", "Ninety-four lamps"]
+        - ["Staying", "Being the only one", "Four others with whom you can laugh on the bus"]
+    after: |
+      If you look at the table like that, then you can see why it’s so hard. You’ve got to get through *six* doors. If half of the people at the edge get stuck at each of them, then out of sixty-four, there’ll be thirty-two left, then sixteen, eight, four, two. And at the end, there’s *one*.
+
+      And then everybody says about that one, “You see? It works, if you only want it.”
+
+      But it also means something else, and I find it very cheering. If you push only *one* of the six wide open, then it’s twice as many. You don’t have to be able to do all of them. You’ve only got to find the one that you’re standing next to.
+  - title: "Which one are you standing next to?"
+    body: |
+      Because everybody’s standing next to one. That’s what I’ve liked most about those three weeks. Nobody was a hero.
+
+      *Mama Risi* can’t read a fuse diagram. But she was old enough, and everybody knew her, and so she could stand in front of a queue and put her money in.
+
+      *The bucket man* hasn’t got any money. But he gets everywhere.
+
+      *The carpenter* hardly ever says anything. But he’d seen something, and he could say what.
+
+      *Alhaji Rauf* had a mat.
+
+      *Folake* had a blue book in which you could look up what was true.
+
+      *Mrs Balogun* had a sheet with boxes, and she dared to ring up eleven families.
+
+      *Mama Ese* knew what you mustn’t talk about. And once, at the right moment, she held up an old basket.
+
+      *Junior* had good eyes, and nothing else to do.
+
+      None of them could’ve done what the others did. If you’d put them all in a hall and asked them, “Who’d like to do something against inequality of opportunity?”, then they’d all have gone home.
+
+      So the question isn’t, “How can I change the world?” That one only makes you tired. It’s, **“Which door’s near me, and what have I got in my hand?”**
+  - title: "What to do with your own sixty-three"
+    body: |
+      I promised you something for yourself. It isn’t homework. It’s only five things that you could do sometime, whenever you feel like it, and each of them comes out of something that’s been tested in this course.
+
+      **Go round the bend once.** In every place where you are often, there’s somebody at the edge, whom everybody knows by sight, and whom nobody knows anything about. Ask him something. It doesn’t have to lead to anything.
+
+      **Ring up one dusty one.** Somebody whom you haven’t spoken to for two years, and with whom you got on well. Don’t want anything. Only ask.
+
+      **Pass something on to somebody who isn’t like you.** The next time you hear of something, a course, a job or a flat, don’t stop at the first three people who come to mind. Take the fourth one.
+
+      **Write down two lines about somebody.** What have you *seen* him do? Then give it to him.
+
+      **Say the sentence with January.** You know something that you think everybody knows. Say it out loud to somebody young.
+
+      If you only do one of them, then take the one that seemed the most embarrassing to you just now. That’s most likely the one where your door is.
+
+      And if you don’t do any of them? Then that’s all right, too. You’ll still see something the next time somebody says, “But *everybody* knew about that.” You won’t be able to help it.
+  - title: "What we said to ourselves at the beginning"
+    body: |
+      On New Year’s Day, there were three questions, one for each week. Let’s put the answers next to them.
+
+      *What does it look like?* It’s a net with thick knots and thin threads. A few have got a great many lines, and most have got not that many. Like’s sitting with like. Between two people anywhere, there are only a few steps, *and nobody can see them from where he’s standing*. Most people think that the others have got more friends than they do, and it’s true.
+
+      *How does it travel?* News runs along the thin threads. One contact’s enough for it. Habits need several people, and people like yourself. Illnesses look for the busy ones. Lies travel well because they’re newer than the truth. And fear’s got the nasty habit of making itself come true. To stop something, you don’t need to stop everything. You need to be standing at the right place, early on.
+
+      *Who gets the chances?* It’s whoever’s got somebody standing at another door. It’s whoever’s got a friend with a fuse box. It’s whoever can show what he can do, and whoever’s allowed to leave. And it’s very often simply the one *who’s already got something*.
+
+      If you’d like to have it even shorter, then it fits on a label on a fan. **It isn’t only what you can do, and it isn’t only whom you know. It’s who knows what you can do.**
+  - title: "The nine who didn’t come"
+    body: |
+      On Friday, nine people out of a hundred and three hadn’t turned up. Ese’s been carrying that around with her, and so on Monday afternoon, she does what nobody ever does. She goes and asks.
+
+      It takes her three hours. She only finds six of them.
+
+      One had found some work on the Thursday, and he’s happy. That’s how it ought to be.
+
+      One had got the day wrong.
+
+      One had been standing at the other gate, the one at the back, where the lorries go in. He’d waited there for an hour and a half. Nobody’d come. He’d thought that it had all been a trick after all.
+
+      One had a small brother who was ill.
+
+      One’s father had said, “And who’ll mind the shop?”
+
+      And the sixth one looked at her for a long time. Then he said, “I can’t read very well. It said *sign* on there. I didn’t want everybody to see that I take so long over my name.”
+
+      Ese’s sitting on the wall behind his house, and she’s got a lump in her throat. He can weld. He’s got a gate there that he made himself, with birds on it.
+
+      It doesn’t say any of that on any list. All it says is *9 absent*. And anybody who saw that number would think, “Well, they can’t have been very interested.”
+
+      She writes two more lines for Madam Bakare’s sheet of paper. *Say which gate. And a thumbprint will do.*
+
+      You could hardly have a cheaper improvement. It was lying two streets away for anybody to pick up. **The ones who didn’t come know more about the door than the ones who got through it.**
+  - title: "Twelve are still only twelve"
+    body: |
+      And now there’s an objection that you’ve perhaps been wanting to make for some time. It’s a good one.
+
+      “That’s all very well”, you could say. “But there were twelve places before, and now there are still twelve. You’ve only shared them out differently! For Tola to get in, somebody else had to stay out.”
+
+      That’s true. And it mustn’t be hushed up. There’s a boy from the first street who’d have got one of the places if everything had gone on as it always had. He’s done nothing wrong. He’s sitting at home now.
+
+      Two things can be said about that.
+
+      The first is that it isn’t *only* shared out differently. If you choose from a hundred instead of from thirty, and if you look at what they can do, then you’ll get better people up on that roof. Nobody gets a shock who needn’t have got one. The whole bus station has something from it. And those who’ve been chosen in that way go home to ninety different kitchens, and they leave the fuse box open there. That can make more out of it.
+
+      But the second is that it’s not enough. However fairly you share out twelve chairs among ninety-four people, eighty-two will be left standing. At some point, you don’t need a better net. *You need more chairs.*
+
+      Networks can’t do that by themselves. It takes schools, firms, money and laws, and that’s what other courses are for. A good net helps to make sure that there isn’t one chair left empty while somebody’s standing behind the bend.
+
+      Anybody who tells you that you only need to network properly and then everybody’ll get on has never counted the chairs.
+  - title: "Was it luck?"
+    body: |
+      On the way home, Ese asks herself something else.
+
+      What if it hadn’t been for the two of them coming round the corner at twenty past twelve on New Year’s Eve? If they’d gone to bed earlier? Then nobody’d have noticed anything. There wouldn’t have been any map or any notice. There’d be twelve boys from two streets up there, and they’d be doing it quite well. And nobody’d have known that anything was missing.
+
+      It makes her feel quite dizzy. It all hung on one sheet of paper, and on a hat.
+
+      Yes, it was luck. There’s always some luck in it. In the eight worlds with the songs, it was different ones that came out on top each time.
+
+      But look at what *kind* of luck it was. Two people happened to walk past. That happens every day, everywhere. And then somebody didn’t say, “Oh, how silly, we must have forgotten you.” She went along with them. She wanted to see where they lived.
+
+      The chance had come by itself. *The going along with them hadn’t.*
+
+      You can’t arrange for luck. But you can arrange things so that it finds something to hold on to: an open chair, a shared tap, a question, a bench. The more of those there are, the less it matters whether somebody goes to bed early on one particular evening.
+  - title: "The rule that’s stronger than good will"
+    body: |
+      There’s one more thing that I’ve got to tell you about that, and it isn’t a comfortable one.
+
+      If you do nothing, then it doesn’t stay as it is. It gets *worse*. By itself.
+
+      You’ll remember the rule with the bean cake queue: whoever’s got a lot gets more. Somebody with many lines hears about many things. So he gets further. So he gets to know even more people. Nobody’s planning that. It runs as water runs downhill.
+
+      That means that one afternoon with lemonade isn’t enough. Next year, there’ll be another twelve places. By then, everybody’ll have got used to things again. Those twelve will recommend their friends. They’ll be *good* friends! And the year after next, there’ll be another two streets. Only they’ll be different ones.
+
+      That’s why Madam Bakare’s hung up something over her desk. Ese’s seen it. It’s just a sheet of paper with a few lines in pencil.
+
+      *Notice at the gate, and at the water, and at the clinic.*
+      *Ask each one for two names. One who’s different.*
+      *Lamps. Numbers. No names.*
+      *Ask who didn’t come, and why.*
+      *Every year!*
+
+      The last line’s been underlined twice.
+
+      You need good will in order to push a door open once. **So that it stays open, you need a habit.** It can be a dull one. The dull ones last longest.
+  - title: "What’s become of everybody"
+    body: |
+      Before it gets dark, let’s go through the market once more.
+
+      Uncle Sunny’s sign’s still hanging there. In the first three days, he sent nine people to stall 63. He’s proud of each one, as if he’d mended them himself.
+
+      Mr Lateef came by on Saturday with the van. He’d had labels printed. They say *Repair: Tola Taiwo. Transport: Lateef, 1,000.* He’d put them on the outside, where you could see them. He drank a glass of tea and didn’t say much. But he’d brought eight fans.
+
+      The bucket man’s buckets are standing in a row at the standpipe, all by themselves. There are fourteen of them. The people they belong to are somewhere else, and are doing something useful. He goes past it six times a day, and each time, he goes a little more slowly.
+
+      Ibrahim’s been counting trees for two afternoons. He thinks that there’s a man at the nursery who counts from left to right, and another one who counts from right to left, and that they both leave out the last row. He’s very happy.
+
+      Mama Tola’s got somebody who threads the cane. He’s nine, and he talks the whole time. She’s teaching him to make the small ones. The first one’s got a hole in it. It’s hanging on the nail right at the front.
+
+      And Pa Taiwo’s been sitting at the almond tree for three evenings, with his hat on his knees. He tells stories about the time before the bridge. *Nobody’d known that he could do that.*
+  - title: "Half past six"
+    body: |
+      And now it’s getting dark.
+
+      There are quite a lot of people in the alley, considering that there’s nothing to see. Somebody’s brought bean cakes. Folake’s holding the ladder. At the top, there’s Tola, and below her, on the third rung, there’s Hauwa with the screws in her mouth.
+
+      It took them two evenings. The lamp itself was all right the whole time. It was a cable in the wall, a bit of wire as long as a finger. Somebody’d knocked a nail into it two years ago, in order to hang up a sign.
+
+      “Ready?”, calls Tola.
+
+      “Wait!”, shouts Junior. “*Wait!* Baba Load isn’t there yet!”
+
+      And everybody waits. You can hear the stick from a long way off. He’s walking slowly, and he comes across the plank, and it doesn’t wobble. He stops under the lamp. He leans on his stick with both hands.
+
+      “Thirty-nine years”, he says to nobody in particular. “I went round this corner for thirty-nine years. And then I stopped, and nobody asked.” He looks up. “Well, go on, then. Switch the thing on.”
+
+      It clicks.
+
+      It’s an ordinary lamp. It’s got forty watts, perhaps. It’s a bit yellow. It lights up a piece of wall, a plank, a drain, two stalls, and the faces of about sixty people, who are all looking up with their mouths open, as if they’d never seen a lamp before.
+
+      *You can see right round the bend.*
+  - title: "The answer"
+    body: |
+      And somewhere in all that, Dayo’s standing with his cap in his hand. He’s washed it. It’s still a bit wet.
+
+      “So”, he says. “The lamp’s on.”
+
+      “I can see that”, says Zainab.
+
+      “You said…”
+
+      “I know what I said.” She’s got the camera hanging round her neck, and the yellow scarf. “On New Year’s Eve, you asked me whether I’d go to the sea with you. On a Sunday. Just like that.” She’s looking at the lamp and not at him. “And I thought, ‘He’s only asking because everybody’s dancing.’ And then I asked three people whether you meant it. Ese said yes. Idris said yes. Your *mother* said yes.” Her mouth’s twitching. “They all know each other, so it only counts as one.”
+
+      Dayo’s trying to follow her.
+
+      “So I had to find somebody who didn’t belong to it”, says Zainab. “Who’d noticed it by himself.”
+
+      “And who was it?”
+
+      “Baba Load”, she says. “He told me that you’ve been walking past my mother’s stall with that barrow every morning since October. And that it isn’t on your way.” Now she does look at him. “It’s four hundred metres *round*, Dayo.”
+
+      Dayo’s ears are glowing so much that you nearly wouldn’t need the lamp.
+
+      “Sunday”, says Zainab. “But I’m bringing my own sandwiches.”
+
+      Ibrahim’s writing something down. Ese takes the pencil away from him.
+  - title: "What you can do now that you couldn’t do before"
+    body: |
+      This was the tenth course. You’ve got quite a lot with you by now.
+
+      When somebody says, “He did it all by himself”, then you’ll ask who was sitting at his kitchen table.
+
+      When somebody says, “They just aren’t interested”, then you’ll look for the next door.
+
+      When everybody in your group agrees, then you’ll count how many *different* corners that’s coming from.
+
+      When you hear a number about friends and success, then you’ll ask, “Did they draw lots, or did they only watch?”
+
+      When something’s stuck, a piece of news, a habit or a project, then you’ll no longer only think, “People are like that.” You’ll think, *Where’s the plank?*
+
+      And when you’ve got something good in your hand that isn’t for you, then you’ll stop for ten seconds.
+
+      I said on the first day that you only needed dots and lines for it. That’s true. But I didn’t tell you then what the hard part was. It isn’t drawing the lines. It’s noticing who’s missing from the sheet. The course in one sentence, if you’d like to take it along: **every map’s got a bend in it. Go and look.**
+  - title: "What we’ve got so far"
+    body: |
+      Chances get passed on, along lines that were there beforehand. That’s why they mostly get to people who are like the ones who’ve already got them.
+
+      Nobody has to be nasty for that. It’s enough for everybody to think of his friends.
+
+      Before anybody gets anything out of a chance, he’s got to get through several doors: hear about it, believe it, see somebody like himself there, be able to leave, be seen, and stay.
+
+      Each of those doors can be pushed open, mostly with something small, and mostly by somebody who happens to be standing next to it.
+
+      If nobody does anything, then it gets more unequal by itself. That’s why it takes a habit and not only good will.
+
+      And maps of people are useful and dangerous. You use them to find the door. And then you knock.
+
+      *How do chances reach some people and miss others?* **They travel along ties. They reach whoever’s tied in, and they miss whoever isn’t, and hardly anybody notices it, because nobody can see who wasn’t told.** Until somebody goes round the bend and asks.
+  - title: "Something for the road"
+    body: |
+      On Tuesday morning, at ten to seven, Ese’s drinking tea at the fence. She only wanted to have a quick look.
+
+      Eleven people are standing in a row, in white helmets that are too big for them. Shade’s got hers on perfectly straight. Hauwa’s got a pencil behind her ear.
+
+      “Who’s missing?”, asks Madam Bakare.
+
+      It’s five to seven. It’s seven. It’s three minutes past.
+
+      And then somebody comes round the corner of the lorries. She’s got her shoes on the wrong feet. Her helmet’s on back to front. Her eyes are open, strictly speaking, but there isn’t anybody in there.
+
+      “I’ve set *four* alarms”, says Tola. Her voice sounds as if it were coming out of a bucket. “I mended them all myself. They all rang.” She tries to find her pocket, and she misses. “I’ve worked at night for three years. At two in the morning, I can solder things that you can’t even *see*. And now I can’t even…” She’s looking at her own hand as if it belonged to somebody else. “Is something wrong with me?”
+
+      “Lazy”, says the man with the cement.
+
+      But Madam Bakare’s looking at Tola with her head on one side, exactly as she’d looked into the drill.
+
+      “No”, she says slowly. “She’s not lazy. *She’s in a different time zone.*”
+
+      What does she mean by that? There’s a clock in nearly every one of your cells, and it doesn’t care what it says on the wall. Why are some people wide awake at six, and others only at midnight? Can you change it? And what does it do to you if you live against it for years?
+
+      That’s for the next course. It’s called **Chronobiology**, and it starts very early in the morning.
+plain:
+  - "Chances are passed on along ties. So they mostly get to people who are like the ones who’ve already got them."
+  - "There are several doors between a chance and a person, and each one keeps somebody out."
+  - "Nobody has to be nasty for that. It’s enough if everybody thinks of his own friends first."
+  - "Without a habit that works against it, the gap gets bigger by itself."
+  - "Most doors get pushed open by somebody who happens to be standing next to them and who’s got something small in his hand."
+terms:
+  - { term: "Network", meaning: "Dots and lines: who’s connected to whom, and by what." }
+  - { term: "Bridge", meaning: "A tie that joins two circles which otherwise hardly have anything to do with each other." }
+  - { term: "Cumulative advantage", meaning: "Whoever’s got something gets more of it more easily. It makes differences grow by themselves." }
+  - { term: "Equal opportunity", meaning: "When it doesn’t depend on chance, family or place whether you get to hear of something and may show what you can do." }
+questions:
+  - { q: "Why does nobody have to be nasty for chances to be shared out unfairly?", a: "Because everybody passes things on to people he knows, and those are mostly like himself." }
+  - { q: "What are the six doors?", a: "Hearing about it, believing it, seeing somebody like yourself there, being able to leave, being seen, and staying." }
+  - { q: "Why wasn’t one single good afternoon enough?", a: "Because the lines carry on working in the old way by themselves. You need something that’s repeated every year." }
+  - { q: "What was Kemi’s sheet of paper good for, although she hadn’t got a place?", a: "It said what somebody had seen her do. She could show it, and others could read it." }
+recall:
+  - { prompt: "Which door are you standing next to, and what have you got in your hand?", answer: "Something small is enough, as with the basket, the mat or the blue book." }
+  - { prompt: "How would you answer the question of the whole course in one sentence?", answer: "Chances travel along ties, and they miss whoever isn’t tied in, until somebody goes and looks." }

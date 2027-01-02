@@ -1,0 +1,323 @@
+id: ns-friends
+week: 1
+day: 2
+title: "Why your friends have more friends than you"
+question: "Am I really the only one with so few?"
+why: "Dayo thinks that everybody else has got more friends than he has. And he’s right! So is nearly everybody else who thinks that. Today’s about a strange piece of arithmetic that’s hidden in every circle of friends, every party and every phone. It’ll explain to you why the world looks busier, happier and more popular than it is. And then you’ll see how somebody used the very same trick to notice an outbreak of flu two weeks early."
+minutes: 23
+sources: [feld-1991, inspection-paradox, ugander-2011, christakis-fowler-2010, lerman-2016, kim-2015, cohen-2003, saramaki-2014, dunbar-number-w, lindenfors-2021]
+parts:
+  - title: "Dayo counts"
+    body: |
+      “I’ve got four”, says Dayo.
+
+      It’s Wednesday, the second of January. He’s sitting on an upturned bucket, he’s wearing his cap back to front, and he’s looking at Ese’s big map as if it had insulted him. He hasn’t got a stall, but he’s always here, so they’ve drawn him in as well, in pencil.
+
+      “Four’s good”, says Ese.
+
+      “Uncle Sunny’s got *twenty-six*.”
+
+      “Uncle Sunny sells phones.”
+
+      “Mama Risi’s got nineteen. Zainab’s got eleven.” He says “Zainab” a little more quietly than the rest. He asked her something on New Year’s Eve, and she laughed, and she hasn’t given him an answer yet. “Everybody I know has got more than I have. *Everybody.* So there’s something wrong with me.”
+
+      Ibrahim’s been sitting over his column of numbers since yesterday evening. He hasn’t slept much. He’s happy.
+
+      “There’s nothing wrong with you”, he says. “There’s something wrong with *everybody*. Look.” He turns the sheet round. “I’ve written next to each one how many friends he’s got. And next to it, how many his friends have got, on average. In fifty-one out of sixty-four, the second number’s bigger.”
+
+      Dayo counts it up. He does it with his finger.
+
+      “So nearly everybody’s got fewer friends than his own friends have.”
+
+      “Yes.”
+
+      “That isn’t possible”, says Dayo. “They can’t *all* be below average!”
+
+      “They aren’t”, says Ibrahim. “They’re below the average *of their friends*. That’s something else.”
+
+      And he’s beaming, because it’s really one of the loveliest little things in the whole of mathematics.
+  - title: "Five people are enough"
+    body: |
+      Let’s make it quite small, so that you can check it. You only need five people.
+
+      Uncle Sunny knows all of the other four. The tailor and the carpenter also know each other. The sandal woman and the bucket man only know Sunny. That’s all.
+
+      So how many friends has each of them got? Sunny’s got four. The tailor and the carpenter have got two each. The sandal woman and the bucket man have got one each. That makes ten all together, for five people. *On average, each has got two.*
+
+      And now go round and ask each of them, “How many friends have your friends got?”
+    table:
+      columns: ["Who", "His own friends", "What his friends have got, on average"]
+      rows:
+        - ["Uncle Sunny", "4", "1.5"]
+        - ["Tailor", "2", "3"]
+        - ["Carpenter", "2", "3"]
+        - ["Sandal woman", "1", "4"]
+        - ["Bucket man", "1", "4"]
+    after: |
+      Just look at the right-hand column! Four out of five see something that’s bigger than themselves. Only one person in the whole group looks round and thinks, “Oh, I’m doing rather well.”
+
+      And that’s Uncle Sunny.
+
+      Nobody’s lied here. Nobody’s shown off. Nobody’s counted wrongly. It’s in the drawing itself. **From four places out of five, you can see that other people have got more.**
+  - title: "Where it comes from"
+    body: |
+      So where does it come from? It’s so simple that you could miss it.
+
+      *Who’s in most of the circles of friends?* It’s the ones who’ve got a lot of friends.
+
+      Sunny turns up in the sandal woman’s circle, in the bucket man’s, in the tailor’s and in the carpenter’s. He’s counted four times. The bucket man turns up in just one, in Sunny’s. He’s counted once.
+
+      So when you look at your friends, then you aren’t looking at people picked at random. You’re looking at a selection, and it’s crooked. **Popular people are in everybody’s picture. Quiet ones are in hardly anybody’s.** And somebody with no friends at all isn’t in a single one. Nobody, when he’s comparing himself, ever thinks of him!
+
+      The sociologist Scott Feld described that in 1991, in a paper with the lovely title *Why Your Friends Have More Friends Than You Do*. He used old data on friendships in American schools to show it, and he proved that it isn’t an accident. On average, friends always have more friends than people do. It can’t be any other way, as long as not everybody’s got exactly the same number.
+
+      Stamp: **holds.** It isn’t an opinion, and it isn’t psychology. It’s counting.
+
+      You know that feeling from elsewhere, too. Why’s the bus always full? It isn’t always full! But in the full one, there are sixty people who can complain about it, and in the empty one, there are three who’ve got it to themselves. Ask people on the street, and nearly all of them will have been in the full one.
+  - title: "The biggest class in the school"
+    body: |
+      Let me give you two more of those, because once you’ve got the trick, you’ll find it everywhere.
+
+      A school says proudly, “We’ve got thirty children per class on average.” Then you ask the children how big their class is, and on average, they say forty. Is somebody lying? No. Imagine two classes, one with ten children and one with fifty. The average class has got thirty. But *fifty* children are sitting in the big one and only ten in the small one. If you ask all sixty of them, you’ll get an average of a bit more than forty-three.
+
+      Or the gym. You go three evenings a week, and they’re all so fit there! What a disciplined city. But whom do you *meet* in the gym? You meet the ones who are always there. Somebody who comes once a month, like most people, will hardly ever be standing next to you.
+
+      Or families. Ask grown-ups how many brothers and sisters there were at home, and you’ll hear of big families, because big families have got many children who can answer. Those who never had any children aren’t there at all.
+
+      It’s always the same thing. *You don’t see the world. You see the part of it that keeps running into you.* And what keeps running into you is whatever there’s a lot of, whatever’s loud and whatever’s always there.
+
+      It’s got a dry name in statistics, if you remember: a **biased sample**. You only know it from surveys. But your own life’s a survey as well, and nobody’s checked how the people in it were picked.
+  - title: "And it gets worse on the phone"
+    body: |
+      On Facebook, researchers looked at it in 2011, with everybody in it: 721 million people.
+
+      And there it was again. For **93 per cent** of them, the number of their own friends was smaller than the average of their friends’ friends.
+
+      Ninety-three out of a hundred! It’s stronger than in the market, because the differences are bigger there. In the market, the most popular person’s got twenty-six and not twenty-six thousand.
+
+      And now think it one step further, because that’s where it starts to hurt. What do you see on your phone? It’s what your friends post. But not all of them post the same amount. Some post every day, and some never do. So you’ve got the same crookedness a second time. The feed isn’t “my friends”. It’s the loudest of my most popular friends, and of those, it’s the evenings on which something was going on.
+
+      Dayo’s got two hundred people on his phone. This morning, he saw eleven parties on it.
+
+      *Eleven people out of two hundred had been to a party.* The other hundred and eighty-nine had been lying in bed like him, looking at it.
+
+      But that isn’t what it feels like. It feels like “everybody was out, apart from me”.
+
+      Kristina Lerman and her colleagues have got a name for that: the **majority illusion**. Something that’s rare overall can look to most people as if nearly everybody were doing it. It only takes a few who do it and who are very well connected. They did the sums for it in real networks. If the popular ones drink, say, then it looks to everybody as though the whole class drinks.
+  - title: "So is it true that I’m lonely?"
+    body: |
+      Let’s get it quite clear what follows from that, and what doesn’t.
+
+      It does *not* follow that your feeling’s stupid. If you feel alone, then you do. And it doesn’t follow that somebody with four friends ought to be content just because Ibrahim’s got a column of numbers. Perhaps he’d like to have a fifth one. Then that’s a good wish.
+
+      What does follow is this. **The comparison’s no good as proof.** “Everybody’s got more than I have” doesn’t tell you anything about you. You’d see exactly the same thing if you were perfectly average. You’d even see it if you were a bit better off than average! Four out of five places in the picture have got that view.
+
+      It’s like standing in front of a mirror that makes everybody look ten centimetres shorter. You don’t have to grow. You’ve only got to know that it’s that sort of mirror.
+
+      And what about turning it round? “Who’s got *fewer* than I have?” That’s harder than you think, and it’s worth trying. They don’t come to mind, because you hardly ever see them. That’s just the point! They’re at home, behind the bend, and they’re thinking the same thing about you.
+
+      Dayo listens to all that. He’s quiet for a while.
+
+      “So Zainab”, he says, “with her eleven. She probably thinks that she hasn’t got enough, either.”
+
+      “I’d bet on it”, says Ibrahim.
+
+      It’s funny what it does to Dayo’s face. *He’d never thought of that.*
+  - title: "The flu at Harvard"
+    body: |
+      And now comes the part that I like best, because somebody turned the whole thing round and made something useful out of it.
+
+      If my friends have got more friends than I have on average, then it means that they’re sitting closer to the *middle*. More comes past there: more news, more gossip, and more germs.
+
+      So imagine that you’d like to know as early as possible when the flu’s coming. You’d love to watch the people who are right in the middle. They’ll catch it first. But who’s that? To find out, you’d have to draw the whole map, and that takes months.
+
+      Nicholas Christakis and James Fowler had a cheeky idea. Pick out some people *at random*. Ask each of them to **name a friend**. And then don’t watch the people. *Watch the friends.*
+
+      That’s all! You don’t need a map. The friend’s closer to the middle, and nobody has to know why.
+
+      They tried it out at Harvard in the autumn of 2009, when there was a flu going round, with 744 students. One group was picked at random. The other was made up of the friends whom they’d named.
+
+      The friends got ill **about two weeks earlier**. It was 13.9 days on average.
+
+      Just think about that. Two weeks’ warning, without any laboratory and without a computer. It took one single question: *Who’s a friend of yours?*
+
+      Stamp: **probably holds.** The arithmetic behind it’s solid. The two weeks come from one single university and one flu. Somewhere else, it might be three days.
+  - title: "Ask for the friend"
+    body: |
+      You can use the same trick for something good, and not only for watching.
+
+      Let’s say that you’ve got enough vaccine for a few people only, and you want it to protect as many as possible. Whom do you give it to? The ones with the most contacts. But you don’t know who that is! So go to anybody at all and say, “Give me the name of somebody you know”, and then vaccinate *him*. Three physicists, Reuven Cohen and two colleagues, worked it out in 2003. You need far fewer doses like that than if you just vaccinated people at random.
+
+      And does it work outside a computer? David Kim and his colleagues tried it in 32 villages in Honduras, with vitamins and with something to clean drinking water. In some villages, they told a few people picked at random about it. In others, they told those who’d been named most often. And in others, they told *friends* of random people.
+
+      For the vitamins, the villages in which they’d told the friends did best. They did better than with the ones who’d been named most often, and that surprised everybody. For the water, though, there wasn’t any clear difference.
+
+      So stamp: **probably holds, but not for everything.**
+
+      You can put it into one sentence, and it’s practical. If you want to spread something good and you’ve only got five minutes, then don’t ask who’s important. Nobody really knows, and the important ones will push themselves forward. **Ask the next best person for somebody he likes talking to.** Then you’re already one step nearer to the middle.
+  - title: "How many can you have, anyway?"
+    body: |
+      “If I had the time”, says Dayo, “then I’d have a hundred.”
+
+      Would he?
+
+      You may have heard of the number **150**. It comes from the anthropologist Robin Dunbar. He’d compared the brains of monkeys and apes with the size of their groups, and he worked out from that how many people a human can really keep up with. It gets repeated everywhere. It’s in books about companies, villages and armies.
+
+      If you’ve read *Evolutionary psychology*, you’ll know what comes next. When others worked it out again in 2021 with newer data, then it could be 70 just as well as 500, depending on how you calculate. Stamp for the *exact number*: **gone.**
+
+      But that there’s a limit at all is something that nobody seriously doubts, because a day’s got a fixed number of hours.
+
+      There’s a nice study on that, with phones. Jari Saramäki and his colleagues followed young people for eighteen months while they were leaving school and going to university or to work. *Nearly all of their lives were changing.* New city, new people. And do you know what didn’t change? It was the *pattern*. Somebody who’d been giving a third of his calls to one single person before was still doing that afterwards. It was only with somebody else.
+
+      Everybody’s got something like a signature: so much for the first one, so much for the second, and then it drops away. When new people come in, old ones slide down or fall out.
+
+      That’s a little sad, and it’s also a relief. **You’ve got a certain amount of attention, and it doesn’t grow with the number in your phone.** You can’t have more of it. You can only share it out differently.
+  - title: "The line that’s only going one way"
+    body: |
+      There’s something else on Ese’s map, and she only noticed it when she was colouring it in.
+
+      She’d asked everybody, “Who are your friends here?” And then she’d drawn a line. But with a good many of them, it doesn’t match up. The tailor had named Uncle Sunny. Uncle Sunny hadn’t named the tailor.
+
+      At first, she thought that she’d made a mistake. Then she asked Sunny. “The tailor? He’s all right”, he said. “I mean, I *know* him.” And he looked past her, because a customer was coming.
+
+      Ese hasn’t told the tailor that. She’s drawn an arrow where there’d been a line.
+
+      You know that from both sides, I’m sure. There’s somebody who means more to you than you do to him. And there’s somebody who thinks of you as a friend, and you’d be surprised if you knew.
+
+      It comes from the same arithmetic. Somebody whom a great many people like can’t possibly like all of them back to the same extent. He’s only got the same twenty-four hours. So from a popular person, there are always some arrows that *don’t* come back. It isn’t arrogance. Well, not always.
+
+      It isn’t a reason to start checking up on your friends. But it’s comforting in one way. If somebody in the middle doesn’t ring you back, then it may have nothing to do with what you’re worth. **You’re standing in a queue that he can’t even see.**
+
+      And if you’re the one in the middle yourself, then it’s the other way round. Somewhere, there’s somebody who’s told his wife about the three sentences that you said to him yesterday.
+  - title: "Who’s told you that you’ve changed?"
+    body: |
+      I’d like to put in one more thing here, because it belongs to this and hardly anybody mentions it.
+
+      If your friends are a crooked sample, then what they *think* is one as well.
+
+      Folake, the button woman, believes that everybody in the city reads. It’s no wonder. She’s got a shelf of books, and people who like reading stop at her stall. The carpenter believes that nobody reads any more. He doesn’t know anybody who does. They’re sitting thirty metres apart, and both of them could swear to it.
+
+      Neither of them’s stupid. Each of them has asked his world, and his world’s answered.
+
+      So now imagine that the two of them are going to vote on whether the market should have a little library. Folake would say, “Everybody wants one!” The carpenter would say, “There’s nobody who does!” And then they’d be cross with each other, and each one would think that the other was lying.
+
+      It’s a good moment for a question that costs nothing. *How many of the people I’ve got in mind did I meet in the same place?* If it’s nearly all of them, then you don’t know what people think. You know what *that place* thinks.
+
+      Zainab’s got a trick for it, by the way. She photographs strangers at the market, one a day, and while she’s doing it, she asks each of them the same silly question. Yesterday, it was, “What’s the last thing that you learned?” She’s got forty answers by now. “I’d have guessed three of them”, she says.
+  - title: "Two sorts of popular"
+    body: |
+      One last thing about the ones in the middle, because there are two sorts of them, and it’s easy to mix them up.
+
+      If you ask people, “Who’s popular here?”, then some names come up straight away. But it can mean two things. It can mean *whom everybody likes*. Or it can mean *whom everybody’s watching*.
+
+      You know that from school. There was somebody whom they all talked about, who decided what you could wear and what was embarrassing. Did you like him? Often not at all. And then there was somebody else, a bit quieter, with whom everybody was glad to be put in a group.
+
+      On a map, both of them have got a lot of lines pointing at them. You can’t tell them apart if you only count. You’ve got to go back to what we said on the first day: *what does the line stand for?*
+
+      Uncle Sunny’s the first sort, if we’re being honest. People stop at his stall because something’s always going on there. Mama Risi’s the second sort. She’s got fewer lines. But when Ese asked everybody, “Who’d you go to if you’d had bad news?”, they’d nearly all pointed in the same direction, at a small woman with a broom who was just shouting at somebody about a banana skin.
+
+      If you catch yourself wishing for more lines, then it’s worth asking which sort you mean. **Being looked at and being looked for aren’t the same thing.**
+  - title: "The ones who aren’t counted"
+    body: |
+      Now I’ve got to spoil the nice mood a bit.
+
+      Ibrahim’s column had sixty-four numbers in it: sixty-three stalls, and Dayo. On average, they’ve got about six lines each. It’s a friendly market, you’d say.
+
+      But who was asked? *The ones who were there.*
+
+      Ese thinks of it while she’s having her lunch. In the last two years, three stalls behind the bend have given up. Where are those people? They aren’t on the map. If they’d been asked before they left, what would they have said? “Two lines.” “One line.” “None.”
+
+      So the map’s got the same crookedness in it that she’s just been explaining to Dayo. It’s made up of those who stayed. And who stays? It’s those who’ve got ties.
+
+      It’s the quietest mistake in the world, and it gets made all the time. You ask at a school whether the pupils feel at home there, and the ones who’ve dropped out aren’t in the building. You ask at a company whether people can speak openly there, and the ones who did are working somewhere else. You ask at a party whether it’s a good party.
+
+      *Everybody whom you’re able to ask is somebody who’s still there.*
+
+      So with every cheerful number about a group, it’s worth asking one thing. **Who’s left, and would they have said the same?**
+
+      Ese draws three empty circles behind the bend, in pencil. She doesn’t know the names. She’ll have to ask Pa Taiwo.
+  - title: "Being somebody else’s Sunny"
+    body: |
+      Let’s turn it round once more, and then it gets really practical.
+
+      You’ve learned that for most people, it looks as though the others were better connected. But there are also a few for whom it’s the other way round. *What if that’s you?* Not everywhere, perhaps. But in your family, you’re the one whom everybody rings. Or you’re the one at work who’s been there longest.
+
+      Then you’ve got a strange sort of blindness, and it’s the exact opposite of Dayo’s. Sunny looks around, and he sees people with fewer friends than he’s got. And do you know what he thinks about it? He told Ese yesterday. “People could make a *bit* more of an effort”, he said. “I just talk to everybody. It isn’t hard.”
+
+      For him, it really isn’t! His stall’s at the corner. Everybody walks past it. Everybody’s got a phone. People stop of their own accord. He thinks that it’s his character, and a part of it is. But if you put him into stall 62, behind the plank, then he could talk as much as he liked.
+
+      Anybody who’s in the middle hears everything twice. He’s forgotten what it’s like not to know something. That’s why it’s usually the best-connected people who say, “But everybody knows that!” *In their world, it’s true.*
+
+      So if you notice that news usually gets to you first, then there’s a small job that comes with the place. Nobody else can do it, because nobody else has got the lines. **Ask yourself who it isn’t going to reach by itself.**
+  - title: "Three sentences for bad evenings"
+    body: |
+      Let’s collect what you could tell yourself when that feeling comes, late in the evening, with the phone in your hand.
+
+      **“I’m seeing the busy ones, because they’re busy.”** Somebody who’s lying at home doesn’t send a picture of it. You’re comparing your whole evening with the best eight seconds of other people’s.
+
+      **“From most places, it looks like that.”** It isn’t your place. It’s the arithmetic. It would be just as true for the person whom you’re envying, one floor further up. Uncle Sunny’s got a cousin in Abuja who knows *everybody*.
+
+      **“I don’t need more. I need the next one.”** If you’re missing something, then it’s hardly ever the number. In the studies on loneliness that you know from *Social psychology*, it’s about whether you feel close to somebody, and not about how many there are. Nobody’s ever been comforted by an average.
+
+      And then there’s a fourth one, which isn’t really a sentence. It’s something to do. Think of somebody who’s probably sitting in a place with even fewer lines than yours. Send him something small. It needn’t be anything clever. “I’ve just been thinking of you” is enough.
+
+      It changes two things at once. He’s got one more. So have you. *A line’s got two ends, and it counts for both.* **It’s the only thing in this whole course that you can give away and still have.**
+  - title: "What we’ve got so far"
+    body: |
+      Most people have got fewer friends than their friends have. It isn’t a feeling, it’s arithmetic. Popular people turn up in many circles, and quiet ones in hardly any.
+
+      So comparing yourself with your friends is no good as proof. You’d see the same thing if you were quite average.
+
+      On the phone, it’s stronger still. On top of that, you mostly see those who post a lot, and of those, mostly their best evenings. So something rare can look as though everybody were doing it.
+
+      You can turn the trick round. If you’re looking for people near the middle and haven’t got a map, then ask random people for a friend. At Harvard, the friends caught the flu about two weeks earlier.
+
+      Nobody can keep up with as many people as he likes. The exact number 150 is gone, but the limit’s still there.
+
+      And whoever’s in the middle sees too few problems, just as the one at the edge sees too many.
+
+      *How do chances reach some people and miss others?* Here’s today’s addition: **those who’ve got a lot of lines get asked, get told and get named, again and again, because everybody knows them.** It needn’t be because they’re better. It’s because they’re in more pictures.
+
+      You can already guess where that’s leading to.
+  - title: "Something for the road"
+    body: |
+      It’s nearly six. Uncle Sunny’s closing his shutter. He’s wearing the shirt with the flamingos on, and he’s whistling. He comes past the crate, and he taps Dayo’s cap from behind, so that it slips over his eyes.
+
+      “Well, you gloomy lot? Happy New Year!” He’s about to go on. Then he remembers something. “Dayo, you’re not doing anything useful at the moment, are you? They’re looking for people.”
+
+      “Who is?”
+
+      “Over there.” He nods in the direction of the big building site, forty metres further on, where the new bus station’s going up. “For the roof. It’s going to be all solar. There’s a woman engineer who’s taking on twelve young people, she’s going to train them from scratch. Eighteen months. *Paid.*”
+
+      Dayo’s pulled his cap off his eyes. Ese’s put her pen down.
+
+      “Where does it say that?”, asks Ibrahim.
+
+      “Say?” Sunny laughs. “It doesn’t *say* it anywhere. I had it from my cousin’s wife.”
+
+      “And who did *she* have it from?”
+
+      Uncle Sunny opens his mouth. Then he shuts it again.
+
+      “You know what?”, he says. “I haven’t got the faintest idea.”
+
+      Ese’s already turned over a new sheet of paper.
+plain:
+  - "Most people have got fewer friends than their friends have on average, because popular people turn up in many circles."
+  - "So comparing yourself with your friends says hardly anything about you. An average person sees the same thing."
+  - "Well-connected people can make something rare look as if everybody were doing it."
+  - "If you ask random people for a friend, you get closer to the middle of a network without drawing it."
+  - "Attention’s limited. New people mostly take the place of old ones, and the pattern stays the same."
+terms:
+  - { term: "Friendship paradox", meaning: "On average, your friends have got more friends than you have, because people with many friends are counted more often." }
+  - { term: "Biased sample", meaning: "A selection that doesn’t look like the whole, because some things had a better chance of getting into it." }
+  - { term: "Majority illusion", meaning: "Something rare looks like the normal thing to most people, because the well-connected ones are doing it." }
+  - { term: "Arrow", meaning: "A tie that only goes one way: I call you a friend, but you don’t say the same about me." }
+questions:
+  - { q: "Why do four of the five people see friends with more friends than they have?", a: "Because Sunny is in everybody’s circle. He’s counted four times, and the sandal woman only once." }
+  - { q: "How could the flu be spotted about two weeks earlier?", a: "They watched friends named by random students, instead of the random students themselves. Friends are closer to the middle." }
+  - { q: "Is the number 150 for friendships still right?", a: "Not as an exact number. The same calculation can give 70 or 500. But there’s a limit, because time and attention are limited." }
+  - { q: "Who’s missing from a survey of a group?", a: "Those who’ve already left. They might have said something quite different." }
+recall:
+  - { prompt: "What does “everybody’s got more friends than I have” prove about you?", answer: "Nothing. It looks like that from most places." }
+  - { prompt: "How do you find somebody near the middle without a map?", answer: "Ask anybody at all to name a friend." }

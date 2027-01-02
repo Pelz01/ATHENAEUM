@@ -1,0 +1,310 @@
+id: ns-stop
+week: 2
+day: 7
+title: "How you stop something"
+question: "Do you have to get hold of everybody, or only of the right ones?"
+why: "In July 2014, a man who was very ill landed in Lagos, a city with many millions of people in it. By all the rules of the last two weeks, it should have been a catastrophe. There were twenty cases in the whole country, and then it was over. Today, you’ll hear how that was done, who paid for it, and how a young doctor in eastern Nigeria found a way of beating smallpox with far too little vaccine. And at the end, we’ll look back at the whole of the second week."
+minutes: 24
+sources: [ebola-nigeria-w, ebola-west-africa-w, shuaib-2014, maalin-w, adadevoh-w, fasina-2014, contact-tracing-w, foege-w, foege-book, ring-vaccination-w, smallpox-w, cohen-2003, paluck-2016, r0-w, lloyd-smith-2005, wood-porter-2019, human-network-book, granovetter-1978, acemoglu-2015]
+parts:
+  - title: "The aunt on the phone"
+    body: |
+      It’s Monday, the fourteenth of January. They’re sitting round Zainab’s phone, which is leaning against a pepper tin, and in the phone, there’s Zainab’s aunt. She’s peeling yams while she talks.
+
+      “My friend went from door to door with a thermometer”, she says. “For three weeks. With a mask on, and with a list. And at every door, people thought that she was bringing it *with* her.”
+
+      “Were you afraid?”, asks Ese.
+
+      “Of course I was afraid! Everybody was. People weren’t shaking hands any more. They were drinking salt water, because somebody’d said that it helped.” She laughs, and it isn’t a nice laugh. “It doesn’t. It made people ill.”
+
+      Ibrahim’s sitting right at the front with his pencil. “And how many lines did she have to follow up?”
+
+      The aunt looks into the camera. She’s got a knife in one hand and half a yam in the other.
+
+      “*All* of them, my boy”, she says. “That was the whole point.”
+
+      (Zainab’s aunt is made up, like everybody at the market. What comes now isn’t.)
+  - title: "The man at the airport"
+    body: |
+      On the twentieth of July 2014, a man called Patrick Sawyer landed in Lagos. He’d come from Liberia, where Ebola had been raging for months. He was already very ill when he got to the airport.
+
+      At that moment, the doctors in the public hospitals were on strike. So he was taken to a private clinic, First Consultants. He said that it was malaria. That wasn’t a strange thing to say in Lagos. Everybody there has had malaria.
+
+      The doctor in charge was called **Ameyo Stella Adadevoh**. She’d never seen a case of Ebola in her life. Nobody in Nigeria had. But something didn’t fit, and she asked him questions, and she had him tested. And while she was waiting for the result, she kept him there.
+
+      He wanted to go. He was meant to be at a conference in Calabar. There was pressure from the Liberian side; they demanded that she let him out. Just imagine that for a moment: important people are on the phone, and you haven’t got any proof, and you’ve only got a bad feeling.
+
+      She said no. It was for the greater public good, she said.
+
+      There wasn’t a proper isolation ward. So she had a wooden barricade put up in front of his door.
+
+      Five days after he’d landed, he was dead. It was Ebola.
+
+      Now you know what a small world looks like. If he’d got on the next plane, then it’d have been in Calabar, and then here, there and everywhere. *There was one piece of string, and she stood on it.*
+  - title: "What happened next"
+    body: |
+      But he’d already been touched by a lot of people. At the airport, in the car and at the clinic. In the next few weeks, some of them fell ill.
+
+      And then something began that you know from Mrs Balogun and her sheet of paper, only bigger. They made lists. Who’d touched him? Who’d been in the room? Who’d carried his bag? And each of those people was visited, for **21 days**, because that’s how long it can take before it breaks out. Is there a fever? No? Good. I’ll be back tomorrow.
+
+      If somebody did have a fever, then he was taken away at once to a place where he couldn’t infect anybody. And then there was a new list: who’d touched *him*?
+
+      Once, one got through. He slipped out of Lagos, although he was supposed to be staying there, and he got himself treated in Port Harcourt by a doctor in private. The doctor died of it. So there were new lists, for hundreds of people, in a second city.
+
+      They followed it up. Line by line.
+
+      On the twentieth of October, Nigeria was declared free of Ebola. In the whole country, there’d been **twenty cases and eight deaths**. In Liberia, Sierra Leone and Guinea, more than eleven thousand people died in those years.
+
+      The World Health Organization isn’t exactly known for getting carried away. It called it a piece of world-class epidemiological detective work.
+
+      And Ameyo Adadevoh? She’d caught it from him. She died on the nineteenth of August. She was 57.
+  - title: "Why it worked"
+    body: |
+      There are people who say, “They were lucky.” And there’s something in that. But let’s take it to pieces, with what we’ve learned, because luck alone doesn’t explain it.
+
+      Ebola’s R was just under two there. So it was above one, and it was growing. But it wasn’t a measles sort of number. You’ve only got to stop *about half* of the infections, and then it’s below one.
+
+      And it only jumps across once somebody’s visibly ill. With chickenpox or the flu, you’re already handing it out when you’re still feeling fine. With Ebola, you aren’t. That’s an enormous stroke of luck. **It means that you can be faster than it is**, if you know where to look.
+
+      Then there was the time. Each day at the start counts for more than a whole week later on. Remember the lily. They were standing at the pond on the third day, and there was one leaf on it.
+
+      And there was something that’s easily forgotten: there was already *something there*. Nigeria had been running after polio for years. Two years earlier, they’d set up a proper control centre for that, with clear lines about who decides what. When Ebola came, they built the same thing again within days. And then the people with the lists went off: 894 contacts, and about **18,500 visits** from door to door.
+
+      So when the fire came, there was already a fire brigade, and it had only been there for a different fire.
+
+      It’s what we had yesterday. Something left over. Until July 2014, you might have thought, “What do we need all those people for?”
+  - title: "Not everybody, only the lines"
+    body: |
+      Can you see what they *didn’t* do?
+
+      They didn’t lock in the whole of Lagos. They couldn’t have. They didn’t test millions of people. They didn’t try to explain to everybody at the same time what a virus is.
+
+      They followed the lines. Everybody who’d been on one got a visit, and everybody else could go to work.
+
+      It’s called **contact tracing**, and it’s the whole of this course in two words. If you don’t know how people are tied to one another, then you’ve got to be afraid of everybody, and you’ve got to shut everything. If you do know it, then it comes down to a list.
+    table:
+      columns: ["Without a map", "With a map"]
+      rows:
+        - ["Everybody’s a suspect", "These people are on the list"]
+        - ["Shut everything", "Visit each of those on it"]
+        - ["Everybody has to put up with it for months", "A few have to put up with a lot for 21 days"]
+        - ["It gets through somewhere all the same", "You can see where it’s got through"]
+    after: |
+      There’s a price for it, and that’s in the third row. It’s hard for those who are on the list. They hadn’t done anything. They’d carried a bag. And now they’re being looked at, the neighbours are whispering, and they aren’t earning anything.
+
+      So if you want something like that to work, then you’ve got to look after those people. Food. Money. Somebody who rings. If you treat them like criminals, then the next one will run off to Port Harcourt. **You can only find people who let themselves be found.**
+  - title: "The doctor with too little vaccine"
+    body: |
+      Now we’ll go back almost fifty years, and it’s the same country.
+
+      Smallpox was one of the worst things that there’s ever been. About three in ten who caught it died. Those who got over it often had scars all over their faces, and some went blind. There was a vaccine, and it was a good one. And the plan was clear: you vaccinate *everybody*, or at least 80 per cent, and then it dies out. It’s the hedge.
+
+      In 1966, there was an American doctor called William Foege working at a mission in eastern Nigeria. Then there was an outbreak nearby. And he hadn’t got nearly enough vaccine for everybody. More would be coming, but it’d be a while.
+
+      So what do you do if you’ve got a little of it, and far too many people?
+
+      Foege and his people thought about it from the other side. They asked themselves something like this: *if I were the virus, and I wanted to live, where would I go next?*
+
+      They got in touch with the other missions by radio, and they asked where there were cases. They put it on a map. In the villages where somebody was ill, they vaccinated everybody who’d been near him. And then they asked which markets those people went to and where their families lived, and they vaccinated *there*.
+
+      That was it. They’d drawn a ring round the fire. They’d only vaccinated a small part of the people in the region.
+
+      And the smallpox went out. Before the rest of the vaccine had even arrived.
+  - title: "A ring instead of a flood"
+    body: |
+      Foege wasn’t the first who’d ever had the idea. In Leicester, in England, people had been doing something like it in the nineteenth century. But he’d seen it work in a place where nobody’d thought that it could, and he went on telling everybody about it until they’d had enough of him.
+
+      It’s known as **ring vaccination**. You find the sick person. You vaccinate the people around him. Then you vaccinate the people around *them*. The virus is sitting in the middle, and there’s nobody left whom it could jump to.
+
+      There were a lot of arguments about it. “We’ve got a plan! It’s 80 per cent!” But it turned out that some places had over 90 per cent and there was smallpox there all the same, because the gaps were sitting next to each other. And in others, with far less, it was gone, because people had gone straight to where it was.
+
+      So the whole campaign was changed. *Find it, report it, draw the ring.* It went from country to country. Sometimes, a market crier told them about it, or a schoolchild who’d been shown a picture of it.
+
+      In October 1977, somebody in Somalia fell ill with it, a hospital cook called Ali Maow Maalin. He got better. He was the last one in the whole world who’d caught it naturally. In 1980, it was made official. **It’s gone.** It’s the only human illness that we’ve ever got rid of.
+
+      I don’t know of any better argument for understanding networks. It began because somebody hadn’t got enough, and so he had to think about the lines.
+  - title: "Whom do you choose if you can’t choose everybody?"
+    body: |
+      With smallpox, you can see who’s ill. What if you’ve got to do something *before* that, and you don’t know where it’s going to begin?
+
+      Then you’d like to protect the ones who are sitting in the middle. If those are safe, then the net falls apart, and it can’t get through any more. You remember the thing with the hubs: take away a few big ones, and the whole thing falls to pieces. There, it was a disaster. *Here, it’s what you want.*
+
+      But whom do you take? You haven’t got a map.
+
+      You know the answer already, from the second day. Three physicists worked it out: go to anybody at all, have him name somebody whom he knows, and vaccinate *that one*. You get to the middle by yourself, without knowing where it is. In their sums, it needed a fraction of what you’d need at random.
+
+      It works for other things, too. A company’s got to warn people about a new sort of scam, and there are 4,000 of them. An e-mail to everybody? Nobody reads it. But go through the corridors and ask, “Who do you ask when your computer’s playing up?” There’ll be forty names. Sit down with those forty for an hour.
+
+      So it’s the same arithmetic twice. If you want to get something *going*, then look for the middle and begin there. If you want to *stop* something, then look for the middle and get there first.
+  - title: "When stopping makes it worse"
+    body: |
+      There’s a way of stopping things that does the opposite, and it’s the one that comes to mind first: *forbid it, loudly, for everybody.*
+
+      Say that there’s something catching in a village, and somebody in an office decides that nobody’s allowed in or out from tomorrow morning. What happens tonight? Everybody who’s got an aunt somewhere else packs a bag. By morning, it’s in forty villages. The ban was meant to cut the lines, and it’s used every one of them in a single night.
+
+      Or a school forbids a song. It had been on its last legs. By Friday, everybody knows the words.
+
+      It comes from something that you’ve met several times by now. People don’t only hear what you say. They look at what you’re *doing*, and they draw their own conclusions. “If they’re forbidding it, then there’s got to be something in it.” “If the bank says that there’s no danger, then there’s one.” You can send out a message, but you can’t decide what it says.
+
+      The people in Lagos knew that. They could’ve sent soldiers to the doors. They sent somebody with a thermometer who asked how things were, and who came back the next day at the same time. Somebody who comes back every day turns into a line herself. After a week, people told her things that they’d never have told a uniform: that there’d been another visitor, that the cousin had been coughing, that they’d been frightened.
+
+      So before you cut something, have a look at whether it’ll hold still for you. **People aren’t bottle tops. They’re reading you while you’re reading them.**
+  - title: "The quarrels in fifty-six schools"
+    body: |
+      Is that only true for germs? There’s a splendid study that did it with *nastiness*.
+
+      Betsy Levy Paluck, Hana Shepherd and Peter Aronow went to 56 schools in America, with more than 24,000 pupils. Everywhere, there was teasing, shoving and talking behind people’s backs, as there is everywhere else.
+
+      They first asked everybody, “Who’ve you been spending time with in the last few weeks?” So they had a map for each school. Then lots were drawn. In half of the schools, a small group was put together, 20 to 32 pupils, chosen *at random*. They met every other week. Nobody lectured them. They were allowed to decide for themselves what was getting on their nerves, and what they’d like to do about it: posters, a slogan, a wristband for somebody who’d been kind.
+
+      After a year, there were **25 per cent fewer** punishments for quarrels and fights at those schools.
+
+      And then they looked at where it had worked best. It was where, by pure chance, there’d been more pupils in the group whom many of the others were *watching*. They weren’t the best-behaved ones, and they weren’t the ones whom the teachers would have picked. They were the ones about whom everybody knew what they were wearing.
+
+      If one of them no longer laughs when somebody’s being laughed at, then the others see it. And the line shifts for what’s normal.
+
+      So if you’re a teacher, or a boss, or the eldest of five, then here’s the question. *Who are they looking at when something embarrassing happens?* It isn’t always you.
+  - title: "Four ways of stopping something"
+    body: |
+      Let’s collect it all, from two weeks. When something’s running along the lines and you’d like to stop it, then there are four places where you can get at it.
+
+      **At the source.** Get there early, when it’s one. That’s the best way, and you’ve nearly always missed it. Adadevoh didn’t.
+
+      **On the line.** Cut it, but only for a while. Stay at home for 21 days. Don’t pass it on. Shut the door in the ship. It works, and it costs something, and so it’s got to be *short* and *exact*.
+
+      **At the next one.** Make the people around it immune. That’s the ring. With an illness, it’s a vaccine. With a lie, it’s saying beforehand what’s coming. “Somebody’s going to write to you and ask for 5,000. That’s not us.” Anybody who’s already heard that isn’t going to fall for it. With a run, it’s Mama Risi with the second tin.
+
+      **At the speed.** You can’t stop it, but you can make it slower. Two seconds, before the thumb comes down. Fewer people in a room. That’s how you win time for the other three.
+    table:
+      columns: ["What’s running", "Source", "Line", "Next one"]
+      rows:
+        - ["Chickenpox", "Junior at home", "Not next to Blessing", "Ring Blessing’s mother"]
+        - ["The false fee", "Block the number", "Don’t forward it", "Warn the two streets beforehand"]
+        - ["A run on the savings", "Get rid of the false message", "Let people see the book", "Somebody pays in, in front of everybody"]
+        - ["A quarrel in the family", "Talk to those two", "Don’t carry it any further", "Tell the grandmother before she hears it"]
+    after: |
+      You never need all of them. You only need enough to get it **below one**.
+  - title: "The one who doesn’t pass it on"
+    body: |
+      I’d like to say something about the last line of that table, because in everyday life, that’s where you’ll be standing most of the time.
+
+      Hardly any of us will ever have to keep an ill man in a clinic against the pressure from an embassy. But everybody, and I do mean everybody, gets told something once a week that had better stop with him.
+
+      “Do you know what she said about you?” “Don’t tell anybody, but…” “I’ve heard that he…”
+
+      And then you’ve got something in your hand, and it’s warm, and it wants to go on. You know that feeling. You’re a dot, and there’s a line coming in, and there are twelve lines going out.
+
+      *If you don’t do anything, then it’s over.* It’s that simple. Nobody’ll ever notice. Nobody’ll thank you. It wasn’t a deed. You only got home in the evening, and you didn’t say it at dinner.
+
+      But in the sums, that’s a zero. You gave it to nobody. And if enough people are a zero now and then, then the average drops below one, and something that could have gone round the whole family is dead by Thursday.
+
+      Mama Ese’s one of those. So that’s what she does with the thing about the sandal woman. She’s been standing there like a wooden barricade for two years, and she doesn’t say that she’s doing it. She talks about the weather.
+
+      I think that there are a great many people like that, and that without them, hardly any village would have lasted. **You don’t hear about them. That’s how you can tell that it worked.**
+  - title: "How do you know that it’s over?"
+    body: |
+      There’s another question, and it sounds boring. When are you allowed to stop stopping?
+
+      With Ebola, they’d decided on that beforehand. Each contact was watched for 21 days. And for the whole country, they waited for twice that time, 42 days without a single new case. Only then did they say so out loud.
+
+      Nobody likes those last weeks. Nothing’s happening! The people with the lists are tired. It costs money. And every day, somebody says, “It’s over, isn’t it?” But there’s always that one line that you haven’t seen, and if you let go too early, then you’re back at the beginning, only that by now, nobody feels like it any more.
+
+      It helps to name the day *before* you begin. “We’ll do that until the fourth, and if nothing’s happened by then, it’s finished.” Then nobody has to be brave enough to decide it, and nobody can drag it out for ever either. It works for a diet, for a quarrel and for a savings plan as well.
+  - title: "What stopping costs"
+    body: |
+      It’d be dishonest if I only told you the good side of it. Stopping things hurts, and it mostly hurts people who can’t do anything about it.
+
+      A man from Liberia who’s healthy, and who wants to go to his sister’s wedding in the summer of 2014, gets looked at on the bus as if he were a bomb. A nurse who’s been looking after people with Ebola isn’t allowed back into her flat by her landlord. After every outbreak, there are people who got over it, and nobody’ll buy their tomatoes any more.
+
+      And there’s something else, and it’s subtler. Every tool for stopping illnesses also works for other things. You can follow lines to find a virus. You can also follow them to find out who’s been talking to a journalist. You can draw a ring round smallpox, and you can draw one round people who are in somebody’s way.
+
+      The list with the 21 days on it was a blessing. *But it’s a list.*
+
+      So there are three questions that you can ask each time somebody says, “We’ve got to do that, it’s an emergency.”
+
+      *Is it exact?* Does it hit those on the line, or does it hit everybody who looks like them?
+
+      *Is it short?* When does it stop, and who says so?
+
+      *Is somebody looking after them?* Who’s bringing food to the person who isn’t allowed out?
+
+      We’ll come back to that on the last Sunday, when it’s about the map that Ese’s got under her arm. She hasn’t got a bad feeling about it yet.
+  - title: "You can start with yourself"
+    body: |
+      “And what if it’s *me*?”, asks Dayo.
+
+      He means it as a joke. But it’s a good question. What if you’re the place where something’s running through that ought to stop?
+
+      Something in your own family, for instance. There, things get passed on for generations, and nobody writes them down. A father who shouts was once a boy who was shouted at. A grandmother who was hungry doesn’t let anybody leave anything on his plate, and seventy years later, a little girl’s sitting in front of a full plate and crying, and she’s got no idea that it’s about a famine.
+
+      Nobody’s to blame for what’s come to him along a line. But everybody’s got a say in what he does with it. It’s the only dot in the whole network where you’ve got your hand on the switch.
+
+      And there, too, just under one’s enough. You don’t have to be a saint. You’ll shout as well sometimes. But if you’ve got three children and it used to be three out of three who took it with them, and now it’s only one, then it’s dying out. It takes a while. Your grandchildren will have it easy, and they won’t know why.
+
+      (And if it’s too heavy to carry alone, then look for help with it. Nobody did the thing in Lagos alone, either.)
+
+      I think that’s the quietest sort of courage that there is. **Somebody stands in a long row and says, “It’ll stop with me.”**
+  - title: "The second week in one go"
+    body: |
+      Let’s put the whole week next to each other. It was about what runs along the lines.
+
+      **News** gets shorter, sharper and more familiar with each person. It isn’t importance that carries it, it’s the pleasure of telling it.
+
+      **Illnesses** and everything like them grow by multiplying. What counts is whether R’s above one or below one. And often, a few situations do most of it.
+
+      **Things that take courage** need several people at the same time. Everybody’s got a threshold, and one missing rung can stop it all.
+
+      **Habits** do get passed on. But if two people are alike, then that’s no proof.
+
+      **What’s false** is often newer and nicer to tell. Five people with one source are one.
+
+      **Falls** run along the same lines. What fails hands its load to the neighbours, and fog makes it worse.
+
+      **And you can stop it**: early, exactly, and at the right places. You don’t have to get hold of everybody.
+    table:
+      columns: ["What’s running?", "How many does it take to catch it?", "What helps it along?", "What stops it?"]
+      rows:
+        - ["News", "One", "Shortcuts, good gossips", "Nobody tells it any more"]
+        - ["Illness", "One", "Narrow rooms, people in the middle", "A ring, distance, immunity"]
+        - ["Courage", "Several", "Tight knots, wide bridges", "One missing rung"]
+        - ["Panic", "As many as you can see", "Fog", "Somebody who shows the book"]
+    after: |
+      *How do chances reach some people and miss others?* After the first week, we said that it depends on where you’re standing. Now we can add something. **It also depends on what sort of thing it is.** You *hear* about a chance from a single person. You *take* it if several people are with you. You *lose* it to a lie, or to somebody else’s panic. So whoever wants to bring somebody a chance has got to do three different things, and the notice was only the first one.
+
+      There’s still one question that we haven’t touched. When it comes down to it, *who gets it?* That’s what the last week’s about.
+  - title: "Something for the road"
+    body: |
+      In the evening, Mrs Balogun’s sheet of paper’s lying on the crate. Eleven names, and next to each one, there’s a column with little boxes, one for each day until the twenty-ninth. Junior’s drawn a virus at the edge. It’s wearing a hat.
+
+      “Nobody’s got anything yet”, says Mrs Balogun. She’s come by herself, after school, to have a look at how he’s doing. “But I’ve rung them all up. And do you know what Samuel’s father said? ‘Thank you for telling us.’” She shakes her head, as if she still couldn’t quite believe it.
+
+      Ibrahim’s putting the two weeks away in a folder. He’s had four hours’ sleep, and he’s pleased with himself all the same.
+
+      Then *his* phone beeps, and everybody flinches.
+
+      “It’s only a number that I don’t know”, he says. He reads it out loud. “‘Are you the boy who counts? You were at my place on the third, about the christening. I’m the one with the twins.’” He frowns. “‘My brother-in-law’s looking for somebody who can do that. It’s paid. Shall I give him your name?’”
+
+      He lowers the phone.
+
+      He’s sent off thirty-four applications since the summer. He’s asked each of his friends, and his uncle, and two professors. There’s been nothing.
+
+      “I spoke to her for four minutes”, he says. “*She doesn’t even know what I’m called.*”
+plain:
+  - "If you know how people are tied to one another, you needn’t stop everything. You follow the lines."
+  - "Early and exact beats late and big. With Ebola in Lagos, twenty cases were the end of it."
+  - "A ring round the fire can do more than a thin layer everywhere. That’s how smallpox was beaten."
+  - "You don’t need to stop all of it. It’s enough if each one passes it on to fewer than one other, on average."
+  - "Every tool for stopping things can be misused. It ought to be exact, short and kind to those whom it hits."
+terms:
+  - { term: "Contact tracing", meaning: "Finding everybody who’s been near a sick person, and watching them for long enough." }
+  - { term: "Ring vaccination", meaning: "Vaccinating the people around a case, and then the people around them, instead of everybody." }
+  - { term: "Quarantine", meaning: "Keeping somebody apart who might be infected, until you know for certain." }
+  - { term: "Social referent", meaning: "Somebody whom many others watch in order to see what’s normal." }
+questions:
+  - { q: "What did Ameyo Adadevoh do?", a: "She kept the first patient at the clinic, in spite of the pressure to let him go, and had him tested. She died of it herself." }
+  - { q: "Why could they be faster than Ebola?", a: "It’s only passed on once somebody’s visibly ill, and they knew whom he’d had contact with." }
+  - { q: "What was Foege’s question about smallpox?", a: "Where would I go next if I were the virus?" }
+  - { q: "In which schools did the quarrels go down the most?", a: "Where there were more pupils in the group whom many of the others were watching." }
+recall:
+  - { prompt: "Somebody tells you something nasty about a third person. What’s the cheapest way of stopping it?", answer: "I don’t pass it on." }
+  - { prompt: "What three things do you ask when somebody wants to lock people up because of an emergency?", answer: "Is it exact, is it short, and is somebody looking after them?" }

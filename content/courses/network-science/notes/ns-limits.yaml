@@ -1,0 +1,317 @@
+id: ns-limits
+week: 3
+day: 6
+title: "Who does the map belong to?"
+question: "What mustn’t you do with something like this?"
+why: "Somebody’d like to buy Ese’s sheet of paper. He’s friendly, he pays well, and he’s got a good reason. So what’s wrong with it? Today, it’s about what a map of people gives away, even if there isn’t a single name on it. You’ll hear why four points are enough to find nearly anybody, what loans did to friendships in India, and why it’s dangerous to believe a map too much. And then we’ll go through this whole course once more with a pencil and cross out whatever was said too loudly."
+minutes: 24
+sources: [demontjoye-2013, eagle-2009, eagle-2010, metadata-w, banerjee-changes, bjorkegren-2020, loanapps-nairametrics, krackhardt-1990, broido-clauset-2019, cohen-cole-2008, lerman-2016, human-network-book, dodds-2003, chetty-2022a]
+parts:
+  - title: "Half a million"
+    body: |
+      He hadn’t been unpleasant at all. That’s what Ese can’t get out of her head on Sunday morning.
+
+      It’s the twentieth of January. She’s sitting on the crate under the almond tree, where she was sitting on New Year’s Day, and she’s got his card in her hand. *Five hundred thousand.* That’s her fees for two years. That’d be a new roof for stall 14.
+
+      He’d explained it well, too. “Look”, he’d said. “There are thousands of people here who can’t get a loan from any bank. They haven’t got any papers. But *you* know who’s reliable. You’ve got it in your lines! Who gives things back? Who gets lent things? Whom does everybody trust? If we had that, then we could lend money to people whom nobody’s ever lent any to before.” He’d looked as if he meant it. “You’d be helping them.”
+
+      And now comes the nasty bit. *That might even be true.*
+
+      She’s rolled the map out in front of her. It’s become beautiful. There are six colours on it. There’s a red crack going across it from last Sunday, and there are Ibrahim’s little crosses, and there’s a greasy fingerprint from Junior. It’s the best thing that she’s ever made.
+
+      “So what’s the matter?”, asks Dayo. “It’s only dots.”
+
+      Ese’s looking at a small pencil note. It’s next to the sandal woman’s dot, and it’s in her mother’s handwriting. It just says, *Don’t ask.*
+  - title: "What the dots give away"
+    body: |
+      “It’s only dots” is something that very clever people have said, too. So let’s have a look at what there is in there.
+
+      You don’t need to know *what* people are talking about. It’s enough to know **who** talks to whom, when, and how often. There’s a word for that sort of thing: *metadata*, data about data. It’s the envelope and not the letter.
+
+      It sounds harmless. Then do this in your head. Somebody rings up a doctor for women’s illnesses on Monday. On Tuesday, she rings her mother, for an hour. On Wednesday, she rings the doctor again. And on Thursday, a lawyer.
+
+      You haven’t heard one single word. And you know nearly everything.
+
+      Some researchers, led by Nathan Eagle, gave a group of people phones that noted who was near whom and who rang whom up. They didn’t look at anything else. And then they also asked those people, “Who’s your friend?” From the patterns alone, they’d have been able to guess **95 per cent** of the friendships correctly. Who’s ringing you on a Saturday night? It probably isn’t somebody from the office.
+
+      The lines on Ese’s sheet say who borrows from whom. That means that they also say *who’s short of money*. They say who’s suddenly no longer talking to whom. They say that somebody’s been going to the same house every Thursday for two years.
+
+      She’d never thought of it like that. She’d only asked people who they like talking to. **But if you put enough harmless answers next to one another, then there’s something lying there that nobody ever told you.**
+  - title: "“We’ll take the names off”"
+    body: |
+      The man with the folder had thought of that. “We’ll take the names off, of course”, he’d said. “You can just put numbers.”
+
+      Ibrahim had nodded at that. It was *his* idea, after all, with the lamps.
+
+      But it doesn’t work here. Let’s try it out on the map. Dot number 9’s got twenty-six lines, it’s at the corner, and there are two dots next to it that talk to it all day long. Who’s that? Exactly. Everybody in the whole market could tell you that. Uncle Sunny’s line of twenty-six is *as good as his name*.
+
+      And it isn’t only with him. Yves-Alexandre de Montjoye and his colleagues had a look at that with the phones of one and a half million people. There weren’t any names, only numbers: number so-and-so was near this mast at ten o’clock, and near that one at eleven. And then they asked, “How much would somebody have to know about you in order to find you in there?”
+
+      *Four points.* If somebody knows for four moments where you were, roughly to the hour and to the nearest mast, then that’s enough for 95 out of a hundred people. There’s only one person in the whole pile whom it fits.
+
+      Four points! That’s your flat, your work, your sister’s birthday and the photo from the beach.
+
+      And it hardly helps if you make it a bit fuzzier. They tried that, too. We’re all so much creatures of habit, and each of us has got such different habits, that our tracks are like a fingerprint.
+
+      So with the lamps, a number was good protection, because there was nothing else there except the lamp. On a map, *the picture itself is the name*.
+  - title: "What loans do to friendships"
+    body: |
+      “All right”, says Dayo. “So then they know. But people would get money! That’s a good thing, isn’t it?”
+
+      Let’s take that seriously. There’s a study on it that surprised me more than nearly anything else in this course.
+
+      You know the villages in Karnataka, in India, from the gossip lesson. Small loans had been introduced there. The researchers had drawn a map of who helps whom *beforehand*. And a few years later, they drew it again. They had 75 villages by then. In 43 of them, there’d been loans. In the others, there hadn’t.
+
+      In the villages with loans, there were **fewer lines** afterwards.
+
+      Well, you could say, that makes sense. If you’ve got a bank, you don’t have to ask your neighbour for rice any more.
+
+      But that isn’t all of it. The lines between people who hadn’t taken out any loan *at all*, and who wouldn’t have got one either, had disappeared as well! They were at least as likely to. They had nothing to do with the bank. And still, all at once, they’d got fewer people whom they could ask.
+
+      They checked it in a big city, too, in Hyderabad, with a proper lottery among 104 districts. It was the same there.
+
+      Why? They think it’s like this. Friendships come about because people are sitting about together in the evening. If half of them stop coming, because they don’t *need* it any more, then it isn’t worth it for the others either. And so something’s gone that nobody’d meant to take away.
+
+      That doesn’t mean that loans are bad. It means that **you can pull at one thread and something comes undone on the other side.** And nobody’ll ring you up about it.
+  - title: "And what loans like that can do to people"
+    body: |
+      And then there’s the other thing, and that isn’t from any faraway country.
+
+      It really is possible to tell from a phone who’ll pay back a loan. Daniel Björkegren and Darrell Grissen showed that with a phone company in South America. They only looked at *how* somebody used his phone. That was enough to sort people into good risks and bad ones, and it even worked with those who’d never had anything to do with a bank. So the man with the folder isn’t talking nonsense. There’s something in it for people without any papers.
+
+      But in Nigeria, there were apps that did it differently. You got a small loan, quickly, without any questions. You only had to press *Allow* once. And with that, they had your **whole phone book**.
+
+      If you were late in paying, then they didn’t only write to you. They wrote to your contacts. To your boss. To your aunt. To somebody from your church. *This person’s a thief.* The authority for consumer protection had to step in. At the end of 2023, it said that this sort of harassment had gone down by about 80 per cent.
+
+      Just look at what they’d been using there. It isn’t the money. **It’s the lines.** Everything that we’ve been admiring for three weeks, that people know each other, that somebody’s good name’s worth something, and that everybody hears about it, had been turned into a pair of pliers.
+
+      Ese’s looking at the map. It’s got sixty-three phone books in it.
+  - title: "“But I’ve got nothing to hide”"
+    body: |
+      “I don’t care”, says Uncle Sunny. He’s heard half of it in passing. “They can know everything about me. I’ve got nothing to hide.”
+
+      It’s a sentence that you’ll hear a lot. And I believe him, too. But there are two things about it that don’t work.
+
+      The first is that it isn’t only *his* line. Every line’s got two ends. If Uncle Sunny gives away his whole phone, then he’s also giving away the woman who rang him three times last winter because she couldn’t pay for her phone any more. He’s got nothing to hide. She has. And nobody asked her.
+
+      It’s an odd feature of nets, and it’s different from nearly everything else that belongs to you. You can give away your jacket, and nobody else gets cold. But you can’t give away your connections without giving away *other people’s* at the same time.
+
+      And the second thing is that you never know what it’ll be used for one day. Today, it’s a friendly man in a light-coloured suit. In three years’ time, he’ll have sold his firm. Then the map will belong to somebody whom you’ve never seen. What’s harmless today may cost somebody his job tomorrow.
+
+      So you needn’t have anything to hide. *It’s enough to know somebody who has.* And everybody does.
+  - title: "What the other half of it says"
+    body: |
+      To be fair, the same sort of data can also do a great deal of good, and I don’t want to keep that from you.
+
+      Nathan Eagle, whom we’ve just had, did another thing with it. He and his colleagues put two things side by side: who in Britain rings up whom, for nearly the whole country, and how well off each area is. They didn’t look at single people. They only looked at whole districts.
+
+      In places where people rang up *many different* sorts of people, things were going better. In places where it was always the same few numbers, things were going worse. It was a strong connection. (You know by now what you’ve got to ask: which comes first? Does a mixed circle make you better off, or do you get one once you’re better off? It can’t tell you that.)
+
+      And with such numbers, you can find out quickly where a disease is going to travel, or which villages a flood’s cut off.
+
+      What’s the difference from the man with the folder? It’s that you can’t *do anything to anybody* with it. It says “this district”, and not “this woman”. The closer you get to the single person, the more good reasons you need. That’s a rule that you can remember.
+
+      From far away, a map’s a picture of a country. **From close up, it’s somebody’s bedroom window.**
+  - title: "Three questions before you draw anything"
+    body: |
+      So should you never draw anything like that? Of course you should. Without the map, Tola would still be sitting behind her shutter. Mrs Balogun couldn’t have rung anybody up. It’s with such a map that Foege got the better of smallpox.
+
+      It’s just that there are three questions, and Ese ought to have asked them on New Year’s Eve. She writes them on the back of the card.
+
+      **What’s it for?** People told her about it so that *nobody’d be left out any more*. That’s what they said yes to. They didn’t say yes to a loan company. If somebody gives you something for one purpose, then it isn’t yours for every other purpose as well.
+
+      **Who can be hurt by it?** Don’t ask who’s going to. Ask who *could* be. You don’t need to ask the strong ones about it. Ask the ones with one line, and the ones next to whose dot it says, *Don’t ask.*
+
+      **When will it be thrown away?** It’s the question that everybody forgets. You’ll remember Mrs Balogun’s sheet of eleven names. At the bottom, it says, *21 days*. On the twenty-ninth of January, she’ll put it in the stove. She’d decided that **before** she’d written down the first name.
+    table:
+      columns: ["The sheet", "What’s it for?", "Who can see it?", "When does it go?"]
+      rows:
+        - ["Mrs Balogun’s list", "To warn eleven families", "She and Ibrahim", "After 21 days"]
+        - ["The list at the gate", "To choose twelve people", "Madam Bakare", "When the twelve have started"]
+        - ["Ese’s map", "So that nobody gets left out", "Everybody who walks past", "*Nobody’s ever asked that*"]
+    after: |
+      Ese looks at the last row for a long time.
+  - title: "The thing about the sandal woman"
+    body: |
+      Mama Ese’s sat down next to her on the crate. She’s been folding the same piece of cloth for a while.
+
+      “He came to me as well, yesterday evening”, she says. “The man with the suit. He asked me what you’d got on there about the sandal stall. He said that she’d got a strange pattern. Always something coming *in*. Never anything going out.” She puts the cloth down. “He’d only been looking at it for two minutes, child. From a distance.”
+
+      Ese’s gone cold.
+
+      “I’m not going to tell you what it is”, says Mama Ese. “But I’ll tell you that it isn’t anything bad. It’s something that she’s ashamed of, and she needn’t be. There are four of us who know about it. And we do something about it, every month, and we’ve never spoken about it, not even to each other.” She’s looking straight ahead. “If *he* can see it, then others can, too. And then it’s over. She wouldn’t take it from us any longer. She’d sooner go hungry.”
+
+      And there it is. That’s what there was lying in that harmless piece of paper.
+
+      I don’t know what it is either. I think that that’s right. You’ve been reading about these people for three weeks, and perhaps you’d rather like to know. I would, too. *But it isn’t ours.*
+
+      It’s possibly the most important thing that you can learn about networks. You can see a great deal if you look at the lines. And **now and then, being decent consists of looking somewhere else.**
+  - title: "The one who can read the map"
+    body: |
+      There’s another danger with a map, and it sits with the person who’s holding it.
+
+      David Krackhardt once had a look at a small company. He asked everybody there not only, “Whom do you ask for advice?”, but also, “What do you think, whom do *the others* ask?” So everybody drew a map of the whole place from his own head.
+
+      Most of them had got it rather wrong. But some of them had a good picture of it. And precisely those, regardless of what it said on their office door, were thought by the others to be *powerful*.
+
+      It makes sense. If you know who listens to whom, then you know where you’ve got to begin if you want something.
+
+      Ese’s noticed that on herself. For a few days now, people have been coming to *her*. “Who do I have to ask?” “Who knows somebody?” She knows who’d be cross with whom. On Friday, she only needed to say three sentences, and a whole market was standing in front of stall 63.
+
+      It was for something good. And it felt *wonderful*. And that’s exactly why she ought to be a bit frightened by it.
+
+      The same knowledge with which you bring people together would be enough to set them against each other. You’d know whom you’d have to tell a small lie to. Kemi’s message took two hours.
+
+      So what’s the difference between her and somebody who uses people? I think it’s a very simple test. *Could you tell them that you’re doing it?* “I told the bucket man about it first, because you all listen to him.” She could say that out loud. They’d laugh.
+
+      It’s the mat again. It works for maps as well.
+  - title: "A map isn’t the market"
+    body: |
+      And finally, a map can also be wrong, without anybody’s having any bad intentions.
+
+      Ese had asked people on New Year’s Day, “Who do you talk to?” What did she get? She got what people *thought of* on New Year’s Day. Nobody’d mentioned Mr Lateef. Nobody’d mentioned that Pa Taiwo owed anybody anything. And Hauwa, from the plastic bowls, hadn’t even got a dot of her own. She’d been written down as “bowls, 2 people”.
+
+      A line doesn’t say what it weighs. Is it love, or is it fear? On the map, they’re equally thick.
+
+      A dot doesn’t say how somebody’s feeling. Baba Load had seven lines and had nobody to ask about his knees.
+
+      And a map stands still. This one’s three weeks old, and it’s already wrong in twenty places.
+
+      There’s something else, and it’s sneakier. If you’ve got a map, then you begin to *believe* it. You don’t look up any more. “She’s only got one line, so she doesn’t matter.” “He’s well connected, so he’ll be all right.” Uncle Sunny had twenty-six lines and didn’t know what was going on two hundred metres away.
+
+      That’s how it is with every number about people. At first, you use it in order to see better. And at some point, you only see the number.
+
+      So use it in the way that you’d use a torch. It’s good for finding the way to somebody’s door. *But then you’ve got to switch it off and knock.*
+  - title: "Crossing out"
+    body: |
+      And now we’ll do the same thing with this course. I’ve told you a great many things in three weeks. It’d be odd if they were all equally certain. So here’s the pencil.
+
+      **“Everybody in the world’s six steps apart.”** About that, on average, among people who are in the same big net. But only for *finding* each other on paper. Most of Milgram’s letters never got there, and most of those in the big e-mail experiment didn’t either.
+
+      **“Nets have got a few giant hubs, and it follows a law.”** A few have got a great many more than the others, that’s true nearly everywhere. But that it always follows the same neat formula, that’s rare, as Broido and Clauset found.
+
+      **“Obesity’s catching, up to three steps away.”** That was said much too loudly. In the same way, you could also get acne and height to be “catching”. People do influence one another. But how much, and how far, can hardly ever be read off by just looking.
+
+      **“If you find the right influencers, then it all goes by itself.”** Hardly ever. Sometimes, it’s enough to ask the gossips. Sometimes, a few more people chosen at random do just as well.
+
+      **“Echo chambers are destroying everything.”** People do mostly read what suits them. But in the big tests, changing what they saw hardly changed what they thought, at least within three months.
+
+      **“Friends with money make poor children rich.”** The two go together strongly. That the one’s the cause is likely. It isn’t proved.
+  - title: "What’s left when you’ve crossed it out"
+    body: |
+      Is that disappointing? I don’t think so. Because underneath the pencil marks, there’s quite a lot that’s still standing. And that’s now rather solid.
+
+      That your friends have got more friends than you do. That’s just arithmetic.
+
+      That like goes with like, and that it’s partly because of who’s put in the same room.
+
+      That ties across to another circle bring you new things. It’s been tested with twenty million people.
+
+      That hearing something and doing something travel along different paths.
+
+      That a few people infect many, and that it therefore pays to look for the right place.
+
+      That people in difficult times hold each other up through their nets, and that somebody without one falls more deeply.
+
+      That you can choose better if you let people show something.
+
+      And that if there’s any sort of advantage in being connected, then *those who are already connected will mostly get it first*, unless somebody does something about it on purpose.
+
+      It isn’t a magic formula. But if you’d known those eight things on New Year’s Eve, then you’d have gone round the bend before midnight.
+
+      And please do take the pencil along with you. Somebody’ll tell you something new about networks in the next few years, and it’ll sound wonderful. Ask three things. *Did they only watch, or did they draw lots? Who wasn’t in it? And would it also have worked with acne?*
+  - title: "People aren’t lines"
+    body: |
+      There’s something that I promised you on the very first day. It said there, “Don’t start judging your friends by how useful their lines are. We’ll come back to that in the last week.”
+
+      So here we are.
+
+      After three weeks, you can hardly help it. You meet somebody, and something in your head says, *Aha, a bridge.* You’re sitting with your oldest friend, and it says, *Redundant tie.* It happens to everybody who’s done this. It wears off, as it does with medical students, who think for half a year that they’ve got every illness there is.
+
+      But do keep an eye on it. Because there are people who never get over it. They look past you at a party, to see whether there’s somebody more important standing behind you. They ring when they need something. They’ve got four thousand contacts. And when their mother dies, then they don’t know whom they could ring at three in the morning.
+
+      Everything that we’ve found out about what does people good points in another direction. What does you good is being *known* by somebody. It’s the friend who asks a second time.
+
+      And do you remember how every chance in this story came about? Ese didn’t go round the bend because it was useful. She went because she was ashamed. The carpenter didn’t praise Tola in order to get something. He was simply pleased about his drill. The one with the twins had thought of Ibrahim for ten seconds because he’d been nice to her.
+
+      **Nobody’d been networking. They’d only been paying attention.**
+
+      I think that’s the whole secret, and there’s no course for it.
+  - title: "What Ese does"
+    body: |
+      In the afternoon, she asks them. It’s her fourth option, and it hadn’t been on the man’s list.
+
+      She stands up on the crate. She’s got the map in her hand. “I made this without asking you”, she says. “I asked what you talk about. I didn’t say what it might be used for, because I didn’t know it myself. Now somebody’d like to have it. He’ll pay half a million.” She reads out what he wants it for. She reads out the good bits, too, and she does it fairly. “It isn’t mine. It’s sixty-three people’s. So what shall we do?”
+
+      It’s quiet for quite a while.
+
+      It’s the sandal woman who speaks first. She says, very quietly, “I’d rather not.”
+
+      She doesn’t say why. And nobody asks.
+
+      “Then no”, says Mama Risi. “That’s that.” And Alhaji Rauf’s nodding, and the tailor’s nodding, and that’s the whole vote. One single person had said *I’d rather not*. You could’ve outvoted her, sixty-two to one. It doesn’t occur to anybody.
+
+      “And what are you going to do with it?”, asks Ibrahim. He’s stroking a corner of it. He’d counted every line.
+
+      Ese kneels down on the ground. She’s got a pair of scissors from her mother’s stall. And she cuts. It isn’t the whole map. She cuts out the bend: the last ten centimetres, with two lonely dots, and the crooked red line that she’d drawn on the evening of New Year’s Day.
+
+      She keeps that.
+
+      The rest of it goes into Mama Risi’s stove. It burns very well. It’s got a lot of chilli oil on it.
+  - title: "What we’ve got so far"
+    body: |
+      You can read a great deal off who talks to whom, without knowing a single word that was said.
+
+      Taking the names off doesn’t help much. With phones, four points were enough to find 95 out of a hundred people. The pattern itself is like a name.
+
+      If you change something in a net, then lines can disappear in places that had nothing to do with it. In India, there were fewer ties after loans came, even among people who hadn’t taken out any.
+
+      Before you make a map of people, ask what it’s for, who could be hurt by it, and when it’s going to be thrown away.
+
+      Whoever can read the map has got power. Could you tell people what you’re doing with it?
+
+      And a map isn’t the market. It doesn’t show what a line weighs, and it’s out of date as soon as it’s finished.
+
+      *How do chances reach some people and miss others?* Today’s piece is a warning. **The same lines along which chances travel can also be used to squeeze people.** So whoever knows about such lines owes the others something: to ask them first.
+  - title: "Something for the road"
+    body: |
+      “Half a million”, says Dayo. He’s still staring at the stove. “You’ve just burnt half a million.”
+
+      “No”, says Zainab. “She’s only just not earned it.” She’s got a funny look on her face. She’s been looking at Ese like that for a while, and then at the little piece of map in her hand.
+
+      “Dayo”, she says.
+
+      “Hm?”
+
+      “You asked me something on New Year’s Eve.”
+
+      Dayo’s cap falls into the drain. I’m not exaggerating. He hadn’t even touched it.
+
+      “I’ll tell you tomorrow”, says Zainab. “When the lamp’s on.”
+
+      “What lamp?”
+
+      She points with her chin. At the very end of the alley, where it turns off, there’s a ladder leaning against the wall. There’s somebody standing at the top of it. She’s got a screwdriver between her teeth and a coil of wire over her shoulder, and below her, somebody small’s holding the ladder with both hands. It’s Hauwa, from the plastic bowls.
+
+      “It’s been broken for two years”, Tola calls down to them. “I always thought that *somebody else* would do it.”
+
+      Tomorrow’s Monday. At eight, somebody’s going to read out twelve numbers.
+plain:
+  - "Who talks to whom gives away a great deal, even without any names and without any content."
+  - "With phone data, four points were enough to pick out 95 per cent of the people."
+  - "If you change something in a network, ties can disappear even among people who had nothing to do with it."
+  - "Before you draw a map of people, ask what it’s for, whom it could hurt, and when it’ll be deleted."
+  - "A map’s a torch. It helps you to find the door. After that, you’ve got to knock."
+terms:
+  - { term: "Metadata", meaning: "Data about data: who rang whom and when, not what was said." }
+  - { term: "Anonymous", meaning: "Without a name. That doesn’t yet mean that nobody can find out who it is." }
+  - { term: "Spillover", meaning: "When something also has an effect on people whom it wasn’t aimed at." }
+  - { term: "Purpose limitation", meaning: "Using something only for what people gave it to you for." }
+questions:
+  - { q: "Why didn’t it help to put numbers instead of names on the map?", a: "Because the pattern gives people away. Everybody could tell who’s got twenty-six lines and stands at the corner." }
+  - { q: "What surprised the researchers about the villages with loans?", a: "That ties also disappeared between people who hadn’t had anything to do with the loans." }
+  - { q: "What had the sheets by Mrs Balogun got that Ese’s map hadn’t?", a: "A purpose, a small circle of people who could see it, and a date on which it’d be thrown away." }
+  - { q: "Which statement about networks had to be softened most in this course?", a: "For example, that obesity’s catching across three steps. With the same method, you could also find that for acne and height." }
+recall:
+  - { prompt: "What do you ask yourself if you know who listens to whom, and you’d like to use it?", answer: "Could I tell them that I’m doing it?" }
+  - { prompt: "What do you do if somebody says “I’d rather not” and doesn’t give a reason?", answer: "I leave it at that, and I don’t ask." }
